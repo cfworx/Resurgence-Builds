@@ -186,7 +186,6 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
             ))}
           </div>
         ))}
-        <p class="filter-legend">≈ approximate positions. "Partial" layers are still being mapped. Pins marked <span class="vbadge">Checked in game</span> in their popup were compared with the game itself.</p>
         <div class="map-backup">
           <button type="button" class="map-btn map-btn--ghost" id="map-reset-progress">Reset progress</button>
         </div>
@@ -410,7 +409,6 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
 .filter-flag { margin-left: 6px; font-size: 0.75rem; color: #FCD34D }
 .filter-count { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--ink-muted); white-space: nowrap }
 .filter-count.is-complete { color: var(--success) }
-.filter-legend { margin: var(--sp-3) 2px 0; font-size: 0.8125rem; line-height: 1.5; color: var(--ink-muted) }
 .vbadge, .popup-verified { display: inline-block; font-size: 0.75rem; padding: 1px 6px; border-radius: 999px; color: #9BE564; border: 1px solid rgba(155,229,100,0.4); background: rgba(155,229,100,0.08); white-space: nowrap }
 .map-backup { margin-top: var(--sp-3) }
 .map-btn {
