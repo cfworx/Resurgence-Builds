@@ -168,7 +168,7 @@ morning run fires once, at 5:53 AM Pacific, and the show started at 9 AM Pacific
    start plus 2 hours. For an update day without a time, one at 15:30 UTC and one at 18:30 UTC. Before creating, call
    `list_triggers` and skip a time that already has an "Event watch" task within an hour of it. Name them
    `Resurgence event watch: <event> (<date>)`. Use the event watch prompt below, filled in.
-2. **The midday news watch** (a daily scheduled task, waiting for Cory to approve its creation as of November 30, 2026) runs every day at 10:47 AM Pacific, after Ubisoft's usual posting window (most Ubisoft posts
+2. **The midday news watch** (the daily scheduled task "Resurgence midday news watch", created November 30, 2026) runs every day at 10:47 AM Pacific, after Ubisoft's usual posting window (most Ubisoft posts
    land 9 AM to noon Pacific, hours after the morning run). It checks only the fast official feeds.
 3. **Watches are quick.** A watch reads `automation/state.json`, then the fast official feeds: the Steam news API and
    Ubisoft's YouTube feed (2a sources 1 and 9, both with curl from the shell) and the Help Center patch notes section
