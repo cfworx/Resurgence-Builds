@@ -63,6 +63,9 @@ Ubisoft also says "the blog post and full patch notes will be published right af
 > [!INFO] November 27 reminder
 > Ubisoft posted a reminder on Steam on November 27: same showcase (Monday, November 30, 6 PM CET on twitch.tv/thedivisiongame), same update date (December 1), and a promise that this "isn't a quick sizzle." The one new detail is timing: "the update itself goes live the next morning."
 
+> [!INFO] The showcase is done
+> Ubisoft has announced everything in the update, now called **Winter Blossom**: a Madison Square main mission, Dark Zone PvE, the Deadlock exotic on the free track, every Classified Ops Pass back with no timers, and Horde Experiment. Read [everything Ubisoft announced](/news/winter-blossom-update-everything-announced/).
+
 > [!INFO] YouTube premiere
 > Ubisoft has also set the showcase up as a YouTube premiere, ["The Division Resurgence Winter Showcase 2026"](https://www.youtube.com/watch?v=WtdLpIB02Xc), posted November 26. Its description: "Join us November 30th at 9am PT for The Division Resurgence Winter Showcase 2026 and discover everything you can expect for next update!" 9 AM Pacific is the same 6 PM CET as the Twitch stream, so "Agent Briefing" and "Winter Showcase" are one show: pick Twitch or YouTube.
 

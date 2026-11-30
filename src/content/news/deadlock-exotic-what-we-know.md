@@ -12,16 +12,19 @@ faqs:
   - question: "What is Deadlock in The Division Resurgence?"
     answer: "Deadlock is an exotic weapon that isn't in the game yet. Ubisoft's official Exotic Cache drop table lists a Deadlock Cache, a Deadlock Tactical Augmentation Module, a Weapon Mod Selection: Deadlock and Deadlock recalibration items, and Ubisoft's Season 2 launch trailer shows it as the free exotic weapon of Classified Ops Pass 2.3."
   - question: "When is Deadlock coming out?"
-    answer: "Ubisoft hasn't said. It was planned for Classified Ops Pass 2.3, but Ubisoft extended Season 2 Phase 2 on October 21 instead, so that pass never started. The next update is the Winter Update on December 1, with an Agent Briefing showcase on November 30. Whether Deadlock is in it, nobody outside Ubisoft knows yet."
+    answer: "December 1, 2026. Ubisoft confirmed on November 30 that Deadlock comes with the Winter Blossom update, in the new Classified Ops Pass, Run & Gun."
   - question: "What type of weapon is Deadlock?"
     answer: "Not confirmed. The trailer card shows a picture of the gun but doesn't name its class, and the in-game Build-Making Database doesn't list Deadlock at all. We'll fill in the class, talent and stats once Ubisoft or the game shows them."
   - question: "Can you get Deadlock from Exotic Sealed Caches right now?"
     answer: "The drop table lists a Deadlock Cache at the same 0.29% as the other six exotics, but we haven't seen anyone show one, and the in-game database doesn't have the weapon. Until someone does, don't open caches hoping for it. If you get one, send us a screenshot."
   - question: "Will Deadlock be free?"
-    answer: "In the Season 2 plan, yes: the trailer card labels it 'Free Exotic Weapon', the same as The Bighorn on Pass 2.1 and the Diamondback on Pass 2.2. Ubisoft hasn't said whether that still holds now that the season changed."
+    answer: "Yes. Ubisoft's November 30 announcement says Deadlock is on both the free and the premium track of the Run & Gun pass."
 ---
 
 **Division Resurgence has a seventh exotic waiting in the wings.** It's called **Deadlock**, it already sits in Ubisoft's official drop table, and Ubisoft's own Season 2 launch trailer listed it as the **free exotic weapon of Classified Ops Pass 2.3**. That pass never started, because Season 2 Phase 2 was extended. With the [Winter Update landing December 1](/news/winter-update-december-1-agent-briefing/), here's everything that's confirmed about Deadlock, and everything that isn't.
+
+> [!INFO] Confirmed November 30
+> Deadlock arrives **December 1** with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), in a new pass called **Classified Ops: Run & Gun**, on **both the free and the premium track**. Ubisoft says it will "remind players of the exciting and deadly run-and-gun playstyle of The Chatterbox from The Division 2." Its class, talent and stats aren't published yet; we'll add them from the game.
 
 ## Where Deadlock shows up
 
@@ -31,7 +34,7 @@ faqs:
 |---|---|---|---|---|
 | 2.1 | Vintage Elegance | The Bighorn | Antique Weaponry | Ran in Season 2 Phase 1 (August 5) |
 | 2.2 | Football League | The Diamondback | Milky Way | Season 2 Phase 2 (since September 16), extended |
-| 2.3 | Jogging Enthusiast | **Deadlock** | Stickers Galore | Never started |
+| 2.3 | Jogging Enthusiast | **Deadlock** | Stickers Galore | Arrives December 1 as Run & Gun |
 
 ![The closing card of The Division Resurgence's Season 2 launch trailer: Classified Ops Pass 2.1 with Vintage Elegance, The Bighorn and Antique Weaponry, Pass 2.2 with Football League, Diamondback and Milky Way, and Pass 2.3 with Jogging Enthusiast, Deadlock and Stickers Galore](/images/news/division-resurgence-deadlock-season-2-pass-card.webp "Ubisoft's Season 2 trailer card. Deadlock is the free exotic on Pass 2.3, the third column.")
 
@@ -47,7 +50,7 @@ So Deadlock is the one exotic Ubisoft planned for Season 2 that hasn't arrived. 
 
 - **Its weapon class.** The trailer shows the gun but doesn't name the class.
 - **Its exotic talent and stats.** No Ubisoft source describes them, and the in-game Build-Making Database still lists only the six live exotics (we checked it on October 28).
-- **Its release date, and whether it's still free.** The trailer card says "Free Exotic Weapon", but that was the Season 2 plan.
+- Its release date is now confirmed: December 1, free and premium track (Ubisoft, November 30).
 
 If you see a Deadlock talent or stat sheet before Ubisoft posts one, treat it as a guess.
 
@@ -58,6 +61,7 @@ If you see a Deadlock talent or stat sheet before Ubisoft posts one, treat it as
 
 ## Sources
 
+- [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: The Division Resurgence Season 2 Phase 1 launch trailer (YouTube, uploaded by GamesParade)](https://www.youtube.com/watch?v=LsL2vqPnIac) (the three-pass card at 2:28)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
 - [Ubisoft: Season 2 has just begun (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun)
