@@ -149,11 +149,46 @@ Never criticize or mock another site or creator on resurgencebuilds.com. If a so
 
 ### 2d. YouTube (the owner pulls transcripts)
 
-Don't fetch transcripts, YouTube pages or YouTube RSS feeds: our fetch tool refuses YouTube (robots rules, confirmed on
-2026-10-25), and refused fetches count against the run. The owner follows the watch-list channels directly (the `rss`
+Don't fetch transcripts or YouTube pages: our fetch tool refuses YouTube (robots rules, confirmed on 2026-10-25), and
+refused fetches count against the run. The one exception is Ubisoft's own video feed, read with curl from the shell
+(source 9 in 2a): it is official, it is a feed rather than a page, and it is how we see a showcase premiere days ahead. The owner follows the watch-list channels directly (the `rss`
 links in `sources.json` work in any feed reader) and shares transcripts. Never work around the refusal. If the owner
 shares a list of new videos instead, compare it with `state.youtube.channels.<channelId>` and record what you used. A
 video title is not a source for anything you publish.
+
+### 2e. Be first: event watches and the midday news watch
+
+We missed the Winter Showcase on November 30, 2026 by most of a day. Ubisoft had announced it a week ahead, but the
+morning run fires once, at 5:53 AM Pacific, and the show started at 9 AM Pacific; Ubisoft's posts went up 17:00 to
+17:57 UTC and nothing ran until the next morning. Three rules close that gap:
+
+1. **Every announced date gets an event watch.** Whenever a run (or an interactive session) sees Ubisoft announce a dated
+   showcase, livestream, update, maintenance or season start, it creates one-shot scheduled tasks with the
+   `create_trigger` tool (`run_once_at`, `initiation: own_followup`): one at the event start plus 45 minutes and one at
+   start plus 2 hours. For an update day without a time, one at 15:30 UTC and one at 18:30 UTC. Before creating, call
+   `list_triggers` and skip a time that already has an "Event watch" task within an hour of it. Name them
+   `Resurgence event watch: <event> (<date>)`. Use the event watch prompt below, filled in.
+2. **The midday news watch** (a daily scheduled task, waiting for Cory to approve its creation as of November 30, 2026) runs every day at 10:47 AM Pacific, after Ubisoft's usual posting window (most Ubisoft posts
+   land 9 AM to noon Pacific, hours after the morning run). It checks only the fast official feeds.
+3. **Watches are quick.** A watch reads `automation/state.json`, then the fast official feeds: the Steam news API and
+   Ubisoft's YouTube feed (2a sources 1 and 9, both with curl from the shell) and the Help Center patch notes section
+   (source 2). Anything not already in state that section 3 calls post-worthy gets the full treatment right away: a
+   complete post (section 4), the live data (section 5), every gate (section 6), publish and IndexNow (section 7). A
+   showcase or stream video goes up as soon as Ubisoft's written post or the video's own description gives the facts;
+   update the post when more comes out rather than waiting for everything. Prefer updating the post an earlier run
+   already wrote over writing a second one on the same news. If nothing is new, the watch ends without a commit and
+   without a message. A watch that publishes updates `state.json` in the same commit, so the next run doesn't redo it.
+4. **A new date found by a watch gets its own watch** (rule 1), so a stream announced in a patch-day post is covered too.
+
+Event watch prompt (standalone, because each firing starts a fresh session):
+
+> Event watch for resurgencebuilds.com: <event> at <time UTC>. Get the repo cfworx/Resurgence-Builds with add_repo
+> (access "push"), clone it, `npm ci`. Read CLAUDE.md, AUTOMATION.md (sections 0, 2a, 2e, 3 to 7) and WORKFLOW.md, and
+> follow them. Do the watch in section 2e: check the Steam news API and Ubisoft's YouTube feed with curl and the Help
+> Center patch notes, compare with automation/state.json, and if Ubisoft posted anything post-worthy about <event>,
+> publish or update the post now, pass every gate, push to main, run IndexNow, and send a short SendUserMessage with
+> the live link. Schedule a follow-up watch for any new dated event you find. If nothing is new, end quietly with no
+> commit. Never force push. Commit messages end with the attribution lines your session's instructions give.
 
 ---
 
