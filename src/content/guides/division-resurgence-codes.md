@@ -1,10 +1,10 @@
 ---
-title: "Division Resurgence Codes: November 2026"
+title: "Division Resurgence Codes: December 2026"
 category: "General"
 publishDate: 2026-05-28
 lastUpdated: 2026-10-28T12:00:00Z
 tags: ["codes", "redeem-codes", "promo-codes", "backbone", "twitch-drops", "free-rewards", "ubisoft-connect", "division-resurgence-codes"]
-description: "Division Resurgence codes for November 2026: what is actually active, the official redeem page, Steam launch rewards, Twitch Drops and how to claim."
+description: "Division Resurgence codes for December 2026: what is actually active, the official redeem page, Steam launch rewards, Twitch Drops and how to claim."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-codes-redeem-guide-hero.jpg"
 imageAlt: "Two street signs reading gimmee and codes above a wrecked police car in New York"
@@ -33,7 +33,7 @@ howTo:
       text: "Go to Event Center, then Rewards Claim, then tap Claim Now. Grab the package from your Stash."
 faqs:
   - question: "Are there any active Division Resurgence codes right now?"
-    answer: "No public text codes. As of November 1, 2026, Ubisoft still hasn't released a single public type-it-in redeem code for The Division Resurgence. The real freebies have been account-wide gifts (like the Steam launch SHD Keys), Twitch Drops and partner offers like the Backbone bundle. If a site shows you a list of 'active codes', close the tab."
+    answer: "No public text codes. As of December 1, 2026, Ubisoft still hasn't released a single public type-it-in redeem code for The Division Resurgence. The real freebies have been account-wide gifts (like the Steam launch SHD Keys), Twitch Drops and partner offers like the Backbone bundle. If a site shows you a list of 'active codes', close the tab."
   - question: "What is the official Division Resurgence code redemption URL?"
     answer: "redeem.ubisoft.com/thedivisionresurgence. It's the only Ubisoft-operated redemption page for the game, and there's no in-game code box."
   - question: "How do I redeem a code in Division Resurgence?"
@@ -63,7 +63,7 @@ Quick answer:
 > [!INFO] Update (October 2026)
 > Still no public redeem codes, five months later. We added the Steam launch gifts and the August Twitch Drops campaign, and cleaned up the history table so it matches what Ubisoft actually ran.
 
-## Active Codes: November 2026
+## Active Codes: December 2026
 
 | Reward | Status | How to get it |
 |---|---|---|
@@ -71,6 +71,7 @@ Quick answer:
 | Backbone collab bundle | Backbone's post still up on October 25, no end date given; confirm in the app | Backbone app → email → redeem page |
 | Twitch Drops | No campaign running that we know of | Watch a Drops-enabled Resurgence stream when one is announced |
 | Division 2 cross-game rewards | Listed on Ubisoft's cross-game rewards page | Play Division 2 on the same Ubisoft account, then claim in the Events tab |
+| Horde Experiment sign-up gift | Announced November 30, 2026: every registered player gets the Empty File weapon spray and the Grey Puffer Jacket | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/) |
 
 If you only read one section, read the Backbone one below.
 
@@ -252,7 +253,7 @@ No traditional text-entry redeem codes have ever been publicly released for The 
 | Steam launch Twitch Drops | Drops campaign ending in the Red Puffer Jacket | August 2026 | Ended |
 
 > [!WARNING]
-> Any website listing "active codes" like "DIVISION2026" or "FREECOINS" is lying. As of November 1, 2026 (Season 2 Phase 2), Ubisoft has not released any public text-entry redemption codes for The Division Resurgence. Don't fall for clickbait.
+> Any website listing "active codes" like "DIVISION2026" or "FREECOINS" is lying. As of December 1, 2026, Ubisoft has not released any public text-entry redemption codes for The Division Resurgence. Don't fall for clickbait.
 
 ---
 
@@ -274,3 +275,4 @@ No traditional text-entry redeem codes have ever been publicly released for The 
 - [twitchdrops.app Division Resurgence campaign history](https://twitchdrops.app/game/tom-clancys-the-division-resurgence)
 - [Ubisoft: Now available on Steam (launch gifts and Twitch Drops)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
 - [Ubisoft: Season 2 has just begun](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun)
+- [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026; Horde Experiment sign-up gift)](https://store.steampowered.com/news/app/3749720)
