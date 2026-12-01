@@ -1886,6 +1886,54 @@
   "small": "/images/news/division-resurgence-community-feedback-base-cafe-480.webp",
   "thumb": "/images/news/division-resurgence-community-feedback-base-cafe-thumb.webp"
  },
+ "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-480.webp",
+  "thumb": "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-thumb.webp"
+ },
+ "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-480.webp",
+  "thumb": "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-thumb.webp"
+ },
  "/images/news/division-resurgence-deadlock-season-2-pass-card-1095.webp": {
   "width": 1095,
   "height": 972,
@@ -2536,6 +2584,30 @@
   "small": "/images/news/division-resurgence-take-the-castle-speedrun-street-480.webp",
   "thumb": "/images/news/division-resurgence-take-the-castle-speedrun-street-thumb.webp"
  },
+ "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve-thumb.webp"
+ },
  "/images/news/division-resurgence-winter-blossom-classified-ops-operations-screen-960.webp": {
   "width": 960,
   "height": 540,
@@ -2555,6 +2627,126 @@
   ],
   "small": "/images/news/division-resurgence-winter-blossom-classified-ops-operations-screen-480.webp",
   "thumb": "/images/news/division-resurgence-winter-blossom-classified-ops-operations-screen-thumb.webp"
+ },
+ "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-thumb.webp"
+ },
+ "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-1200.webp": {
+  "width": 1200,
+  "height": 332,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-1200.webp"
+   ],
+   [
+    1300,
+    "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-1300.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods-thumb.webp"
+ },
+ "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-1200.webp": {
+  "width": 1200,
+  "height": 742,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-1200.webp"
+   ],
+   [
+    1310,
+    "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-1310.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-thumb.webp"
+ },
+ "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-thumb.webp"
+ },
+ "/images/news/division-resurgence-winter-blossom-operations-six-passes-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-operations-six-passes-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-operations-six-passes-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-operations-six-passes-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-winter-blossom-operations-six-passes-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-operations-six-passes-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-operations-six-passes-thumb.webp"
  },
  "/images/news/division-resurgence-winter-update-snowy-street-christmas-tree-1200.webp": {
   "width": 1200,

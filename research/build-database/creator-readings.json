@@ -1,6 +1,6 @@
 {
- "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note.",
- "checked": "2026-11-25",
+ "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
+ "checked": "2026-12-01",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -3147,6 +3147,149 @@
    "timestamp": "0:00-13:07",
    "url": "https://www.youtube.com/watch?v=E9-oAJJ2BNE",
    "note": "Read from the video file the owner sent (November 30, 2026)."
+  },
+  {
+   "topic": "Activities",
+   "item": "Activities Playlist (Winter Blossom)",
+   "reading": "Cards: Main Mission Playlist (Daily Modifiers; PvE; 1-4 players; Highest Difficulty Tier: Heroic), Dark Zone (Available; PVPVE activity; Matchmaking 20 players; Solo or team-based; Normalized PVP Attributes), Dark Zone PvE (Available; PvE activity; Matchmaking 20 players; Solo or team-based), Elite Mission Challenge (Available; Ultimate Difficulty Challenge; Highest-value rewards; Co-op with 1-4 players), and a fifth card cut off at the edge (Lone W..., PvE act..., Solo).",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "4:03",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=243s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Dark Zone PvE lobby",
+   "reading": "Level range 40 - 40; Enemy level 40; Duration 20 minutes; the description is the regular Dark Zone text (gather Contaminated Loot, extract), including \"even stealing from other Agents\"; a Targeted Loot slot; Key Rewards; two Dark Zone currency counters reading 0/20000 and 0/10000; Auto Join Team; Team Matchmaking and Solo Start.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "4:06",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=246s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Operations screen (Winter Blossom pass model)",
+   "reading": "Operations Completed 00, 0 in progress, 6 to be started. Passes and key rewards: Ops 1 - First Blood (Warlord), Ops 2 - Ignition (Strawberry Milkshake), Ops 3 - Prime Assembly (Scorpio), Ops 4 - Style and Substance (The Bighorn), Ops 5 - Might and Blight (Diamondback), and a sixth card (title cut off) with Deadlock. Each card has \"Upgrade and Unlock Premium track\". Top bar: a cyan currency at 260,000 and the pass icon at 920 / 25,000.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "7:00-7:06",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=420s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Upgrade Pass screen for an older pass",
+   "reading": "Two offers per pass: \"Classified Ops\" -60%, 1200 (was 3000): \"Purchase to instantly complete 10 Pass Levels and earn an exclusive reward. Unlocks the Premium track, allowing you to claim the premium rewards for this pass.\" And \"Classified Ops\", 600: \"Unlocks the Premium track, allowing you to claim the premium rewards for this pass.\" Priced in the cyan currency from the top bar, whose icon is not the Phoenix Credits icon on Ubisoft's Horde Experiment image.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "7:11-7:17",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=431s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Inventory counters",
+   "item": "Inventory tabs before and after Winter Blossom",
+   "reading": "Animated: Mods 177/400 and Equipment 100/150 count up to Mods 177/700 and Equipment 100/300.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "7:36-7:40",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=456s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Main Mission Playlist lobby",
+   "reading": "Daily Modifiers: Blinding Grenade (\"Your grenades have -80% damages and cooldown reduced by 65% but it inflicts a debuff that increase their damage taken by x1.5 for 10 seconds.\"), Seth Guecko (\"Your melee attack deals x10 increased damage.\"), On the Move (\"You gain +50% damage reduction while moving but you have -20% damage reduction while standing still.\"). Heroic: Enemy level 40, Recommended Power Score 15.7k; Daily Rewards caches (1 time(s), 2 time(s)); Possible Rewards XP 57369, SXP 6800, pass icon 250, credit icon 8000, T0 and T1 caches and two materials. Right column: Difficulty Heroic, Modifiers, Targeted Loot, Team members, Team Matchmaking and Solo Start.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "9:03",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=543s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Targeted Loot selection",
+   "reading": "Select Targeted Loot: Weapon (six weapon-class icons) and Gear (three gear icons: a mask, a body armor and a third piece); Confirm.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "9:06",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=546s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Elite Patrols (map)",
+   "reading": "Elite Patrols list: Tess \"The Chilly\" Mcgill, Grant \"The Cook\" Rucher, Sal, Ed \"The Bull\" Simms, Song, Frag Man, Madrig. Card for Grant \"The Cook\" Rucher: Elite Patrol 0.7 km, Key Rewards 1000 (credit icon) plus T0 caches and a material, \"A group of seasoned hostiles has been detected in the area. Their leader might carry noteworthy resources. Engage only with extreme caution.\", Track button. Map tabs: Map, Missions, Weekly Bounties, Weekly Quests, Daily Quests. In gameplay a level 39 elite \"Carnivore\" is tracked at 35 m (Patrolling), next to the quest \"(1/2) Check in on the First Light recruitment effort: Talk to Jorge Navarro\".",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "9:20-9:24",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=560s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "New Hostile Nest",
+   "reading": "Objective \"Clear the Hostile Nest: Secure the area\" in a neon-lit lounge with level 40 enemies; caption NEW NESTS. Location not shown.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "9:28",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=568s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Exotic weapons",
+   "item": "Deadlock (Run & Gun pass)",
+   "reading": "Card: DEADLOCK, Exotic Weapon. Caption: \"Reloading within enemy radius increases rate of fire.\" After the reload, an on-screen RATE OF FIRE counter ticks up from a few percent to +24% in under two seconds and holds at +24% (same scene in the showcase at 4:56 to 5:05). Class not named. Its pass card shows a compact weapon with the magazine on top.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "N6jc4xCrxvE",
+   "videoDate": "2026-11-30",
+   "timestamp": "0:24-0:32",
+   "url": "https://www.youtube.com/watch?v=N6jc4xCrxvE&t=24s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Cosmetics",
+   "item": "Winter Blossom time-limited Cosmetic Draw",
+   "reading": "Title card \"Time-limited exclusive cosmetics\", then, each marked COSMETIC DRAW: Street Racer (apparel set), Street Racer (weapon skin), Porcelain Dreams (Deadlock's exotic skin), Winter Holidays (apparel set), Christmas Lights (weapon skin), First Light (apparel set), Dawn (weapon skin), Navy Ceremony (apparel set), Kulev (Diamondback's exotic skin). Pass items in the same video: Jogging Enthusiast (apparel set), Deadlock (exotic weapon), Stickers Galore (weapon skin).",
+   "creator": "Ubisoft (official video)",
+   "videoId": "N6jc4xCrxvE",
+   "videoDate": "2026-11-30",
+   "timestamp": "1:18-1:29",
+   "url": "https://www.youtube.com/watch?v=N6jc4xCrxvE&t=78s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Horde Experiment (early gameplay footage)",
+   "reading": "Objective \"Enemy wave 1/20\" and \"Enemy wave 2/20\" with a countdown timer; one clip from a French client reads \"Vague d'ennemis : 1/20\" and \"Eliminer les ennemis 0/8\". Caption EARLY GAMEPLAY FOOTAGE. Presented by Alexandre Fugier, Lead Online Programmer. The recap ends on a \"DECEMBER 8\" card over a squad holding a sandbag line (12:03); the video doesn't say what the date is for.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "10:10-12:05",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=610s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
+  },
+  {
+   "topic": "Activities",
+   "item": "Clan base holiday decorations",
+   "reading": "Aleks Cuk (Associate Producer): \"Keep an eye out on the clan base.\" Shown: a base hall with string lights, a Christmas tree and a Santa, and a developer working on the decorated base in the editor.",
+   "creator": "Ubisoft (official video)",
+   "videoId": "WtdLpIB02Xc",
+   "videoDate": "2026-11-30",
+   "timestamp": "9:37-9:46",
+   "url": "https://www.youtube.com/watch?v=WtdLpIB02Xc&t=582s",
+   "note": "Ubisoft's own video (official), read from the copy the owner sent on December 1, 2026. Showcase build, recorded before the update went live."
   }
  ]
 }

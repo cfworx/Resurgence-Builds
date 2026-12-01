@@ -1,19 +1,19 @@
 ---
-title: "Inventory Expansion Planned, No Date Yet"
+title: "Inventory Expansion Lands December 1"
 publishDate: 2026-10-23
 updatedDate: 2026-10-29
 author: "RapidF5"
 tags: ["News", "Community", "Bugs", "Season 2"]
-description: "Ubisoft's bug reporter lists Division Resurgence inventory expansion (TDR-537) as Planned, no date yet. Plus 34.5M dismantles and inventory tips."
+description: "Division Resurgence inventory expansion lands December 1 with Winter Blossom: 300 equipment, 700 mods. Plus 34.5M dismantles and inventory tips."
 imageAlt: "Storage bins and shelves by the shooting range door in The Division Resurgence's Base of Operations, with the title Inventory Expansion"
 featuredImage: "/images/news/division-resurgence-inventory-expansion-storage-bins-1200.webp"
-shareTitle: "More inventory space is Planned"
-shareText: "Expand Inventory Capacity is now Planned on Ubisoft's bug reporter. There's no date yet, so here is how to manage your backpack until then."
+shareTitle: "More inventory space on December 1"
+shareText: "Winter Blossom doubles equipment space to 300 and raises mods to 700. Here is how to manage your backpack in the meantime."
 faqs:
   - question: "Is Division Resurgence getting more inventory space?"
-    answer: "It's Planned. Ubisoft's bug reporter lists TDR-537 'Expand Inventory Capacity' as Planned, updated October 23. There's no date, slot count or named update yet, so: yes in spirit, details to come."
+    answer: "Yes, with the Winter Blossom update on December 1, 2026. Ubisoft's Winter Showcase shows the equipment counter going from 150 to 300 and mods from 400 to 700, plus new inventory sorting and filtering. Ubisoft also says it's considering a stash for a future update."
   - question: "When will the Division Resurgence inventory expansion release?"
-    answer: "Ubisoft hasn't given a date. Planned is a status on its tracker, not a release date. Ubisoft did mention 'a much bigger update later this year' when it extended Season 2 Phase 2 on October 21, but it hasn't said inventory space is part of it. Until it does, any date you see online is fan fiction."
+    answer: "December 1, 2026, in the Winter Blossom update. On October 23 it was only 'Planned' on Ubisoft's bug reporter, with no date. Ubisoft's November 30 showcase put it in the update, under its Agent Care Protocol changes."
   - question: "Should I sell or dismantle mods in Division Resurgence?"
     answer: "Creator Oldfartsgaming says dismantle, because you'll want the materials to upgrade the mods worth keeping. For skill mods, Ubisoft's notes say dismantling pays Dark Zone Credits: 15, 75 or 750 for blue, purple or yellow. Selling feels productive. So does reorganizing the garage."
   - question: "Do items in the stash expire in Division Resurgence?"
@@ -21,6 +21,11 @@ faqs:
   - question: "How many items have Division Resurgence players dismantled?"
     answer: "34.5 million weapons and gear pieces in the first 33 days, according to Ubisoft's October 23 Fun Fact Friday. That's roughly 1.05 million a day, or about 12 every second. The dismantle button has seen things."
 ---
+
+> [!INFO] Update: it's in Winter Blossom (December 1)
+> Ubisoft's Winter Showcase on November 30 put the extra space in the [Winter Blossom update](/news/winter-blossom-update-everything-announced/): the counters go from **150 to 300 equipment** and from **400 to 700 mods**, and inventory gets sorting and filtering. Ubisoft also says it's considering a stash for a future update. Whether accounts that already had 180 gear slots get more than 300, the showcase doesn't say.
+
+![The inventory tabs in The Division Resurgence from Ubisoft's Winter Showcase, reading Mods 177/700 and Equipment 100/300](/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods.webp "Ubisoft's showcase: the counters after the update, 300 equipment and 700 mods.")
 
 Good news for every agent who spends more time in the dismantle menu than in the Dark Zone: Ubisoft's official bug reporter now lists **TDR-537, "Expand Inventory Capacity,"** as **Planned**, updated **Friday, October 23**. The one thing to keep in mind: Planned is a status on Ubisoft's tracker, **not a release date**, and there's no word yet on how much space, when, or in which update. The same day, the official account's Fun Fact Friday said agents dismantled **34.5 million weapons and gear pieces** in the game's first 33 days, which explains a lot about everyone's backpack.
 
@@ -66,10 +71,12 @@ Twelve a second, around the clock, for a month. Somewhere right now, a dad is di
 
 ### How much space you have now
 
-Creator videos show the counters. On a brand-new account, [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) reads **150** gear pieces, **400** mods and **300** OS Protocols, and the gear counter reads x/150 in [Demø2x's](https://www.youtube.com/watch?v=ufNZIXHoR00) and [GGReborn's](https://www.youtube.com/watch?v=AUfSHF6gYjg) October videos too. Some accounts have more: [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) shows 163/180 gear, and TikTokAndy's [October 10](https://www.youtube.com/watch?v=VHKfmW4BtEk) and [October 27](https://www.youtube.com/watch?v=RYtZyN_0P0Y) videos show x/180 as well, with mods still at 400. None of them says where the extra 30 gear slots come from. GameJoy's subscription description would explain it, but we haven't confirmed that.
+Creator videos show the counters. On a brand-new account, [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) reads **150** gear pieces, **400** mods and **300** OS Protocols, and the gear counter reads x/150 in [Demø2x's](https://www.youtube.com/watch?v=ufNZIXHoR00) and [GGReborn's](https://www.youtube.com/watch?v=AUfSHF6gYjg) October videos too. Some accounts have more: [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) shows 163/180 gear, and TikTokAndy's [October 10](https://www.youtube.com/watch?v=VHKfmW4BtEk) and [October 27](https://www.youtube.com/watch?v=RYtZyN_0P0Y) videos show x/180 as well, with mods still at 400. None of them says where the extra 30 gear slots come from. GameJoy's subscription description would explain it, but we haven't confirmed that. Ubisoft's Winter Showcase shows the counters after the December 1 update: **300** equipment and **700** mods.
 
 ## Sources
 
+- [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (the inventory counters at 7:37)
+- [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues)
 - [@TheDivMobile on X: Fun Fact Friday (October 23, 2026)](https://x.com/TheDivMobile/status/2113661727141495079)
 - [@TheDivMobile on X: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)

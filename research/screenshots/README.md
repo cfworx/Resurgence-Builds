@@ -45,12 +45,20 @@ other picture. What was done to each, so it can be redone:
 | `guides/division-resurgence-collectibles-guide-mysteries-screen` | `VOZD9huBi2c` | 1:30.5 | Full frame; mouse cursor painted out. |
 | `guides/division-resurgence-collectibles-guide-tracked-artifact-map` | `VOZD9huBi2c` | 0:00.5 | Cropped below the tabs and left of the filter column; touch dot and cursor painted out. |
 | `news/division-resurgence-winter-update-snowy-street-christmas-tree` | `8tbQ7WIrXu8` | 0:44 | Cropped below the Skip button and above the speaker label; the recorder's touch dot painted out. Creator not credited (owner's request). |
-| `news/division-resurgence-season-2-trailer-three-agents-street` | `LsL2vqPnIac` (Ubisoft's Season 2 Phase 1 launch trailer) | 0:29 | Full frame, no text. Featured image of the Deadlock post. |
+| `news/division-resurgence-season-2-trailer-three-agents-street` | `LsL2vqPnIac` (Ubisoft's Season 2 Phase 1 launch trailer) | 0:29 | Full frame, no text. Was the Deadlock post's featured image until December 1, 2026; not used on a page now. |
 | `news/division-resurgence-season-2-trailer-agent-gramophone-echo` | `LsL2vqPnIac` | 0:20 | Full frame, no text. Not used on a page yet. |
 | `news/division-resurgence-season-2-trailer-squad-ruined-street` | `LsL2vqPnIac` | 2:21.1 | Full frame, before the logo appears. Not used on a page yet. |
 | `news/division-resurgence-deadlock-season-2-pass-card` | `LsL2vqPnIac` | 2:32 | Cropped to the three pass columns of the closing card. |
 | `guides/division-resurgence-weekly-bounty-target-instance-gearhead` | `2x8dTe9CeMw` | 0:00.5 | Cropped to the Target Instance card. Endgame tips, Weekly Bounties. |
-| `news/division-resurgence-winter-blossom-classified-ops-operations-screen` | Steam announcement image (Ubisoft, November 30, 2026) | | In-game Operations screen, uncropped. Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-classified-ops-operations-screen` | Steam announcement image (Ubisoft, November 30, 2026) | | In-game Operations screen, uncropped. Was the Winter Blossom post's picture until December 1, 2026; not used on a page now. |
+| `news/division-resurgence-winter-blossom-operations-six-passes` | `WtdLpIB02Xc` (Ubisoft's Winter Showcase 2026) | 7:06 | Operations screen (Run & Gun, Ops 5, Ops 4), cropped 36 px top and bottom to 1920 x 1008, resized to 1600 x 840. Featured image of the Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-operations-prime-assembly-ignition` | `WtdLpIB02Xc` | 7:00 | Operations screen (Ops 3, Ops 2), full frame. Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve` | `WtdLpIB02Xc` | 4:03.5 | Activities Playlist, full frame. Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-main-mission-playlist-heroic` | `WtdLpIB02Xc` | 9:03.5 | Main Mission Playlist lobby cropped to the modifiers and the Heroic card (x 0 to 1310, y 130 to 940), which leaves out the team panel with a player name. Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-horde-experiment-enemy-wave` | `WtdLpIB02Xc` | 10:16 | Horde Experiment early gameplay footage (Enemy wave 1/20), full frame with Ubisoft's caption. Winter Blossom post. |
+| `news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods` | `WtdLpIB02Xc` | 7:40.2 | Inventory tabs after the count-up, cropped to x 600 to 1900, y 40 to 400. Inventory expansion post. |
+| `news/division-resurgence-deadlock-reload-rate-of-fire-talent` | `WtdLpIB02Xc` | 5:00.5 | Deadlock reload with Ubisoft's talent caption, cropped to 1920 x 1008 (y 72 to 1080), resized to 1600 x 840. Featured image of the Deadlock post. |
+| `news/division-resurgence-deadlock-rate-of-fire-24-percent` | `WtdLpIB02Xc` | 5:03.6 | Rate of fire +24% counter, full frame. Deadlock post. |
 
 Rules for these: never a frame with another player's name readable in it (crop it out or pick another frame), never a
 creator's logo, webcam or caption, and never paint a logo or watermark out: pick a clean frame or skip the picture.
