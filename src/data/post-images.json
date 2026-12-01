@@ -2628,6 +2628,30 @@
   "small": "/images/news/division-resurgence-winter-blossom-classified-ops-operations-screen-480.webp",
   "thumb": "/images/news/division-resurgence-winter-blossom-classified-ops-operations-screen-thumb.webp"
  },
+ "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-480.webp",
+  "thumb": "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-thumb.webp"
+ },
  "/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave-1200.webp": {
   "width": 1200,
   "height": 675,
@@ -2699,30 +2723,6 @@
   ],
   "small": "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-480.webp",
   "thumb": "/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic-thumb.webp"
- },
- "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1200.webp": {
-  "width": 1200,
-  "height": 675,
-  "srcset": [
-   [
-    480,
-    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-480.webp"
-   ],
-   [
-    800,
-    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-800.webp"
-   ],
-   [
-    1200,
-    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1200.webp"
-   ],
-   [
-    1600,
-    "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-1600.webp"
-   ]
-  ],
-  "small": "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-480.webp",
-  "thumb": "/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition-thumb.webp"
  },
  "/images/news/division-resurgence-winter-blossom-operations-six-passes-1200.webp": {
   "width": 1200,

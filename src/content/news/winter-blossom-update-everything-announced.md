@@ -4,8 +4,8 @@ publishDate: 2026-11-30
 author: "RapidF5"
 tags: ["News", "Winter Blossom", "Winter Update", "Deadlock", "Dark Zone", "Classified Ops", "Horde Experiment"]
 description: "Division Resurgence Winter Blossom lands December 1: a new main mission, Dark Zone PvE, the Deadlock exotic, every Classified Ops Pass back, and Horde Experiment."
-featuredImage: "/images/news/division-resurgence-winter-blossom-operations-six-passes-1200.webp"
-imageAlt: "The Division Resurgence's new Operations screen from Ubisoft's Winter Showcase: Operations Completed 00 with 6 to be started, the Run and Gun pass with Deadlock as its key reward, Ops 5 Might and Blight with the Diamondback and Ops 4 Style and Substance with The Bighorn, each with an Upgrade and Unlock Premium track button"
+featuredImage: "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-1200.webp"
+imageAlt: "Two Division agents advancing through falling snow in the Dark Zone, a woman aiming an AK-style rifle in front and a masked agent in a blue jacket aiming an SMG behind her, red light and a parked truck behind them, from Ubisoft's Winter Showcase"
 shareTitle: "Winter Blossom: Dark Zone PvE, Deadlock, and no more pass timers"
 shareText: "Ubisoft's Winter Showcase in one page: what's in the December 1 update, what's limited time, and what's still coming."
 faqs:
@@ -90,7 +90,7 @@ The showcase shows the new **Operations** screen with all six passes ("6 to be s
 | Ops 5: Might and Blight | Diamondback |
 | Run & Gun (new) | Deadlock |
 
-![The Operations screen in The Division Resurgence from Ubisoft's Winter Showcase: Ops 3 Prime Assembly with the Scorpio as its key reward and Ops 2 Ignition with the Strawberry Milkshake, each with an Upgrade and Unlock Premium track button](/images/news/division-resurgence-winter-blossom-operations-prime-assembly-ignition.webp "Older passes on the new Operations screen, each with its exotic as the key reward.")
+![The Operations screen in The Division Resurgence from Ubisoft's Winter Showcase: Operations Completed 00 with 6 to be started, the Run and Gun pass with Deadlock as its key reward, Ops 5 Might and Blight with the Diamondback and Ops 4 Style and Substance with The Bighorn, each with an Upgrade and Unlock Premium track button](/images/news/division-resurgence-winter-blossom-operations-six-passes.webp "The new Operations screen: Run & Gun next to the older passes, each with its exotic as the key reward.")
 
 So Warlord, Strawberry Milkshake, Scorpio, The Bighorn and the Diamondback are all back on the menu through their passes. The screen doesn't say which track each exotic sits on this time (the Scorpio was a premium reward the first time around), and every pass has its own "Upgrade and Unlock Premium track" button.
 

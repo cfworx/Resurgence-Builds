@@ -1469,5 +1469,16 @@
     "white"
    ]
   ]
+ },
+ {
+  "out": "research/screenshots/masters/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow.webp",
+  "video": "The_Division_Resurgence_Winter_Showcase_2026__WtdLpIB02Xc_.mp4",
+  "t": 192.5,
+  "crop": [
+   180,
+   128,
+   1569
+  ],
+  "bar": false
  }
 ]
