@@ -14,7 +14,7 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://resurgence
 const itemListLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'The Division Resurgence News and Updates',
+  name: 'The Division Resurgence News',
   itemListElement: sorted.map((post, index) => ({
     '@type': 'ListItem',
     position: index + 1,
@@ -25,19 +25,19 @@ const itemListLd = {
 ---
 
 <BaseLayout
-  title="The Division Resurgence News & Updates"
-  description="Stay up to date with the latest news, developer streams, and community highlights for The Division Resurgence."
+  title="The Division Resurgence News"
+  description="The Division Resurgence news, newest first: events, season launches, maintenance, developer streams and community highlights."
   breadcrumbs={breadcrumbItems}
   jsonLd={itemListLd}
 >
   <div class="container section">
     <Breadcrumbs items={breadcrumbItems} />
     <SectionTag label="News" />
-    <h1 class="heading-accent">News & Updates</h1>
-    
+    <h1 class="heading-accent">Division Resurgence News</h1>
+
     <div style="max-width: 800px; margin-bottom: var(--sp-8);">
       <p style="color:var(--ink-muted); font-size: 1.1rem; line-height: 1.6;">
-        <strong>The Division Resurgence news</strong>: updates, events, developer streams and community highlights.
+        <strong>The Division Resurgence news</strong>: events, season launches, maintenance, developer streams and community highlights, newest first. For the latest update and its patch notes, see <a href="/patch-notes/">The Division Resurgence updates and patch notes</a>.
       </p>
     </div>
 
