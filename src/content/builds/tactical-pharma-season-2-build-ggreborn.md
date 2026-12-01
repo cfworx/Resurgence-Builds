@@ -19,7 +19,7 @@ faqs:
   - question: "What is the best Tactical Pharma build in Season 2?"
     answer: "GGReborn's October 16 setup is a strong current template: Jackpot 4-piece plus Fire Cycle 2-piece, Glass Cannon on the body armor, Minion Training II on the backpack, Brains Over Brawn as the OS Protocol, Enhanced Formula on Oxidizing Swarm, Hereafter Resilience on Oxidizing Hive and Chemical Recharge on Chemical Trap, with a Lightweight M4 (In Sync + Revitalize) and a First Wave Vector (Torrential Downpour + Fully Charged, an older roll: a Vector you get now can't roll Fully Charged, while the P90 and AUG A3 Para XS roll both). 'BEST' is his video title rather than a lab result, but it's the build he took into a solo Legendary run, which is more than most of us manage before the kids wake up."
   - question: "Which OS Protocol is best for Tactical Pharma?"
-    answer: "The one you already own, if GGReborn's October 23 test is anything to go by. Running the Lone Wolf Challenge with stats kept as close as he could manage, he finished with 807 seconds left on Chain Reaction, 804 on Collateral Damage, 804 on Tactical Persistence and 802 on Brains Over Brawn. That's five seconds across four runs, and he didn't crown a winner, though a day later he posted a gameplay video titled 'This Tactical Pharma Build with Chain Reaction OS Is INSANE!' Brains Over Brawn is also by far the easiest to get: Ubisoft's drop-rate table lists it at 3.14% in the OS Protocol Cache, versus 0.40% for Chain Reaction or Tactical Persistence and 0.13% for Collateral Damage."
+    answer: "The one you already own, if GGReborn's October 23 test is anything to go by. Running the Lone Wolf Challenge with stats kept as close as he could manage, he finished with 807 seconds left on Chain Reaction, 804 on Collateral Damage, 804 on Tactical Persistence and 802 on Brains Over Brawn. That's five seconds across four runs, and he didn't crown a winner, though a day later he posted a gameplay video titled 'This Tactical Pharma Build with Chain Reaction OS Is INSANE!' Brains Over Brawn is also by far the easiest to get: Ubisoft's drop-rate table lists it at 3.14% in the OS Protocol Cache, versus 0.40% for Chain Reaction or Tactical Persistence and 0.13% for Collateral Damage. In a later solo run he cleared Liberty and Justice for All on Legendary in 12:02 with Rampart, according to that video's title."
   - question: "Is Tactical Pharma good in PvP and the Dark Zone?"
     answer: "TikTokAndy took his version rogue, solo, into the crossplay team Dark Zone and says it melts real players faster than NPCs, rating it probably the best PvP build other than Bulwark. His caveats: a properly built Bulwark shrugs it off, Dark Zone fights in his experience mostly come down to Tactical Pharma versus Bulwark with Bulwark usually on top, and he personally finds it less fun than gun builds. He also has reservations about PvP balance at the moment. Whether you enjoy being the person everyone in the Dark Zone is hunting is between you and your clan chat."
   - question: "How much Skill Crit Chance does Tactical Pharma need?"
@@ -145,6 +145,16 @@ The video has no commentary, so that's what his screens show.
 
 Seconds left in his October 23 Lone Wolf runs, stats kept as close as he could. No winner crowned. Run what you own: Brains Over Brawn drops at 3.14% per item from the OS Protocol Cache, [Chain Reaction](/database/os-protocols/chain-reaction/) and [Tactical Persistence](/database/os-protocols/tactical-persistence/) at 0.40%, [Collateral Damage](/database/os-protocols/collateral-damage/) at 0.13%.
 
+## Rampart on Liberty and Justice for All
+
+In "Liberty and Justice for All SOLO with RAMPART", GGReborn takes the build solo through **Liberty and Justice for All on Legendary and clears it in 12:02**. The title is the only place Rampart is named: the video has no commentary and doesn't open his loadout. What the game shows:
+
+- **The same kit.** An M4-style rifle and a Vector-style SMG, the same three Tactical Pharma skills as his loadout screen above, and Field Medic at Level 30 Max on the results screen.
+- **Two health readings.** His bar reads 146,133 for parts of the run and 124,245 for others, so something in the build moves his max health. The video doesn't say what.
+- **Rampart's deal,** in the words of our [database](/database/os-protocols/rampart/): "While immobile, grants +5% Damage for 1 seconds, up to 6 stacks. This bonus resets upon moving." Six stacks is +30% Damage, for a build that already wants you parked behind cover while the skills work.
+
+Wall Street Woes and Liberty and Justice for All are different missions, so the 14:11 and the 12:02 don't tell you which OS Protocol is faster. They do tell you the build clears Legendary solo with either one.
+
 ## Before You Copy It
 
 - **His Vector's Fully Charged is an older roll.** Recalibrating the First Wave Vector pulled talents from the wrong pool until Season 2 Phase 1, and one you get now can't roll it. The [P90](/database/weapons/p90/) and [AUG A3 Para XS](/database/weapons/aug-a3-para-xs/) roll both of his Vector talents.
@@ -166,6 +176,7 @@ He runs 55% Skill Crit Chance and 200% Skill Crit Damage and wants more Engineer
 
 - [GGReborn: BEST Tactical Pharma Build + Solo Legendary Gameplay (YouTube, October 16, 2026)](https://www.youtube.com/watch?v=OVnksyrlj88)
 - GGReborn's follow-ups: [three stat setups](https://www.youtube.com/watch?v=f1q44KbdS6g) (October 22), [four OS Protocols](https://www.youtube.com/watch?v=Kz9YlTUl_1s) (October 23), [Chain Reaction gameplay](https://www.youtube.com/watch?v=yR7YWOzqVlA) (October 24), [Meditation II](https://www.youtube.com/watch?v=AUfSHF6gYjg) (October 28).
+- [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s), for "Rampart on Liberty and Justice for All": the results screen at 12:14, his HUD from 0:30.
 - [GGReborn: How to MELT Elite Enemies with Tactical Pharma! (YouTube)](https://www.youtube.com/watch?v=cG0RNbQo75M&t=499s), for "His Later Loadout": loadout at 8:19, the Vector and Modified USC at 8:22 to 8:30, the comparison at 11:07, Wall Street Woes Legendary 14:11 at 15:00.
 - TikTokAndy: [Tactical Pharma and Dark Zone](https://www.youtube.com/watch?v=f20v8_cv9Ls) (October 15), [solo vs. squads montage](https://www.youtube.com/watch?v=lbk6aUoOtds) (October 22).
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).
