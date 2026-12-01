@@ -35,6 +35,8 @@ Community Developer **James Berry** hosted the showcase, with Associate Producer
 
 Angela is missing in action, and the new Main Mission sends you to find her at the **Madison Square Field Hospital**. Solo or with a squad. The showcase labels it **Main Mission 09**, and Ubisoft's story trailer, "Winter Blossom Story Update", teases new enemies in "a starving Midtown" and a distress call from Madison Square Garden.
 
+The launch trailer Ubisoft posted on December 1, as the update went live, adds that the Spring Blossom Settlement "faces new threats" and that you'll "fight off against a new faction". Ubisoft hasn't named the faction yet, so we won't guess.
+
 ## Dark Zone PvE, for a limited time
 
 A Dark Zone with "no Rogue behavior at all": no hunting other players and no cutting extraction ropes. **Enemies and loot stay the same as the regular Dark Zone.** Find it in the Activity Playlist under "Dark Zone PvE", or on the Dark Zone screen. The original Dark Zone stays open for anyone who wants the risk.
@@ -158,4 +160,5 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (Dark Zone PvE screens at 4:03, the Operations screen at 7:00, inventory at 7:37, Main Mission Playlist at 9:03, Elite Patrols at 9:20, Horde Experiment from 10:00, the December 8 card at 12:03)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent at 0:26, the Cosmetic Draw items from 1:18)
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)
+- [Ubisoft: Winter Blossom Launch Trailer (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=wVaSFYLMjU0)
 - [Ubisoft: Horde Experiment registration](https://register.ubisoft.com/TDR-horde-experiment)
