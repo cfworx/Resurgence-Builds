@@ -22,7 +22,7 @@
     "name": "Ammo Supply",
     "description": "Shooting has a 54% chance of returning the bullet in the magazine if it contains less than 30% of its ammo.",
     "verifiedInGame": "2026-10-28",
-    "note": "The in-game Build-Making Database confirms 54% at rank I (checked October 28, 2026). Rank II reads a 65% chance on screen: TikTokAndy's Level 1 Bighorn in his September 16, 2026 video (13:30). That's 1.2 times rank I, where most talents step up 1.4 times."
+    "note": "The in-game Build-Making Database confirms 54% at rank I (checked October 28, 2026). Rank II reads a 65% chance on screen: TikTokAndy's Level 1 Bighorn in his September 16, 2026 video (13:30). That's 1.2 times rank I, where most talents step up 1.4 times. Winter Blossom (December 1, 2026) fixed it not working on all weapons."
   },
   {
     "id": "wt-4",
@@ -220,7 +220,8 @@
     "upgradedSource": {
       "label": "the game's recalibration preview on TikTokAndy's Copperhead (YouTube, November 14, 2026, 53:30)",
       "url": "https://www.youtube.com/watch?v=4GoB017732U&t=3210s"
-    }
+    },
+    "note": "Winter Blossom (December 1, 2026): on shotguns it now triggers only when every pellet misses. Before the fix, one missed pellet could trigger it."
   },
   {
     "id": "wt-30",
@@ -243,8 +244,8 @@
   {
     "id": "wt-32",
     "name": "Neverending",
-    "description": "Kills have a 50% chance to refill the magazine and grant +40% Rate of Fire for 12 seconds. Talent Cooldown: 5 seconds.",
-    "verifiedInGame": "2026-10-28"
+    "description": "Kills have a 50% chance to refill 40% of the magazine and grant +12% Rate of Fire for 8 seconds. Talent Cooldown: 5 seconds.",
+    "note": "Winter Blossom (December 1, 2026): Ubisoft says the old tooltip (refill the magazine, +40% Rate of Fire for 12 seconds) never matched how the talent worked. The text above is the new tooltip from the patch notes, and the buff went from 5 to 8 seconds. We haven't re-recorded it in game yet."
   },
   {
     "id": "wt-33",

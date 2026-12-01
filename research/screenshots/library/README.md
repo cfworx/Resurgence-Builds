@@ -36,7 +36,7 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `dark-zone-pve-over-shoulder-snowy-street.webp` | `WtdLpIB02Xc` | 3:16.0 | Over-the-shoulder view of masked agents watching a snowy street (Dark Zone PvE trailer, 1920 x 824). | |
 | `run-and-gun-times-square-billboards-night.webp` | `WtdLpIB02Xc` | 4:33.0 | Times Square billboards at night in the snow, no people (Run & Gun trailer). | |
 | `run-and-gun-times-square-barricades-orange.webp` | `WtdLpIB02Xc` | 4:54.0 | Times Square barricades and debris in orange light, from above (Run & Gun trailer). | |
-| `run-and-gun-agent-firing-deadlock.webp` | `WtdLpIB02Xc` | 5:09.0 | An agent in the silver hooded Jogging Enthusiast outfit firing Deadlock in Times Square at night (Run & Gun trailer). | |
+| `run-and-gun-agent-firing-deadlock.webp` | `WtdLpIB02Xc` | 5:09.0 | An agent in the silver hooded Jogging Enthusiast outfit firing Deadlock in Times Square at night (Run & Gun trailer). | Winter Blossom patch notes (featured image, December 1, 2026) |
 | `run-and-gun-jogging-enthusiast-outfit.webp` | `WtdLpIB02Xc` | 5:39.0 | Full-length Jogging Enthusiast apparel set by the police station barricades (Run & Gun trailer). | |
 | `operations-screen-prime-assembly-ignition.webp` | `WtdLpIB02Xc` | 7:00.1 | Operations screen: Ops 3 Prime Assembly (Scorpio) and Ops 2 Ignition (Strawberry Milkshake). Briefly a figure on the Winter Blossom post on December 1, 2026, before the six-pass screen replaced it. | |
 | `elite-patrols-map.webp` | `WtdLpIB02Xc` | 9:20.7 | Map with the Elite Patrols list (Tess "The Chilly" Mcgill, Grant "The Cook" Rucher, Sal, Ed "The Bull" Simms, Song, Frag Man, Madrig) and Ubisoft's caption ELITE PATROLS FREQUENCY. | |

@@ -12,6 +12,9 @@
  */
 // Live as of 2026-10-24: Season 2 Phase 2 (launched 2026-09-16, extended by Ubisoft on 2026-10-21
 // "until we are ready to release a much bigger update later this year").
+// 2026-12-01: the Winter Blossom update went live. Ubisoft gave it no Season/Phase or version number, and every build
+// and the planner's data were last checked under Season 2 Phase 2, so the label stays until the owner picks a name
+// for the new period and builds are re-checked against it (the live strip says "Winter Blossom update").
 export const CURRENT_PATCH = 'Season 2 · Phase 2';
 
 /** Plain variant for use inside <title> tags (no interpunct). */

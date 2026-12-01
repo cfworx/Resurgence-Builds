@@ -451,11 +451,10 @@
       "High-End",
       "Superior"
     ],
-    "verifiedInGame": "2026-10-28",
     "aliases": [
       "Performance Enhancer"
     ],
-    "note": "Demø2x's all-gold set read 200% Engineering and the top of its 2-piece range (+6.0% Engineering) in his Aegis build video."
+    "note": "Demø2x's all-gold set read 200% Engineering and the top of its 2-piece range (+6.0% Engineering) in his Aegis build video. Winter Blossom (December 1, 2026) fixed the effect not working properly, and the tooltip now says the extra damage triggers every second. The text above is from before the fix."
   },
   {
     "id": "smc-33",
@@ -1157,10 +1156,10 @@
       "Superior",
       "Specialized"
     ],
-    "verifiedInGame": "2026-10-28",
     "aliases": [
       "Detrimental Treatment"
-    ]
+    ],
+    "note": "Winter Blossom (December 1, 2026): the bonus damage used to apply only when both you and the enemy were inside the Support Station radius; now only the enemy has to be. The tooltip now says the damage is based on your Max Health. The text above is from before the fix."
   },
   {
     "id": "smc-83",

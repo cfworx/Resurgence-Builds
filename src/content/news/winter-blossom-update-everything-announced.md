@@ -10,7 +10,7 @@ shareTitle: "Winter Blossom: Dark Zone PvE, Deadlock, and no more pass timers"
 shareText: "Ubisoft's Winter Showcase in one page: what's in the December 1 update, what's limited time, and what's still coming."
 faqs:
   - question: "When does the Winter Blossom update come out?"
-    answer: "December 1, 2026. Ubisoft says there's a maintenance of a few hours that morning, and you'll need to update the game files before you can log in again."
+    answer: "December 1, 2026. The maintenance started at 10 AM CET (9 AM UTC) and lasted several hours, per Ubisoft's patch notes, and you need to update the game files before you can log in again. The full notes are in our Winter Blossom patch notes."
   - question: "Is Deadlock free?"
     answer: "Yes. Ubisoft says the Deadlock exotic is on both the free and the premium track of the new Classified Ops Pass, Run & Gun."
   - question: "What does Deadlock's talent do?"
@@ -18,9 +18,9 @@ faqs:
   - question: "What is Dark Zone PvE?"
     answer: "A limited-time Dark Zone with no Rogue Agents: nobody can hunt you or cut your extraction rope. Ubisoft says the enemies and loot are the same as the regular Dark Zone. Enter it from the Activity Playlist or the Dark Zone screen. The normal Dark Zone stays available."
   - question: "Can I still get old Classified Ops Pass rewards?"
-    answer: "Ubisoft says yes: every pass ever released is back, with no timers. The showcase lists six: First Blood (Warlord), Ignition (Strawberry Milkshake), Prime Assembly (Scorpio), Style and Substance (The Bighorn), Might and Blight (Diamondback) and Run & Gun (Deadlock). Pass XP now sits in your inventory and you choose which pass to spend it on."
+    answer: "Ubisoft says yes: every pass ever released is back, with no timers. The showcase lists six: First Blood (Warlord), Ignition (Strawberry Milkshake), Prime Assembly (Scorpio), Style and Substance (The Bighorn), Might and Blight (Diamondback) and Run & Gun (Deadlock). Pass XP now sits in your inventory (up to 25,000) and you choose which pass to spend it on. Progress on the old passes was reset, but rewards you already claimed stay yours."
   - question: "How do I get into Horde Experiment?"
-    answer: "Register on Ubisoft's page (register.ubisoft.com/TDR-horde-experiment). A small number of players get invited to test it first, and everyone who registers gets the Empty File weapon spray and the Grey Puffer Jacket. The showcase also flashed a 'December 8' card over Horde-style footage, but Ubisoft didn't say what starts that day."
+    answer: "Register on Ubisoft's page (register.ubisoft.com/TDR-horde-experiment). The first live test runs December 8 to 23, 2026, for selected players, who get an email and can invite friends who weren't picked. Everyone who registers gets a weapon spray and the Grey Puffer Jacket."
 ---
 
 **Ubisoft's Winter Showcase is done, and the Winter Blossom update arrives December 1.** It's the update Ubisoft extended Season 2 Phase 2 for: a new story mission, a Dark Zone without Rogue Agents, the long-awaited **Deadlock** exotic and a complete rework of Classified Ops Passes. Here's everything Ubisoft announced, in its own words where it matters, plus everything its showcase video shows on screen that the written announcement doesn't.
@@ -29,7 +29,7 @@ Community Developer **James Berry** hosted the showcase, with Associate Producer
 
 ## When it lands
 
-**December 1, 2026**, after a maintenance "in the morning of December 1st, lasting a few hours." The game is offline during it, and you'll be asked to update your game files before you can play again.
+**December 1, 2026**, after a maintenance that started at **10 AM CET** (9 AM UTC) and lasted "several hours," per Ubisoft's patch notes. You'll be asked to update your game files before you can play again. The balance changes and bug fixes are in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 
 ## A new main mission: Madison Square
 
@@ -94,7 +94,14 @@ The showcase shows the new **Operations** screen with all six passes ("6 to be s
 
 So Warlord, Strawberry Milkshake, Scorpio, The Bighorn and the Diamondback are all back on the menu through their passes. The screen doesn't say which track each exotic sits on this time (the Scorpio was a premium reward the first time around), and every pass has its own "Upgrade and Unlock Premium track" button.
 
-On the upgrade screen Ubisoft showed for an older pass, the Premium track costs **600**, and a bundle that also completes 10 pass levels instantly and adds "an exclusive reward" costs **1,200**, marked 60% off 3,000. The screen doesn't name the currency, so check the price in game before you spend anything.
+On the upgrade screen Ubisoft showed for an older pass, the Premium track costs **600**, and a bundle that also completes 10 pass levels instantly and adds "an exclusive reward" costs **1,200**, marked 60% off 3,000. The patch notes say Premium and Elite Passes are bought with **Premium Credits**.
+
+Ubisoft's pass explainer, posted on update day, answers the rest:
+
+- **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
+- **You can store up to 25,000 Pass XP.** Spend it before you reach the cap.
+- A **premium track you bought** stays unlocked on that pass. **Elite Passes** you bought are not applied to the revised passes.
+- You spend Pass XP on **one pass at a time**, and switching keeps the progress you made on each.
 
 ## Quality of life (Agent Care Protocol)
 
@@ -107,8 +114,8 @@ On the upgrade screen Ubisoft showed for an older pass, the Premium track costs 
 
 - **Main Mission Playlist:** replay Main Missions with randomized modifiers and **targeted loot**. The playlist card reads "1-4 players" and "Highest Difficulty Tier: Heroic", and the lobby shows the day's **Daily Modifiers**, a **Targeted Loot** slot where you pick a weapon type or a gear piece, and Team Matchmaking or Solo Start.
 - **Dark Zone loot:** item stats are **no longer re-rolled** when another player picks up your drop, and the pool now includes **contaminated Exotic Mods**.
-- **Elite Patrols** spawn "significantly" more often. The showcase's map lists seven by name: Tess "The Chilly" Mcgill, Grant "The Cook" Rucher, Sal, Ed "The Bull" Simms, Song, Frag Man and Madrig, each with a Track button and key rewards.
-- **New Hostile Nest** locations. The showcase clears one in a neon-lit lounge. We'll add them to our [interactive map](/division-resurgence-interactive-map/) once we've found them.
+- **Elite Patrols** spawn "significantly" more often: every **15 minutes** instead of every 4 hours, per the patch notes. The showcase's map lists seven by name: Tess "The Chilly" Mcgill, Grant "The Cook" Rucher, Sal, Ed "The Bull" Simms, Song, Frag Man and Madrig, each with a Track button and key rewards.
+- **Three new Hostile Nests:** Condemned Subway Station (Heroic), Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging). The showcase clears one in a neon-lit lounge. We'll add them to our [interactive map](/division-resurgence-interactive-map/) once we've found them.
 
 ![The Main Mission Playlist lobby in The Division Resurgence from Ubisoft's Winter Showcase: three Daily Modifiers (Blinding Grenade, Seth Guecko, On the Move) and the Heroic difficulty card with enemy level 40, recommended Power Score 15.7k, daily reward caches and possible rewards](/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic.webp "The Main Mission Playlist lobby: daily modifiers on the left, Heroic difficulty on the right.")
 
@@ -126,9 +133,9 @@ In the showcase, Alexandre Fugier explains more. Survive a wave and you earn a b
 
 ![Early gameplay footage of Horde Experiment in The Division Resurgence from Ubisoft's Winter Showcase: an agent moving between crates and barricades on a fortified plaza, with the objective Enemy wave 1/20 and a countdown timer](/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave.webp "Horde Experiment, early gameplay footage from the showcase: wave 1 of 20.")
 
-**December 8:** the showcase's recap ends on a "December 8" card over footage of agents holding a sandbag line against a rush, as the host says it's all coming "much sooner than you think." Ubisoft didn't say in words what starts that day. The footage looks like Horde Experiment, but until Ubisoft says so, treat December 8 as a date to watch, not a confirmed launch.
+**December 8 to 23:** the showcase's recap ended on a "December 8" card, and on update day Ubisoft confirmed it: the first Horde Experiment live test runs **December 8 to 23, 2026**, for selected players. Selected players get an email, and they can invite friends who weren't selected. The test gives **no loot or XP**, just a leaderboard, and there's no NDA.
 
-Register at Ubisoft's [Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment): everyone who registers gets the **Empty File** weapon spray and the **Grey Puffer Jacket**, and Ubisoft's registration image also shows **200 Phoenix Credits**.
+Register at Ubisoft's [Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment): everyone who registers gets the **Empty File** weapon spray (the patch notes call it Checker Pattern) and the **Grey Puffer Jacket**, selected or not, and Ubisoft's registration image also shows **200 Phoenix Credits**.
 
 ## One more tease for early 2027
 
@@ -136,15 +143,18 @@ Before signing off, the showcase gives "one tiny bit of insight into another fun
 
 ## What to do on update day
 
-1. **Check your pass progress.** Ubisoft says Pass XP moves to your inventory under the new model, but hasn't said exactly how unfinished progress converts.
+1. **Pick a pass and spend your Pass XP.** Progress on the old passes was reset, and stored Pass XP caps at 25,000.
 2. **Enjoy the space, then fill it.** The showcase doubles equipment space to 300, which feels huge until Deadlock and the new Dark Zone drops arrive.
 3. **Register for Horde Experiment** now for the free cosmetics.
 
-We'll update this page, our build pages and the database as the patch goes live and we see it in game.
+The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insurance nerf) are in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/). We'll update our build pages and the database as we see it in game.
 
 ## Sources
 
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
+- [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
+- [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (Dark Zone PvE screens at 4:03, the Operations screen at 7:00, inventory at 7:37, Main Mission Playlist at 9:03, Elite Patrols at 9:20, Horde Experiment from 10:00, the December 8 card at 12:03)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent at 0:26, the Cosmetic Draw items from 1:18)
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)

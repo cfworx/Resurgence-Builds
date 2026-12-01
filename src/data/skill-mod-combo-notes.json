@@ -74,6 +74,12 @@
         "date": "2026-08-05",
         "note": "Shockwave Spike itself was nerfed: stun duration 3.5s → 2s, cooldown 12s → 14s. The set's numbers didn't change, but on paper the gap between your 10-second stacks expiring and the next Spike being ready grows from about 2 seconds to about 4 (before any cooldown reduction).",
         "sourceUrl": "https://www.reddit.com/r/thedivisionresurgence/comments/1ve9ccz/season_2_phase_1_patch_notes/"
+      },
+      {
+        "label": "Winter Blossom",
+        "date": "2026-12-01",
+        "note": "Fixed: the set gave an Armor bonus instead of the Weapon Critical Hit Chance its text promises. The crit stacks now work as written.",
+        "sourceUrl": "/patch-notes/winter-blossom-update/"
       }
     ]
   },

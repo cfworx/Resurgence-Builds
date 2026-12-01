@@ -204,7 +204,9 @@ The Diamondback pass doesn't go away now: from December 1 passes have no timers,
 
 ## Shown but not out yet: Deadlock
 
-**Update, November 30:** Ubisoft confirmed Deadlock for **December 1** in the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), on both the free and premium track of the Run & Gun pass. Ubisoft's pass video gives the talent in one line: **"Reloading within enemy radius increases rate of fire,"** with a trailer counter that ticks up to +24%. We'll fill in its class, the talent's name and its stats from the game.
+**Update, December 1:** Deadlock is live with Winter Blossom. The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
+
+**November 30:** Ubisoft confirmed Deadlock for **December 1** in the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), on both the free and premium track of the Run & Gun pass. Ubisoft's pass video gives the talent in one line: **"Reloading within enemy radius increases rate of fire,"** with a trailer counter that ticks up to +24%. We'll fill in its class, the talent's name and its stats from the game.
 
 Ubisoft's official Exotic Cache drop table includes a **Deadlock Cache**, a **Deadlock Tactical Augmentation Module** and a **Weapon Mod Selection: Deadlock**, right next to the six live exotics. And [Ubisoft's Season 2 "The Call" launch trailer](https://www.youtube.com/watch?v=LsL2vqPnIac&t=148s) ends on a card with three Classified Ops Passes: **Pass 2.1** (the Vintage Elegance apparel set, The Bighorn and the Antique Weaponry skin), **Pass 2.2** (Football League, the Diamondback and Milky Way) and **Pass 2.3**: the Jogging Enthusiast apparel set, the Stickers Galore weapon skin and **Deadlock, "Free Exotic Weapon"**.
 
@@ -220,15 +222,16 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 | Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3 pass from Dec 1 |
 | The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4 pass from Dec 1, caches |
 | Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Its pass (Ops 5, free and premium track) |
-| Deadlock | Unknown | Unknown | Unknown | Unknown | Reloading near enemies raises rate of fire (Ubisoft's video) | Run & Gun pass from Dec 1 (free and premium track) |
+| Deadlock | Unknown | Unknown | Unknown | Unknown | Reloading near enemies raises rate of fire (Ubisoft's video) | Run & Gun pass (free and premium track), caches |
 
 ## How to get exotic weapons in Season 2
 
 1. **Classified Ops Passes.** One exotic per phase so far, and recent ones (Strawberry Milkshake, The Bighorn, the Diamondback) were on the free track. The Scorpio was the exception, on premium tier 5. From December 1, Ubisoft says every pass is back with no timers and Pass XP is stored in your inventory, so you choose which pass to spend it on.
 2. **The Dark Zone vendor.** Warlord since Season 1 Phase 2, Scorpio since Season 2 Phase 1, plus Diamondback-related rewards since Season 2 Phase 2. Exotic price: 15,000 DZ Credits since Season 2 Phase 2.
 3. **Exotic Sealed Caches.** Added in Season 2 Phase 2 "as a new way to acquire Exotic Weapons from previous seasons." Read the [odds](/guides/exotic-sealed-caches/) first: about 220 caches on average for one specific exotic, by our math.
-4. **Exotic mods** are their own hunt now: the pass, weekly quests, the Elite Mission Challenge chest, and weekly exotic mod crates at the Dark Zone vendor (2,500 DZ Credits each).
-5. **Duplicates aren't worthless:** since Season 2 Phase 2, dismantling an exotic grants 420 Encrypted Data on top of the usual materials.
+4. **The Encrypted Data store.** Since Winter Blossom it sells an Exotic Weapon Cache with a guaranteed exotic weapon for 1,200 Encrypted Data, per the [patch notes](/patch-notes/winter-blossom-update/). Ubisoft doesn't say which exotics it can hold.
+5. **Exotic mods** are their own hunt now: the pass, weekly quests, the Elite Mission Challenge chest, and weekly exotic mod crates at the Dark Zone vendor (2,500 DZ Credits each). Since Winter Blossom they also drop in the Dark Zone (2% to 10% from bosses and landmarks), and the vendor sells a Random Exotic Mod Cache for 500 DZ Credits, 5 a week.
+6. **Duplicates aren't worthless:** since Season 2 Phase 2, dismantling an exotic grants 420 Encrypted Data on top of the usual materials.
 
 Pass XP tip from our Season 1 testing: Weekly Bounties were among the best pass XP sources. Weekly Rewards are a separate thing, and Season 2 Phase 1 increased the pass XP they give, so check both every week.
 

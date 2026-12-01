@@ -3027,6 +3027,30 @@
   "thumb": "/images/patch-notes/division-resurgence-server-hotfix-june-26-2026-hero-thumb.webp",
   "legacy": true
  },
+ "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-480.webp"
+   ],
+   [
+    800,
+    "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-800.webp"
+   ],
+   [
+    1200,
+    "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-1200.webp"
+   ],
+   [
+    1600,
+    "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-1600.webp"
+   ]
+  ],
+  "small": "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-480.webp",
+  "thumb": "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-thumb.webp"
+ },
  "/images/reviews/art-of-the-division-back-cover-900.webp": {
   "width": 900,
   "height": 1143,

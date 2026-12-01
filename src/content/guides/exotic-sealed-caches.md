@@ -18,7 +18,7 @@ faqs:
   - question: "How many Exotic Sealed Caches does it take to get a specific exotic?"
     answer: "On average about 220, by our math. With a 2% Tier S rate and pity at 50, an S result takes about 32 caches on average, and each S result is one of seven exotics, so landing the specific one you want averages around seven S results. That assumes duplicates can drop and the pity resets on any S result; Ubisoft's table doesn't say otherwise. Bring snacks."
   - question: "What is the Deadlock exotic in Division Resurgence?"
-    answer: "An exotic that isn't out yet. 'Deadlock Cache' and a 'Deadlock Tactical Augmentation Module' sit in Ubisoft's official Exotic Cache drop table next to the six exotics we know, and Ubisoft's Season 2 launch trailer listed Deadlock as the free exotic of Classified Ops Pass 2.3, the pass after the Diamondback's. Season 2 Phase 2 was extended instead, so it hasn't arrived. No weapon type or talent yet. We'll update when it shows up."
+    answer: "The exotic of the Run & Gun pass, live since the Winter Blossom update on December 1, 2026, on both the free and premium track. Its cache, Tactical Augmentation Module and mod selection sat in Ubisoft's Exotic Cache table for months before that, and the Winter Blossom patch notes add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool. Ubisoft's pass video sums up its talent as 'Reloading within enemy radius increases rate of fire.'"
   - question: "Are Exotic Sealed Caches worth it?"
     answer: "Depends what you want out of them. Ninety-eight percent of the time you get a TAM, a mod selection or recalibration material, which is useful if you already own the exotics. If you only want one specific weapon, check the cheaper routes first: the Dark Zone vendor sells exotics for 15,000 DZ Credits since Season 2 Phase 2, and the current pass carries the Diamondback on its free track."
 ---
@@ -75,6 +75,9 @@ Our math, assuming duplicates can drop and the pity resets after any S result (t
 If you already own most of the pool, the math gets a little better in spirit but not on paper: a duplicate is still a duplicate. Ubisoft did make duplicates less painful in Season 2 Phase 2, when dismantling an exotic started granting **420 Encrypted Data** on top of the usual materials.
 
 ## The Deadlock mystery
+
+> [!INFO] Solved on December 1
+> Deadlock arrived with the Winter Blossom update as the Run & Gun pass exotic, free and premium track. The [patch notes](/patch-notes/winter-blossom-update/) add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool. The rest of this section is how it looked before.
 
 The Exotic Cache table lists a **seventh exotic, Deadlock**, with its own cache, its own Tactical Augmentation Module and its own mod selection. No patch note, article, Steam post or X post we've checked mentions it, but [Ubisoft's Season 2 "The Call" launch trailer](https://www.youtube.com/watch?v=LsL2vqPnIac&t=148s) does: its closing card lists **Classified Ops Pass 2.3** with the Jogging Enthusiast apparel set, the Stickers Galore weapon skin and **Deadlock as the free exotic weapon**. Pass 2.3 never started, because Season 2 Phase 2 was extended. We don't know its weapon type, its talent or when it arrives.
 

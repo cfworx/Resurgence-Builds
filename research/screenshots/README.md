@@ -58,6 +58,7 @@ other picture. What was done to each, so it can be redone:
 | `news/division-resurgence-winter-blossom-horde-experiment-enemy-wave` | `WtdLpIB02Xc` | 10:16 | Horde Experiment early gameplay footage (Enemy wave 1/20), full frame with Ubisoft's caption. Winter Blossom post. |
 | `news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods` | `WtdLpIB02Xc` | 7:40.2 | Inventory tabs after the count-up, cropped to x 600 to 1900, y 40 to 400. Inventory expansion post. |
 | `news/division-resurgence-deadlock-reload-rate-of-fire-talent` | `WtdLpIB02Xc` | 5:00.5 | Deadlock reload with Ubisoft's talent caption, cropped to 1920 x 1008 (y 72 to 1080), resized to 1600 x 840. Featured image of the Deadlock post. |
+| `patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square` | `WtdLpIB02Xc` (frame library, `run-and-gun-agent-firing-deadlock.webp`) | 5:09.0 | Library frame center-cropped to 1920 x 1008 and resized to 1600 x 840. No title. Featured image of the Winter Blossom patch notes. |
 | `news/division-resurgence-deadlock-rate-of-fire-24-percent` | `WtdLpIB02Xc` | 5:03.6 | Rate of fire +24% counter, full frame. Deadlock post. |
 
 Frames saved for later posts, not on any page yet, are in `library/` with their own index (`library/README.md`). They stay out
