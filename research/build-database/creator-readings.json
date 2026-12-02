@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -3301,6 +3301,94 @@
    "timestamp": "12:14",
    "url": "https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s",
    "note": "Read from the video file the owner sent (December 1, 2026). No commentary; the title names Rampart, the video never opens the loadout."
+  },
+  {
+   "topic": "Exotic weapons",
+   "item": "Deadlock inventory card (live game)",
+   "reading": "Deadlock, Level 20, T1. SMG. Power Score 1750. Piercing Damage 413. Core attribute icons +28 (red), +12 (blue), +30 (yellow). RPM 700, MAG 60. Attribute Bonuses: Headshot Damage +16.72%, Skill Multi-Shot Chance +4.0%. Talents section below the visible part of the card. The creator says the gun has no attachments yet.",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "0:46",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=46s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 6 - Run and Gun, all 50 levels",
+   "reading": "Free / premium per level (game tooltips): 1 2,500 Basic Credits / Jogging Enthusiast; 2 Hive (SMG) / 7,500 Basic Credits; 3 2,500 BC / 50 Encrypted Data; 4 Electronics Alpha x2 / Alpha; 5 Regular SHD Key / Deadlock with Modified Optics; 6 Hive (Assault Rifle) / Deadlock Magazine; 7 2,500 BC / Deadlock Grip; 8 2,500 BC / Exclusive SHD Key; 9 Beta x2 / Beta; 10 Exclusive SHD Key / Stickers Galore - G36-C; 11 Hive (Shotgun) / 7,500 BC; 12 2,500 BC / Alpha; 13 2,500 BC / Regular SHD Key; 14 Gamma x2 / Gamma; 15 Regular SHD Key / Stickers Galore - MG5; 16 Hive (Rifle) / 7,500 BC; 17 2,500 BC / Beta; 18 5,000 BC / Exclusive SHD Key; 19 Alpha x2 / Alpha; 20 Regular SHD Key / Stickers Galore - ACS-12; 21 Hive (LMG) / 7,500 BC; 22 2,500 BC / Gamma; 23 5,000 BC / Regular SHD Key; 24 Beta x2 / Beta; 25 Deadlock / Exclusive SHD Key x5; 26 Hive (Marksman Rifle) / 7,500 BC; 27 Deadlock Magazine / Alpha; 28 5,000 BC / Exclusive SHD Key; 29 Gamma x2 / Gamma; 30 Exclusive SHD Key / Stickers Galore - AUG A3 Para XS; 31 5,000 BC / 7,500 BC; 32 Deadlock Muzzle / Beta; 33 5,000 BC / Regular SHD Key; 34 Alpha x2 / Alpha; 35 Regular SHD Key / Deadlock Tactical Augmentation Module; 36 5,000 BC / 7,500 BC; 37 Deadlock Barrel / Gamma; 38 5,000 BC / Exclusive SHD Key; 39 Beta x2 / Beta; 40 Deadlock Tactical Augmentation Module / Stickers Galore - Surplus SVD; 41 5,000 BC / 7,500 BC; 42 Deadlock Grip / Alpha; 43 5,000 BC / Regular SHD Key; 44 Gamma x2 / Gamma; 45 Regular SHD Key / Stickers Galore - DSR-1; 46 5,000 BC / 15,000 BC; 47 Modified Optics / Beta; 48 5,000 BC / Exclusive SHD Key; 49 100 Encrypted Data / 100 Encrypted Data; 50 Deadlock Tactical Augmentation Module / Deadlock Tactical Augmentation Module. Free lock text: \"Unlocks at Season Level N\"; premium: \"Purchase the Premium Pass to Unlock\". Alpha, Beta, Gamma = Electronics Alpha, Beta, Gamma Components.",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "1:32-6:31",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=92s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Upgrade Pass screen, Run and Gun (live game)",
+   "reading": "Two offers named \"Classified Ops\", priced with the Premium Credits icon: -60%, 1200 (was 3000): \"Purchase to instantly complete 10 Pass Levels and earn an exclusive reward. Unlocks the Premium track, allowing you to claim the premium rewards for this pass.\" And 600: \"Unlocks the Premium track, allowing you to claim the premium rewards for this pass.\" A Get Now / Reward Preview panel shows seven items. Pass side panel: \"Unlock more rewards with the Premium or Elite Pass\".",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "6:36",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=396s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Operations screen (live game)",
+   "reading": "All Classified Ops Passes: Operations Completed 00, 5 in progress, 1 to be started. Ops 6 - Run and Gun (Key Reward Deadlock, Upgrade and Unlock Premium track). Ops 5 - Might and Blight: Premium Track Unlocked, Level 01, pass XP readout 01000 / 50000 (hard to read), Level 5 Key Reward with two items (a key card and a weapon). Ops 4 - Style and Substance: Premium Track Unlocked, Level 01, Level 5 Key Reward. Pass XP stored: 0 / 25,000.",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "0:52",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=53s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Store",
+   "item": "Premium Credits packs (Canadian store)",
+   "reading": "Store tabs: Premium Credits, Special Offers, Premium Store, Sealed Caches, Featured. Premium Credits: 60 for 1.29 CAD; 300 +15 (5% Bonus) for 6.49 CAD; 600 +45 (7.5%) for 12.99 CAD; 1500 +150 (10%) for 32.49 CAD; 3000 +450 (15%) for 64.99 CAD. \"All purchases are tied to the active Character and are not transferrable.\" Currency bar: Phoenix Credits (bird) 5,990, Premium Credits (cog badge) 5,645, Encrypted Data 3,225. Featured: \"Black and Gold\" Skin Pack 1620 Premium Credits (was 1800, -10%, Limited Buy 0/1); \"Porcelain Dreams\" Skin Pack, COSMETIC DRAW.",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "7:20",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=440s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Store",
+   "item": "Warden Field Supplies perks",
+   "reading": "WARDEN FIELD SUPPLIES, 4 EXCLUSIVE PERKS, Expires after (52 d 3 h), Purchased, 22 Days to Repurchase. Active perks: DAILY REWARDS \"Claim 30 Phoenix Credits daily. Up to 900 Phoenix Credits in 30 days\"; INVENTORY EXPANSION \"Inventory capacity increased by 30.\"; EXTRA BASIC CREDITS \"Earn bonus 10% Basic Credits on Activities\"; CRAFTING \"Crafting timer reduced by 40%.\" Daily reward x30 Phoenix Credits, \"Updates at 5:00 a.m. UTC\". The creator says buying it also gives 300 Premium Credits (not shown on screen).",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "7:58",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=478s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Sealed caches",
+   "item": "Exotic SHD Key and Exotic Sealed Cache screen",
+   "reading": "Exotic SHD Key (Material): \"A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits.\" Owned: 1 (Free: 1, Paid: 0). SHD Keys panel: three key types, counts 55 (green), 41 (gold), 1 (red). Exotic Sealed Cache: Open 1 Cache for 1 key, Open 10 Caches for 1600 Phoenix Credits; \"1 A Tier item is guaranteed after 10 openings. [3/10]\". Sealed Caches tab groups: Specialization Sealed Cache (HE Munitions, Field Grenadier), Standard Sealed Cache (Standard, OS Protocol), Exotic Sealed Cache.",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "8:16-8:20",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=496s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
+  },
+  {
+   "topic": "Inventory counters",
+   "item": "Inventory tabs after Winter Blossom, with Warden Field Supplies",
+   "reading": "Mods 149/700, Equipment 134/330 (300 plus the pack's 30).",
+   "creator": "Afflicted Gamer",
+   "videoId": "lWwdf2h7ovg",
+   "videoDate": "2026-12-01",
+   "timestamp": "0:44",
+   "url": "https://www.youtube.com/watch?v=lWwdf2h7ovg&t=44s",
+   "note": "Read from the video file the owner sent on December 2, 2026. The creator received the pass from Ubisoft; his own pass track was still locked when he recorded."
   }
  ]
 }

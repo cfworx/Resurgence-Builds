@@ -60,6 +60,9 @@ other picture. What was done to each, so it can be redone:
 | `news/division-resurgence-deadlock-reload-rate-of-fire-talent` | `WtdLpIB02Xc` | 5:00.5 | Deadlock reload with Ubisoft's talent caption, cropped to 1920 x 1008 (y 72 to 1080), resized to 1600 x 840. Featured image of the Deadlock post. |
 | `patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square` | `WtdLpIB02Xc` (frame library, `run-and-gun-agent-firing-deadlock.webp`) | 5:09.0 | Library frame center-cropped to 1920 x 1008 and resized to 1600 x 840. No title. Featured image of the Winter Blossom patch notes. |
 | `news/division-resurgence-deadlock-rate-of-fire-24-percent` | `WtdLpIB02Xc` | 5:03.6 | Rate of fire +24% counter, full frame. Deadlock post. |
+| `news/division-resurgence-run-and-gun-pass-levels-1-5` | `lWwdf2h7ovg` (Afflicted Gamer, Run & Gun review, December 1, 2026) | 1:32 | Ops 6 Run and Gun pass screen, full frame, resized to 1600 x 900. Featured image of the Run & Gun pass rewards post. |
+| `news/division-resurgence-run-and-gun-deadlock-smg-card` | `lWwdf2h7ovg` | 0:46.9 | Deadlock's inventory card and weapon list, cropped to x 600 to 1760, y 140 to 1060, which leaves out the player name on the left. Run & Gun pass rewards post and the Deadlock post. |
+| `news/division-resurgence-run-and-gun-upgrade-pass-600-1200` | `lWwdf2h7ovg` | 6:36 | Upgrade Pass screen (600 and 1,200 Premium Credits), full frame, resized to 1600 x 900. Run & Gun pass rewards post. |
 
 Frames saved for later posts, not on any page yet, are in `library/` with their own index (`library/README.md`). They stay out
 of `masters/` until a post uses them, so they cost the site nothing.

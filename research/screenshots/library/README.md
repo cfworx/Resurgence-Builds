@@ -55,3 +55,17 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `cosmetic-draw-christmas-lights-weapon-skin.webp` | `N6jc4xCrxvE` | 1:23.4 | Card: CHRISTMAS LIGHTS weapon skin, Cosmetic Draw. | |
 | `cosmetic-draw-navy-ceremony-apparel.webp` | `N6jc4xCrxvE` | 1:27.3 | Card: NAVY CEREMONY apparel set, Cosmetic Draw (Statue of Liberty behind). | |
 | `cosmetic-draw-kulev-diamondback-skin.webp` | `N6jc4xCrxvE` | 1:28.7 | Card: KULEV, Diamondback's exotic skin, Cosmetic Draw. | |
+
+## run-and-gun-review-2026-12/
+
+From Afflicted Gamer's Run & Gun review (`lWwdf2h7ovg`, December 1, 2026), the video file the owner sent on December 2. Full
+1920 x 1080 frames of game screens with no player name in them.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `operations-screen-all-passes.webp` | 0:53 | The Operations screen: Ops 6 Run and Gun (Key Reward Deadlock) over Ops 5 Might and Blight (Premium Track Unlocked, Level 5 Key Reward). | |
+| `store-featured-black-and-gold-porcelain-dreams.webp` | 6:57 | The store's Featured tab: Warden Field Supplies (Purchased), Sealed Caches, the "Black and Gold" skin pack at 1,620 Premium Credits and the "Porcelain Dreams" Cosmetic Draw. | |
+| `store-premium-credits-packs-cad.webp` | 7:20 | The Premium Credits tab with five packs in Canadian dollars. | |
+| `warden-field-supplies-perks.webp` | 7:58 | Warden Field Supplies and its four perks (30 Phoenix Credits daily, +30 inventory, +10% Basic Credits, -40% crafting time). | |
+| `exotic-shd-key-tooltip.webp` | 8:16 | The Exotic SHD Key's description ("A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits.") over the Sealed Caches tab. | |
+| `exotic-sealed-cache-10-for-1600-phoenix.webp` | 8:20 | The Exotic Sealed Cache screen: one cache for a key or ten for 1,600 Phoenix Credits, pity counter 3/10. | |

@@ -12,7 +12,7 @@ faqs:
   - question: "When does the Winter Blossom update come out?"
     answer: "December 1, 2026. The maintenance started at 10 AM CET (9 AM UTC) and lasted several hours, per Ubisoft's patch notes, and you need to update the game files before you can log in again. The full notes are in our Winter Blossom patch notes."
   - question: "Is Deadlock free?"
-    answer: "Yes. Ubisoft says the Deadlock exotic is on both the free and the premium track of the new Classified Ops Pass, Run & Gun."
+    answer: "Yes. On the new Classified Ops Pass, Run & Gun, Deadlock is the level 25 reward on the free track, or level 5 on the premium track. Every level is in our Run & Gun pass rewards page."
   - question: "What does Deadlock's talent do?"
     answer: "Ubisoft's pass video puts it in one line: 'Reloading within enemy radius increases rate of fire.' In the trailer the counter ticks up to +24% in under two seconds and holds there. That's a trailer graphic, so the real numbers come from the game once the update is live."
   - question: "What is Dark Zone PvE?"
@@ -55,12 +55,12 @@ Ubisoft's pass video spells out the talent in one line: **"Reloading within enem
 
 The pass rewards Ubisoft lists:
 
-- **Deadlock** exotic weapon (free and premium track)
+- **Deadlock** exotic weapon (free track level 25, premium track level 5)
 - **Jogging Enthusiast** apparel set
 - **Stickers Galore** weapon cosmetic
 - **Hive** weapon cosmetic
 
-Ubisoft hasn't named Deadlock's class or published its stats. We'll add them to our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) from the game itself once the update is live.
+In the live game Deadlock is an **SMG** with Piercing Damage: Afflicted Gamer's level 20 copy reads 700 RPM and a 60-round magazine. All 100 rewards on the pass, and where each Deadlock part unlocks, are in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/), and the gun is on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ### Time-limited cosmetics (Cosmetic Draw)
 
@@ -96,7 +96,7 @@ The showcase shows the new **Operations** screen with all six passes ("6 to be s
 
 So Warlord, Strawberry Milkshake, Scorpio, The Bighorn and the Diamondback are all back on the menu through their passes. The screen doesn't say which track each exotic sits on this time (the Scorpio was a premium reward the first time around), and every pass has its own "Upgrade and Unlock Premium track" button.
 
-On the upgrade screen Ubisoft showed for an older pass, the Premium track costs **600**, and a bundle that also completes 10 pass levels instantly and adds "an exclusive reward" costs **1,200**, marked 60% off 3,000. The patch notes say Premium and Elite Passes are bought with **Premium Credits**.
+On the upgrade screen Ubisoft showed for an older pass, the Premium track costs **600**, and a bundle that also completes 10 pass levels instantly and adds "an exclusive reward" costs **1,200**, marked 60% off 3,000. The patch notes say Premium and Elite Passes are bought with **Premium Credits**, and the live game's Run & Gun upgrade screen shows the same two offers, 600 and 1,200, with the Premium Credits icon ([what that costs](/news/run-and-gun-pass-rewards/#what-the-premium-track-costs)).
 
 Ubisoft's pass explainer, posted on update day, answers the rest:
 

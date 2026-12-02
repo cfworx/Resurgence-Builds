@@ -2278,6 +2278,74 @@
   "small": "/images/news/division-resurgence-revive-bug-fixed-medical-bay-480.webp",
   "thumb": "/images/news/division-resurgence-revive-bug-fixed-medical-bay-thumb.webp"
  },
+ "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-1160.webp": {
+  "width": 1160,
+  "height": 920,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-800.webp"
+   ],
+   [
+    1160,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-1160.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-thumb.webp"
+ },
+ "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-thumb.webp"
+ },
+ "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-thumb.webp"
+ },
  "/images/news/division-resurgence-scorpio-diamondback-phase-3-leak.webp": {
   "width": 1080,
   "height": 603,

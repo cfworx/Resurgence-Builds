@@ -20,7 +20,7 @@ faqs:
   - question: "What is the Deadlock exotic in Division Resurgence?"
     answer: "The exotic of the Run & Gun pass, live since the Winter Blossom update on December 1, 2026, on both the free and premium track. Its cache, Tactical Augmentation Module and mod selection sat in Ubisoft's Exotic Cache table for months before that, and the Winter Blossom patch notes add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool. Ubisoft's pass video sums up its talent as 'Reloading within enemy radius increases rate of fire.'"
   - question: "Are Exotic Sealed Caches worth it?"
-    answer: "Depends what you want out of them. Ninety-eight percent of the time you get a TAM, a mod selection or recalibration material, which is useful if you already own the exotics. If you only want one specific weapon, check the cheaper routes first: the Dark Zone vendor sells exotics for 15,000 DZ Credits since Season 2 Phase 2, and the current pass carries the Diamondback on its free track."
+    answer: "Depends what you want out of them. Ninety-eight percent of the time you get a TAM, a mod selection or recalibration material, which is useful if you already own the exotics. If you only want one specific weapon, check the cheaper routes first: the Dark Zone vendor sells exotics for 15,000 DZ Credits since Season 2 Phase 2, and since December 1 every Classified Ops Pass is back, with Deadlock free at level 25 of Run & Gun."
 ---
 
 **Exotic Sealed Caches** arrived with Season 2 Phase 2 on September 16, 2026, and Ubisoft's own description is simple: "a new way to acquire Exotic Weapons from previous seasons." Missed the Strawberry Milkshake pass in May? The Scorpio in June? This is your second chance. It's also a lottery, and this page shows you the numbers before you scratch the ticket.
@@ -90,9 +90,9 @@ What we can say without turning it into a rumor:
 
 Ubisoft's patch notes don't spell out every source, so here's only what's on the record:
 
-- Ubisoft's Season 2 Phase 2 article lists an **Exotic SHD Keys** daily login event from September 16 to October 26. By name those keys sound like they go with these caches, but Ubisoft doesn't say so outright.
+- **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Ubisoft's Season 2 Phase 2 article also listed an Exotic SHD Keys daily login event from September 16 to October 26.
 - Season 2 Phase 1 added **SHD Keys and Exclusive SHD Keys to Weekly Rewards**, and Phase 2 event rewards include Regular and Exclusive SHD Keys.
-- Ubisoft's drop rate article lives under **Purchases and Monetization**. In his August 5 Steam overview (before these caches existed), GameJoy Explained said premium currency can buy cache keys; we haven't confirmed which keys open Exotic Sealed Caches, so check the cache screen in game.
+- **Phoenix Credits.** In Afflicted Gamer's December 1 video, the Exotic Sealed Cache screen offers one cache for an Exotic SHD Key or **10 caches for 1,600 Phoenix Credits**, and shows the pity counter: "1 A Tier item is guaranteed after 10 openings."
 
 If you've seen a cache source we haven't, [tell us](/contact/) and we'll add it after we verify it.
 
@@ -103,17 +103,18 @@ Before you sink keys into a 0.29% roll, check whether you can just buy or unlock
 | Route | What you get | Since |
 |---|---|---|
 | Dark Zone vendor | Warlord (since Season 1 Phase 2), Scorpio (since Season 2 Phase 1) and Diamondback-related rewards (Season 2 Phase 2), at 15,000 DZ Credits for an exotic | Price cut from 17,500 in Season 2 Phase 2 |
-| Classified Ops Pass | The Diamondback on the free and premium track of the current pass | Season 2 Phase 2 |
+| Classified Ops Passes | Every pass is back with no timers. Deadlock is the level 25 free reward of Run & Gun ([every level](/news/run-and-gun-pass-rewards/)), and the older passes carry their exotics | Winter Blossom, December 1, 2026 |
 | Exotic mods | No longer pre-installed on exotics; they come from the pass, weekly quests, Elite Mission Challenge chests and the DZ vendor's weekly exotic mod crates (2,500 DZ Credits each) | Season 2 Phases 1 and 2 |
 
 Full details are in the [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) patch notes, and the [exotics database](/database/exotic-weapons/).
 
 ## Our take
 
-Exotic Sealed Caches are good news for collectors and a long shot for people chasing one gun. If you want the Warlord or the Scorpio, grind DZ Credits instead. If you want Lady Death or the Strawberry Milkshake, caches are now the official route, and the honest expectation is "hundreds of caches," not "a few lucky pulls." And if you crack a Deadlock cache before Ubisoft tells anyone what it is, please, for the love of all that is holy, send us a screenshot.
+Exotic Sealed Caches are good news for collectors and a long shot for people chasing one gun. If you want the Warlord or the Scorpio, grind DZ Credits instead. If you want Lady Death, caches are the official route, and the honest expectation is "hundreds of caches," not "a few lucky pulls." The Strawberry Milkshake is back on its pass (Ops 2: Ignition) since December 1, so check that first. And if you want Deadlock, the free track of Run & Gun gets you there at level 25, no 0.29% roll required.
 
 ## Sources
 
+- [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (the Exotic SHD Key description at 8:16, the Exotic Sealed Cache screen at 8:20)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
 - [Ubisoft: The Division Resurgence Season 2 Phase 1 launch trailer (YouTube, uploaded by GamesParade)](https://www.youtube.com/watch?v=LsL2vqPnIac) (its closing card lists Classified Ops Passes 2.1, 2.2 and 2.3, at 2:28)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)

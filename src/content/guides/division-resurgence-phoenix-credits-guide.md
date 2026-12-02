@@ -14,21 +14,21 @@ faqs:
   - question: "How do you get Phoenix Credits for free in Division Resurgence?"
     answer: "Missions, daily and weekly quests, commendations and events all pay some out. Encrypted crates alone are worth 65 through their commendations, and Ubisoft has handed out bigger lumps as compensation, like the 750 every player got with patch 1.2.1. It adds up slower than your wishlist, but it adds up."
   - question: "What are Phoenix Credits used for?"
-    answer: "Sealed Caches, store bundles, cosmetic draws and creating a clan, which Ubisoft's Help Center lists at 300 Phoenix Credits. They are the game's premium currency, so treat them like the good snacks."
+    answer: "Sealed Caches, the Exotic SHD Keys that open Exotic Sealed Caches, and creating a clan, which Ubisoft's Help Center lists at 300 Phoenix Credits. Classified Ops Pass upgrades take Premium Credits instead, the store's real-money currency. Treat Phoenix Credits like the good snacks."
   - question: "How many Phoenix Credits does a Sealed Cache cost?"
-    answer: "Dotesports reported 160 Phoenix Credits per Sealed Cache and 50 for a Standard Sealed Cache, or an SHD Key instead. That was in August 2026, so check the price on the cache screen before you tap. Prices are the one stat that never rolls in your favor by surprise."
+    answer: "Dotesports reported 160 Phoenix Credits per Sealed Cache and 50 for a Standard Sealed Cache, or an SHD Key instead, in August 2026. The game still matched in December: the Exotic Sealed Cache screen in Afflicted Gamer's December 1 video offers 10 caches for 1,600 Phoenix Credits, or one for an Exotic SHD Key. Check the cache screen before you tap. Prices are the one stat that never rolls in your favor by surprise."
   - question: "Do Phoenix Credits carry over between servers or characters?"
     answer: "No. Ubisoft says currency belongs to the character that unlocked it, and purchases belong to the server where you made them. Your alt on another server starts broke, like the rest of us."
   - question: "Is Division Resurgence pay to win?"
     answer: "Ubisoft's Help Center says players can't directly buy weapons, gear, abilities or upgrades that give an advantage over players who don't pay. Caches do hold gear, though, so the honest answer is that money can speed up your rolls, while free routes like the Dark Zone vendor and the free pass track still get you exotics."
 ---
 
-**Phoenix Credits** are The Division Resurgence's premium currency: the gold-colored number at the top of the store that every new agent spends way too fast. You can buy them, but you also earn a steady trickle for free just by playing. This guide covers where the free ones come from, what they buy, what a Sealed Cache costs and how to spend them without regretting it a week later.
+**Phoenix Credits** are the currency behind The Division Resurgence's Sealed Caches: the number with the bird icon at the top of the store that every new agent spends way too fast. You earn a steady trickle just by playing. Don't mix them up with **Premium Credits**, the store's real-money currency, which is what Classified Ops Pass upgrades cost. This guide covers where free Phoenix Credits come from, what they buy, what a Sealed Cache costs and how to spend them without regretting it a week later.
 
-Sources first, because currency questions deserve straight answers: everything here comes from Ubisoft's Help Center and patch notes, except the cache prices, which come from [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits) (August 2026) and are marked as theirs.
+Sources first, because currency questions deserve straight answers: everything here comes from Ubisoft's Help Center and patch notes or from the game's own store screens (in Afflicted Gamer's December 1 video), and the cache prices [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits) reported in August 2026 are marked as theirs.
 
 > [!INFO] Quick answers
-> Phoenix Credits are earned from **missions, dailies, weeklies, commendations and events**. They buy **Sealed Caches, store bundles, cosmetic draws and clans** (300 to create one, per the Help Center). They **don't transfer** between characters, and purchases stay on their **server**.
+> Phoenix Credits are earned from **missions, dailies, weeklies, commendations and events**. They buy **Sealed Caches, Exotic SHD Keys and clans** (300 to create one, per the Help Center). Pass upgrades cost **Premium Credits**, a separate real-money currency. They **don't transfer** between characters, and purchases stay on their **server**.
 
 ## Where free Phoenix Credits come from
 
@@ -44,16 +44,30 @@ The commendation route is the one most people skip. The first three encrypted cr
 
 Keep an eye on our [codes page](/guides/division-resurgence-codes/) too. When Ubisoft runs Twitch drops or an apology payout, we add it there.
 
+One paid source, for completeness: the **Warden Field Supplies** pack in the store lists "Claim 30 Phoenix Credits daily, up to 900 Phoenix Credits in 30 days" among its four perks, next to 30 more inventory slots, 10% bonus Basic Credits on activities and 40% shorter crafting timers ([Afflicted Gamer's video](https://www.youtube.com/watch?v=lWwdf2h7ovg&t=478s), at 7:58).
+
+## Phoenix Credits or Premium Credits?
+
+The store shows both at the top of the screen, and they aren't the same thing:
+
+| Currency | Icon | How you get it | What it pays for |
+|---|---|---|---|
+| Phoenix Credits | A bird | Playing (missions, quests, commendations, events), plus the Warden Field Supplies pack | Sealed Caches, Exotic SHD Keys, creating a clan |
+| Premium Credits | A cog-shaped badge | Bought with real money in the store's Premium Credits tab | Classified Ops Pass upgrades (600 for a premium track), skin packs |
+
+That's from the store and pass screens in Afflicted Gamer's December 1 video, where Ubisoft's patch notes agree that passes are bought with Premium Credits. The full price list for a pass is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/#what-the-premium-track-costs).
+
 ## What Phoenix Credits buy
 
 - **Sealed Caches.** The gacha boxes with published odds. More on cost and odds below.
-- **Store bundles.** Dotesports lists upgrade and material bundles in the store.
-- **Cosmetic draws.** Since Season 2 Phase 1, cosmetic draw screens show detailed pricing in game ([patch notes](/patch-notes/season-2-phase-1-the-call/)), so the cost is on screen before you tap. Some apparel and weapon skins come only from draws: Ubisoft's Help Center says they "may appear in the shop" but "you will not be able to purchase them at this time" ([Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2475-why-can-i-see-some-apparel-and-weapon-skins-in-the-store-but-can-t-purchase-them/)).
+- **Exotic SHD Keys.** The key's own description in the game: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits."
+- **Store bundles.** Dotesports lists upgrade and material bundles in the store. Check each one's price icon, though: some packs, like the "Black and Gold" skin pack, are priced in Premium Credits.
+- **Cosmetic draws.** Check which currency the draw asks for: Afflicted Gamer says he spent Premium Credits on one. Since Season 2 Phase 1, cosmetic draw screens show detailed pricing in game ([patch notes](/patch-notes/season-2-phase-1-the-call/)), so the cost is on screen before you tap. Some apparel and weapon skins come only from draws: Ubisoft's Help Center says they "may appear in the shop" but "you will not be able to purchase them at this time" ([Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2475-why-can-i-see-some-apparel-and-weapon-skins-in-the-store-but-can-t-purchase-them/)).
 - **Creating a clan.** Ubisoft's Help Center lists a one-time **300 Phoenix Credits**. Our [clan guide](/guides/division-resurgence-clan-guide/) covers whether you should found one or just join one.
 
 ## What a Sealed Cache costs, and what you get
 
-Per [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits) in August 2026, opening a **Sealed Cache costs 160 Phoenix Credits**, or **50 for a Standard Sealed Cache**, and an **SHD Key** can open one instead of credits. Check the price on the cache screen before you open, because store prices can change between seasons.
+Per [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits) in August 2026, opening a **Sealed Cache costs 160 Phoenix Credits**, or **50 for a Standard Sealed Cache**, and an **SHD Key** can open one instead of credits. Check the price on the cache screen before you open, because store prices can change between seasons. The game still matched in December: in Afflicted Gamer's December 1 video, the Exotic Sealed Cache screen offers one cache for an **Exotic SHD Key** or **10 for 1,600 Phoenix Credits**, with the pity counter on screen ("1 A Tier item is guaranteed after 10 openings").
 
 The odds are official. Ubisoft's drop rate table gives every sealed cache the same tiers:
 
@@ -69,7 +83,7 @@ Pity guarantees a **tier**, not the item you want. Our [drop rates database](/da
 
 Ubisoft's Help Center answer is direct: players **can't directly buy weapons, gear, abilities or upgrades** that give them an advantage over players who don't spend, and the goal is for everyone to be competitive whether or not they've bought anything ([Ubisoft](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2473-is-the-game-pay-to-win/?p=all)).
 
-What that means in practice: caches can hold gear, so spending can buy more rolls at the slot machine. But the free routes to the best weapons are real. Since Season 2 Phase 2, the **Dark Zone vendor sells exotics for 15,000 DZ Credits**, and the **Diamondback sits on the free track** of the Classified Ops Pass ([Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/)). Patience is free. It just doesn't feel free at 2am.
+What that means in practice: caches can hold gear, so spending can buy more rolls at the slot machine. But the free routes to the best weapons are real. Since Season 2 Phase 2, the **Dark Zone vendor sells exotics for 15,000 DZ Credits**, and the Classified Ops Passes keep putting exotics on their free tracks: **Deadlock is the level 25 free reward** of Run & Gun ([every reward](/news/run-and-gun-pass-rewards/)), and every older pass is back since December 1. Patience is free. It just doesn't feel free at 2am.
 
 ## How to spend Phoenix Credits without regret
 
@@ -89,6 +103,7 @@ What that means in practice: caches can hold gear, so spending can buy more roll
 
 ## Sources
 
+- [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (the store and its currencies from 6:56, Warden Field Supplies at 7:58, the Exotic SHD Key and Exotic Sealed Cache from 8:12)
 - [Ubisoft Help Center: Is the game pay to win?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2473-is-the-game-pay-to-win/?p=all)
 - [Ubisoft Help Center: Purchases and Monetization](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/534-purchases-and-monetization/) (free-to-play, cosmetic draws, drop rates)
 - [Ubisoft Help Center: Can I transfer loot, equipment, skins or currency from one character to another?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2487-can-i-transfer-loot-equipment-skins-or-currency-from-one-character-to-another/?p=all)

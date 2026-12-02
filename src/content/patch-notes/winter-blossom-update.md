@@ -5,7 +5,7 @@ patchDate: 2026-12-01
 author: "RapidF5"
 summary: "Winter Blossom patch notes: Horde Experiment Dec 8 to 23, pass progress reset, triple Seeker Mine damage, a shotgun Misdirection nerf and 30 fixes."
 featuredImage: "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-1200.webp"
-imageAlt: "An agent in a silver hooded jacket and blue armor aiming the Deadlock exotic rifle in Times Square at night, red light and striped barricades behind, from Ubisoft's Run & Gun trailer"
+imageAlt: "An agent in a silver hooded jacket and blue armor aiming the Deadlock exotic SMG in Times Square at night, red light and striped barricades behind, from Ubisoft's Run & Gun trailer"
 shareTitle: "Seeker Mine does 3x damage now"
 shareText: "Winter Blossom's full notes: Demolitionist skill damage way up, shotgun Misdirection Insurance nerfed, pass progress reset, and Horde Experiment on December 8."
 faqs:
@@ -101,7 +101,7 @@ A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of y
 
 Every pass so far is back in the **Season Hub** with no end date. You earn Pass XP as before, store it, and spend it on the pass you choose. You can switch passes whenever you like and keep the progress you made on each one. Premium and Elite Passes are bought with **Premium Credits**.
 
-Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
+Every reward on the new pass, free and premium, is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/): Deadlock is level 25 on the free track and level 5 on the premium track. Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
 
 - **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
 - **You can store up to 25,000 Pass XP.** Spend it before you hit the cap.
