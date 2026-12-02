@@ -14,7 +14,7 @@ faqs:
   - question: "Is Deadlock free?"
     answer: "Yes. On the new Classified Ops Pass, Run & Gun, Deadlock is the level 25 reward on the free track, or level 5 on the premium track. Every level is in our Run & Gun pass rewards page."
   - question: "What does Deadlock's talent do?"
-    answer: "Ubisoft's pass video puts it in one line: 'Reloading within enemy radius increases rate of fire.' In the trailer the counter ticks up to +24% in under two seconds and holds there. That's a trailer graphic, so the real numbers come from the game once the update is live."
+    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' That's up to +20% on his copy. Ubisoft's trailer counter showed +24%, and we don't know yet whether the bonus grows with the weapon's level."
   - question: "What is Dark Zone PvE?"
     answer: "A limited-time Dark Zone with no Rogue Agents: nobody can hunt you or cut your extraction rope. Ubisoft says the enemies and loot are the same as the regular Dark Zone. Enter it from the Activity Playlist or the Dark Zone screen. The normal Dark Zone stays available."
   - question: "Can I still get old Classified Ops Pass rewards?"
@@ -35,7 +35,9 @@ Community Developer **James Berry** hosted the showcase, with Associate Producer
 
 Angela is missing in action, and the new Main Mission sends you to find her at the **Madison Square Field Hospital**. Solo or with a squad. The showcase labels it **Main Mission 09**, and Ubisoft's story trailer, "Winter Blossom Story Update", teases new enemies in "a starving Midtown" and a distress call from Madison Square Garden.
 
-The launch trailer Ubisoft posted on December 1, as the update went live, adds that the Spring Blossom Settlement "faces new threats" and that you'll "fight off against a new faction". Ubisoft hasn't named the faction yet, so we won't guess.
+In the live game it comes in two parts: **Investigations**, five steps around Spring Blossom Settlement that start with Engineer Moss, then **Ambushed**, the mission instance inside Madison Square Garden. Ambushed needs **level 40** and recommends a **20.7k** Power Score. Every step, the Trust Draper choice and the rewards are in our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/), with the story spoilers kept to the end.
+
+The launch trailer Ubisoft posted on December 1, as the update went live, adds that the Spring Blossom Settlement "faces new threats" and that you'll "fight off against a new faction". The showcase's story trailer shows a group called **First Light**, with a title card and the line "I joined First Light to help people make a difference. They went completely off the rails." Neither trailer says outright that First Light is the faction you fight, and nobody in the mission says the name in the run we watched, so we'll leave it there for now.
 
 ## Dark Zone PvE, for a limited time
 
@@ -43,7 +45,7 @@ A Dark Zone with "no Rogue behavior at all": no hunting other players and no cut
 
 ![The Activities Playlist in The Division Resurgence from Ubisoft's Winter Showcase: cards for Main Mission Playlist (PvE, 1-4 players, Highest Difficulty Tier Heroic), Dark Zone (PVPVE activity, matchmaking 20 players, solo or team-based, Normalized PVP Attributes), Dark Zone PvE (PvE activity, matchmaking 20 players, solo or team-based) and Elite Mission Challenge](/images/news/division-resurgence-winter-blossom-activities-playlist-dark-zone-pve.webp "The Activities Playlist from the showcase, with Dark Zone PvE next to the regular Dark Zone.")
 
-The showcase shows how it's set up. In the Activities Playlist, the Dark Zone PvE card reads "PvE activity", matchmaking for 20 players and "Solo or team-based", right next to the regular Dark Zone's "PVPVE activity" with "Normalized PVP Attributes". Its lobby screen shows level 40 enemies, a **20 minute** duration and a **Targeted Loot** slot. That's the build Ubisoft recorded for the showcase, so we'll confirm the live numbers in game.
+The showcase shows how it's set up. In the Activities Playlist, the Dark Zone PvE card reads "PvE activity", matchmaking for 20 players and "Solo or team-based", right next to the regular Dark Zone's "PVPVE activity" with "Normalized PVP Attributes". Its lobby screen shows level 40 enemies, a **20 minute** duration and a **Targeted Loot** slot. The live game matches: in GGReborn's December 2 video the Dark Zone PvE lobby reads level range 40 to 40 with level 40 enemies and has a Targeted Loot row, and the mode's own introduction says you can stay "for up to 20 minutes before your Gas Mask stops protecting you from infection and death."
 
 Ubisoft calls it time-limited and hasn't said for how long. If you've avoided the Dark Zone because of Rogues, this is the window: our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) still applies to the map and the loot.
 
@@ -52,6 +54,8 @@ Ubisoft calls it time-limited and hasn't said for how long. If you've avoided th
 The new pass, **Classified Ops: Run & Gun**, brings the exotic we've been [tracking since August](/news/deadlock-exotic-what-we-know/). Ubisoft says it will "remind players of the exciting and deadly run-and-gun playstyle of The Chatterbox from The Division 2", and that it's on **both the free and the premium track**.
 
 Ubisoft's pass video spells out the talent in one line: **"Reloading within enemy radius increases rate of fire."** In the trailer a rate of fire counter ticks up while the agent fights up close, then holds at **+24%**. That's a trailer graphic, so read +24% as what Ubisoft showed, not a confirmed cap.
+
+The live game names it **Incessant Chatter**. On Afflicted Gamer's level 20 copy, reloading grants **+4% Rate of Fire for each enemy within 20 meters**, up to **5 stacks**, until the magazine is empty, and kills refill 10% of the current magazine. The full text is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/).
 
 The pass rewards Ubisoft lists:
 
@@ -123,6 +127,8 @@ Ubisoft's pass explainer, posted on update day, answers the rest:
 
 The modifiers come with real trade-offs. In the showcase, **Blinding Grenade** cuts your grenade damage by 80% and their cooldown by 65%, but leaves enemies taking 1.5 times damage for 10 seconds. **On the Move** gives you +50% damage reduction while moving and -20% while standing still. And one called **Seth Guecko** makes your melee hit for 10 times the damage, which is the first time a daily modifier has looked at our builds and said "punch it."
 
+In the live game the lobby lets you pick **Normal, Hard, Challenging or Heroic**, and on Challenging GGReborn's December 2 lobby lists level 40 enemies and a **12.3k** Recommended Power Score. His daily modifiers were **Weakening Blast** (the showcase's Blinding Grenade numbers under a new name), **Nomad** (+50% damage reduction while moving, but enemies deal +20% damage) and **Calculated** (headshots cut skill cooldowns by 1%, but skill cooldowns are 100% longer). One selected modifier added "Enemies deal +10% Damage and have +10% Max Health." The Targeted Loot picker lists the weapon classes and gear pieces, and its own text describes better odds: "When looting, the chance of obtaining a Light Machine Gun is increased."
+
 ## A festive surprise at the clan base
 
 Aleks Cuk closed the update part with a tease: "With the holidays around the corner, we have a little something festive in the works. Keep an eye out on the clan base. We'll share more very soon." The showcase shows a base hall decked out with lights, a tree and a Santa, but no dates or rewards yet.
@@ -158,6 +164,8 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (Dark Zone PvE screens at 4:03, the Operations screen at 7:00, inventory at 7:37, Main Mission Playlist at 9:03, Elite Patrols at 9:20, Horde Experiment from 10:00, the December 8 card at 12:03)
+- [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the Dark Zone PvE introduction and lobby at 1:00, the Main Mission Playlist lobby at 3:38, Targeted Loot at 4:14)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24, the Ambushed lobby at 12:48)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent at 0:26, the Cosmetic Draw items from 1:18)
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)
 - [Ubisoft: Winter Blossom Launch Trailer (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=wVaSFYLMjU0)

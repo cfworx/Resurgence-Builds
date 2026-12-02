@@ -139,7 +139,7 @@ Plus sorting for weapons, gear and mods, filters for weapons and gear, and rewor
 - **Deadlock**, its mods and its Tactical Augmentation Module are in the [Exotic Sealed Cache](/guides/exotic-sealed-caches/) pool.
 - An **Exotic Weapon Cache** with a guaranteed exotic weapon in the Encrypted Data store, for **1,200 Encrypted Data**.
 - A new **Exotic Sealed Cache Deal** with Exotic SHD Keys, reworked offers, and Christmas items in the Ubisoft Secondary Store.
-- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE.
+- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track with rewards at 20, 40, 60, 100 and 120 points. GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
 - The Clan Base is decorated for the holidays, and its time of day is no longer stuck on daytime.
 
 Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) has every other route.
@@ -163,6 +163,7 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 - **Double Barrel players:** Misdirection Insurance just got a lot worse at shotgun range. Reload-triggered talents like Steady Reload look better now.
 - **Pass hunters:** spend your Pass XP before it reaches 25,000, and pick a pass with an exotic you don't have yet. Deadlock is free on Run & Gun.
 - **Farmers:** the Main Mission Playlist's targeted loot and twice-daily caches are the new routine, and Elite Patrols every 15 minutes make the open world worth a lap.
+- **Story players:** the new main mission starts with Engineer Moss in Spring Blossom Settlement and ends in **Ambushed**, a level 40 mission instance inside Madison Square Garden. Our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/) has every step.
 
 ## Sources
 

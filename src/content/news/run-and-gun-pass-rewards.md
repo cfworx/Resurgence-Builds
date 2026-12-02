@@ -54,7 +54,7 @@ Afflicted Gamer already had the gun when he recorded (he thanks Ubisoft for prov
 | Magazine | 60 |
 | Attribute bonuses | Headshot Damage +16.72%, Skill Multi-Shot Chance +4.0% |
 
-The talent is still Ubisoft's one line from its pass video, "Reloading within enemy radius increases rate of fire." Its name and numbers sit below the part of the card the video shows. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+His mission video the same day scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## Every reward, level by level
 
@@ -156,6 +156,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 ## Sources
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the track from 1:32 to 6:31, the Upgrade Pass screen at 6:36, the Premium Credits packs at 7:20)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line at 0:26, Porcelain Dreams marked Cosmetic Draw at 1:21)
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)

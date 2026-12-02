@@ -1480,5 +1480,34 @@
    1569
   ],
   "bar": false
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-ambushed-mission-engineer-moss-workshop.webp",
+  "video": "The_Division_Resurgence_-__NEW_MISSION__AMBUSHED___I_DIDN_T_EXPECT_THIS____2vph3yoXPsA___1_.mp4",
+  "t": 178,
+  "crop": [
+   180,
+   0,
+   1580
+  ],
+  "bar": false,
+  "clear": [
+   [
+    928,
+    504,
+    996,
+    572
+   ],
+   [
+    1690,
+    20,
+    1766,
+    112
+   ]
+  ],
+  "title": "Ambushed",
+  "subtitle": "Winter Blossom main mission",
+  "align": "left",
+  "titleY": 0.56
  }
 ]

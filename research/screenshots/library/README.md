@@ -69,3 +69,43 @@ From Afflicted Gamer's Run & Gun review (`lWwdf2h7ovg`, December 1, 2026), the v
 | `warden-field-supplies-perks.webp` | 7:58 | Warden Field Supplies and its four perks (30 Phoenix Credits daily, +30 inventory, +10% Basic Credits, -40% crafting time). | |
 | `exotic-shd-key-tooltip.webp` | 8:16 | The Exotic SHD Key's description ("A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits.") over the Sealed Caches tab. | |
 | `exotic-sealed-cache-10-for-1600-phoenix.webp` | 8:20 | The Exotic Sealed Cache screen: one cache for a key or ten for 1,600 Phoenix Credits, pity counter 3/10. | |
+
+## ambushed-mission-2026-12/
+
+From Afflicted Gamer's first run of the Winter Blossom main mission (`2vph3yoXPsA`, NEW MISSION "AMBUSHED", December 1, 2026),
+the video file the owner sent on December 2. 1920 x 1080 unless noted: gameplay frames are cropped to y 0 to 915 to leave out
+the chat (player names), and cutscene frames to x 0 to about 1700 to leave out Skip. Story spoilers: Kelly's frames give away
+the end of the mission. Frames used on the Ambushed walkthrough are in `masters/`, not here.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `moss-angela-suspected-foul-play.webp` | 6:20.0 | Cutscene: Engineer Moss in his workshop, subtitle "We've been losing a lot of supplies lately, and... I think Angela suspected foul play." | |
+| `sean-oneill-doctor.webp` | 7:32.0 | Cutscene: Doc Sean O'Neill in his surgical cap at a patient's bed, the agent beside him. | |
+| `angela-office-recorder-moss.webp` | 9:02.9 | Angela Chan's office: the agent at the desk with "Investigate the recorder on the desk", Moss standing by (1920 x 915). | |
+| `agent-draper-cowboy-hat.webp` | 9:51.1 | Cutscene: Agent Draper in his cowboy hat and leather jacket, subtitle "And then I need a stiff one, a bite and a bed, but sure." | |
+| `madison-square-garden-mission-card.webp` | 12:38.6 | The Ambushed mission card at the Madison Square Garden door: Mission Instance, Requires Level 40 (1920 x 915). | |
+| `garden-concourse-escalators.webp` | 13:20.0 | The Garden's concourse with escalators and CERA banners, the agent from behind (HUD visible, 1920 x 915). | |
+| `surveillance-data-scan-field-hospital.webp` | 15:00.2 | ISAC's Surveillance Data scan in the field hospital (1920 x 915). | |
+| `echo-angela-chan-hologram.webp` | 14:31.8 | The first ECHO: Angela Chan as an orange hologram, subtitle "Ah, it's you. Is the SHD behind this?" (1920 x 915). | |
+| `stadium-ambush-catwalks.webp` | 15:40.9 | Cutscene: the agent faces the field hospital floor while armed agents stand on the catwalks (1708 x 1080). | |
+| `agent-aims-at-player-basketball-court.webp` | 15:46.2 | Cutscene: an agent in a beanie aims a rifle with a flashlight at the player on a blood-stained basketball court (1708 x 1080). | |
+| `agent-kelly-arms-spread.webp` | 16:24.9 | Cutscene: Agent Kelly sitting on a row of cabinets, arms spread, a helmeted agent beside her, subtitle "But when you do, I'm sure you will want to be on the right side of history. With us." (1700 x 1080). | |
+| `agent-kelly-my-allies-close-up.webp` | 16:29.0 | Cutscene: Agent Kelly close up in her DEA POLICE vest, subtitle "My allies have both the vision, the strength and the means..." (1700 x 1080). | |
+| `mantis-sniper-close-up.webp` | 17:43.1 | Cutscene: Mantis in green goggles, subtitle "Loyal to the end. Like a good dog. But this is the time for wolves." (1708 x 1080). | |
+| `warning-biohazard-stadium-exit.webp` | 24:45.0 | Escape the stadium: the agent runs toward a WARNING BIOHAZARD gate (1920 x 915). | |
+
+## winter-blossom-live-2026-12/
+
+From GGReborn's Winter Blossom video (`QLWySdpVDe0`, December 2, 2026), the video file the owner sent on December 2. The video
+is 1920 x 886. Every frame is cropped to y 0 to 780 or tighter, which leaves out his logo in the bottom left corner, and the
+menus are cropped past his name where it shows.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `dark-zone-pve-landmarks-map.webp` | 1:39.9 | The Dark Zone PvE map with the Landmarks list (Q Building Heroic down to Construction Site) and a DZ Enemy Leader tracked. | |
+| `dark-zone-pve-the-pit-landmark-card.webp` | 1:54.0 | The Pit (Normal) landmark card on the Dark Zone PvE map: Suggested Agents 1-4 Players, key and regular rewards. | |
+| `main-mission-playlist-weakening-blast.webp` | 3:37.7 | Main Mission Playlist lobby on Challenging: Daily Modifiers Weakening Blast, Nomad and Calculated, enemy level 40, 12.3k recommended (1370 x 780). | |
+| `main-mission-playlist-targeted-loot-lmg.webp` | 4:22.1 | The Targeted Loot picker with the Light Machine Gun chosen: "When looting, the chance of obtaining a Light Machine Gun is increased." | |
+| `dark-zone-shd-special-operation-event.webp` | 9:37.8 | Events Center: Dark Zone, SHD Special Operation, Daily Target tab, 41 days 16 hours left. | |
+| `inventory-sort-and-filter.webp` | 12:02.1 | The new inventory filter (Availability, Quality, Core Attribute, Weapon Mod) and sort list (1440 x 780). | |
+| `strawberry-sight-chip-mod-card.webp` | 11:44.1 | Strawberry (Sight) Chip, an Optics mod: "Equip on Strawberry Milkshake only", Mod Effect +24.0% Accuracy (490 x 580). | |

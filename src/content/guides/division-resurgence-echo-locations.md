@@ -86,6 +86,8 @@ The game names some districts more than one way: "Garment" and "Garment District
 
 The three mission ECHOs come with the mission. Triage plays in Take The Castle (Clinton), Kidnapped in Precious Cargo (Chelsea) and Liberty Island in Wall Street Woes. If you rushed past one, replay the mission from its map icon.
 
+Winter Blossom's main mission, [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/), has two ECHOs of its own as part of an objective ("Activate the ECHO"). We haven't seen yet whether the Collectibles screen counts them, so the count above stays at 24 until we do.
+
 ## Related
 
 - [Interactive map](/division-resurgence-interactive-map/) with the ECHO checklist

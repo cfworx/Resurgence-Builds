@@ -34,7 +34,7 @@ Sources first, because currency questions deserve straight answers: everything h
 
 | Source | What it pays | Where it comes from |
 |---|---|---|
-| Main and side missions, daily and weekly quests, events | A steady trickle | [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits) |
+| Main and side missions, daily and weekly quests, events | A steady trickle: **15** per daily quest, and **60** for Winter Blossom's main mission | [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits); the game's daily quest and mission screens ([Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/)) |
 | Commendations | Varies; the encrypted crate set alone pays **65** | Community thread, see our [safe codes guide](/guides/division-resurgence-safe-codes/) |
 | Encrypted crates themselves | Some crates drop Phoenix Credits as loot | [Safe codes guide](/guides/division-resurgence-safe-codes/) |
 | Twitch drops | Phoenix Credits at every watch tier of the launch drops | [Codes guide](/guides/division-resurgence-codes/) |
@@ -104,6 +104,8 @@ What that means in practice: caches can hold gear, so spending can buy more roll
 ## Sources
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (the store and its currencies from 6:56, Warden Field Supplies at 7:58, the Exotic SHD Key and Exotic Sealed Cache from 8:12)
+- [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the Investigations mission log and its 60 Phoenix Credits at 0:34)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (the Daily Quests screen, 15 Phoenix Credits per quest, at 26:03)
 - [Ubisoft Help Center: Is the game pay to win?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2473-is-the-game-pay-to-win/?p=all)
 - [Ubisoft Help Center: Purchases and Monetization](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/534-purchases-and-monetization/) (free-to-play, cosmetic draws, drop rates)
 - [Ubisoft Help Center: Can I transfer loot, equipment, skins or currency from one character to another?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2487-can-i-transfer-loot-equipment-skins-or-currency-from-one-character-to-another/?p=all)

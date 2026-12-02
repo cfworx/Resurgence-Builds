@@ -3,11 +3,11 @@ title: "Deadlock Exotic: What We Know"
 publishDate: 2026-11-26
 author: "RapidF5"
 tags: ["News", "Exotic", "Deadlock", "Season 2", "Winter Update", "Roadmap"]
-description: "Deadlock, Division Resurgence's seventh exotic, is an SMG: free at Run & Gun level 25, premium at 5. Reloading near enemies raises its fire rate."
+description: "Deadlock, Division Resurgence's seventh exotic, is an SMG with the Incessant Chatter talent: free at Run & Gun level 25, premium at level 5."
 featuredImage: "/images/news/division-resurgence-deadlock-reload-rate-of-fire-talent-1200.webp"
 imageAlt: "An agent in the silver hooded Jogging Enthusiast outfit reloading the Deadlock exotic, a white camo weapon with its magazine on top, in Ubisoft's Winter Showcase, with the caption Reloading within enemy radius increases rate of fire"
 shareTitle: "Deadlock: reload up close, shoot faster"
-shareText: "Ubisoft's Winter Showcase revealed Deadlock's talent and put it on the free track of Run & Gun. Here's everything confirmed, and what isn't."
+shareText: "Deadlock's talent is Incessant Chatter: reload with enemies close for up to five stacks of fire rate. Everything confirmed, read off the game screen."
 faqs:
   - question: "What is Deadlock in The Division Resurgence?"
     answer: "Deadlock is the seventh exotic weapon, an SMG that arrived with the Winter Blossom update on December 1, 2026 as the key reward of the new Classified Ops Pass, Run & Gun. Ubisoft's official Exotic Cache drop table already listed a Deadlock Cache, a Deadlock Tactical Augmentation Module, a Weapon Mod Selection: Deadlock and Deadlock recalibration items, and the Season 2 launch trailer showed it as the free exotic of Pass 2.3."
@@ -16,7 +16,7 @@ faqs:
   - question: "What type of weapon is Deadlock?"
     answer: "An SMG with Piercing Damage. That's what its inventory card reads in Afflicted Gamer's December 1 review, where his level 20 copy, with no attachments, also shows 700 RPM and a 60-round magazine."
   - question: "What does Deadlock's talent do?"
-    answer: "Ubisoft's pass video describes it in one line: 'Reloading within enemy radius increases rate of fire.' In the trailer the rate of fire counter ticks up to +24% in under two seconds while the agent fights up close, and holds there. That's a trailer graphic, not a stat sheet, so the talent's name, radius and cap still need checking in game."
+    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' So five enemies in range when you reload means +20% fire rate for the whole magazine. Ubisoft's trailer counter showed +24%, and we don't know yet whether the numbers grow with the weapon's level."
   - question: "Can you get Deadlock from Exotic Sealed Caches right now?"
     answer: "Yes, since December 1: the Winter Blossom patch notes add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool, at the same 0.29% per exotic cache as the others. The free track of Run & Gun is the far cheaper route: level 25, no luck required."
   - question: "Will Deadlock be free?"
@@ -26,18 +26,34 @@ faqs:
 **Deadlock is Division Resurgence's seventh exotic, and it's out.** It sat in Ubisoft's official drop table for months, and Ubisoft's own Season 2 launch trailer listed it as the **free exotic weapon of Classified Ops Pass 2.3**. That pass never started, because Season 2 Phase 2 was extended, and Deadlock finally arrived with the Winter Blossom update on December 1. Here's everything that's confirmed about it, and what still isn't.
 
 > [!INFO] Out now: an SMG, free at level 25
-> In the live game Deadlock is an **SMG** with Piercing Damage. Afflicted Gamer's level 20 copy, with no attachments, reads **700 RPM** and a **60-round magazine**. It unlocks at **level 25 of the free track** of Run & Gun, or **level 5 of the premium track**, and the free track also carries its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules. Every level is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/).
+> In the live game Deadlock is an **SMG** with Piercing Damage. Afflicted Gamer's level 20 copy, with no attachments, reads **700 RPM** and a **60-round magazine**, and its talent is **Incessant Chatter** (below). It unlocks at **level 25 of the free track** of Run & Gun, or **level 5 of the premium track**, and the free track also carries its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules. Every level is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/).
 
 > [!INFO] Confirmed November 30
-> Deadlock arrives **December 1** with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), in a new pass called **Classified Ops: Run & Gun**, on **both the free and the premium track**. Ubisoft says it will "remind players of the exciting and deadly run-and-gun playstyle of The Chatterbox from The Division 2," and its pass video gives the talent: **"Reloading within enemy radius increases rate of fire."** The live game added the rest: it's an SMG (see above).
+> Deadlock arrives **December 1** with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), in a new pass called **Classified Ops: Run & Gun**, on **both the free and the premium track**. Ubisoft says it will "remind players of the exciting and deadly run-and-gun playstyle of The Chatterbox from The Division 2," and its pass video gives the talent: **"Reloading within enemy radius increases rate of fire."** The live game added the rest: it's an SMG, and the talent is called Incessant Chatter (see above).
 
-## The talent, as Ubisoft shows it
+## The talent: Incessant Chatter
+
+![Deadlock's talents on its inventory card in The Division Resurgence, Level 20, T1: Incessant Chatter, 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine', then Steady Suppression II, 'Grants +25% Damage Reduction while firing', and Tactical Reload II](/images/news/division-resurgence-deadlock-incessant-chatter-talents.webp "Afflicted Gamer's level 20 Deadlock: the exotic talent on top, two rolled talents below.")
+
+The game names it on the weapon card. On Afflicted Gamer's **level 20** copy, in his December 1 mission video:
+
+> **Incessant Chatter:** Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.
+
+In practice:
+
+- **Count the enemies, then reload.** Each enemy within 20 meters when you reload is a stack, up to five, so +20% fire rate on his copy.
+- **The bonus lasts the whole magazine.** It ends when the magazine is empty, not on a timer, and with 60 rounds that's a long burst.
+- **Kills keep it going.** Each kill puts 10% of the current magazine back, which stretches the buffed magazine further.
+
+Below it sit the two rolled talent slots, which on his copy hold **Steady Suppression II** (+25% Damage Reduction while firing) and **Tactical Reload II** (reloading grants +3.50% Skill Cooldown Recovery for 10 seconds, up to 5 stacks). Those are his rolls, not fixed parts of the gun.
+
+### What Ubisoft's trailer showed
 
 Ubisoft's [New Classified Ops Pass video](https://www.youtube.com/watch?v=N6jc4xCrxvE) and its Winter Showcase both show the same scene: an agent in the Jogging Enthusiast outfit reloads Deadlock behind cover, the caption reads "Reloading within enemy radius increases rate of fire", and then a rate of fire counter ticks up from a few percent to **+24%** in under two seconds and stays there while the agent pushes forward.
 
 ![Ubisoft's Winter Showcase: an agent with the Deadlock exotic advancing on enemies past a police car at night in Times Square, with an on-screen bar reading Rate of fire +24%](/images/news/division-resurgence-deadlock-rate-of-fire-24-percent.webp "The trailer's counter tops out at +24%. A trailer graphic, so the in-game numbers may differ.")
 
-So the play pattern is clear: get close, reload on purpose, then hold the trigger. What the trailer doesn't give us is the talent's name, how big "enemy radius" is, how long the bonus lasts and whether +24% is the real cap. Those come from the game.
+The trailer's +24% is more than the +20% five stacks give on a level 20 copy. We don't know yet whether the talent's numbers grow with the weapon's level, so we'll check a higher-level copy before calling either one the cap. The play pattern is the same either way: get close, reload on purpose, then hold the trigger.
 
 ## Where Deadlock shows up
 
@@ -65,9 +81,9 @@ That update is Winter Blossom, and on November 30 Ubisoft confirmed Deadlock com
 
 - **Its class: SMG**, with Piercing Damage. On Afflicted Gamer's level 20 copy the card reads 413 Piercing Damage, 700 RPM and a 60-round magazine, with no attachments fitted.
 - **Where it unlocks:** level 25 of Run & Gun's free track, level 5 of its premium track. The free track also gives its Magazine (27), Muzzle (32), Barrel (37), Grip (42) and Tactical Augmentation Modules (40 and 50).
-- **Still unknown:** the talent's name, radius, duration and cap, and Deadlock's level 1 numbers from the in-game Build-Making Database, which is where the stats on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) come from.
-
-If you see a full Deadlock talent sheet before the game shows one, treat it as a guess.
+- **Its talent:** Incessant Chatter, +4% Rate of Fire per enemy within 20 meters on reload, up to 5 stacks, until the magazine is empty. Kills refill 10% of the current magazine.
+- **Its handling, on the same copy:** Reload Speed 1.53s, Optimal Range 15m, Accuracy 50, Stability 50, Movement Speed 95.
+- **Still unknown:** whether the talent's numbers change with level, which talents its two rolled slots can get, and Deadlock's level 1 numbers from the in-game Build-Making Database, which is where the stats on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) come from.
 
 ## How to get it
 
@@ -75,10 +91,11 @@ If you see a full Deadlock talent sheet before the game shows one, treat it as a
 2. **Premium:** the premium track (600 Premium Credits) gives it at level 5, with the Magazine and Grip at 6 and 7.
 3. **Caches:** since Winter Blossom it's in the [Exotic Sealed Cache](/guides/exotic-sealed-caches/) pool, at 0.29% per cache. The pass is cheaper.
 4. **Don't panic about the Diamondback pass.** Every pass is back with no timers, so you can switch between Ops 5: Might and Blight and Run & Gun.
-5. **Plan for close range.** A talent that rewards reloading near enemies wants armor and healing you can trust when you're already in someone's face.
+5. **Plan for close range.** A talent that counts enemies within 20 meters wants armor and healing you can trust when you're already in someone's face.
 
 ## Sources
 
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24, its weapon attributes at 0:26)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the pass track from 1:32)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock and its talent at 0:24 to 0:31, Porcelain Dreams at 1:21)
