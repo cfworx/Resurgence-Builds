@@ -145,6 +145,8 @@ In the showcase, Alexandre Fugier explains more. Survive a wave and you earn a b
 
 Register at Ubisoft's [Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment): everyone who registers gets the **Empty File** weapon spray (the patch notes call it Checker Pattern) and the **Grey Puffer Jacket**, selected or not, and Ubisoft's registration image also shows **200 Phoenix Credits**.
 
+On December 3, Ubisoft posted a Horde Experiment explainer on Steam. The pitch: "endlessly replayable," with "no two runs playing out the same way," and the leaderboard is where you test your steel "against other teams." It starts with a small group, and Ubisoft says it will reach out to new testers from the community as the test goes on. Feedback goes to a dedicated channel on the official Resurgence Discord. So yes, the leaderboard is the loot. We've made peace with it.
+
 ## One more tease for early 2027
 
 Before signing off, the showcase gives "one tiny bit of insight into another fun surprise that you can expect in early 2027": a hooded figure in the dark. No name, no details, and we're not going to guess.
@@ -169,4 +171,5 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent at 0:26, the Cosmetic Draw items from 1:18)
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)
 - [Ubisoft: Winter Blossom Launch Trailer (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=wVaSFYLMjU0)
+- [Steam: Introducing the Horde Experiment (Ubisoft, December 3, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: Horde Experiment registration](https://register.ubisoft.com/TDR-horde-experiment)
