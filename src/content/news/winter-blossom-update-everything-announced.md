@@ -37,7 +37,7 @@ Angela is missing in action, and the new Main Mission sends you to find her at t
 
 In the live game it comes in two parts: **Investigations**, five steps around Spring Blossom Settlement that start with Engineer Moss, then **Ambushed**, the mission instance inside Madison Square Garden. Ambushed needs **level 40** and recommends a **20.7k** Power Score. Every step, the Trust Draper choice and the rewards are in our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/), with the story spoilers kept to the end.
 
-The launch trailer Ubisoft posted on December 1, as the update went live, adds that the Spring Blossom Settlement "faces new threats" and that you'll "fight off against a new faction". The showcase's story trailer shows a group called **First Light**, with a title card and the line "I joined First Light to help people make a difference. They went completely off the rails." Neither trailer says outright that First Light is the faction you fight, and nobody in the mission says the name in the run we watched, so we'll leave it there for now.
+The launch trailer Ubisoft posted on December 1, as the update went live, adds that the Spring Blossom Settlement "faces new threats" and that you'll "fight off against a new faction". The showcase's story trailer shows a group called **First Light**, with a title card and the line "I joined First Light to help people make a difference. They went completely off the rails." The mission itself names it at the end, when your agent says: "Now Kelly is the enemy. And First Light too. We might have a war on our hands." How First Light and Agent Kelly's crew fit together isn't spelled out yet.
 
 ## Dark Zone PvE, for a limited time
 

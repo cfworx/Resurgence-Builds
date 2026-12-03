@@ -93,6 +93,8 @@ the end of the mission. Frames used on the Ambushed walkthrough are in `masters/
 | `agent-kelly-my-allies-close-up.webp` | 16:29.0 | Cutscene: Agent Kelly close up in her DEA POLICE vest, subtitle "My allies have both the vision, the strength and the means..." (1700 x 1080). | |
 | `mantis-sniper-close-up.webp` | 17:43.1 | Cutscene: Mantis in green goggles, subtitle "Loyal to the end. Like a good dog. But this is the time for wolves." (1708 x 1080). | |
 | `warning-biohazard-stadium-exit.webp` | 24:45.0 | Escape the stadium: the agent runs toward a WARNING BIOHAZARD gate (1920 x 915). | |
+| `echo-draper-rogue-behavior-scan.webp` | GGReborn `bomLSzgDK9w` 1:31.2 | ECHO scan: Agent Paul Draper (Alive, SHD Agent, "Rogue behavior identified") and Angela Chan, with Draper's panting subtitle. Letterbox and GGReborn's logo cropped off (1920 x 780). | |
+| `kelly-dea-police-vest-with-crew.webp` | GGReborn `bomLSzgDK9w` 2:30.0 | Cutscene: Agent Kelly in her DEA POLICE vest between Mantis and a helmeted agent. Letterbox, logo and Skip cropped off (1510 x 884). | |
 
 ## winter-blossom-live-2026-12/
 

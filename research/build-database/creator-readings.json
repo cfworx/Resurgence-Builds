@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -3631,6 +3631,39 @@
    "timestamp": "10:00-10:50",
    "url": "https://www.youtube.com/watch?v=QLWySdpVDe0&t=600s",
    "note": "Read from the video file the owner sent on December 2, 2026."
+  },
+  {
+   "topic": "Missions",
+   "item": "Ambushed ECHO scans",
+   "reading": "ISAC dossier tags in the ECHO: Angela Chan, Current Status: Unknown, Occupation: Leader of the Spring Blossom Settlement, Details: Former owner of the Spring Blossom Restaurant. Agent Paul Draper, Current Status: Alive, Occupation: SHD Agent, Details: Rogue behavior identified. Angela's ECHO lines: \"Ah, it's you. Is the SHD behind this?\" and \"Is Faye behind this?! Kelly?!\"",
+   "creator": "GGReborn",
+   "videoId": "bomLSzgDK9w",
+   "videoDate": "2026-12-03",
+   "timestamp": "1:05-1:30",
+   "url": "https://www.youtube.com/watch?v=bomLSzgDK9w&t=65s",
+   "note": "Read from the video file the owner sent on December 3, 2026."
+  },
+  {
+   "topic": "Missions",
+   "item": "Ambushed Kelly cutscene and ending (subtitles)",
+   "reading": "The player agent answers Kelly: \"I never agreed with your methods, Kelly. And if you do this, you're no better than Keener... No, I won't join you.\" Kelly: \"Guess I owe Draper a dollar. He said you wouldn't bite, but I hoped you wouldn't be a righteous idiot.\" Chimera lines include \"Bullets are the only thing you people understand!\" and \"I'll make a purse of your skin, Agent!\" Ending: Engineer Moss, \"Still alive? Now what?\"; the agent, \"Now Kelly is the enemy. And First Light too. We might have a war on our hands.\" The video starts inside the Garden, so the Draper choice is not shown.",
+   "creator": "GGReborn",
+   "videoId": "bomLSzgDK9w",
+   "videoDate": "2026-12-03",
+   "timestamp": "2:20-8:11",
+   "url": "https://www.youtube.com/watch?v=bomLSzgDK9w&t=486s",
+   "note": "Read from the video file the owner sent on December 3, 2026."
+  },
+  {
+   "topic": "Missions",
+   "item": "Liberty and Justice for All, Legendary (Vanguard run)",
+   "reading": "No commentary and no build screens: a four-agent Legendary clear, Mission Completed at 06:45. His row: Damage Dealt 116.23M, Damage Taken 664.02K, Healing 520.10K, Rescues 2, Deceases 0. Objectives seen: Locate the hostages, Take down Jax (3/3).",
+   "creator": "GGReborn",
+   "videoId": "j3Z7ic-mPDQ",
+   "videoDate": "2026-12-03",
+   "timestamp": "7:10",
+   "url": "https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s",
+   "note": "Read from the video file the owner sent on December 3, 2026."
   }
  ]
 }
