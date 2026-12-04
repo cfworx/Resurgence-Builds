@@ -111,3 +111,5 @@ menus are cropped past his name where it shows.
 | `dark-zone-shd-special-operation-event.webp` | 9:37.8 | Events Center: Dark Zone, SHD Special Operation, Daily Target tab, 41 days 16 hours left. | |
 | `inventory-sort-and-filter.webp` | 12:02.1 | The new inventory filter (Availability, Quality, Core Attribute, Weapon Mod) and sort list (1440 x 780). | |
 | `strawberry-sight-chip-mod-card.webp` | 11:44.1 | Strawberry (Sight) Chip, an Optics mod: "Equip on Strawberry Milkshake only", Mod Effect +24.0% Accuracy (490 x 580). | |
+| `dark-zone-pve-snow-contaminated-bag-15.webp` | PYM GameCat `p3fvs2P1kso` 4:40 | Dark Zone PvE in snow, the agent with the yellow contaminated bag; HUD counter 3/15, timer 15:32. Cropped to y 0 to 960 (leaves out the chat). | |
+| `dark-zone-pve-restricted-area-sign.webp` | PYM GameCat `p3fvs2P1kso` 9:12 | WARNING RESTRICTED AREA DEADLY FORCE AUTHORIZED sign, Feat achieved: Enemy Leader Killer, counter 13/15. Cropped to y 0 to 960 (leaves out the chat). | |

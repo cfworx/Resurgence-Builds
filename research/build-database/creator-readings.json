@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -3664,6 +3664,17 @@
    "timestamp": "7:10",
    "url": "https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s",
    "note": "Read from the video file the owner sent on December 3, 2026."
+  },
+  {
+   "topic": "Dark Zone PvE",
+   "item": "Solo run HUD readings (Tactical Pharma, PC)",
+   "reading": "Session timer starts at 20:00. Contaminated Loot counter under the biohazard icon reads out of 15 throughout (0/15, 3/15, 13/15; inventory tab shows DZ 3/15). Extraction Zone H: 'Helicopter is arriving in 00:47' then 'Extract your Contaminated Loot 00:52'; counter went 13/15 to 0/15 after extracting. Q Building - Heroic landmark: 'Landmark cleared, Resets in: 07:54', rewards +180 DZ Intel, +150 DZ Credits, +4 and +1 Worn Fabric. Tracker header 'Contamination Intensity: Low'. Feats seen: Reaper, Enemy Leader Killer ('Neutralized over 2 Enemy Leaders'). Enemy Leader Cache 2 on the map: 'Location of crate guarded by DZ Enemy Leader'. No commentary.",
+   "creator": "PYM GameCat",
+   "videoId": "p3fvs2P1kso",
+   "videoDate": "2026-12-03",
+   "timestamp": "0:40-16:47",
+   "url": "https://www.youtube.com/watch?v=p3fvs2P1kso&t=570s",
+   "note": "Read from the video file the owner sent on December 4, 2026. Frames at 13:04 to 13:28 show his private chat window; not used."
   }
  ]
 }

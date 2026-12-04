@@ -68,7 +68,7 @@ Contamination is the Dark Zone's way of saying "hurry up."
 
 ## Loot and the Contaminated Backpack
 
-- **Nine slots, or 15?** AllThings.How lists the contaminated backpack at nine items, and TikTokAndy's "9 out of 9 on me again" agrees. The Dark Zone PvE tutorial that arrived with Winter Blossom says the bag "can carry up to 15 Contaminated Loot items". That could be a change with the update or a PvE difference, so check the counter on your next run; we'll confirm it on ours.
+- **15 slots in Dark Zone PvE.** The Dark Zone PvE tutorial that arrived with Winter Blossom says the bag "can carry up to 15 Contaminated Loot items", and the counter under the biohazard icon in PYM GameCat's December 3 solo run agrees: it reads out of 15 the whole run (13/15 before his first helicopter, 0/15 after it). Before the update, AllThings.How listed the regular Dark Zone backpack at nine items and TikTokAndy's "9 out of 9 on me again" agreed. We haven't seen the regular Dark Zone's counter since the update, so we're not calling it 15 there yet.
 - **Contaminated means unusable.** Dark Zone items can't be used on the regular map until they're extracted (AllThings.How).
 - **Die and you drop loot.** AllThings.How describes a normal death as dropping the whole backpack where you fell, for anyone to loot. The game's tutorial words it more gently: "some of the Contaminated Loot you were carrying will be dropped on the ground."
 - **Loot is shared.** TikTokAndy says that when someone on your team opens a crate, everyone gets something, and ammo boxes refill the whole team.
@@ -105,7 +105,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer: after PYM GameCat cleared Q Building (Heroic) in Dark Zone PvE, the tracker read "Landmark cleared, Resets in: 07:54", and the clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site
@@ -203,3 +203,4 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (the activity list)
 - [Willspot: Bulwark Shot My Body, 400K Tank Medic Got Revenge 1v4 (YouTube, June 22, 2026)](https://www.youtube.com/watch?v=MZwNM-je8AM) (the Smuggler's announcement)
 - In-game, the Dark Zone PvE introduction (Winter Blossom): [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the mode's tutorial pages at 1:00 to 1:05: the 20 minutes, the 15-item bag, dropped loot and the Smuggling Ring Operative; the landmark list at 1:32)
+- In-game, a Dark Zone PvE solo run: [PYM GameCat: Dark Zone PvE Solo Run, Tactical Pharma Build (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=p3fvs2P1kso) (the bag counter out of 15 throughout, the helicopter at Extraction Zone H at 9:50 to 10:45, the Q Building clear and its reset timer at 16:40)
