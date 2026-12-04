@@ -96,6 +96,8 @@ A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of y
 
 - **Targeted Loot:** pick a weapon or gear type and get bonus loot of that type at the end. Ubisoft calls it "our first introduction of targeted loot for equipment," and quality and quantity go up with difficulty and the number of modifiers.
 - **Daily caches:** twice a day, a cache after a Playlist run. It can hold Weapon Enhancement Kits, Weapon, Gear and Exotic Weapon Tactical Augmentation Modules, and Weapon, Gear and Exotic Recalibration Booklets and Manuals.
+- **In game:** the lobby's "About Daily Rewards" panel says "Completing 1 Main Mission Playlist session grants the following rewards", and lists **25 Encrypted Data**, **12,000 credits**, an **Optimization Cache** (a Supply Crate), a mystery cache (×3) and crafting materials. In TikTokAndy's December 3 video both daily chests showed Claimed after two runs. Two a day at 25 each is 350 Encrypted Data a week, which is his math, not a number the game shows.
+- **Where Encrypted Data goes:** the Encrypted Store's Tactical Augmentation Module tab listed an **Exotic Weapon TAM Selection Cache** for 1,200, a **Weapon Tactical Augmentation Mod** for 900 and a **Gear Tactical Augmentation Module** for 1,200, plus crafting materials at 100 to 120 with monthly limits.
 
 ### Classified Ops Pass rework
 
@@ -168,6 +170,7 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 ## Sources
 
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
+- [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M) (the Daily Rewards panel at 1:30 to 2:10, the Encrypted Store at 18:40)
 - [Ubisoft Help Center: Winter Blossom update, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2589-winter-blossom-update-all-you-need-to-know/)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)

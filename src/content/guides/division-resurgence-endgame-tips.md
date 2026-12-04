@@ -89,6 +89,8 @@ From Ubisoft's Season 1 Phase 2, Season 2 Phase 1 and Season 2 Phase 2 notes:
 
 ![The Target Instance card for a Weekly Bounty in The Division Resurgence: Wall Street Woes, Fredrick "Gearhead" Montano in a blue hard hat and goggles, Solo selected, Enemy Armor Weakness Type with two icons, Difficulty Normal and Target resets in 4 d 21 h](/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead.webp "A Weekly Bounty target's card. Frame from PYM GameCat's video.")
 
+The dropdown isn't only Solo. On AbahKucingT's card for the week of December 1 it reads **Co-op (Join Team)**, with the line "Head to mission location to defeat targets for weekly bounty rewards and to further unlock main targets." That week's three targets were Frag Man (Clinton-Rikers Compound), Trey (Chelsea) and Gearhead again (Wall Street Woes), and the Main Target was **Ziegler** at the **Spring Blossom Greenhouse**, on Hard. So Gearhead can come back, and the Main Target changes.
+
 His objectives then take him to the New York Stock Exchange and on to Trinity Church's Cemetery, where Gearhead is. He finished on Normal in 2:25. Along the way he picked up Basic Credits, Specialization XP, Algorithm Data and a **green Seasoned Veteran OS Protocol**, so the random protocol isn't always blue. The end screen added three level 40 items (a gold T0 shotgun, a purple T0 Jackpot gear piece and a purple T1 rifle), more Algorithm Data and fabric.
 
 Creator layer: Oldfartsgaming buys the vendor's weekly upgrade materials every week, both purple items included, plus the maximum of everything else, even the green stuff. He says you'll need all of it. And the Weekly Bounty looks better than it did in April, when AgentHuntzman described a chance of gold: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol**, so that's one a week. He calls it a really good change, and if it holds, we're not going to argue. His SHD Keys chase the same thing: back in July he recommended spending Exclusive SHD Keys only on the OS Protocol Sealed Cache, calling it one of the few routes to a gold outside the Weekly Bounty's Key Rewards.
@@ -254,6 +256,7 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 
 ## Sources
 
+- [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the Weekly Bounties tab and Ziegler's Target Instance card at 0:00 to 0:12, the week's three targets at 1:00)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Ubisoft News: The Division Resurgence out now on Android and iOS (March 31, 2026)](https://news.ubisoft.com/en-us/article/4eNUMUE7VfZPTfev7pbsuM) (Lone Wolf and Legendary Challenge descriptions)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
