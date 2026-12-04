@@ -162,6 +162,7 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 ## Sources
 
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
+- [Ubisoft News: The Division Resurgence Winter Blossom, Dark Zone PvE, new story content and the Horde Experiment (December 1, 2026)](https://news.ubisoft.com/en-us/article/5JWcWwroEzqiHdEiTRoLZx/the-division-resurgence-winter-blossom-dark-zone-pve-new-story-content-and-the-horde-experiment)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)
