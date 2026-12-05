@@ -169,9 +169,15 @@ screenshots in phone emulation are misleading).
 - Journey's rules (its help center): in-content ads are for posts with long-form content, and there is no
   manual placement. We follow that: the class goes on articles, not on the home page, list pages or the
   database index. Those pages still get the bottom banner and the video player.
-- No ad script at all, on purpose: pages kept out of search, tag archives, the short database cards (OS
-  Protocols, weapon talents) and the Build Planner. The planner's score bar, pickers and payout card all live
-  at the bottom of the screen where the banner goes; giving it ads means reworking those first.
+- No ad script at all, on purpose: pages kept out of search, tag archives, the HTML sitemap and the language
+  hubs (Google's rules, see above). Since December 5, 2026 the Build Planner and the short database cards carry
+  ads too; the planner's score bar, toast and phone status bar sit on `--ad-bottom`, above the banner.
+- Journey's live settings (read from `scripts.scriptwrapper.com/tags/<site id>.json`, December 5, 2026):
+  `content_selector` `.build-article`, `sidebar_btf_selector` `.build-main > .lom > .lom__card`, in-content
+  density 20% of the article on desktop and 28% on phones, interstitials off on both. No leaderboard, sidebar_atf,
+  comments or feed selector is set, so list pages (home, /builds/, /guides/, /news/, /database/) get only the
+  banner and the video player. Feed ads on those pages would be a setting on Journey's side (their card grids are
+  `.grid.grid--3` and `.db-index-grid`); ask Journey support before changing any markup for it.
 - One ad unit can be switched off on one page with `data-blocklist-<unit>="1"` on the settings element below
   (units: `adhesion-mobile`, `adhesion-desktop`, `content-mobile`, `content-desktop`, `sidebar-btf`,
   `universal-player-mobile`, `universal-player-desktop`).
