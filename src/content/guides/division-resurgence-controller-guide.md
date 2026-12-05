@@ -20,7 +20,7 @@ faqs:
   - question: "Does a controller work on the PC and Steam versions?"
     answer: "Ubisoft's PC FAQ says you can use mouse and keyboard or a controller of your choice, and the September 2026 patch notes mention better controller navigation and a Steam Deck control configuration. The Steam store page itself lists no controller support, and Valve had not given the game a Steam Deck rating when we checked on November 15, 2026."
   - question: "Is there aim assist with a controller in The Division Resurgence?"
-    answer: "Ubisoft has not published anything about aim assist on controllers. TechRadar's review of the game says its settings include aim assist options and separate sensitivity for touch, controller, mouse and keyboard. We have not recorded that menu ourselves yet."
+    answer: "The game's settings have one Aim Assist switch, On or Off, under Quick Settings and Weapon Settings, and a separate Controller section with Controller Mapping and Controller Sensitivity tabs. Neither Ubisoft nor the menu says whether that Aim Assist switch applies to a controller the same way it does to touch."
 sources:
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update" target="_blank" rel="noopener noreferrer">Ubisoft: Controller layout update</a>, March 18, 2026'
   - '<a href="https://news.ubisoft.com/en-us/article/4eNUMUE7VfZPTfev7pbsuM/the-division-resurgence-out-now-on-android-and-ios-play-for-free-today" target="_blank" rel="noopener noreferrer">Ubisoft News: The Division Resurgence out now on Android and iOS</a>, March 31, 2026'
@@ -33,6 +33,7 @@ sources:
   - '<a href="https://support.apple.com/en-us/111099" target="_blank" rel="noopener noreferrer">Apple Support: Connect a wireless game controller</a>'
   - '<a href="https://help.backbone.com/hc/en-us/articles/40397813174039-Can-I-use-headphones-with-the-Backbone-One" target="_blank" rel="noopener noreferrer">Backbone help center</a> (headphone jack, phone compatibility)'
   - 'Controller roundups: <a href="https://www.wired.com/story/best-mobile-gaming-controllers/" target="_blank" rel="noopener noreferrer">WIRED</a> (May 8, 2026), <a href="https://www.techradar.com/gaming/best-mobile-controllers" target="_blank" rel="noopener noreferrer">TechRadar</a> (April 9, 2026), <a href="https://www.tomsguide.com/best-picks/best-mobile-game-controllers" target="_blank" rel="noopener noreferrer">Tom''s Guide</a> (May 1, 2026), <a href="https://www.ign.com/articles/best-phone-controller" target="_blank" rel="noopener noreferrer">IGN</a> (February 6, 2026), <a href="https://www.gamesradar.com/best-mobile-controller/" target="_blank" rel="noopener noreferrer">GamesRadar</a> (November 12, 2026)'
+  - '<a href="https://www.youtube.com/watch?v=leZcmMuO5ik" target="_blank" rel="noopener noreferrer">TikTokAndy: BEST 2-Finger Mobile Settings</a>, YouTube, December 5, 2026 (the Controller Mapping tab at 31:55)'
   - '<a href="https://www.techradar.com/gaming/the-division-resurgence-review" target="_blank" rel="noopener noreferrer">TechRadar: The Division Resurgence review</a>, May 10, 2026'
 ---
 
@@ -102,7 +103,30 @@ Then open the game. With our pad connected, the HUD showed controller prompts.
 - **PC:** on June 5, 2026 Ubisoft acknowledged that controller players on PC needed sensitivity fixes and an option to invert the Y axis. The September patch notes mention improved controller navigation. We have not confirmed whether the invert option shipped.
 - **Not stated by Ubisoft anywhere we could find:** which exact models are supported, whether controllers get aim assist, and whether buttons can be remapped inside the game.
 
-We will add the game's own controller settings to this page once we have recorded that menu.
+## The game's controller settings
+
+![The Controller Mapping tab in The Division Resurgence settings: an Xbox-style controller with LT Aim, LB Combat Skill 1, LB plus RB Derived Skills, RT Fire, RB Combat Skill 2, Map, Agent Menu, Sprint (Toggle) on L3, Switch Weapons on Y, Climb/Vault on B, Enter Cover on A, and Combat Skill 3 and Grenade on the D-pad](/images/guides/division-resurgence-controller-default-button-map.webp "The Controller Mapping tab, from TikTokAndy's settings video.")
+
+The settings screen has a Controller section with two tabs, **Controller Mapping** and **Controller Sensitivity**. The mapping tab shows this layout:
+
+| Button | Action |
+|---|---|
+| LT | Aim |
+| RT | Fire |
+| LB | Combat Skill 1 |
+| RB | Combat Skill 2 |
+| LB + RB | Derived Skills |
+| D-pad | Combat Skill 3, Grenade, Chat and Quick Wheel/Emotes (Hold), Medical Kit, one per direction |
+| L3 | Sprint (Toggle) |
+| R3 | Melee, Switch between 1st Person and 3rd Person while aiming |
+| A | Enter Cover, Switch Between Cover |
+| B | Climb, Vault, Cancel Skill, Give Up, Skip |
+| X | Reload, Interact, Stem Bleeding, Respawn |
+| Y | Switch Weapons |
+| View button | Map |
+| Menu button | Agent Menu, Accept invite (Hold) |
+
+The screen we have shows the layout but not whether you can change it, so we can't say yet whether buttons can be remapped. Generic Settings also has a **Preferred UI Mode** switch (Dynamic, Keyboard & Mouse or Controller). Every other setting, and one player's full touch setup, is in our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/).
 
 ## PC and Steam Deck
 

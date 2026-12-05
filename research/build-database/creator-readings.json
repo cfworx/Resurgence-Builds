@@ -3741,6 +3741,39 @@
    "timestamp": "0:20-5:00",
    "url": "https://www.youtube.com/watch?v=rPqYUyO9F_o&t=60s",
    "note": "Read from the video file the owner sent on December 5, 2026."
+  },
+  {
+   "topic": "Settings",
+   "item": "Settings menu and TikTokAndy's 2-finger mobile setup",
+   "reading": "Sections: Settings (Quick, Combat, Weapon, Generic Settings), Control Mode, Sensitivity (Overall, Touchscreen, Gyroscope), Controller (Mapping, Sensitivity), Sound (Sound, Advanced Sound), Graphics. Unstuck button with cooldown (Unstuck(155s) counting down). His picks: Entering Cover Manual; Display Enter Cover Yes, Exit No; Cover Corner input Aim; Auto Enter Cover No; Aim Mode Tap; Left Fire Button Always on; ADS View Third Person; ADS Perspective Quick Change Off; Aim Assist On; Reload Interruption On; Release to Fire on Marksman Rifle, Rifle, Shotgun; Auto-ADS Custom (AR, SMG, Shotgun Off; Rifle, Marksman Rifle On); Auto-ADS Immediate Fire On; End of Auto-ADS trigger Full Auto Quit, Semi-auto Keep, self-loading Quit; Vaulting Full Auto; Auto-climb Yes; Gyro Off; Grenade Throw Release Mode; Throw Assist On; Melee display Trigger Display; Crossplay Off; Radar Rotate; Auto Loot all six; Preferred UI Dynamic; Profanity filter No; Control Mode middle (Move / Aim and Fire). Sensitivity: Global Custom, Toggle when aiming, Smoothing On. Camera: no scope 105, third-person aim 70, 1x 60, 4x 46, 8x 30, 12x 25, accel X 185. Firing: 100, 65, 55, 44, 36, 29, accel X 115. Gyroscope camera defaults seen: 40 and 30. Sound all 100, spatial and EQ on. Graphics Medium, Resolution High, Framerate High, VFX High, Bloom On, Anti-Aliasing Off, Volumetric Lighting On, Shoulder Aim Depth of Field Off, FOV 75, Dynamic Resolution On. He says Winter Blossom gives 300 equipment slots, 200 weapon mod and 200 gear mod slots, and 15 Dark Zone items.",
+   "creator": "TikTokAndy",
+   "videoId": "leZcmMuO5ik",
+   "videoDate": "2026-12-05",
+   "timestamp": "0:44-36:15",
+   "url": "https://www.youtube.com/watch?v=leZcmMuO5ik&t=158s",
+   "note": "Read from the video file the owner sent on December 5, 2026."
+  },
+  {
+   "topic": "Settings",
+   "item": "Controller Mapping tab (default layout)",
+   "reading": "LT Aim; LB Combat Skill 1; LB+RB Derived Skills; RT Fire; RB Combat Skill 2; View button Map; Menu button Agent Menu, Accept invite (Hold); L3 Sprint (Toggle); D-pad: Combat Skill 3, Grenade, Chat / Quick Wheel/Emotes (Hold), Medical Kit; Y Switch Weapons; B Climb/Vault/Cancel Skill/Give Up/Skip; A Enter Cover/Switch Between Cover; X Reload/Interact/Stem Bleeding/Respawn; R3 Melee/Switch between 1st Person|3rd Person while aiming. Whether buttons can be remapped is not shown.",
+   "creator": "TikTokAndy",
+   "videoId": "leZcmMuO5ik",
+   "videoDate": "2026-12-05",
+   "timestamp": "31:55",
+   "url": "https://www.youtube.com/watch?v=leZcmMuO5ik&t=1915s",
+   "note": "Read from the video file the owner sent on December 5, 2026."
+  },
+  {
+   "topic": "Specializations",
+   "item": "Two Demolitionists on Legendary (GGReborn)",
+   "reading": "No commentary and no build, talent or skill screens: a two-player Legendary Liberty and Justice for All run with Demolitionist, a 'WARNING! No Respawn Zone' banner at the Jax fight, completion screen at about 11:08. Nothing on screen measures the Cluster Grenades change.",
+   "creator": "GGReborn",
+   "videoId": "YWUrWEUXdPo",
+   "videoDate": "2026-12-05",
+   "timestamp": "0:00-11:24",
+   "url": "https://www.youtube.com/watch?v=YWUrWEUXdPo",
+   "note": "Read from the video file the owner sent on December 5, 2026."
   }
  ]
 }

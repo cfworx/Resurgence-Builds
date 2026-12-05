@@ -1055,6 +1055,26 @@
   "small": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-480.webp",
   "thumb": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-thumb.webp"
  },
+ "/images/guides/division-resurgence-controller-default-button-map-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-controller-default-button-map-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-controller-default-button-map-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-controller-default-button-map-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-controller-default-button-map-480.webp",
+  "thumb": "/images/guides/division-resurgence-controller-default-button-map-thumb.webp"
+ },
  "/images/guides/division-resurgence-controller-guide-gamesir-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -1397,6 +1417,106 @@
   ],
   "small": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-480.webp",
   "thumb": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-control-mode-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-control-mode-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-control-mode-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-quick-settings-1200.webp": {
+  "width": 1200,
+  "height": 620,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-1200.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-quick-settings-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-quick-settings-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-thumb.webp"
  },
  "/images/guides/division-resurgence-pc-emulator-comparison-hero.jpg": {
   "width": 1200,

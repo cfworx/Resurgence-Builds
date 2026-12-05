@@ -78,3 +78,9 @@ of `masters/` until a post uses them, so they cost the site nothing.
 
 Rules for these: never a frame with another player's name readable in it (crop it out or pick another frame), never a
 creator's logo, webcam or caption, and never paint a logo or watermark out: pick a clean frame or skip the picture.
+| `guides/division-resurgence-mobile-settings-quick-settings` | `leZcmMuO5ik` (TikTokAndy, BEST 2-Finger Mobile Settings, December 5, 2026; 1280 x 720) | 2:38 | Quick Settings tab, cropped to x 370 to 1250, y 0 to 455 (leaves out his facecam), upscaled to 1200 wide. Featured image of the mobile settings guide. |
+| `guides/division-resurgence-mobile-settings-touchscreen-sensitivity` | `leZcmMuO5ik` | 29:02 | Touchscreen Sensitivity tab, same crop. Mobile settings guide. |
+| `guides/division-resurgence-mobile-settings-auto-ads-custom` | `leZcmMuO5ik` | 16:30 | Weapon Settings, Auto-ADS on Custom, same crop. Mobile settings guide. |
+| `guides/division-resurgence-mobile-settings-control-mode` | `leZcmMuO5ik` | 22:45 | Control Mode screen, same crop. Mobile settings guide. |
+| `guides/division-resurgence-mobile-settings-graphics-fov-75` | `leZcmMuO5ik` | 34:06 | Graphics Settings, advanced options, same crop. Mobile settings guide. |
+| `guides/division-resurgence-controller-default-button-map` | `leZcmMuO5ik` | 31:55 | Controller Mapping tab, same crop. Controller guide. |
