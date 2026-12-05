@@ -120,10 +120,15 @@ screenshots in phone emulation are misleading).
 - General answers (how to get a weapon, which attributes to roll, where OS Protocols come from) live once, in the
   FAQ of that section's index page. Index FAQs have the anchor `#faq`; entry pages link to it.
 - An empty section isn't shown: no "no builds mention it yet" lines.
-- Ads only run on pages with enough of our own content: not on noindexed pages, not on tag archives (lists of
-  links), not on OS Protocol or weapon talent cards. Templates pass `noAds` to `BaseLayout`. Check 7 in
+- Ads run on every page of ours that has content (owner's call, December 5, 2026): build posts, guides, news,
+  database cards, the Build Planner, creator pages, translations and the info pages. They stay off only where
+  Google's publisher policies rule ads out, since Mediavine serves Google ads: pages kept out of search (the
+  404 among them), lists of links (tag archives, the HTML sitemap, the language hubs, which pass `noAds` to
+  `BaseLayout`) and near-empty pages. Ads don't hurt Google rankings on their own; what Google punishes is ads
+  that crowd out content or cover the screen, which Journey's own settings keep in check. Check 7 in
   `scripts/audit-indexation.mjs` (part of `npm run build`) fails the build when a noindexed page or a page under
-  300 words loads the ad script.
+  120 words loads the ad script.
+- The Build Planner's pinned score bar and toast sit on `--ad-bottom`, above the ad banner.
 
 ## Ads: Journey by Mediavine, November 15, 2026
 

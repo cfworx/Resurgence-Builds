@@ -487,7 +487,7 @@ body.has-dialog #main-content { z-index: 10002; }
 
 /* toast */
 .toast {
-  position: fixed; left: 50%; bottom: 28px; z-index: 400; display: flex; align-items: center; gap: 10px; max-width: min(92vw, 520px);
+  position: fixed; left: 50%; bottom: calc(28px + var(--ad-bottom, 0px)); z-index: 400; display: flex; align-items: center; gap: 10px; max-width: min(92vw, 520px);
   padding: 11px 18px; border: 1px solid rgba(74, 222, 128, 0.45); border-radius: 12px; background: #1D2024; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
   font-size: var(--step--1); font-weight: 600; line-height: 1.35; color: var(--pl-ink);
   opacity: 0; pointer-events: none; transform: translate(-50%, 16px); transition: opacity 0.25s ease, transform 0.3s cubic-bezier(.2,.8,.2,1);
@@ -499,7 +499,7 @@ body.has-dialog #main-content { z-index: 10002; }
 .mob-status { display: none; }
 @media (max-width: 71.99em) {
   .mob-status {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 120; display: flex; align-items: center; gap: var(--sp-3);
+    position: fixed; left: 0; right: 0; bottom: var(--ad-bottom, 0px); z-index: 120; display: flex; align-items: center; gap: var(--sp-3);
     padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid rgba(242, 104, 34, 0.35);
     background: rgba(14, 15, 18, 0.95); backdrop-filter: blur(8px);
   }
@@ -507,12 +507,12 @@ body.has-dialog #main-content { z-index: 10002; }
   .mob-status__val { font-family: var(--pl-display); font-weight: 700; font-size: 1.75rem; line-height: 1; color: var(--pl-orange-2); }
   .mob-status__grade { font-size: var(--step--1); font-weight: 600; color: var(--pl-ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mob-status__share { margin-left: auto; }
-  .toast { bottom: 88px; }
+  .toast { bottom: calc(88px + var(--ad-bottom, 0px)); }
   body.has-dialog .mob-status { display: none; }
   /* the footer can scroll clear of the bar */
-  body:has(.lab) { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+  body:has(.lab) { padding-bottom: calc(68px + var(--ad-bottom, 0px) + env(safe-area-inset-bottom, 0px)); }
   /* keyboard focus and #links stop above the pinned score bar instead of under it */
-  html:has(.lab) { scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  html:has(.lab) { scroll-padding-bottom: calc(76px + var(--ad-bottom, 0px) + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* ---------- smaller screens ---------- */
