@@ -113,3 +113,4 @@ menus are cropped past his name where it shows.
 | `strawberry-sight-chip-mod-card.webp` | 11:44.1 | Strawberry (Sight) Chip, an Optics mod: "Equip on Strawberry Milkshake only", Mod Effect +24.0% Accuracy (490 x 580). | |
 | `dark-zone-pve-snow-contaminated-bag-15.webp` | PYM GameCat `p3fvs2P1kso` 4:40 | Dark Zone PvE in snow, the agent with the yellow contaminated bag; HUD counter 3/15, timer 15:32. Cropped to y 0 to 960 (leaves out the chat). | |
 | `dark-zone-pve-restricted-area-sign.webp` | PYM GameCat `p3fvs2P1kso` 9:12 | WARNING RESTRICTED AREA DEADLY FORCE AUTHORIZED sign, Feat achieved: Enemy Leader Killer, counter 13/15. Cropped to y 0 to 960 (leaves out the chat). | |
+| `chinatown-holiday-lights-fight.webp` | PYM GameCat `rPqYUyO9F_o` 1:00 | Chinatown Rescue on Heroic: a fight under strings of holiday lights and snowflakes across the street (festive decorations after Winter Blossom). Cropped to y 0 to 960 (leaves out the chat). | |
