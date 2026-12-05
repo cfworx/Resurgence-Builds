@@ -72,8 +72,15 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
 - **Nothing invented.** A review says what the item is, what the owner's photos show, what its maker or publisher states
   and what named review sites concluded. It never claims an experience nobody had (reading it, timing a battery, how it
   feels in the hand) and never carries a score, a rating or star markup unless the owner gave that score himself, in his
-  words (`product.score` in the front matter). When he sends his own impressions, add them as his. No company sees or
-  pays for a review.
+  words (`product.score` in the front matter). When he sends his own impressions, add them as his.
+- **Paid and sponsored reviews are allowed** (owner's call, December 5, 2026): a company can pay for a review, send the
+  item free or lend it, and can check the facts before it goes up. Three things don't change, because the FTC's
+  endorsement rules and Google require them: the deal is disclosed at the top of the page in plain words
+  (`product.sponsor` in the front matter, which `ProductBox` shows first), the verdict and any score stay the
+  owner's own (no deal promises a positive review, and "Nothing invented" still holds), and links the company pays for
+  carry `rel="sponsored"` (`paid: true` on a `buy` link). Sponsored guides or news posts work the same way: we write
+  them, about something a Division player would use, labeled at the top; never an article the sponsor wrote to rank
+  on our name (Google's site reputation abuse policy).
 - **Sources.** Product facts come from the object itself (the ISBN, price and credits printed on our copy), the maker's or
   publisher's own page, or a named publication with its date. The research records are in `research/gear/`. Say plainly
   what we have not tested.

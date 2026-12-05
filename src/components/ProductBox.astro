@@ -13,8 +13,9 @@ interface Props {
     facts: { label: string; value: string }[];
     goodFor?: string[];
     notFor?: string[];
-    buy?: { label: string; href: string; note?: string }[];
+    buy?: { label: string; href: string; note?: string; paid?: boolean }[];
     buyNote?: string;
+    sponsor?: { deal: 'paid' | 'free' | 'loan'; by: string; note?: string };
     score?: { value: number; by: string; note?: string };
   };
 }
@@ -25,9 +26,19 @@ const isAmazon = (href: string) => {
 };
 const buy = product.buy || [];
 const hasAmazon = buy.some((b) => isAmazon(b.href));
+const otherPaid = buy.filter((b) => b.paid && !isAmazon(b.href));
+const sp = product.sponsor;
+const sponsorLine = sp && (
+  sp.deal === 'paid' ? `Sponsored: ${sp.by} paid us for this review.`
+  : sp.deal === 'free' ? `${sp.by} sent us this ${product.name} for free to review.`
+  : `${sp.by} lent us this ${product.name} to review.`
+);
 ---
 
 <section class="pbox" aria-label={`${product.name}: the short version`}>
+  {sponsorLine && (
+    <p class="pbox__sponsor">{sponsorLine} {sp?.note && `${sp.note} `}The verdict is ours: {sp?.by} had no say in it.</p>
+  )}
   <p class="pbox__owned">
     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
     <span>{product.owned}</span>
@@ -64,11 +75,12 @@ const hasAmazon = buy.some((b) => isAmazon(b.href));
   {buy.length > 0 && (
     <div class="pbox__buy">
       <div class="pbox__btns">
-        {buy.map((b) => isAmazon(b.href)
+        {buy.map((b) => isAmazon(b.href) || b.paid
           ? <a class="pbox__btn pbox__btn--main" href={b.href} target="_blank" rel="sponsored noopener">{b.label}</a>
           : <a class="pbox__btn" href={b.href} target="_blank" rel="noopener noreferrer">{b.label}</a>)}
       </div>
       {product.buyNote && <p class="pbox__note">{product.buyNote}</p>}
+      {otherPaid.length > 0 && <p class="pbox__note">{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
       {hasAmazon && <p class="pbox__note">The Amazon button is a paid link: buy through it and we earn a commission, at no extra cost to you. {AMAZON_DISCLOSURE}</p>}
     </div>
   )}
@@ -85,6 +97,11 @@ const hasAmazon = buy.some((b) => isAmazon(b.href));
   }
   @media (min-width: 45em) { .pbox { padding: var(--sp-6); } }
   .pbox p { margin: 0; max-width: none; }
+  .pbox__sponsor {
+    margin: 0 0 var(--sp-3) !important; padding: var(--sp-2) var(--sp-3); border-radius: var(--radius-sm);
+    background: rgba(255, 196, 0, .12); border: 1px solid rgba(255, 196, 0, .45);
+    font-size: var(--text-sm); font-weight: 700; color: var(--ink-heading); line-height: var(--lh-small);
+  }
   .pbox__owned {
     display: flex; align-items: flex-start; gap: var(--sp-2);
     font-size: var(--text-sm); font-weight: 700; color: #8fd06a; line-height: var(--lh-small);
