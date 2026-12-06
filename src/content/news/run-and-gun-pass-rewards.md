@@ -16,7 +16,7 @@ faqs:
   - question: "How much does the Run & Gun premium track cost?"
     answer: "600 Premium Credits. A second offer for 1,200, shown as 60% off 3,000, also completes 10 pass levels instantly and adds an exclusive reward. Premium Credits are the store's real-money currency, not the Phoenix Credits you earn by playing."
   - question: "What type of weapon is Deadlock?"
-    answer: "An SMG with Piercing Damage. Afflicted Gamer's level 20 copy, with no attachments, reads 700 RPM and a 60-round magazine on its inventory card."
+    answer: "An SMG with Piercing Damage and 700 RPM. Afflicted Gamer's level 20 copy read a 60-round magazine on December 1; AimersX Remanzo's level 1 copy reads 70 rounds on December 5, both with no mods fitted."
   - question: "How many levels does the Run & Gun pass have?"
     answer: "50, with a free and a premium reward at every level. You spend stored Pass XP on the pass you choose, and Ubisoft says there's no deadline to reach tier 50."
 ---
@@ -24,7 +24,7 @@ faqs:
 **Afflicted Gamer clicked through all 50 levels of Classified Ops: Run & Gun** in his review on update day, and the game names each reward when you select it. So we read every one off his screen: a free and a premium reward at each level, 100 in all. Here's the whole track, where Deadlock and each of its parts unlock, and what the premium track costs.
 
 > [!INFO] Quick answers
-> **Deadlock** unlocks at **level 25 of the free track** or **level 5 of the premium track**. It's an **SMG** with Piercing Damage, 700 RPM and a 60-round magazine. Its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules are on the free track too. The premium track costs **600 Premium Credits**.
+> **Deadlock** unlocks at **level 25 of the free track** or **level 5 of the premium track**. It's an **SMG** with Piercing Damage and 700 RPM. Its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules are on the free track too. The premium track costs **600 Premium Credits**.
 
 ## Where Deadlock and its parts unlock
 
@@ -54,7 +54,11 @@ Afflicted Gamer already had the gun when he recorded (he thanks Ubisoft for prov
 | Magazine | 60 |
 | Attribute bonuses | Headshot Damage +16.72%, Skill Multi-Shot Chance +4.0% |
 
-His mission video the same day scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+A level 1 copy in AimersX Remanzo's December 5 video reads Power Score 1601, 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty, and different attribute bonuses (Weapon Damage +9.26%, Damage to Elites +6.56%), so those two are rolled. We don't know yet why the magazines differ.
+
+The same video shows what two of the pass mods do. The **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%"; when he fitted the Optics, his Weapon Critical Hit Chance went up by exactly 7.2%.
+
+Afflicted Gamer's mission video on December 1 scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## Every reward, level by level
 
@@ -156,6 +160,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 ## Sources
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the track from 1:32 to 6:31, the Upgrade Pass screen at 6:36, the Premium Credits packs at 7:20)
+- [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line at 0:26, Porcelain Dreams marked Cosmetic Draw at 1:21)

@@ -209,23 +209,25 @@ Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-ev
 | Stat | Value |
 |------|-------|
 | Class | SMG |
-| Damage | Piercing (413 on a level 20 copy) |
+| Damage | Piercing (242 on a level 1 copy, 413 on a level 20 copy) |
 | RPM | 700 |
-| Magazine | 60 |
+| Magazine | 60 on the level 20 copy (December 1), 70 on the level 1 copy (December 5) |
 | Accuracy | 50 |
 | Reload Speed | 1.53s |
 | Optimal Range | 15m |
 | Movement Speed | 95 |
 | Stability | 50 |
 
-Those numbers come from his level 20 copy with no attachments (the attributes from the card in his mission video the same day), not from the Build-Making Database at level 1 like the tables above, so treat the damage as a level 20 reading. We'll add the full Level 1 table when we record Deadlock in the database.
+The handling numbers come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). AimersX Remanzo's level 1 copy, in a video from December 5, reads 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty; we don't know yet why the two magazines differ. None of this is from the Build-Making Database at level 1 like the tables above, so we'll add the full Level 1 table when we record Deadlock there.
+
+**Its mods:** the Deadlock Grip "Increases Weapon Handling by 12.0%", and Modified Optics "Increases Critical Hit Chance by 7.2%" (level 1 cards in AimersX Remanzo's video).
 
 ![The lower half of Deadlock's inventory card in The Division Resurgence, Level 20, T1: rolled talents Steady Suppression II and Tactical Reload II, then Weapon Attributes Accuracy 50, Reload Speed 1.53s, Optimal Range 15m, Movement Speed 95 and Stability 50](/images/guides/division-resurgence-deadlock-level-20-weapon-attributes.webp "Deadlock's weapon attributes on Afflicted Gamer's level 20 copy, no attachments.")
 
 **Talent · Incessant Chatter**
 "Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine." (level 20 copy)
 
-That's up to +20% fire rate for a whole 60-round magazine, and kills stretch it. Ubisoft's trailer counter ticked up to +24%, and we haven't confirmed whether the numbers grow with the weapon's level. His copy rolled Steady Suppression II and Tactical Reload II in its two other talent slots; which talents those slots can get comes from the database, once we've recorded it.
+That's up to +20% fire rate for a whole magazine, and kills stretch it. Ubisoft's trailer counter ticked up to +24%, and we haven't confirmed whether the numbers grow with the weapon's level. His copy rolled Steady Suppression II and Tactical Reload II in its two other talent slots; which talents those slots can get comes from the database, once we've recorded it.
 
 **How to get it now:** level **25 of the free track** of the Run & Gun pass, or level **5 of the premium track**. The free track also gives its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules ([every level](/news/run-and-gun-pass-rewards/)). The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
 
