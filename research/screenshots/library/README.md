@@ -43,8 +43,8 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `new-hostile-nest-neon-lounge.webp` | `WtdLpIB02Xc` | 9:28.1 | Gameplay in a new Hostile Nest, a neon-lit lounge, with Ubisoft's caption NEW NESTS (HUD visible). | |
 | `clan-base-festive-lights.webp` | `WtdLpIB02Xc` | 9:44.1 | A base hall with snowflake string lights, the festive clan base tease. | |
 | `clan-base-festive-hall-santa.webp` | `WtdLpIB02Xc` | 9:45.9 | Base hall with a tree, a Santa, lights and a counter, the festive clan base tease. | |
-| `horde-experiment-early-footage-fight.webp` | `WtdLpIB02Xc` | 10:22.9 | Horde Experiment early gameplay footage: a fight in smoke behind a truck (HUD and Ubisoft's EARLY GAMEPLAY FOOTAGE caption visible). | |
-| `december-8-card.webp` | `WtdLpIB02Xc` | 12:04.4 | The showcase recap's "DECEMBER 8" card over agents holding a sandbag line. | |
+| `horde-experiment-early-footage-fight.webp` | `WtdLpIB02Xc` | 10:22.9 | Horde Experiment early gameplay footage: a fight in smoke behind a truck (HUD and Ubisoft's EARLY GAMEPLAY FOOTAGE caption visible). | Horde Experiment post |
+| `december-8-card.webp` | `WtdLpIB02Xc` | 12:04.4 | The showcase recap's "DECEMBER 8" card over agents holding a sandbag line. | Horde Experiment post (featured) |
 | `early-2027-tease-hooded-figure.webp` | `WtdLpIB02Xc` | 12:21.0 | The early 2027 tease: a hooded figure with a diamond emblem on the hood (1920 x 824). Ubisoft didn't name it. | |
 | `run-and-gun-agent-blue-light.webp` | `N6jc4xCrxvE` | 0:05.0 | An agent in a blue cap firing an SMG in blue light (Run & Gun trailer). | |
 | `run-and-gun-times-square-crane-barricades.webp` | `N6jc4xCrxvE` | 0:22.0 | Times Square with a crane, barricades and orange fire light, no people (Run & Gun trailer). | |

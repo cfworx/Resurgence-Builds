@@ -145,7 +145,7 @@ In the showcase, Alexandre Fugier explains more. Survive a wave and you earn a b
 
 Register at Ubisoft's [Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment): everyone who registers gets the **Empty File** weapon spray (the patch notes call it Checker Pattern) and the **Grey Puffer Jacket**, selected or not, and Ubisoft's registration image also shows **200 Phoenix Credits**.
 
-On December 3, Ubisoft posted a Horde Experiment explainer on Steam. The pitch: "endlessly replayable," with "no two runs playing out the same way," and the leaderboard is where you test your steel "against other teams." It starts with a small group, and Ubisoft says it will reach out to new testers from the community as the test goes on. Feedback goes to a dedicated channel on the official Resurgence Discord. So yes, the leaderboard is the loot. We've made peace with it.
+On December 3, Ubisoft posted a Horde Experiment explainer on Steam. The pitch: "endlessly replayable," with "no two runs playing out the same way," and the leaderboard is where you test your steel "against other teams." It starts with a small group, and Ubisoft says it will reach out to new testers from the community as the test goes on. Feedback goes to a dedicated channel on the official Resurgence Discord. So yes, the leaderboard is the loot. We've made peace with it. How to sign up, the test rules and the known issues are in [Horde Experiment: dates, rewards, how to join](/news/horde-experiment-live-test-december-8/).
 
 ## One more tease for early 2027
 

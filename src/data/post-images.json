@@ -2298,6 +2298,54 @@
   "small": "/images/news/division-resurgence-double-xp-weekend-street-fight-480.webp",
   "thumb": "/images/news/division-resurgence-double-xp-weekend-street-fight-thumb.webp"
  },
+ "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-thumb.webp"
+ },
  "/images/news/division-resurgence-inventory-bug-fixed-may-2026-hero.webp": {
   "width": 1200,
   "height": 634,

@@ -119,7 +119,7 @@ Survive escalating waves on "an iconic Division map." Per Ubisoft's [Horde expla
 - **No loot and no XP**, just a leaderboard. No XP Boost, and backup, friend and revive requests are refused during a run.
 - **No NDA:** you can share footage and screenshots.
 
-Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. We'll see which one shows up.
+Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. We'll see which one shows up. More in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/).
 
 ### Hostile Nests and Elite Patrols
 
