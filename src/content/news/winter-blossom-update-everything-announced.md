@@ -173,4 +173,5 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)
 - [Ubisoft: Winter Blossom Launch Trailer (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=wVaSFYLMjU0)
 - [Steam: Introducing the Horde Experiment (Ubisoft, December 3, 2026)](https://store.steampowered.com/news/app/3749720)
+- [Ubisoft: Introducing the Horde Experiment (December 2, 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/4QbgH6PwdTgZsAZWx9uana/introducing-the-horde-experiment)
 - [Ubisoft: Horde Experiment registration](https://register.ubisoft.com/TDR-horde-experiment)
