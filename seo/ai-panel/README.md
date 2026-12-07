@@ -50,6 +50,18 @@ If Search Console shows a Generative AI features report (Performance, Generative
 November 2026 with clicks, impressions and CTR as CSV and save it here as `gsc-generative-ai-2026-11.csv`. SEO Skill
 says its API cannot read that report. AI impressions already sit inside web impressions, so the two are never added.
 
+## SEO Skill's own check (first run December 7, 2026)
+
+SEO Skill can ask the engines itself (`seo_research`, action `ai_answers`). It ran on the account's free research
+credit on December 7, 2026: the 10 "AI questions" in the business context, asked once each of ChatGPT search, the
+Gemini app, Google AI Mode and Google AI Overviews (US). Rows: `2026-12-07-seo-skill-check.csv`. Result: 33 of 40
+answers came back, 26 name or link Resurgence Builds and 19 link it (ChatGPT 10 of 10, AI Mode 7 of 10, AI Overviews
+7 of 9, Gemini 2 of 4).
+
+It is a different method from the owner's sheet (an API, not a signed-out browser), and six of its questions match
+panel questions word for word (`panel_id` in the file). Keep the two apart: compare each with its own earlier runs,
+never with the other. One sample per question swings by about 14 points per engine, so read the trend over months.
+
 ## Free signal from Search Console
 
 The ai-queries section of the search report (August 30 to November 27, 2026) found 179 chat-style queries, grouped

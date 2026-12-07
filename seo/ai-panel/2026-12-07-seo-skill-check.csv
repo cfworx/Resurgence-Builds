@@ -1,0 +1,41 @@
+date,engine,id,panel_id,prompt,our_site,our_url,cited_domains,other_names,checked_by,notes
+2026-12-07,chatgpt-search,Q01,R03,What is the best build in The Division Resurgence?,linked,https://resurgencebuilds.com/guides/which-specialization-to-pick/,the-division-resurgence.wiki,mobi.gg,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q01,R03,What is the best build in The Division Resurgence?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q01,R03,What is the best build in The Division Resurgence?,linked,https://resurgencebuilds.com/tier-list/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q01,R03,What is the best build in The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q02,,What is the best weapon in The Division Resurgence right now?,linked,https://resurgencebuilds.com/builds/,ubisoft-mobile.helpshift.com;ubisoft.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q02,,What is the best weapon in The Division Resurgence right now?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q02,,What is the best weapon in The Division Resurgence right now?,none,,reddit.com;facebook.com,,"SEO Skill ai_answers (US, one sample)","cited the r/thedivisionresurgence ""best guns"" thread"
+2026-12-07,google-ai-overviews,Q02,,What is the best weapon in The Division Resurgence right now?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,chatgpt-search,Q03,R05,Which specialization should I pick in The Division Resurgence?,linked,https://resurgencebuilds.com/guides/which-specialization-to-pick/,the-division-resurgence.wiki,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q03,R05,Which specialization should I pick in The Division Resurgence?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q03,R05,Which specialization should I pick in The Division Resurgence?,none,,youtube.com;reddit.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q03,R05,Which specialization should I pick in The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q04,,Where can I find a tier list for The Division Resurgence?,linked,https://resurgencebuilds.com/tier-list/classes/,the-division-resurgence.wiki,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q04,,Where can I find a tier list for The Division Resurgence?,linked,https://resurgencebuilds.com/tier-list/classes/,zilliongamer.com;reddit.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-mode,Q04,,Where can I find a tier list for The Division Resurgence?,linked,https://resurgencebuilds.com/tier-list/,reddit.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q04,,Where can I find a tier list for The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q05,R10,Is there an interactive map for The Division Resurgence?,linked,https://resurgencebuilds.com/division-resurgence-interactive-map/,thedivision.fandom.com;reddit.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q05,R10,Is there an interactive map for The Division Resurgence?,none,,reddit.com;division2map.com;thedivision.fandom.com,,"SEO Skill ai_answers (US, one sample)","cited the Fandom map, a Reddit thread about it and a Division 2 map site"
+2026-12-07,google-ai-mode,Q05,R10,Is there an interactive map for The Division Resurgence?,linked,https://resurgencebuilds.com/division-resurgence-interactive-map/,thedivision.fandom.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q05,R10,Is there an interactive map for The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q06,,Where can I find working codes for The Division Resurgence?,linked,https://resurgencebuilds.com/guides/division-resurgence-codes/,discord.gg;x.com;twitch.tv;backbone.com;reddit.com;ubisoft-mobile.helpshift.com;redeem.ubisoft.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q06,,Where can I find working codes for The Division Resurgence?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q06,,Where can I find working codes for The Division Resurgence?,linked,https://resurgencebuilds.com/guides/division-resurgence-codes/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q06,,Where can I find working codes for The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q07,R07,How do I get exotic weapons in The Division Resurgence?,linked,https://resurgencebuilds.com/guides/division-resurgence-exotic-weapons-list-2026/,ubisoft-mobile.helpshift.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q07,R07,How do I get exotic weapons in The Division Resurgence?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q07,R07,How do I get exotic weapons in The Division Resurgence?,linked,https://resurgencebuilds.com/database/exotic-weapons/,youtube.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q07,R07,How do I get exotic weapons in The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q08,R09,Is there a build planner for The Division Resurgence?,linked,https://resurgencebuilds.com/builder/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q08,R09,Is there a build planner for The Division Resurgence?,none,,reddit.com,,"SEO Skill ai_answers (US, one sample)",cited a 2017 r/thedivision build planner thread (the first game)
+2026-12-07,google-ai-mode,Q08,R09,Is there a build planner for The Division Resurgence?,linked,https://resurgencebuilds.com/builder/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q08,R09,Is there a build planner for The Division Resurgence?,none,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q09,R06,What are the best OS Protocols in The Division Resurgence?,linked,https://resurgencebuilds.com/guides/best-os-protocol/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q09,R06,What are the best OS Protocols in The Division Resurgence?,linked,https://resurgencebuilds.com/guides/best-os-protocol/,reddit.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-mode,Q09,R06,What are the best OS Protocols in The Division Resurgence?,linked,https://resurgencebuilds.com/tier-list/os-protocols/,,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q09,R06,What are the best OS Protocols in The Division Resurgence?,none,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
+2026-12-07,chatgpt-search,Q10,,Where can I see drop rates for The Division Resurgence?,linked,https://resurgencebuilds.com/database/drop-rates/,ubisoft-mobile.helpshift.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,gemini,Q10,,Where can I see drop rates for The Division Resurgence?,not-checked,,,,"SEO Skill ai_answers (US, one sample)",SEO Skill returned no answer for this engine
+2026-12-07,google-ai-mode,Q10,,Where can I see drop rates for The Division Resurgence?,none,,ubisoft-mobile.helpshift.com,,"SEO Skill ai_answers (US, one sample)",
+2026-12-07,google-ai-overviews,Q10,,Where can I see drop rates for The Division Resurgence?,named,,,,"SEO Skill ai_answers (US, one sample)","sources came back as Google redirect links, not read"
