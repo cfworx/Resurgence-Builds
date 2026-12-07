@@ -33,17 +33,26 @@ own yet. Link it both ways with the pages named in its notes.
    from (25 per Main Mission Playlist session, other sources in the readings), what the store sells and for how much
    (the Tactical Augmentation Module prices in the Winter Blossom patch notes post), and TikTokAndy's hedged weekly
    math. Check `src/content/` first: if a page already answers it, add to that page instead and mark this item done.
-4. `needs: source` **Horde Experiment first look** (news). After December 8: from Ubisoft's posts and from tester
+4. `ready` **Best weapons: what the documented builds run** (guide, category General). One page for "division
+   resurgence best weapons" and "weapon tier list". Why: Search Console sends "the division resurgence weapon tier
+   list" to the home page (position 2, November 2026), and in the December 7, 2026 AI answers check Google's AI Mode
+   answered "What is the best weapon right now?" from a Reddit thread and named no page of ours. Count the weapons
+   across every build sheet in `src/content/builds/` (primary and secondary, by specialization and by patch), list the
+   most used with the talents those builds run on them (the roll lists in `research/build-database/` decide what can
+   roll), then the exotics and where each comes from. It is a count of what named builds run, not our own ranking: say
+   so, name the creators, and give no S to D tiers unless players vote them (VOTES.md). Link from: /builds/,
+   /database/weapons/, the exotic weapons list.
+5. `needs: source` **Horde Experiment first look** (news). After December 8: from Ubisoft's posts and from tester
    footage the owner captures (no NDA). Map name, wave count, bosses, what supply drops hold, the leaderboard. Update
    `/news/horde-experiment-live-test-december-8/` for small facts; a new post only for a real first look with in-game
    pictures.
-5. `needs: footage` **New Hostile Nests: where to find them** (guide). Condemned Subway Station (Heroic), Deserted
+6. `needs: footage` **New Hostile Nests: where to find them** (guide). Condemned Subway Station (Heroic), Deserted
    Nightclub (Heroic) and Ravaged Lounge (Challenging), from the Winter Blossom patch notes. Needs a recording or a
    creator video that shows each nest's location on the map. Also add them to the interactive map. Ask the owner for
    videos titled with "Hostile Nest" or a nest's name.
-6. `needs: footage` **Deadlock build** (build). A creator video that opens a full loadout with Deadlock equipped (gear,
+7. `needs: footage` **Deadlock build** (build). A creator video that opens a full loadout with Deadlock equipped (gear,
    talents, attributes, specialization). Ask the owner for videos titled "Deadlock build".
-7. `needs: footage` **Demolitionist build after the Winter Blossom buff** (build). Loadout and skill screens from a
+8. `needs: footage` **Demolitionist build after the Winter Blossom buff** (build). Loadout and skill screens from a
    creator's video; the buff runs we have show none. Ask for videos titled "Demolitionist build".
 
 ## Done

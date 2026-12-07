@@ -4,6 +4,7 @@ import GuideCard from '../../components/GuideCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
 import { getCollection } from 'astro:content';
+import { allTranslations, activeLangs } from '../../utils/translations';
 
 const allGuides = await getCollection('guides');
 const sorted = allGuides.sort((a, b) => b.data.lastUpdated.getTime() - a.data.lastUpdated.getTime());
@@ -24,6 +25,13 @@ const itemListLd = {
     url: `${siteUrl}/guides/${guide.id}/`,
   }))
 };
+
+// The language hubs (/de/ and the rest) name this page as their English version, so it has to name them back:
+// search engines ignore an hreflang link that is not returned (TRANSLATIONS.md).
+const langs = activeLangs(await allTranslations());
+const alternates = langs.length
+  ? [{ hreflang: 'en', href: `${siteUrl}/guides/` }, ...langs.map((l) => ({ hreflang: l.tag, href: `${siteUrl}/${l.code}/` }))]
+  : undefined;
 ---
 
 <BaseLayout
@@ -31,6 +39,7 @@ const itemListLd = {
   description="Guides for The Division Resurgence covering leveling, farming, Dark Zone PvP, and general strategies."
   breadcrumbs={breadcrumbItems}
   jsonLd={itemListLd}
+  alternates={alternates}
 >
   <div class="container section">
     <Breadcrumbs items={breadcrumbItems} />

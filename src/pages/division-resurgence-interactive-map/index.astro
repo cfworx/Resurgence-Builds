@@ -604,6 +604,8 @@ html.map-full-lock, html.map-full-lock body { overflow: hidden }
     transition: opacity 0.2s ease, visibility 0.2s;
   }
   .map-dock.is-hidden { opacity: 0; pointer-events: none; visibility: hidden }
+  /* The credit line clears the dock (and the ad banner under it) instead of sitting behind them. */
+  .leaflet-bottom.leaflet-right { bottom: calc(max(16px, env(safe-area-inset-bottom) + 10px) + var(--ad-bottom, 0px) + var(--ad-video, 0px) + 50px) }
   .map-dock__btn {
     display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 10px 16px; border-radius: 999px; cursor: pointer;
     background: rgba(23,23,26,0.96); border: 1px solid var(--accent); color: var(--ink-heading); font: 700 0.875rem/1 var(--font-body);
