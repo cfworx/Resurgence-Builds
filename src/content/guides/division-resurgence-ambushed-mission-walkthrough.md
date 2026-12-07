@@ -92,6 +92,7 @@ When you leave the stadium, the game tells you "Your world status has changed, a
 | XP | 21,514 | 57,369 |
 | SXP | 3,620 | 6,800 |
 | Phoenix Credits | 60 | Not listed |
+| Pass XP | Not listed | 250 |
 | Credits | 10,000 | 8,000 |
 | Items | A random skill mod and stacks of crafting materials | Key rewards T0 and T1, plus crafting materials |
 
@@ -101,7 +102,7 @@ The first clear numbers are from the Investigations log and the Ambushed lobby, 
 
 Once you've finished it, **Ambushed joins the Mission Instance list** on the map, after Precious Cargo. Selecting it opens a **Mission Replay** card with a difficulty picker. On Heroic it lists level 40 enemies and a **15.7k** Recommended Power Score, the same as the other replays we saw on that list, with Team Matchmaking, Solo Start and Fast Travel.
 
-Mission Replay has its own weekly quests, like "Complete Mission Replay on any difficulty" and "Assist in killing 30 enemy personnel using weapons in Mission Replay on any difficulty". The kill quest ticked up during Afflicted Gamer's first, story run of Ambushed too. If you'd rather have the game pick the mission and add modifiers, the Main Mission Playlist does that, with targeted loot on top: it's in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
+Mission Replay has its own weekly quests, like "Complete Mission Replay on any difficulty" and "Assist in killing 30 enemy personnel using weapons in Mission Replay on any difficulty". The kill quest ticked up during Afflicted Gamer's first, story run of Ambushed too. If you'd rather have the game pick the mission and add modifiers, the Main Mission Playlist does that, with targeted loot on top: see our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
 ## The story (spoilers)
 

@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -3884,6 +3884,50 @@
    "timestamp": "16:36",
    "url": "https://www.youtube.com/watch?v=xuGL_ecvZo0&t=996s",
    "note": "Read from the video file the owner sent on December 6, 2026."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Main Mission Playlist lobby, Heroic, 3 modifiers",
+   "reading": "Daily Modifiers: Headache (\"Headshot Damage is increased by 50%, but enemies' Damage Reduction is increased by 25%\"), Undecided (\"Gain x1.5 Weapon Damage, decreasing by 0.1 every second (up to a minimum of x0.1). Swapping weapons resets the effect.\"), Calculated (\"Headshots reduce Skill Cooldown by 1%, but Skill Cooldown is increased by 100%.\"). \"3 Modifiers selected: Enemies deal +30% Damage and have +30% Max Health.\" Heroic (now selectable on his account): Enemy level 40, Recommended Power Score 15.7k (Yours: 25.2k). Daily Rewards chests 1 time(s) and 2 time(s). Key Rewards: three High-End body armor silhouettes T2, T2, T1 (x1 each). Possible Rewards XP 57369, SXP 6800, 250 (Pass XP icon), credits 8000, then T0 and T1 High-End tiles and a purple material. Right column: Difficulty Heroic, Modifiers (three checkboxes, all ticked), Targeted Loot set to body armor, Team members, Team Matchmaking, Solo Start.",
+   "creator": "GGReborn",
+   "videoId": "27seef0kHoc",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:02",
+   "url": "https://www.youtube.com/watch?v=27seef0kHoc&t=2s",
+   "note": "Read from the video file the owner sent on December 7, 2026. No commentary; the loadout is never opened."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Chinatown Rescue, Heroic, 3 modifiers, solo: end screen",
+   "reading": "Objectives (1/3) Link up with Agent Kelly, (2/3) Clear the way to the JTF pickup point, (3/3) Defend the JTF pickup point (Neutralize the Raiders' gunman; optional Destroy the truck's weak spots). During the run: Specialization Focus Level Up, Field Proficiency Cache Obtained; Weekly Quests popup 'Complete Mission Replay on any difficulty 1 time(s)' 1/1, then '2 time(s)' 1/2 and '4 time(s)' 1/4. Mission Completed: Chinatown Rescue, Heroic, 09:54. Rewards: 250 Pass XP; level 40 High-End: T2 assault rifle, T2 body armor, T1 body armor x2, T1 mask, T1 holster, T1 knee pads; purple fabric x2, green fabric, grey fabric x8, grey metal x6. Specialization Level 27 +6800; XP +58739.",
+   "creator": "GGReborn",
+   "videoId": "27seef0kHoc",
+   "videoDate": "2026-12-07",
+   "timestamp": "10:01-10:16",
+   "url": "https://www.youtube.com/watch?v=27seef0kHoc&t=601s",
+   "note": "Read from the video file the owner sent on December 7, 2026."
+  },
+  {
+   "topic": "Weekly Bounties",
+   "item": "Target Instance: Arturo \"Juggernaut\" Paredes (week of December 7)",
+   "reading": "Weekly Bounties tab. Target Instance: Underground Water Distribution Facility; 'Head to mission location to defeat targets for weekly bounty rewards and to further unlock main targets'; Solo; Enemy Armor Weakness Type (two icons); Difficulty Normal; Target resets in: 6 d 19 h. Confirm box: 'Enter the Weekly Bounty Instance Take down Juggernaut (Normal)?' Loading screen: 'Extremis Malis, Extrema Remedia. Desperate times call for desperate measures.' Spawns beside the Water is Life mission card (Mission Replay, Heroic).",
+   "creator": "PYM GameCat",
+   "videoId": "A2BfL_ADXzs",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:00-0:06",
+   "url": "https://www.youtube.com/watch?v=A2BfL_ADXzs&t=0s",
+   "note": "Read from the video file the owner sent on December 7, 2026."
+  },
+  {
+   "topic": "Weekly Bounties",
+   "item": "Take down Juggernaut, Normal, solo: objectives and rewards",
+   "reading": "Objectives: Enter the underground water supply hub; Clear the way to the filter room / valve room / lounge / Napalm Room; Secure the area; Neutralize Arturo \"Juggernaut\" Paredes; Leave the underground water supply hub. Weekly Quests popups: 'Assist in killing 15 enemy personnel with Blast Damage in Weekly Bounties on any difficulty' (8/15 to 15/15), then 30 (30/30), then 60 (28/60); 'Use SMGs: Assist in killing 30 enemy personnel using SMGs' 27/30. On the kill: +2000 Basic Credits, +1080 Specialization XP, +80 Pass XP (purple line with the shield-chevron icon, which names that icon), +62 SMG Rounds; 'Objective completed: Obtained Target Investigation Results'. Mission Completed: Take down Juggernaut, Normal, 02:47. Rewards: 80 Pass XP; level 40 T0: High-End knee pads, Superior body armor, Superior assault rifle; blue Algorithm Data; green OS Protocol (level 01); green Algorithm Data x2; green metal; grey fabric x3; grey metal x3. Specialization Level 30 Max; XP +18776.",
+   "creator": "PYM GameCat",
+   "videoId": "A2BfL_ADXzs",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:06-2:58",
+   "url": "https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s",
+   "note": "Read from the video file the owner sent on December 7, 2026."
   }
  ]
 }

@@ -92,7 +92,7 @@ Our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) covers the m
 
 ### Main Mission Playlist
 
-A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of your choice. More modifiers, more difficulty, more rewards.
+A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of your choice. More modifiers, more difficulty, more rewards. The lobby, every modifier we've seen and what a Heroic run pays are in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
 - **Targeted Loot:** pick a weapon or gear type and get bonus loot of that type at the end. Ubisoft calls it "our first introduction of targeted loot for equipment," and quality and quantity go up with difficulty and the number of modifiers.
 - **Daily caches:** twice a day, a cache after a Playlist run. It can hold Weapon Enhancement Kits, Weapon, Gear and Exotic Weapon Tactical Augmentation Modules, and Weapon, Gear and Exotic Recalibration Booklets and Manuals.

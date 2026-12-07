@@ -1418,6 +1418,78 @@
   "small": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-480.webp",
   "thumb": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-thumb.webp"
  },
+ "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp": {
+  "width": 1200,
+  "height": 521,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp"
+   ],
+   [
+    1590,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1590.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1200.webp": {
+  "width": 1200,
+  "height": 677,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1200.webp"
+   ],
+   [
+    1312,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1312.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1200.webp": {
+  "width": 1200,
+  "height": 488,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-thumb.webp"
+ },
  "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp": {
   "width": 880,
   "height": 455,

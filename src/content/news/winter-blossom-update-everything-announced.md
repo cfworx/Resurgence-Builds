@@ -118,7 +118,7 @@ Ubisoft's pass explainer, posted on update day, answers the rest:
 
 ## Endgame groundwork
 
-- **Main Mission Playlist:** replay Main Missions with randomized modifiers and **targeted loot**. The playlist card reads "1-4 players" and "Highest Difficulty Tier: Heroic", and the lobby shows the day's **Daily Modifiers**, a **Targeted Loot** slot where you pick a weapon type or a gear piece, and Team Matchmaking or Solo Start.
+- **Main Mission Playlist:** replay Main Missions with randomized modifiers and **targeted loot**. The playlist card reads "1-4 players" and "Highest Difficulty Tier: Heroic", and the lobby shows the day's **Daily Modifiers**, a **Targeted Loot** slot where you pick a weapon type or a gear piece, and Team Matchmaking or Solo Start. Our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/) has the live version.
 - **Dark Zone loot:** item stats are **no longer re-rolled** when another player picks up your drop, and the pool now includes **contaminated Exotic Mods**.
 - **Elite Patrols** spawn "significantly" more often: every **15 minutes** instead of every 4 hours, per the patch notes. The showcase's map lists seven by name: Tess "The Chilly" Mcgill, Grant "The Cook" Rucher, Sal, Ed "The Bull" Simms, Song, Frag Man and Madrig, each with a Track button and key rewards.
 - **Three new Hostile Nests:** Condemned Subway Station (Heroic), Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging). The showcase clears one in a neon-lit lounge. We'll add them to our [interactive map](/division-resurgence-interactive-map/) once we've found them.

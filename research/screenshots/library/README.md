@@ -107,7 +107,7 @@ menus are cropped past his name where it shows.
 | `dark-zone-pve-landmarks-map.webp` | 1:39.9 | The Dark Zone PvE map with the Landmarks list (Q Building Heroic down to Construction Site) and a DZ Enemy Leader tracked. | |
 | `dark-zone-pve-the-pit-landmark-card.webp` | 1:54.0 | The Pit (Normal) landmark card on the Dark Zone PvE map: Suggested Agents 1-4 Players, key and regular rewards. | |
 | `main-mission-playlist-weakening-blast.webp` | 3:37.7 | Main Mission Playlist lobby on Challenging: Daily Modifiers Weakening Blast, Nomad and Calculated, enemy level 40, 12.3k recommended (1370 x 780). | |
-| `main-mission-playlist-targeted-loot-lmg.webp` | 4:22.1 | The Targeted Loot picker with the Light Machine Gun chosen: "When looting, the chance of obtaining a Light Machine Gun is increased." | |
+| `main-mission-playlist-targeted-loot-lmg.webp` | 4:22.1 | The Targeted Loot picker with the Light Machine Gun chosen: "When looting, the chance of obtaining a Light Machine Gun is increased." | Main Mission Playlist guide |
 | `dark-zone-shd-special-operation-event.webp` | 9:37.8 | Events Center: Dark Zone, SHD Special Operation, Daily Target tab, 41 days 16 hours left. | |
 | `inventory-sort-and-filter.webp` | 12:02.1 | The new inventory filter (Availability, Quality, Core Attribute, Weapon Mod) and sort list (1440 x 780). | |
 | `strawberry-sight-chip-mod-card.webp` | 11:44.1 | Strawberry (Sight) Chip, an Optics mod: "Equip on Strawberry Milkshake only", Mod Effect +24.0% Accuracy (490 x 580). | |
