@@ -169,6 +169,8 @@ He also opens a spare Vector 45 ACP with Torrential Downpour II and Rapid Charge
 
 The skills are **Oxidizing Hive** and **Chemical Trap**, with **Oxidizing Swarm** as the signature ability, each with three gold skill mods. He doesn't open the mod cards, so the sets are unknown.
 
+**Still his loadout on December 7.** In his [Legendary Water is Life duo run](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) he opens the same setup: Jackpot 4/4 with a Chatzatz Chest, level 50 gear and an exotic in the first weapon slot. The numbers have crept up: Power Score 28.19k, Skill Critical Damage 257.84% and Skill Duration 33.01%, with Skill Critical Chance still at 91.06%. He also carries a second Chatzatz Chest that rolls Headshot Damage and Skill Critical Damage, and swaps back to the Skill Critical Chance and Skill Duration one before the fight. The run took 11:03.
+
 ## Swaps
 
 - **No Lady Death:** the Vector 45 ACP he shows, or any SMG that rolls In Sync and Multitasking.
@@ -177,5 +179,6 @@ The skills are **Oxidizing Hive** and **Chemical Trap**, with **Oxidizing Swarm*
 
 ## Sources
 
+- [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) (the loadout and the chest swap at 0:30 to 0:36, the end screen at 11:12)
 - [PYM GameCat: The Division Resurgence Tactical Pharma Build & Tactics (No Commentary)](https://www.youtube.com/watch?v=-yH8RNiWBKQ), read frame by frame from the video file. Gear at 0:43 to 1:08, Attributes at 1:18, skills at 1:32.
 - Our [gear set database](/database/gear-set-effects/) for the set bonuses and the [OS Protocols database](/database/os-protocols/) for Tactical Layering.

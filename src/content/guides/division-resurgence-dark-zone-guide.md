@@ -140,7 +140,7 @@ The Q Building is the one TikTokAndy keeps coming back to; in his September 19 b
 
 **DZ Credits**, per AllThings.How, come from killing NPCs, bosses, landmarks, looting and the small containers on the streets near landmarks, and you keep what you gathered even if you die. There's a weekly cap, and dismantling extracted skill mods adds credits on top of it. Since [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/), dismantling a skill mod pays **15, 75 or 750 DZ Credits** for blue, purple or gold. Died Again Gaming says the "extracted" part matters: in his experience, breaking skill mods down inside the Dark Zone doesn't pay out.
 
-**DZ Intel** is spent inside the Dark Zone: on extraction turrets, the Smuggler and the hacked terminal (AllThings.How).
+**DZ Intel** is spent inside the Dark Zone: on extraction turrets, the Smuggler and the hacked terminal (AllThings.How). The game's own loading tip draws the same line: "Dark Zone Intel can be used for purchasing services in the Dark Zone. Dark Zone Credits can be used to buy items from Dark Zone Vendors."
 
 **The Dark Zone vendor** (at the Base of Operations):
 
@@ -186,6 +186,7 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 
 ## Sources
 
+- In-game, the Dark Zone Currency loading tip: [PYM GameCat: Water is Life Legendary Duo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4) (at 0:00)
 - [Ubisoft: The Division Resurgence is out now on Android and iOS](https://www.ubisoft.com/pt-br/game/the-division/news-updates/6jthFjnz4FcXBGUVQUCrlt/the-division-resurgence-out-now-on-android-and-ios-play-for-free-today) (game modes)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (the 2023 preview's Dark Zone format)
 - [Ubisoft Help Center: How can I report a player?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2490-how-can-i-report-a-player-for-breaking-the-game-s-terms-and-conditions-harassment-inappropriate-conduct-or-other-offenses/)

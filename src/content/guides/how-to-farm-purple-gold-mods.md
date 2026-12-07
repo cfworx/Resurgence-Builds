@@ -128,6 +128,7 @@ Farming purples is the easy part. Not wasting them is the skill. From Oldfartsga
 - **Dismantle, don't sell.** He dismantles mods instead of selling them, because you'll want the materials.
 - **Dismantle, don't feed.** Died Again Gaming (June 7) breaks spare mods down instead of feeding them straight into an upgrade, because a maxed clan dismantling machine raises the chance of extra materials by 60% (more in our [clan guide](/guides/division-resurgence-clan-guide/)). He also says dismantling a mod you've leveled gave back about 90% of what you put in, so leveling a purple with the right stats while you wait for its gold version doesn't cost much. The game's own dismantle screen backs the number for equipment: "Dismantling returns 90.0% of the materials used for equipment upgrades," and a gun or gear piece you dismantle hands back every mod on it ([Smakt's dismantle screen](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=358s), with his clan's machine at the 60% bonus). The Mod Upgrade screen points the other way for mods you feed in: "If you use an upgraded mod as upgrade material, it grants 100% of its XP." So a leveled mod loses nothing as food, while dismantling returns 90% plus a chance at extras. Which pays more depends on your clan machine.
 - **Buy the weekly materials.** He buys the vendor's weekly upgrade materials every week, in every rarity.
+- **Your mods move with you.** Swapping a gear piece for another one brings up a **Transfer Equipment Mods** box: "The mods on the old equipment can be transferred to the new equipment. Do you want to transfer the mods?" Pick **Change equipment and transfer mods** and the game confirms "Equipment mods transferred!" (seen when [PYM GameCat swapped body armor](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=32s) on December 7). So leveling a mod is never tied to one piece of gear.
 
 TikTokAndy makes the same point in fewer words: spend your upgrades on your best mods and attachments. And one official footnote: if you love a weapon mod from before August 5, leveling it updates its growth to the new Season 2 values, per Ubisoft's rework notes.
 
@@ -156,6 +157,7 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 ## Sources
 
+- [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=32s) (the Transfer Equipment Mods box at 0:33)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2511-patch-note---season-1-phase-2/)

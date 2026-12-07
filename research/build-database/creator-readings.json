@@ -3928,6 +3928,50 @@
    "timestamp": "0:06-2:58",
    "url": "https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s",
    "note": "Read from the video file the owner sent on December 7, 2026."
+  },
+  {
+   "topic": "Builds",
+   "item": "PYM GameCat Tactical Pharma sheet and chest swap (December 7)",
+   "reading": "Loadout: Field Medic, Power Score 28.20k (412 / 361 / 2.15k), DPS 1.38m, Armor 10,559, Health 126,182 with Chatzatz Chest A (Jackpot, Level 50, T2, Power Score 1607, Health 8.19k, Armor 3.29k; Headshot Damage +4.92%, Skill Critical Damage +8.26%). He swaps to Chatzatz Chest B (Jackpot, Level 50, T2, Power Score 1595, Health 7.63k, Armor 3.07k; Skill Critical Chance +5.77% (recalibrated mark), Skill Duration +5.75%): Power Score 28,188 (-12), Skill Critical Chance 91.06% (+5.77%), Skill Critical Damage 257.84% (-8.26%), Skill Duration 33.01% (+5.75%); sheet then 28.19k (391 / 408 / 2.12k), Armor 10,217, Health 127,650. Combo Set Bonus Jackpot(4/4): (2) Skill Radius +12.0%, (3) Skill Critical Chance +10.8%. Weapon slot 1 exotic (level 50), slot 2 High-End SMG (level 50); six level 50 High-End gear pieces; OS Protocol level 50. Currency bar: 0, 495, 17,189,722.",
+   "creator": "PYM GameCat",
+   "videoId": "zZoiQIa6Ru4",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:30-0:36",
+   "url": "https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s",
+   "note": "Read from the video file the owner sent on December 7, 2026. No commentary."
+  },
+  {
+   "topic": "Mods",
+   "item": "Transfer Equipment Mods dialog",
+   "reading": "On equipping a different body armor: 'Transfer Equipment Mods. The mods on the old equipment can be transferred to the new equipment. Do you want to transfer the mods?' Old: two level 20 mods; New: two empty slots. Buttons: 'Change equipment only' / 'Change equipment and transfer mods'. Then the toast 'Equipment mods transferred!'. Inventory tabs: Weapon Cosmetics, Apparel, Items, Mods 222/700, Equipment 49/300.",
+   "creator": "PYM GameCat",
+   "videoId": "zZoiQIa6Ru4",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:33",
+   "url": "https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=33s",
+   "note": "Read from the video file the owner sent on December 7, 2026."
+  },
+  {
+   "topic": "Missions",
+   "item": "Water is Life, Legendary, duo: objectives and end screen",
+   "reading": "Objectives: (1/6) Investigate the water distribution facility; (2/6) Help Moss repair the water filters (Reach the flush valves; Defend Moss); (5/6) Evict the Cleaners from the water distribution facility (Neutralize Lena Kowalski, Secure the area); (6/6) Initiate the emergency purge protocol; Exit the water distribution facility. Lena Kowalski lines: 'Burn the filth!', 'Napalm is the answer!'. +10000 Basic Credits on the boss kill. Mission Completed: Water is Life, Legendary, 11:03. Rewards: 300 Pass XP; level 40 T2: High-End body armor x2, High-End guns x5 (a shotgun, an assault rifle and three LMG-type silhouettes), Superior gloves, Superior assault rifle; purple metal x2, green fabric x3, two more tiles cut off. XP +68417; Specialization Level 30 Max. Team menu (My Team): Objective, Difficulty, Requests: Manual Approve, Privacy: Visible, Team Bonus, Recruitment ('Send recruitment message', 0/30 characters).",
+   "creator": "PYM GameCat",
+   "videoId": "zZoiQIa6Ru4",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:20-11:13",
+   "url": "https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s",
+   "note": "Read from the video file the owner sent on December 7, 2026."
+  },
+  {
+   "topic": "Dark Zone",
+   "item": "Loading tip: Dark Zone Currency",
+   "reading": "'Dark Zone Currency. There are two kinds of currency in the Dark Zone: Dark Zone Intel and Dark Zone Credits. Dark Zone Intel can be used for purchasing services in the Dark Zone. Dark Zone Credits can be used to buy items from Dark Zone Vendors.'",
+   "creator": "PYM GameCat",
+   "videoId": "zZoiQIa6Ru4",
+   "videoDate": "2026-12-07",
+   "timestamp": "0:00",
+   "url": "https://www.youtube.com/watch?v=zZoiQIa6Ru4",
+   "note": "Read from the video file the owner sent on December 7, 2026."
   }
  ]
 }
