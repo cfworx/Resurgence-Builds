@@ -1747,6 +1747,54 @@
   "small": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-480.webp",
   "thumb": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-thumb.webp"
  },
+ "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1200.webp": {
+  "width": 1200,
+  "height": 650,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1200.webp": {
+  "width": 1200,
+  "height": 830,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-crate-map-numbered-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-crate-map-numbered-thumb.webp"
+ },
  "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero.jpg": {
   "width": 1200,
   "height": 630,
@@ -1767,6 +1815,102 @@
   "small": "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1200.webp": {
+  "width": 1200,
+  "height": 751,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-base-of-operations-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-base-of-operations-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1200.webp": {
+  "width": 1200,
+  "height": 749,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1200.webp": {
+  "width": 1200,
+  "height": 750,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1200.webp": {
+  "width": 1200,
+  "height": 750,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-thumb.webp"
  },
  "/images/guides/division-resurgence-server-status-no-entry-checkpoint-1200.webp": {
   "width": 1200,

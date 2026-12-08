@@ -14,6 +14,8 @@ export interface Props {
   category: string;
   lastUpdated: Date;
   publishDate?: Date;
+  /** The day the guide was last checked in full (content.config.ts); shown as "Checked" and used as the modified date. */
+  reviewed?: Date;
   tags: string[];
   author?: string;
   featuredImage?: string;
@@ -36,6 +38,8 @@ export interface Props {
   videoChannelUrl?: string;
   videoUploadDate?: string;
   videoDuration?: string;
+  /** The id of a heading in the article: the video is placed right before it instead of above the article. */
+  videoBefore?: string;
   wordCount?: number;
   /** Another section using this layout (reviews): its name and address for the breadcrumb, and the label above the title. */
   section?: { name: string; url: string; label: string };
@@ -52,6 +56,7 @@ const {
   category,
   lastUpdated,
   publishDate,
+  reviewed,
   tags,
   author = 'RapidF5',
   featuredImage,
@@ -68,6 +73,7 @@ const {
   videoChannelUrl,
   videoUploadDate,
   videoDuration,
+  videoBefore,
   wordCount,
   section = { name: 'Guides', url: '/guides/', label: 'Guide' },
   about,
@@ -81,11 +87,10 @@ const heroImg = postImage(featuredImage);
 const twitterShareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText || (isGuide ? `Check out this Division Resurgence guide: ${title}` : title))}&url=${encodeURIComponent(Astro.url.toString())}`;
 const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro.url.toString())}&title=${encodeURIComponent(title)}`;
 
-const formattedDate = lastUpdated.toLocaleDateString('en-US', { timeZone: 'UTC',
-  month: 'long',
-  day: 'numeric',
-  year: 'numeric',
-});
+const longDate = (d: Date) => d.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
+const formattedDate = longDate(lastUpdated);
+// A full re-check later than the last update: shown beside it, and it is the date search engines get as "modified".
+const checked = reviewed && reviewed.getTime() > lastUpdated.getTime() ? reviewed : null;
 
 const breadcrumbItems = [
   { name: section.name, url: section.url },
@@ -120,7 +125,7 @@ const howToLd = howTo ? {
   ogImage={featuredImage}
   article={{
     publishDate: (publishDate ?? lastUpdated).toISOString(),
-    modifiedDate: lastUpdated.toISOString(),
+    modifiedDate: (checked ?? lastUpdated).toISOString(),
     author,
     tags,
     ...(wordCount && { wordCount }),
@@ -141,6 +146,7 @@ const howToLd = howTo ? {
       <div class="meta-line-wrap"><div class="meta-line">
         <span>By <a href={getAuthorUrl(author)} style="color: var(--accent); text-decoration: none;">{author}</a></span>
         <time datetime={lastUpdated.toISOString()}><strong>Last updated:</strong> {formattedDate}</time>
+        {checked && <time datetime={checked.toISOString()}><strong>Checked:</strong> {longDate(checked)}</time>}
       </div></div>
     </div>
 
@@ -171,7 +177,7 @@ const howToLd = howTo ? {
       </div>
     )}
 
-    {videoId && (
+    {videoId && !videoBefore && (
       <div class="content-width">
         <YouTubeEmbed
           videoId={videoId}
@@ -207,6 +213,35 @@ const howToLd = howTo ? {
       {/* reviews put the product box here, first thing in the article */}
       <slot name="intro" />
       <slot />
+
+      {/* A guide whose answer should come first (a table of codes, say) names a heading with videoBefore. The
+          video is written here, hidden, and this script moves it to just before that heading while the page is
+          still loading. The spot is below the first screen, so nothing the reader is looking at moves. Without
+          the heading it stays here, at the end of the article. */}
+      {videoId && videoBefore && (
+        <>
+          <div class="post-video" data-video-before={videoBefore} hidden>
+            <YouTubeEmbed
+              videoId={videoId}
+              title={videoTitle || `${title}: Video Guide`}
+              description={description}
+              channelName={videoChannel}
+              channelUrl={videoChannelUrl}
+              uploadDate={videoUploadDate}
+              duration={videoDuration}
+            />
+          </div>
+          <script is:inline>
+            (function () {
+              var el = document.querySelector('[data-video-before]');
+              if (!el) return;
+              var target = document.getElementById(el.getAttribute('data-video-before'));
+              if (target && target.parentNode) target.parentNode.insertBefore(el, target);
+              el.hidden = false;
+            })();
+          </script>
+        </>
+      )}
 
 
       <!-- 1. Share -->

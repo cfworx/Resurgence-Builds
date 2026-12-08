@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-20",
+ "generated": "2026-12-08",
  "image": {
   "width": 2190,
   "height": 1920
@@ -1045,7 +1045,7 @@
    "x": 887,
    "y": 407,
    "description": "Location: Inside the school gym Solution: Note on the board",
-   "codeNote": "Code not listed: community sources disagree on this crate. Read the clue in-game.",
+   "codeNote": "Not verified: guides give 7223 or 7723. The code is on a note on the board in the gym.",
    "crateNumber": 2
   },
   {
@@ -1135,7 +1135,7 @@
    "x": 1317,
    "y": 883,
    "description": "Location: Inside the apartment building, which you can enter from the east side. Track the nearby artifact. · Solution: Code Clue 02 \"Wedding invitation card\"",
-   "codeNote": "Code not listed: community sources disagree on this crate. Read the clue in-game.",
+   "codeNote": "Not verified: guides give 0115 or 7223. Read your Wedding invitation card clue.",
    "crateNumber": 10
   },
   {
@@ -1165,7 +1165,7 @@
    "x": 1036,
    "y": 1085,
    "description": "Location: Inside the coffee shop with sofas · Solution: Ad on a wall",
-   "codeNote": "Code not listed: community sources disagree on this crate. Read the clue in-game.",
+   "code": "1122",
    "crateNumber": 14
   },
   {

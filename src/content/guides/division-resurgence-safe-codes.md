@@ -1,341 +1,302 @@
 ---
-title: "The Division Resurgence Safe Codes: Every Encrypted Crate Code"
+title: "Division Resurgence Safe Codes & Code Clues"
 category: "General"
 publishDate: 2026-05-28
 lastUpdated: 2026-10-24T12:00:00Z
+reviewed: 2026-12-08
 tags: ["safe-codes", "encrypted-crates", "collectibles", "cryptic-clues", "exploration", "commendations", "safe-locations", "division-resurgence-safes"]
-description: "Every known Division Resurgence safe code with location, combination, and reward for all 21 mapped crates, with 3 flagged where sources disagree."
+description: "All 21 known Division Resurgence safe codes in one table: each encrypted crate's place, code and clue, a numbered map and the 11 Code Clues."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero.jpg"
 imageAlt: "An encrypted crate code lock next to a Missing poster clue in Division Resurgence"
 shareTitle: "Stop typing wrong safe codes"
-shareText: "Every verified encrypted crate code in Division Resurgence. Three are randomized per character and most guides get them wrong."
+shareText: "All 21 known safe codes in Division Resurgence, the 11 Code Clues, and the three codes that are different for every player."
 videoId: "ljFeKCV0ZII"
 videoTitle: "Shiv: All Secret Encrypted Crates Locations"
 videoChannel: "Shiv"
 videoUploadDate: "2026-05-09T10:45:01-07:00"
 videoDuration: "PT9M57S"
+videoBefore: "code-clues-1-to-11"
 faqs:
   - question: "How many safes are there in Division Resurgence?"
-    answer: "There are 33 encrypted crates tied to the New York City Collector commendation (the devs said 33 on their April stream, too). The community had decoded 21 by late May 2026, and none of Ubisoft's patch notes since, through Season 2 Phase 2, mention new crates. The other 12 are still unaccounted for as far as we know. Ubisoft hid them better than you hide the good snacks."
-  - question: "Why is the safe code wrong on other guides?"
-    answer: "Three reasons. First, transcription errors (the most common is 1122 misprinted as 122). Second, three of the crates have codes that are randomized per character, so the code that worked for another player will not work for you. Third, community sources don't always agree on which crate is which: we flag three disputed crates (02, 10, and 14) in our table. Read your own Code Clue in Cryptic Clues and trust it over any guide, including this one."
+    answer: "The developers said 33 encrypted crates on their April 2026 stream, and the community map labels its list 21 of 33. Players have found 21, and this page lists all of them. No patch notes through the Winter Blossom update (December 1, 2026) mention new crates."
+  - question: "What is Code Clue 10 in Division Resurgence?"
+    answer: "Code Clue 10 is the Birthday gift note at the evacuation camp tent south-east of the NYC Base of Operations. It gives the code 1105, which opens Encrypted Crate 19 inside that tent."
+  - question: "Why is my safe code wrong?"
+    answer: "Three crates (3, 12 and 20) have a code that is different for every player, so read your own Code Clue 11, 08 or 04. Some guides also carry misprints, such as 122 for the Oak Loch coffee shop, which is 1122. And two crates (2 and 10) have two codes in circulation that nobody has settled yet."
   - question: "Which Division Resurgence safe codes are random?"
-    answer: "Crates 03, 12, and 20 on the community map. The codes are inside Code Clue 11, Code Clue 8, and Code Clue 4 respectively, in your in-game Cryptic Clues menu."
+    answer: "Crate 3 on the school roof in Clinton, Crate 12 in The Cavern safe house and Crate 20 in the store south of the evacuation camp. Their codes come from Code Clue 11 (Secret message), Code Clue 08 (Missing daughter) and Code Clue 04 (Missing boss)."
   - question: "What is the safe code for The Cavern?"
-    answer: "The Cavern is one of the three randomized crates. Pick up the Code Clue 8 collectible to the right of the safe, then read its clue text in Inventory, Collectibles, Cryptic Clues for your personal code."
-  - question: "Are these the same safes from The Division 2?"
-    answer: "No. The Division Resurgence is a separate mobile and PC game with its own NYC storyline. These crates are tied to Resurgence's own collectible system and commendations."
-  - question: "What rewards do encrypted crates give?"
-    answer: "Superior gear pieces, crafting components, weapon mods, consumables, and Phoenix Credits. Opening the first 21 progresses four exploration commendations totaling 65 Phoenix Credits, 9 points, and the NYC Collector Title Card."
+    answer: "It differs per player. The keypad tells you to find Code Clue 08, the Missing daughter note, and the community map pins that note beside the Autumn's Hope safe house, not in The Cavern. One guide says some players get 9363."
   - question: "What is the safe code for Spring Blossom Settlement?"
-    answer: "3580, taken from the chalkboard to the right of the crate in the top-floor back room."
+    answer: "3580. It is written on the board in the room at the top of the settlement, next to the crate."
   - question: "What is the safe code for Autumn's Hope?"
-    answer: "1883, taken from the Established year on the sign behind Mullins at the reception desk."
+    answer: "1883, the year on the neon sign behind the bar."
   - question: "What is the safe code for Kerman Station?"
-    answer: "7069, written on a yellow sticky note pinned to the side of the lockers."
-  - question: "What is the safe code for the Oak Lock store?"
-    answer: "Our sources say 1122 (some older guides list 122, but the keypad takes four digits). Treat it as unconfirmed, though: the Fandom community map describes this crate's clue as an ad on a wall in the coffee shop with sofas, not a sign above the safe. Read the clue in your own game before you trust anyone's digits, ours included."
+    answer: "7069, on a note by the lockers next to the crate."
+  - question: "What is the code for the clothing store safe at Dante's Run?"
+    answer: "7716. The crate is behind the counter of the store on the left side of the Dante's Run safe house, and the code is on an ad on the pillar in front of it."
+  - question: "What is the safe code for the Oak Loch coffee shop?"
+    answer: "1122. The clue is the buy one get one ad on the left wall, where 11.22 is circled. Guides that say 122 dropped a digit: the keypad takes four."
+  - question: "What is the NYC Base of Operations safe code?"
+    answer: "1350. The crate is by the bunk beds on the left after the entrance, and the code is on a note on the board beside it."
+  - question: "What do encrypted crates give?"
+    answer: "Mobile Matters opened two on April 3, 2026 and got a skill mod from each (an M32A1 Grenade Launcher firmware and an Artillery Turret chipset) plus other loot. Opening crates also counts toward four commendations which, on the community's list, pay 65 Phoenix Credits between the first three."
+  - question: "Are these the same safes as in The Division 2?"
+    answer: "No. The Division Resurgence is a separate game for phones and PC, and these crates, their codes and their Code Clues exist only in Resurgence."
 howTo:
-  name: "How to Find and Open Encrypted Crate Safes in Division Resurgence"
-  description: "Step-by-step instructions for locating encrypted crates, finding their codes, and opening them in The Division Resurgence."
+  name: "How to open an encrypted crate in The Division Resurgence"
+  description: "Find the crate, read the hint on its keypad, find the code and enter it."
   totalTime: "PT5M"
   tool:
-    - "Division Resurgence (installed)"
-    - "Cryptic Clues collectibles"
+    - "The crate table and map on this page"
   steps:
-    - name: "Locate the encrypted crate on the map"
-      text: "Use the master list below to find the crate location. Head to the marked area on your NYC map."
-    - name: "Find the code clue nearby"
-      text: "Look for a Code Clue collectible within 5-10 meters of the crate. It's usually on a wall, table, or chalkboard."
-    - name: "Read the code in your Cryptic Clues menu"
-      text: "Open Inventory → Collectibles → Cryptic Clues. Find the clue you just picked up and read the code."
-    - name: "Enter the code on the crate keypad"
-      text: "Interact with the crate and type the 4-digit code. If it's a randomized crate (03, 12, or 20), use YOUR personal code from the clue."
-    - name: "Collect the rewards"
-      text: "The crate opens and drops Superior gear, crafting materials, Phoenix Credits, and commendation progress."
+    - name: "Go to the crate"
+      text: "Encrypted crates are not marked on the in-game map. Use the table and the numbered map on this page, or the pin on our interactive map."
+    - name: "Read the hint on the keypad"
+      text: "Interact with the crate. The keypad shows a hint: either a nudge to look around the room, or the number of a Code Clue to find."
+    - name: "Find the code"
+      text: "If the hint points at the room, the code is on a board, a sign, an ad or a note nearby. If it names a Code Clue, pick up that note and read it in the Database, on the Collectibles tab under Cryptic Clues."
+    - name: "Enter the four digits"
+      text: "Set the four digits on the keypad and press the arrow to confirm."
 ---
 
-> [!INFO]
-> **Looking for redemption codes or gift codes?** See our [Division Resurgence Codes Guide](/guides/division-resurgence-codes/) for active promo codes, Twitch Drops, and how to redeem them.
+The Division Resurgence hides locked safes around Manhattan. The game calls them **encrypted crates**, and each one opens with a four-digit code. This page has every code players have found so far, **21 crates**, checked on December 8, 2026 after the Winter Blossom update. (Looking for promo codes to redeem? Those are in our [codes guide](/guides/division-resurgence-codes/).)
 
-> [!INFO] Update (October 2026)
-> None of Ubisoft's patch notes since we wrote this (Season 1 Phase 3, Season 2 Phase 1, Season 2 Phase 2) mention new encrypted crates, so the 21-of-33 picture still looks current. We cross-checked the table against the Fandom wiki's community map: 18 crates line up, and three (02, 10, and 14) disagree on location or clue, so those rows are now flagged as unconfirmed. Ubisoft has extended Season 2 Phase 2 until a "much bigger update later this year" ([details](/news/season-2-phase-2-extended/)), which is our best guess for when the missing 12 might turn up.
+## All 21 safe codes
 
-The Division Resurgence calls them **encrypted crates**, the community calls them safes, and either way they drop **superior gear, crafting materials, Phoenix Credits, and a chunk of progress toward the New York City Collector commendation**. There are 33 of them in total tied to the commendation. The community has mapped and decoded **21**. The other 12 are still being hunted.
+| # | Place | Code |
+|---|---|---|
+| [1](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-1) | [Christmas tree lobby, Clinton](#christmas-tree-lobby-safe-code-0115-crate-1-code-clue-05) | **0115** |
+| [2](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-2) | [School gym, Clinton](#school-gym-safe-code-7223-or-7723-not-verified-crate-2) | 7223 or 7723 (unverified) |
+| [3](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-3) | [School roof, Clinton](#school-roof-your-own-code-crate-3-code-clue-11) | **Yours** (Code Clue 11) |
+| [4](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-4) | [Autumn's Hope](#autumns-hope-safe-code-1883-crate-4) | **1883** |
+| [5](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-5) | [Lazarus Rest apartment](#lazarus-rest-apartment-safe-code-0616-crate-5-code-clue-07) | **0616** |
+| [6](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-6) | [Dante's Run clothing store](#dantes-run-clothing-store-safe-code-7716-crate-6) | **7716** |
+| [7](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-7) | [Times Square police station](#times-square-police-station-safe-code-1450-crate-7) | **1450** |
+| [8](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-8) | [Bridge by Dante's Run](#under-the-bridge-safe-code-1845-crate-8) | **1845** |
+| [9](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-9) | [Train car by Kerman Station](#train-car-safe-code-1124-crate-9-code-clue-09) | **1124** |
+| [10](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-10) | [Apartment by The Cavern](#apartment-north-east-of-the-cavern-0115-or-7223-not-verified-crate-10-code-clue-02) | 0115 or 7223 (unverified) |
+| [11](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-11) | [Spring Blossom Settlement](#spring-blossom-settlement-safe-code-3580-crate-11) | **3580** |
+| [12](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-12) | [The Cavern](#the-cavern-safe-code-your-own-crate-12-code-clue-08) | **Yours** (Code Clue 08) |
+| [13](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-13) | [Kerman Station](#kerman-station-safe-code-7069-crate-13) | **7069** |
+| [14](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-14) | [Oak Loch coffee shop](#oak-loch-coffee-shop-safe-code-1122-crate-14) | **1122** |
+| [15](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-15) | [Supermarket](#supermarket-safe-code-1987-crate-15) | **1987** |
+| [16](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-16) | [Base of Operations](#base-of-operations-safe-code-1350-crate-16) | **1350** |
+| [17](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-17) | [Statue with the book](#statue-safe-code-2010-crate-17) | **2010** |
+| [18](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-18) | [Locker lobby](#locker-lobby-safe-code-0078-crate-18) | **0078** |
+| [19](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-19) | [Evacuation camp tent](#evacuation-camp-tent-safe-code-1105-crate-19-code-clue-10) | **1105** |
+| [20](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-20) | [Store south of the camp](#store-south-of-the-evacuation-camp-your-own-code-crate-20-code-clue-04) | **Yours** (Code Clue 04) |
+| [21](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-21) | [Oak Loch restaurant](#oak-loch-restaurant-safe-code-0123-crate-21-code-clue-06) | **0123** |
 
-This page is the master list of everything that has been **confirmed by real players on video or by the mod-pinned community resource**, not invented by sites pretending they have the full set. We have flagged the codes that are static, the three that **change per character**, and the three where **community sources disagree**, so you do not waste five minutes typing the wrong digits and cursing your phone.
+Tap a place for the way there and the clue, or a crate number for its pin on our [interactive map](/division-resurgence-interactive-map/). The numbers are the community map's, Encrypted Crate 1 to 21.
 
-If you find one we missed, tell us and we will get it on here.
+- **Yours** means the code is different for every player. The Code Clue named beside it is a note you pick up, and it gives you your own.
+- **Unverified** means guides give two different codes for that crate and we have not opened it ourselves. Try both.
 
-## Quick Answer
+![The Division Resurgence map of Manhattan with all 21 known encrypted crates numbered, from Clinton in the north to Tenderloin in the south-east, and the safe houses, Spring Blossom Settlement and the Base of Operations labeled](/images/guides/division-resurgence-safe-codes-crate-map-numbered.webp "Every known encrypted crate on the game's map. Orange: one code for everyone. Blue: your own code. Grey: not verified yet. Each area below has a close-up.")
 
-- The **New York City Collector** commendation lists **33 encrypted crates**. As of late May 2026, the community has confirmed locations and codes for **21** of them.
-- **Three of those 21 have codes that are randomized per character.** Always read your own Code Clue collectible in the **Cryptic Clues** tab.
-- The other **18 codes are static** and should work for everyone, but three of them (**Crates 02, 10, and 14**) are flagged as unconfirmed because community sources disagree on the location or clue.
-- Rewards include **superior gear, crafting components, Phoenix Credits, and progress toward four exploration commendations** (Code Tracker, Detective's Journey, Decipherer, NYC Collector).
-- Season 1 Phase 2 (May 12, 2026) did not add new encrypted crates per the [official Ubisoft patch notes](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/3ygDDXxg6dv6aQD5MJvbKv/phase-2-starts-now-whats-new), and none of the patch notes since (through Season 2 Phase 2) mention new crates either. We haven't re-walked the map since May, so treat the list as current-as-far-as-we-know.
+## Code Clues 1 to 11
 
----
+Ten of the crates take their code from a **Code Clue**: a note you pick up near the crate. It lands in the **Cryptic Clues** collection on your Collectibles screen, which holds 11 notes. The crate's keypad names the one it wants by number.
 
-## How Encrypted Crates Work
+| Code Clue | Name | Opens |
+|---|---|---|
+| 01 | Insurance | [Crate 18](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-18): **0078** |
+| 02 | Wedding invitation card | [Crate 10](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-10): 0115 or 7223 |
+| 03 | Couple Reminder | Lies beside Code Clue 02 |
+| 04 | Missing boss | [Crate 20](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-20): **yours** |
+| 05 | Love at first sight | [Crate 1](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-1): **0115** |
+| 06 | Closed restaurant | [Crate 21](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-21): **0123** |
+| 07 | Memory helper | [Crate 5](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-5): **0616** |
+| 08 | Missing daughter | [Crate 12](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-12): **yours** |
+| 09 | Order at disposal | [Crate 9](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-9): **1124** |
+| 10 | Birthday gift | [Crate 19](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-19): **1105** |
+| 11 | Secret message | [Crate 3](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-3): **yours** |
 
-Each crate has a 4-digit combo. To open it, you need to:
+The names and the numbers 01, 02 and 04 to 11 are from the community map's notes on each crate. It lists Couple Reminder as an eleventh Cryptic Clue in the same apartment as the Wedding invitation card without giving it a number, and 03 is the only number left. Crate 10's code is one of the two unverified ones.
 
-1. **Find the crate** in the world (apartments, safe houses, settlements, shops, side streets).
-2. **Find the clue** in the immediate area. It is usually on a chalkboard, poster, store sign, notice board, neon sign, sticky note, or graffiti tag within a few meters of the crate.
-3. **For ten of the crates** the clue lives in a **Code Clue collectible** you pick up off the ground nearby. Once collected, the clue text shows up in your **Inventory > Collectibles > Cryptic Clues** menu.
-4. Type the combo into the keypad. Done.
+Ten of the eleven notes sit right at their crate. The exception is **Code Clue 08**: the community map pins Missing daughter beside the Autumn's Hope safe house, at the other end of the map from The Cavern, where its crate is.
 
-A handful of clues are intentionally fuzzy (date written in European format, low-resolution sign that could read 1883 or 1899). When in doubt, the codes on this page are the ones the community has actually opened the crate with.
+## How encrypted crates work
 
----
+**They are not on the in-game map.** Mobile Matters, which opened two of them, notes that the hidden safes show on neither the minimap nor the map. That is what the table, the numbered map above and the [interactive map](/division-resurgence-interactive-map/) are for.
 
-## The Commendation Rewards
+**The keypad gives you a hint.** Interact with a crate and the lock opens with four digits to set and a line of text. At the Base of Operations it reads "Look around for clues." (Mobile Matters). At the Oak Loch coffee shop it is a line about the owner's buy one get one promotion, which points at the ad on the wall. On a crate that needs a note, it names the note: the lock in the picture at the top of this page is The Cavern's, and it reads "Please find "Code Clue 08" in Database."
 
-Here is why crate hunting is worth your time beyond the loot inside, [per the mod-pinned Reddit community thread](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/):
+**Code Clues are read in the Database.** Picking up an artifact brings up a card with two buttons, **Go to the Database** and **Confirm**. The Database's Collectibles tab lists every collection, and the notes are under Cryptic Clues. From that screen you can also track an artifact you have not found yet: the in-game map rings it and your HUD counts down the distance. Our [collectibles guide](/guides/division-resurgence-collectibles-guide/) covers the other collections.
+
+![An agent picking up an artifact in The Division Resurgence: the card for the Handmade dreamcatcher in Hudson Yards with the buttons Go to the Database and Confirm, and +1000 Basic Credits and +1 Standard Metal Components listed above the agent](/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database.webp "Every artifact you pick up shows a card like this one, Code Clues included. Go to the Database opens the Collectibles screen, where the note can be read.")
+
+**Enter the four digits and press the arrow** to confirm.
+
+### Why a code doesn't work
+
+- **The crate is one of the three with a personal code.** Crates 3, 12 and 20 give every player a different code, so nobody else's digits will open yours. Read your own Code Clue 11, 08 or 04.
+- **The guide dropped or swapped a digit.** GamingOnPhone's list has 122 for the Oak Loch coffee shop. The keypad takes four digits and the code is 1122.
+- **The crate is one of the two nobody has settled.** For Crate 2 and Crate 10, guides give two different codes each. Both are listed here, and the clue in your own game decides.
+
+## Around the Base of Operations (crates 14 to 20)
+
+Seven crates sit within a short run of the NYC Base of Operations, which makes this the fastest stretch of the list.
+
+![Close-up of the Division Resurgence map around the Base of Operations in Pennsylvania Plaza with encrypted crates 14 and 15 to the north, 16 at the base, 17 and 18 to the east, 19 to the south-east and 20 to the south](/images/guides/division-resurgence-safe-codes-map-base-of-operations.webp "Crates 14 to 20 around the Base of Operations. The white dot under each number is the crate's spot.")
+
+### Base of Operations safe code: 1350 (Crate 16)
+
+Go inside the base. Right after the decontamination area, turn left and head straight to the bunk beds where agents are sleeping. The crate is next to the lockers there, and the code is on a note on the board beside it: **1350**. The keypad's hint here is "Look around for clues." (route and hint: Mobile Matters). [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-16).
+
+### Oak Loch coffee shop safe code: 1122 (Crate 14)
+
+From the Base of Operations fast travel point, turn right and go straight. The Oak Loch coffee shop is on your left, across the road from the supermarket, and the crate is inside near the sofas. The clue is an ad for a buy one get one promotion on the left wall, with **11.22** circled on it: the code is **1122** (Mobile Matters and Item Level Gaming, both April 3, 2026). [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-14).
+
+### Supermarket safe code: 1987 (Crate 15)
+
+The supermarket faces the Oak Loch coffee shop. The crate is on the left side near the counters, and the code is the year on the ad above it: **1987** (Item Level Gaming, GamingOnPhone). [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-15).
+
+### Statue safe code: 2010 (Crate 17)
+
+East of the Base of Operations, the crate sits next to a statue holding a book, right beside the Squab ECHO ([ECHO 02 on our map](/division-resurgence-interactive-map/#poi=echo-squab-echo-02)). The cover of the book reads **MMX**, the Roman numeral for **2010**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-17).
+
+### Locker lobby safe code: 0078 (Crate 18)
+
+From the statue, the next building to the east has a lobby with lockers. The code is **0078**: it is what Code Clue 01, Insurance, leads to, and it is shown in the open locker on the left. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-18).
+
+### Evacuation camp tent safe code: 1105 (Crate 19, Code Clue 10)
+
+From the Base of Operations fast travel point, turn left and go straight until you reach the evacuation camp (Item Level Gaming's route). The crate is inside the tent, and the note at the tent is **Code Clue 10, Birthday gift**. Its date reads the same either way round, the 11th of May or the 5th of November, so the code is **1105**. The community's list calls this the Serotentia tent near Madison Field Hospital. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-19).
+
+### Store south of the evacuation camp: your own code (Crate 20, Code Clue 04)
+
+One of the three personal codes. The crate is inside a store a short way south of the camp, and its note, **Code Clue 04, Missing boss**, is pinned right beside it. Read the note in the Database and enter the four digits it gives you. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-20).
+
+## Clinton and Autumn's Hope (crates 1 to 5)
+
+Four crates sit around the Lazarus Rest safe house, two of them at the school to its north-west, and a fifth is inside Autumn's Hope to the east.
+
+![Close-up of the Division Resurgence map of Clinton with encrypted crate 1 north of Lazarus Rest, crates 2 and 3 at the school to the north-west, crate 5 just south-west of Lazarus Rest and crate 4 at Autumn's Hope to the east](/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope.webp "Crates 1 to 5 in Clinton. Crates 2 and 3 are the same school: the gym and the roof.")
+
+### Lazarus Rest apartment safe code: 0616 (Crate 5, Code Clue 07)
+
+From Lazarus Rest, go down the stairs, out to the left, across the road and up the stairs of the apartment building. The building can be entered from its north or south side. The crate's note is **Code Clue 07, Memory helper**, and the code is **0616**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-5).
+
+### Christmas tree lobby safe code: 0115 (Crate 1, Code Clue 05)
+
+North of Lazarus Rest, look for the building with the green DINER sign. The crate is in the lobby on its right side, in front of a Christmas tree. Its note is **Code Clue 05, Love at first sight**, and the code is **0115**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-1).
+
+### School roof: your own code (Crate 3, Code Clue 11)
+
+One of the three personal codes. The crate is on the roof of the school north-west of Lazarus Rest, up a ladder. Pick up the note beside it, **Code Clue 11, Secret message**, and read your code in the Database. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-3).
+
+### School gym safe code: 7223 or 7723, not verified (Crate 2)
+
+The crate is inside the gym of the same school, and the community map says the code is on a note on the board. Guides disagree on the digits: the community's list as we first recorded it has **7223**, and allthings.how has **7723** for a crate it describes by its notice boards. The note is right there on the board, so go by what it says. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-2).
+
+### Autumn's Hope safe code: 1883 (Crate 4)
+
+The crate is in sight of the fast travel point, by the bar where Mullins stands. The code is the year on the neon sign behind the bar: **1883**. The sign is hard to read on low graphics settings (Item Level Gaming says it needs higher ones), and players have misread it as 1899 or 1893. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-4).
+
+While you are here: the community map pins **Code Clue 08, Missing daughter**, right beside this safe house. That is the note The Cavern's crate asks for.
+
+## Dante's Run, Kerman Station and Spring Blossom (crates 6, 8, 9, 11 and 13)
+
+The west side of the map: three crates are inside a safe house or the settlement, and two are a short run from one.
+
+![Close-up of the Division Resurgence map of Hell's Kitchen and Hudson Yards with encrypted crate 6 at Dante's Run, crate 8 to its south-east, crate 9 north of Kerman Station, crate 11 at Spring Blossom Settlement and crate 13 at Kerman Station](/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom.webp "Crates 6, 8, 9, 11 and 13 on the west side, from Dante's Run down to Kerman Station.")
+
+### Dante's Run clothing store safe code: 7716 (Crate 6)
+
+Leave the Dante's Run safe house through the exit into the store on its left side, a clothing store. The crate is behind the counter. The code is on an ad on the pillar in front of it: **7716**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-6).
+
+### Under the bridge safe code: 1845 (Crate 8)
+
+South-east of Dante's Run, a path runs under the bridge toward an underground garage. The crate is there, and the code is spray-painted on the wall above it: **1845**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-8).
+
+### Spring Blossom Settlement safe code: 3580 (Crate 11)
+
+From the settlement's fast travel point go straight, turn right, turn left and climb the stairs, then follow the path into the building at the top (Item Level Gaming's route). The crate is in that room and the code is written on the board on the wall: **3580**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-11).
+
+### Kerman Station safe code: 7069 (Crate 13)
+
+Go into the room next to the fast travel point. The crate is by the lockers, and the code is on a sticky note on the wall to its left: **7069** (Item Level Gaming). [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-13).
+
+### Train car safe code: 1124 (Crate 9, Code Clue 09)
+
+North of Kerman Station the railroad runs below street level. The crate is inside a green train car, and its note, **Code Clue 09, Order at disposal**, lies next to the car. The code is **1124**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-9).
+
+## Times Square and The Cavern (crates 7, 10 and 12)
+
+![Close-up of the Division Resurgence map of Times Square and the Garment District with encrypted crate 7 at the south entrance of Times Square, crate 12 at The Cavern safe house and crate 10 just north-east of it, beside the Dark Zone](/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern.webp "Crates 7, 10 and 12 on the east side, along the edge of the Dark Zone.")
+
+### Times Square police station safe code: 1450 (Crate 7)
+
+Fast travel to the South Entrance of Times Square and go into the police station on the corner. The code is written on the whiteboard: **1450**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-7).
+
+### The Cavern safe code: your own (Crate 12, Code Clue 08)
+
+One of the three personal codes. The crate is inside The Cavern safe house in the Garment District, and its keypad reads "Please find "Code Clue 08" in Database." Code Clue 08 is the Missing daughter note. The community map pins it beside Autumn's Hope, far to the north, though an older walkthrough has it to the right of the crate. If it is not there in your game, track it from the Collectibles screen. One guide (allthings.how) adds that some players get **9363** here. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-12).
+
+### Apartment north-east of The Cavern: 0115 or 7223, not verified (Crate 10, Code Clue 02)
+
+North-east of The Cavern, an apartment building can be entered from its east side. Follow the stairs up, take a right, and the crate is in the last room on the left. Two notes lie in this apartment: **Code Clue 02, Wedding invitation card**, which the community map names as the solution, and Couple Reminder. Guides disagree on the code: allthings.how lists **0115** for this apartment, and the walkthrough we first worked from gives **7223**. Read the Wedding invitation card in your Database and try the one it points to. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-10).
+
+## Tenderloin (crate 21)
+
+### Oak Loch restaurant safe code: 0123 (Crate 21, Code Clue 06)
+
+The last one is at the far south-east edge of the map, in Tenderloin. The three blocks in the bottom right corner are sealed off, so come in along the first street from the bottom of the map and look for the Oak Loch restaurant, near a sign of a handshake hanging over the street. The crate is inside, just outside the kitchen. Its note is **Code Clue 06, Closed restaurant**, and the code is **0123**. [On the map](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-21).
+
+## What the crates pay
+
+**Loot.** Mobile Matters opened two crates on April 3, 2026 and reported a skill mod from each, plus other rewards it does not list: an M32A1 Grenade Launcher Firmware (Field Mortar) from the Base of Operations crate and an Artillery Turret Chipset (Cooling System) from the Oak Loch coffee shop.
+
+**Commendations.** Opening crates counts toward four exploration commendations. The requirements and rewards below are from the community's list of the 21 crates:
 
 | Commendation | Requirement | Reward |
 |---|---|---|
 | **Code Tracker** | Open 5 encrypted crates | 2 points, 15 Phoenix Credits |
 | **Detective's Journey** | Open 10 encrypted crates | 3 points, 20 Phoenix Credits |
 | **Decipherer** | Open 21 encrypted crates | 4 points, 30 Phoenix Credits |
-| **New York City Collector** | Open 33 encrypted crates (plus a 42-artifact requirement) | 5 points, NYC Collector Title Card |
+| **New York City Collector** | Open 33 encrypted crates, plus 42 artifacts | 5 points, NYC Collector Title Card |
 
-The first 21 crates are worth **65 Phoenix Credits, 9 commendation points, and a noticeable chunk of progress** toward the Collector Title Card. Worth a clean sweep.
+The 21 known crates are enough for the first three: 65 Phoenix Credits in all. The fourth cannot be finished yet. Other free sources of Phoenix Credits are in our [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/).
 
-The 42-artifact piece is the other half of the NYC Collector lock. While you are out hunting crates, **pick up every Code Clue collectible you see** because they count toward both objectives.
+## The 12 crates nobody has found
 
----
+The developers put the number of encrypted crates at **33** on their April 2026 stream ([our summary](/news/april-developer-stream-summary/)), and the New York City Collector commendation asks for 33. Players have found 21. The community map still labels its crate list "WIP, 21/33", and its last revision is from July 15, 2026.
 
-## Every Known Encrypted Crate (Verified May 2026, Cross-Checked October 2026)
+No patch notes since have mentioned crates: not Season 1 Phase 2 or 3, not Season 2 Phase 1 or 2, and not the [Winter Blossom update](/patch-notes/winter-blossom-update/) of December 1, 2026. On the community thread, players report sweeping Chelsea, Hudson Yards and Tenderloin and checking Dark Zone landmarks without finding more. Nobody outside Ubisoft has said where the other 12 are, or whether they are in the game yet.
 
-We use the **patrikjuvonen community numbering** (Crate 01 through 21) because that thread is the mod-acknowledged master list. Locations come from on-screen video verification, most notably [Shiv's May 9, 2026 full walkthrough](https://www.youtube.com/watch?v=ljFeKCV0ZII) and [GCROCK's April video](https://www.youtube.com/watch?v=HjXUKlklXNE) showing each safe being entered.
+## Help us finish this page
 
-| Crate # | District / Location | Code | Clue Source | Status |
-|---|---|---:|---|---|
-| 01 | Clinton, north of Lazarus Rest (Christmas tree lobby) | **0115** | Code Clue 5 collectible | Static |
-| 02 | Garment District, apartment north of The Cavern (Fandom map: inside the school gym) | 7223 (unconfirmed) | Code Clue 2 collectible (Fandom map: a note on the board) | **Unconfirmed: sources disagree** |
-| **03** | Clinton, west of Lazarus Rest (post-it note location) | **Randomized** | Read your **Code Clue 11** | **Random** |
-| 04 | Autumn's Hope Safe House, reception | **1883** | "Established" year on sign behind Mullins | Static |
-| 05 | Clinton, near Lazarus Rest entrance | **0616** | Code Clue 7 collectible | Static |
-| 06 | Dante's Run Safe House clothing store | **7716** | Promotional poster on front of desk | Static |
-| 07 | Times Square south entrance, abandoned police station | **1450** | Whiteboard inside the station | Static |
-| 08 | South of Dante's Run, world-event area | **1845** | Spray-painted tag on a wall | Static |
-| 09 | Hudson Yards, abandoned train yard north of Kerman Station | **1124** | Code Clue 9 collectible | Static |
-| 10 | Apartment building entered from the east side (per the Fandom map) | Unconfirmed (our old 0115 entry duplicated Crate 01's code) | Code Clue 02 "Wedding invitation card" (per the Fandom map) | **Unconfirmed: sources disagree** |
-| 11 | Spring Blossom Settlement, top-floor back room | **3580** | Chalkboard to the right of the safe | Static |
-| **12** | Garment District, The Cavern Safe House | **Randomized** | Read your **Code Clue 8** | **Random** |
-| 13 | Kerman Station Safe House, locker area | **7069** | Sticky note pinned to side of lockers | Static |
-| 14 | Coffee shop with sofas across the street from BoO (we called it the Oak Lock store) | 1122 (unconfirmed) | Sign inside the store (Fandom map: an ad on a wall) | **Unconfirmed: sources disagree** |
-| 15 | Supermarket across from Oak Lock, back wall | **1987** | Sign hanging above the safe | Static |
-| 16 | NYC Base of Operations Dormitories | **1350** | Notice board paper in hallway | Static |
-| 17 | East side of Base of Operations, statue with Echo 02 | **2010** | Roman numerals (MMX) on book held by statue | Static |
-| 18 | East of BoO, building with lockers | **0078** | Code on a locker | Static |
-| 19 | Serotentia tent near Madison Field Hospital | **1105** | "Birthday Gift" Code Clue 10 collectible outside the tent | Static |
-| **20** | South alley off Serotentia route | **Randomized** | Read your **Code Clue 4** | **Random** |
-| 21 | Southeast NYC, near world events on the right side of the map | **0123** | Code Clue 6 collectible | Static |
+Two codes here are not verified, and one clue has two reported locations. If you have opened any of these, tell us in the comments below or through the [contact page](/contact/):
 
-**About the three flagged rows:** the Fandom wiki's community map uses the same 01 to 21 numbering and agrees with us on the other 18 crates, but not on these. Its Crate 10 (an apartment building with the Code Clue 02 "Wedding invitation card") sounds a lot like what we listed as Crate 02, so our 02 and 10 rows may be swapped, and our old Crate 10 code (0115) was identical to Crate 01's, which looks like a copy error. For Crate 14, our 1122 came from on-screen video, but the clue description doesn't match the map's. Until someone re-walks these three, the clue text in your own Cryptic Clues menu is the tiebreaker.
-
-**Sources for this list:**
-
-- [patrikjuvonen's 21 Encrypted Crates thread](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/) (mod-pinned community resource)
-- [The Division Fandom Wiki community map of NYC](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (cross-reference, CC BY-SA; same numbering, agrees on 18 of 21 crates)
-- [Shiv: All Secret Encrypted Crates Locations (May 9, 2026)](https://www.youtube.com/watch?v=ljFeKCV0ZII) (on-screen verification of every safe in order)
-- [GCROCK: ALL Locked Safe Locations & Codes](https://www.youtube.com/watch?v=HjXUKlklXNE) (on-screen entry of safes 4, 11, 13, 14, 15, 16, 19)
-- [Reddit: Safe code near Echo 02 (MMX statue)](https://www.reddit.com/r/thedivisionresurgence/comments/1sd1k3i/safe_code_near_echo_02/)
-- [GamingOnPhone Safes Guide](https://gamingonphone.com/guides/the-division-resurgence-safes-guide-all-safe-locations-and-codes-to-open-them/) (cross-reference)
-
----
-
-## Walkthrough: Quick BoO Cluster (5 Crates in 10 Minutes)
-
-This is the fastest cluster if you have just unlocked fast travel. Five crates (four static, one randomized) within a short walk of the **NYC Base of Operations**.
-
-### Crate 16: BoO Dormitories (Code 1350)
-
-Fast travel to **NYC Base of Operations**. Head inside to the **dormitories**. In the hallway, a piece of paper pinned to the notice board reads **1350**. The safe is just past the notice board.
-
-### Crate 14: Oak Lock Store (Code 1122, Unconfirmed)
-
-From the BoO entrance, take a right. The **Oak Lock store** (a small coffee shop with sofas on the map) is on your left. The safe is on the floor inside. The sign above the safe shows **1122**.
-
-Heads up: a few older guides list this as **122** which is a misread of a 3-digit combo. The keypad expects four digits, and the input GCROCK's video showed on screen was **1122**.
-
-**Unconfirmed:** the Fandom community map puts this crate's clue on an ad on a wall in the coffee shop, not on a sign above the safe. It also uses the name "Oak Loch" for a restaurant in the far east of the map (where it places Crate 21), so our "Oak Lock store" label may be a mix-up too. Read the clue in your own game before you commit.
-
-### Crate 15: Supermarket (Code 1987)
-
-Cross the street from Oak Lock and enter the supermarket. Back wall, on the floor. A sign hanging above the safe shows the year **1987**. That is your code.
-
-### Crate 19: Serotentia "Birthday Gift" Safe (Code 1105)
-
-From the BoO entrance, take a left and run down the street. You will pass the **Madison Field Hospital** area (yes, that Madison Field Hospital, the one from the original Division). Look for the **Serotentia tent**.
-
-Pick up the **Code Clue 10 collectible** on the ground just outside the tent first. It is titled **Birthday Gift** and the clue text reads "Tuesday 11th of May or 5th of November." Either reading gives you **1105**. The crate is just inside the tent on the floor.
-
-### Crate 20: Random Crate Near Serotentia (Code: Yours)
-
-There is one nearby crate in this cluster whose code rotates per character. Open **Inventory > Collectibles > Cryptic Clues**, find **Code Clue 4**, and your personal 4-digit answer is in the clue text. Yours will not match anyone else's, which is exactly the kind of thing that makes copy-paste guides useless and makes us write these.
-
----
-
-## Walkthrough: Safe House and Settlement Codes
-
-### Crate 11: Spring Blossom Settlement (Code 3580)
-
-Fast travel to **Spring Blossom Settlement**. Turn right out of spawn, take another right, and rappel up. Take a left and run into the back room. The code is on the **chalkboard on the right-hand wall**: **3580**. The crate is right there.
-
-This one has been verified across [GCROCK](https://www.youtube.com/watch?v=HjXUKlklXNE), [Shiv](https://www.youtube.com/watch?v=ljFeKCV0ZII), and a [Spring Blossom-specific walkthrough](https://www.youtube.com/watch?v=zkkHRCH9yk4). Always check the chalkboard in your game first because one creator noted "for some players it has been reported as different." The overwhelming majority report 3580.
-
-### Crate 04: Autumn's Hope Safe House (Code 1883)
-
-Fast travel to **Autumn's Hope**. The crate is in the reception area near the NPC **Mullins**. The clue is the "Established" year on the sign behind the desk.
-
-Fair warning: depending on your graphics settings the year can look like **1899** or **1893**. One Reddit user tried 1899 and the safe rejected it. The right answer is **1883**, confirmed on video.
-
-### Crate 06: Dante's Run Safe House (Code 7716)
-
-Fast travel to **Dante's Run**. Exit through the side door near the mannequin into the attached **clothing store**. The crate is behind the checkout desk. Walk around to the front and read the **promotional poster**: **7716**.
-
-### Crate 13: Kerman Station Safe House (Code 7069)
-
-Fast travel to **Kerman Station**. Exit the spawn room and head straight into the locker area. A yellow sticky note pinned to the side of the lockers shows **7069**. The crate is right next to them.
-
-If you saw this safe house called "Curban Station" in a video, that was a transcription error. In-game it is Kerman Station.
-
-### Crate 12: The Cavern Safe House (Randomized)
-
-Fast travel to **The Cavern** in the Garment District. This is one of the three crates with a **randomized code**. Pick up the **Code Clue 8** collectible to the right of the crate, then open **Inventory > Collectibles > Cryptic Clues** and read your personal solution. Some early guides claim a static code for this safe. Those are wrong because the most recent on-screen walkthrough explicitly confirms it varies per character.
-
----
-
-## Walkthrough: Clinton and North Map Crates
-
-### Crate 05: Clinton (Code 0616)
-
-Teleport to **Lazarus Rest Safe House**. Run down the stairs, exit to the left, then straight across the road and up another set of stairs. The crate is right there. The code comes from **Code Clue 7**: **0616**.
-
-### Crate 03: Clinton, West of Lazarus Rest (Randomized)
-
-From Lazarus Rest, head west. Climb the ladder. The crate is here and the code is on a **post-it note** nearby that is **different for every player**. Pick up the artifact to the right after you climb up and check **Code Clue 11** in your Cryptic Clues menu.
-
-### Crate 01: Clinton, North End (Code 0115)
-
-Continue north from the Crate 03 area to a lobby. The crate sits beneath a **Christmas tree** inside. **Code Clue 5** is the source. Code: **0115**.
-
----
-
-## Walkthrough: Hudson Yards and Hell's Kitchen
-
-### Crate 09: Abandoned Train Yard, North of Kerman (Code 1124)
-
-After grabbing Kerman Station, head north to the abandoned train yard. The crate is here. Source is **Code Clue 9**. Code: **1124**.
-
-### Crate 08: South of Dante's Run (Code 1845)
-
-Teleport to a world event south of Dante's Run if you have one active, otherwise run there. Down the slope. The code is **spray-painted on the wall in plain sight**: **1845**.
-
-### Crate 07: Times Square Abandoned Police Station (Code 1450)
-
-Teleport to the south entrance of Times Square. Head into the abandoned police station. The crate is right there with the code on the **whiteboard**: **1450**.
-
----
-
-## Walkthrough: Garment District and Statue Echo
-
-### Crate 02: Apartment North of The Cavern (Code 7223, Unconfirmed)
-
-After hitting The Cavern, head up just north of it into an apartment building. Keep following the stairs up, take a right, and the crate is in the last room on the left. **Code Clue 2** is the source. Code: **7223**.
-
-**Unconfirmed:** the Fandom community map describes Crate 02 as a school gym with the code on a note on the board, and lists an apartment crate with Code Clue 02 as Crate 10. So this crate may be numbered wrong on our end. Either way, the Code Clue 2 text in your Cryptic Clues menu is the tiebreaker.
-
-### Crate 17: Statue with Echo 02 (Code 2010)
-
-East side of the Base of Operations. The crate sits next to a **statue holding a book**, which is also the location of Echo 02. The book displays **MMX**, which is **2010** in standard digits. The hint is usually highlighted with a red circle in-game, per the [Reddit thread](https://www.reddit.com/r/thedivisionresurgence/comments/1sd1k3i/safe_code_near_echo_02/).
-
-### Crate 18: Building With Lockers East of BoO (Code 0078)
-
-Run back out to the street from Crate 17, take a right, and head into the next building. The code is **0078**, displayed inside one of the lockers.
-
-### Crate 21: Southeast Map Edge (Code 0123)
-
-The last crate is in the bottom-right corner of the NYC map, in the world-event area. **Code Clue 6** is the source. Code: **0123**. Crack this and you have your **Decipherer** commendation locked in.
-
----
-
-## The Three Random Crates: How to Solve Yours
-
-If a code on another guide did not work for you, this is almost always why. **Three of the 21 known crates have a different code for every character.**
-
-The random crates are **03, 12, and 20** on the patrikjuvonen community map.
-
-To get your personal code:
-
-1. Open the in-game menu.
-2. Go to **Inventory > Collectibles > Cryptic Clues**.
-3. Read the clue text for the matching Code Clue number:
-   - Random Crate **03** reads from **Code Clue 11**.
-   - Random Crate **12** reads from **Code Clue 8** (this is The Cavern safe house crate).
-   - Random Crate **20** reads from **Code Clue 4**.
-4. The 4-digit answer is in your clue text. Plug it in.
-
-Yes, this is a little awkward. No, it doesn't appear to be a bug. It looks deliberate, presumably so guides like ours cannot fully solve the game for you. We respect that, while also providing this guide.
-
----
-
-## The Missing 12 Crates
-
-The **New York City Collector** commendation requires **33 crates**. The community has mapped **21**. That leaves **12 unaccounted for**, and per the [patrikjuvonen footnote](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/) the commendation also lists **other requirements** beyond the crate count, so the gap might not even be a clean "12 more crates to find."
-
-Theories that have been investigated:
-
-- **Dark Zone POIs.** DezarothAU on Reddit checked three DZ landmarks looking for a clean 1:1 match. No luck.
-- **All in the same district.** patrikjuvonen has swept Chelsea, Hudson Yards, and Tenderloin without finding the remaining 12.
-
-What we suspect but cannot confirm:
-
-- The commendation may count other collectibles (echoes, artifacts) toward the 33 total.
-- Some crates may unlock with later mission progression or future patches.
-- Crates may be tied to seasonal areas not yet released. The [Season 1-3 Roadmap](/news/season-1-2-3-roadmap/) promised a major story expansion with Season 3 "this winter," and on October 21 Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) until a "much bigger update later this year." That bigger update is the next place to look.
-
-What we know is **not** the issue: Phase 2 of Season 1 (May 12, 2026) did not add encrypted crates, per [Ubisoft's Phase 2 patch notes](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/3ygDDXxg6dv6aQD5MJvbKv/phase-2-starts-now-whats-new), and none of the patch notes since (Season 1 Phase 3, Season 2 Phase 1, Season 2 Phase 2) mention new crates either. As far as we know, the 21 of 33 split is still the live state of the game.
-
-**If you find a crate that is not on this list, share the location and code in the [r/thedivisionresurgence subreddit](https://www.reddit.com/r/thedivisionresurgence/) or tag us so we can verify and update.**
-
----
-
-## Tips Before You Start Crate Hunting
-
-- **Pick up every Code Clue collectible you see** even if you are not at the safe yet. They go straight into your Cryptic Clues menu and stay there. Picking them all up also counts toward the **NYC Collector** artifact requirement (you need 42 artifacts total).
-- **Run cluster routes**, not single crate trips. The five around the BoO can be done in one short loop.
-- **Use Pulse Scanning** to highlight interactive objects through walls, including crates and clue collectibles.
-- **Check your graphics settings** if a sign looks blurry. Bumping shadow quality up one tick and disabling motion blur makes the Autumn's Hope sign far easier to read.
-- **Do not extract from the Dark Zone with a half-finished cryptic clue and expect it to count.** It is the Code Clues in your collectibles menu that progress the crate, not the loot you carry out.
-- **Keep coming back.** The latest content drop is [Season 2 Phase 2](/patch-notes/season-2-phase-2/), which Ubisoft has [extended](/news/season-2-phase-2-extended/) until a "much bigger update later this year." None of the patch notes so far mention new crates or clues, but the missing 12 have to be somewhere, so keep an eye on that update.
+- **Crate 2**, the school gym: is the note on the board 7223 or 7723?
+- **Crate 10**, the apartment north-east of The Cavern: 0115 or 7223?
+- **Code Clue 08**, Missing daughter: beside Autumn's Hope, or in The Cavern?
+- Any crate that is not on this list.
 
 ---
 
 **Related Reading:**
-- [Interactive Map with every crate pinned](/division-resurgence-interactive-map/)
-- [All 13 SHD Crate Locations](/guides/division-resurgence-shd-crate-locations/)
-- [All 24 ECHO Locations](/guides/division-resurgence-echo-locations/)
-- [Division Resurgence Codes](/guides/division-resurgence-codes/)
-- [Division Resurgence Error Codes](/guides/division-resurgence-error-codes/)
-- [Division Resurgence Device Compatibility](/guides/division-resurgence-device-compatibility/)
-- [Patch 1.2.1 Notes](/patch-notes/patch-1-2-1/)
-- [Season 2 Phase 2 Patch Notes](/patch-notes/season-2-phase-2/)
-- [Season 1-3 Roadmap](/news/season-1-2-3-roadmap/)
+- [Interactive map with every crate pinned](/division-resurgence-interactive-map/)
+- [Collectibles: artifacts, audio logs and comms](/guides/division-resurgence-collectibles-guide/)
+- [All 13 SHD crate locations](/guides/division-resurgence-shd-crate-locations/)
+- [All 24 ECHO locations](/guides/division-resurgence-echo-locations/)
+- [Division Resurgence codes](/guides/division-resurgence-codes/)
+- [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/)
+- [Winter Blossom patch notes](/patch-notes/winter-blossom-update/)
 
 **Sources:**
-- [Reddit: Here are 21 collectible encrypted crates (patrikjuvonen, mod-pinned)](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/)
-- [Reddit: Safe Codes I've found so far (NoInteraction6701)](https://www.reddit.com/r/thedivisionresurgence/comments/1sc4h27/safe_codes_ive_found_so_far/)
-- [Reddit: Safe code near Echo 02 (MMX statue)](https://www.reddit.com/r/thedivisionresurgence/comments/1sd1k3i/safe_code_near_echo_02/)
-- [Reddit: What is the password for this safe in Autumn's Hope](https://www.reddit.com/r/thedivisionresurgence/comments/1pego13/what_is_the_password_for_this_safe_in_the_autumn/)
+- [Reddit: Here are 21 collectible encrypted crates (patrikjuvonen)](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/), the community's list and the commendations
+- [The Division Wiki (Fandom): interactive map of New York City](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (community map, CC BY-SA; crate numbers, locations, clue names and the position of each Cryptic Clue; last revised July 15, 2026)
 - [YouTube: Shiv, All Secret Encrypted Crates Locations (May 9, 2026)](https://www.youtube.com/watch?v=ljFeKCV0ZII)
 - [YouTube: GCROCK, ALL Locked Safe Locations & Codes](https://www.youtube.com/watch?v=HjXUKlklXNE)
-- [YouTube: Spring Blossom School Safe Code](https://www.youtube.com/watch?v=zkkHRCH9yk4)
-- [GamingOnPhone: Division Resurgence Safes Guide](https://gamingonphone.com/guides/the-division-resurgence-safes-guide-all-safe-locations-and-codes-to-open-them/)
-- [Ubisoft: Phase 2 Starts Now - What's New](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/3ygDDXxg6dv6aQD5MJvbKv/phase-2-starts-now-whats-new)
-- [The Division Fandom Wiki Interactive NYC Map](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (community map, CC BY-SA; used to cross-check crate locations and clues in October 2026)
+- [Mobile Matters: NYC Base of Operations Safe Code and Location (April 3, 2026)](https://mobilematters.gg/guides/gaming/division-resurgence-nyc-base-of-operation-safe-code-location) (the route, the keypad hint, the loot, and that safes are not on the map)
+- [Mobile Matters: Oak Loch Coffee Shop Safe Code and Location (April 3, 2026)](https://mobilematters.gg/guides/gaming/division-resurgence-oak-loch-coffee-shop-safe-code-location) (the buy one get one ad with 11.22 circled, the loot)
+- [Item Level Gaming: ALL Locked Safe Locations & Codes So Far (April 3, 2026)](https://itemlevel.net/all-locked-safe-locations-codes-so-far-in-the-division-resurgence/) (routes for eight crates)
+- [allthings.how: The Division Resurgence Safe Codes and Locations (updated August 6, 2026)](https://allthings.how/?p=100713) (the second code for crates 2 and 10, and 9363 at The Cavern)
+- [GamingOnPhone: The Division Resurgence Safes Guide (April 21, 2026)](https://gamingonphone.com/guides/the-division-resurgence-safes-guide-all-safe-locations-and-codes-to-open-them/)
+- [Reddit: Safe code near Echo 02](https://www.reddit.com/r/thedivisionresurgence/comments/1sd1k3i/safe_code_near_echo_02/) (the statue's MMX)
+- [Reddit: What is the password for this safe in Autumn's Hope](https://www.reddit.com/r/thedivisionresurgence/comments/1pego13/what_is_the_password_for_this_safe_in_the_autumn/)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (no mention of encrypted crates)

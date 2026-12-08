@@ -118,6 +118,11 @@ const guides = defineCollection({
     // first published (used for datePublished and the homepage feed); lastUpdated = last material update
     publishDate: z.coerce.date().optional(),
     lastUpdated: z.coerce.date(),
+    // The day the whole guide was last checked against the game and its sources and brought up to date. Editing a
+    // post never changes lastUpdated (CLAUDE.md: it orders the guides list), so a guide that was really re-checked
+    // says so here instead: the page shows "Checked: <date>" beside "Last updated", and search engines get this
+    // date as the page's modified date. It orders nothing.
+    reviewed: z.coerce.date().optional(),
     tags: z.array(z.string()),
     description: z.string(),
     author: z.string().optional(),
@@ -148,6 +153,9 @@ const guides = defineCollection({
     // upload date, so a video without one is embedded with no markup.
     videoUploadDate: uploadDate,
     videoDuration: z.string().optional(),
+    // Where the video goes when the answer should come first: the id of a heading in the guide. The video is then
+    // placed right before that heading instead of above the article (GuideLayout). Leave it out for the usual spot.
+    videoBefore: z.string().optional(),
     sources: z.array(z.string()).optional(),
   }),
 });

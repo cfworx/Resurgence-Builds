@@ -195,6 +195,8 @@ Before publishing ANY post (build, guide, or news), every item below must be che
 
 - [ ] **`title`** - Under 45 characters (site appends " · Resurgence Builds" automatically)
 - [ ] **`description`** - Under 150 characters, keyword-rich
+- [ ] **`reviewed`** (guides, optional) - The day the whole guide was re-checked and brought up to date, when that is later than `lastUpdated`. Editing never changes `lastUpdated` (CLAUDE.md), so this is how a re-checked guide says so: the page shows "Checked: <date>" and search engines get it as the modified date. It changes no list order. Only set it after a real, full check.
+- [ ] **`videoBefore`** (guides, optional) - The id of a heading. The video then sits right before that heading instead of above the article, for guides whose answer (a table of codes, say) should be the first thing on the page.
 - [ ] **`featuredImage`** - Path to image in `/public/images/`, filename uses keyword-dashes (e.g., `division-resurgence-vanguard-scout-build.png`)
 - [ ] **`imageAlt`** - Descriptive alt text with keywords (for AI parsers and image search)
 - [ ] **`shareTitle`** - Short, punchy title for X/Reddit share cards

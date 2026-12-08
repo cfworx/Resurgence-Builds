@@ -108,13 +108,19 @@ const NYC_CAT = {
 const SERVICE_NAME = { '14': 'Dark Zone Vendor', '15': 'Stash', '17': 'Specialization Quartermaster', '18': 'Equipment Improvement Station', '19': 'Gear Crafting Station', '20': 'Weapon Crafting Station', '21': 'Vendor' };
 const DZ_CAT = { '1': 'safe_house', '2': 'dz_gate', '3': 'dz_contaminated', '4': 'dz_extraction', '5': 'dz_landmark', '6': 'dz_leader', '7': null };
 
-/* Encrypted crate codes from our Safe Codes guide, only where the guide and the
-   community map agree on the clue. Crates 02, 10 and 14 are left without a code
-   because sources disagree. */
+/* Encrypted crate codes from our Safe Codes guide, only where the guide's sources and the
+   community map agree on the crate and its clue. Crate 14 (the Oak Loch coffee shop) got its
+   code on December 8, 2026: three guides give 1122 and one describes the clue the map names
+   (an ad on the wall, with 11.22 circled). Crates 02 and 10 stay without a code because guides
+   give two different ones for each; CRATE_NOTES says which, so the popup is still useful. */
 const CRATE_CODES = {
   1: '0115', 3: 'Randomized (read Code Clue 11)', 4: '1883', 5: '0616', 6: '7716', 7: '1450', 8: '1845',
-  9: '1124', 11: '3580', 12: 'Randomized (read Code Clue 08)', 13: '7069', 15: '1987', 16: '1350',
+  9: '1124', 11: '3580', 12: 'Randomized (read Code Clue 08)', 13: '7069', 14: '1122', 15: '1987', 16: '1350',
   17: '2010', 18: '0078', 19: '1105', 20: 'Randomized (read Code Clue 04)', 21: '0123',
+};
+const CRATE_NOTES = {
+  2: 'Not verified: guides give 7223 or 7723. The code is on a note on the board in the gym.',
+  10: 'Not verified: guides give 0115 or 7223. Read your Wedding invitation card clue.',
 };
 
 /* ---------- Build ---------- */
@@ -257,7 +263,7 @@ for (const g of merged) {
   } else if (cat === 'encrypted_crate') {
     const n = Number((/Encrypted Crate (\d+)/.exec(g.name) || [])[1]);
     if (n && CRATE_CODES[n]) extra.code = CRATE_CODES[n];
-    if (n && !CRATE_CODES[n]) extra.codeNote = 'Code not listed: community sources disagree on this crate. Read the clue in-game.';
+    if (n && !CRATE_CODES[n]) extra.codeNote = CRATE_NOTES[n] || 'Code not listed: community sources disagree on this crate. Read the clue in-game.';
     extra.crateNumber = n || undefined;
   } else if (cat === 'instance') {
     if (insideInstances[g.name]) extra.inside = insideInstances[g.name];
