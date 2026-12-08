@@ -52,11 +52,15 @@ own yet. Link it both ways with the pages named in its notes.
    videos titled with "Hostile Nest" or a nest's name.
 7. `needs: footage` **Deadlock build** (build). A creator video that opens a full loadout with Deadlock equipped (gear,
    talents, attributes, specialization). Ask the owner for videos titled "Deadlock build".
-8. `needs: footage` **Demolitionist build after the Winter Blossom buff** (build). Loadout and skill screens from a
-   creator's video; the buff runs we have show none. Ask for videos titled "Demolitionist build".
+8. `needs: footage` **Demolitionist cards for the Jackpot build** (update, not a new post). The December 8 build page
+   (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
+   attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
+   Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
 
 ## Done
 
+- 2026-12-08: Demolitionist build after the Winter Blossom buff (from GGReborn's December 8 video, in a session with
+  the owner): https://resurgencebuilds.com/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/
 - 2026-12-07: Main Mission Playlist guide (written in a session with the owner, from GGReborn's December 7 video):
   https://resurgencebuilds.com/guides/division-resurgence-main-mission-playlist-guide/
 - 2026-12-06: Horde Experiment, dates, rewards and how to join:

@@ -61,7 +61,7 @@ You and your squad hold a position against waves of enemies that get harder each
 - **Where to find it:** the patch notes place it in a **Horde tab in the Events Center** (which, for now, labels it "Horde Mode").
 - **The map:** "an iconic Division map", the patch notes say. Ubisoft hasn't named it.
 
-![Horde Experiment early gameplay footage in The Division Resurgence: an agent with an assault rifle advances past sandbags toward a cloud of smoke where level 42 enemies charge, with the objective Enemy wave 2/20 and a 00:07 timer](/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp "Wave 2 of 20 in Ubisoft's early footage. The enemies are level 42; the agent is level 40.")
+![Horde Experiment early gameplay footage in The Division Resurgence: an agent with an assault rifle advances past sandbags toward a cloud of smoke where level 42 enemies charge, with the objective Enemy wave 2/20 and a 00:07 timer](/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight.webp "Wave 2 of 20 in Ubisoft's early footage. The enemies are level 42; the agent is level 40.")
 
 One detail from that footage: the enemies' health bars read **level 42** against the agent's 40, so expect the mode to push past your level.
 

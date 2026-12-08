@@ -149,6 +149,74 @@
   "small": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-418.webp",
   "thumb": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-thumb.webp"
  },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1200.webp": {
+  "width": 1200,
+  "height": 468,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-1200.webp": {
+  "width": 1200,
+  "height": 613,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-1200.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-thumb.webp"
+ },
  "/images/builds/division-resurgence-four-shell-double-barrel-vanguard-build-ggreborn-loadout-1200.webp": {
   "width": 1200,
   "height": 542,

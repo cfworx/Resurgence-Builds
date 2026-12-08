@@ -91,7 +91,7 @@ A few things follow from the text itself:
 
 ## Targeted Loot
 
-![The Targeted Loot picker in The Division Resurgence's Main Mission Playlist: a Lost Equipment card reading When looting, the chance of obtaining a Light Machine Gun is increased, with Owned: 0, beside a grid of six weapon classes and gear pieces under Select Targeted Loot](/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1200.webp "The Targeted Loot picker: weapon classes on top, gear pieces below.")
+![The Targeted Loot picker in The Division Resurgence's Main Mission Playlist: a Lost Equipment card reading When looting, the chance of obtaining a Light Machine Gun is increased, with Owned: 0, beside a grid of six weapon classes and gear pieces under Select Targeted Loot](/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker.webp "The Targeted Loot picker: weapon classes on top, gear pieces below.")
 
 Tap the Targeted Loot slot and pick one **weapon class** or one **gear piece**. The card says what you get: "When looting, the chance of obtaining a Light Machine Gun is increased." Ubisoft calls it "our first introduction of targeted loot for equipment", and says quality and quantity go up with difficulty and the number of modifiers.
 
@@ -99,7 +99,7 @@ It works the way it reads. GGReborn ran Heroic with **body armor** targeted, the
 
 ## What a Heroic run pays
 
-![The Mission Completed screen in The Division Resurgence after Chinatown Rescue on Heroic in 09:54: 250 Pass XP, a level 40 T2 assault rifle, a T2 body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads, crafting materials, +6800 Specialization XP and +58739 XP](/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp "Chinatown Rescue on Heroic with three modifiers, solo, in 09:54.")
+![The Mission Completed screen in The Division Resurgence after Chinatown Rescue on Heroic in 09:54: 250 Pass XP, a level 40 T2 assault rifle, a T2 body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads, crafting materials, +6800 Specialization XP and +58739 XP](/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown.webp "Chinatown Rescue on Heroic with three modifiers, solo, in 09:54.")
 
 GGReborn's December 7 run is the clearest example we have: **Chinatown Rescue, Heroic, all three modifiers, solo, 09:54.** The end screen paid:
 

@@ -51,7 +51,7 @@ The Winter Blossom update went live on **December 1, 2026**, after a maintenance
 - **HE Munitions, Cluster Grenades:** tighter spread so the explosions can overlap, and damage up from **15% to 40%** of base grenade damage.
 - Fixed the **Demolitionist and Bulwark Signature Abilities** not using the stats of your equipped weapon.
 
-Season 2 Phase 2 cut Demolitionist cooldowns ([those notes](/patch-notes/season-2-phase-2/)); this patch raises the damage. The Seeker Mine is the big winner: its level 40 hit went from 2,281 to 6,845. Our builds that lean on these skills are the [Demolitionist Glass Cannon](/builds/demolitionist-glass-cannon-build-pveenjoyer/) (Seeker Mine and Artillery Turret), [Noise Complaint](/builds/noise-complaint-skill-radius-demolitionist-build/) and [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/) (the turret is its switch). Their DPS numbers were measured before this patch, so the new ones come from the game.
+Season 2 Phase 2 cut Demolitionist cooldowns ([those notes](/patch-notes/season-2-phase-2/)); this patch raises the damage. The Seeker Mine is the big winner: its level 40 hit went from 2,281 to 6,845. Our builds that lean on these skills are the [Demolitionist Glass Cannon](/builds/demolitionist-glass-cannon-build-pveenjoyer/) (Seeker Mine and Artillery Turret), [Noise Complaint](/builds/noise-complaint-skill-radius-demolitionist-build/) and [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/) (the turret is its switch). Their DPS numbers were measured before this patch, so the new ones come from the game. The first loadout recorded after it is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), from December 8.
 
 ### Weapon talents
 

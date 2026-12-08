@@ -57,6 +57,8 @@ AgentHuntzman calls the character Attributes screen "your best friend throughout
 ![SannoNYC's loadout stats in The Division Resurgence while he holds his Double Barrel shotgun: Power Score 26.32k, Firepower 2.68k, Toughness 498, Engineering 215, DPS 483.31k, Armor 11,614, Health 136,148](/images/guides/division-resurgence-stats-sheet-double-barrel-in-hand.webp "Double Barrel in hand: 11,614 Armor, 136,148 Health.")
 ![The same loadout while he holds his First Wave Vector 45 ACP: Power Score 26.32k, Firepower 2.80k, Toughness 521, Engineering 233, DPS 450.59k, Armor 13,194, Health 137,230](/images/guides/division-resurgence-stats-sheet-vector-in-hand.webp "Vector in hand: 13,194 Armor, 137,230 Health. Frames from his video.")
 
+A Signature Ability weapon counts as its own thing. In [GGReborn's Demolitionist run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=151s) his Health reads 150,976 with his Lightweight M4 out, 129,292 with his First Wave Vector 45 ACP out and 125,705 once the M32A1 Grenade Launcher is in his hands, lower than with either gun. More on that loadout in our [Demolitionist Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
+
 By what they do, the stats fall into three groups:
 
 | Group | What's in it | Who should live here |
@@ -228,6 +230,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [SannoNYC: The Division Resurgence Vanguard Build (YouTube)](https://www.youtube.com/watch?v=RVgOTMB4B8o) (the sheet changing with the gun in hand; Performer II and Emergency Measures II; Close Quarters Menace at five of five)
 - [PYM GameCat: Tactical Pharma Build & Tactics (YouTube)](https://www.youtube.com/watch?v=-yH8RNiWBKQ) (Multitasking II at 0:22, Deep Focus II at 0:49)
 - [SannoNYC: The Division Resurgence Vanguard Build 2026 (YouTube)](https://www.youtube.com/watch?v=0c6ZAYPDsEE) (the same build later, with its full skill attributes at 0:25)
+- [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (Health with each gun and with the M32A1 launcher in hand, at 0:01, 2:31 and 2:41)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)
