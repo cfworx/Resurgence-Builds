@@ -48,6 +48,28 @@ hand. It replaced the GitHub (Giscus) comments on October 31, 2026.
   a comment the review hasn't approved yet. Approved comments can't be hidden by reports, only re-reviewed.
 - **Blocks:** visitors listed in `blocked_visitors` can still post, but their comments are held for review.
 
+## Keeping the keyboard in the box
+
+Ads load and refresh in frames, and a frame (or the ad script's video player) can take keyboard focus by itself: the
+reader clicks in the comment box, starts typing and the keys stop arriving until they click again. The owner hit this
+on December 8, 2026. Our own code never drops focus (tested live with the ad script blocked), so the comment form
+guards its two fields (`Comments.astro`, at the end of the script):
+
+- When the name or comment field loses focus to a frame, to an ad box or to nothing at all, and the reader did not
+  press Tab or Escape, use a keyboard shortcut, or click or tap somewhere else, focus goes straight back with the
+  cursor where it was.
+- Focus that moves to any other control on the page is left alone (that is the reader, or a screen reader). So is a
+  click inside a frame the pointer is resting on, unless the reader typed in the last second and a half. On phones
+  and tablets, focus dropping to nothing is left alone too, because that is what the keyboard's Done button does.
+- If focus is taken again within a second of being put back, the guard lets it go, so it can never fight a frame
+  in a loop.
+- Each restore sends one Google Analytics event, `comment_focus_restored`, with `taken_by` set to `frame`, `ad` or
+  `nothing`. No text and nothing about the reader. It tells us how often ads do this and which kind.
+
+Test it after any change to the form: `npm run build`, then `python3 tests/browser/comment-focus-guard.py` (18
+checks: simulated thefts, and the cases where the reader moves on purpose). We do not load real ads in automated
+browsers, so the test plays the thief itself.
+
 ## Statuses
 
 | Column | Meaning |

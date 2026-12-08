@@ -257,6 +257,71 @@
         submitEl.disabled = false;
       });
     });
+
+    // Keeping the keyboard in the box. Ads load and refresh in frames, and a frame (or the ad script's video
+    // player) can take keyboard focus without the reader doing anything: you click in the box, start typing and
+    // the keys stop arriving. Our own code never does that (tested with the ad script off), so when one of the
+    // two fields loses focus to a frame, to an ad box or to nothing at all, and the reader did not press Tab or
+    // Escape, use a shortcut, or click or tap somewhere else, focus goes straight back with the cursor where it
+    // was. Focus that moves to any other control on the page is left alone: that is the reader (or a screen
+    // reader) going there. And if focus is taken again within a second of being put back, we let it go.
+    (function () {
+      var HOLD = 700;          // ms: a key press or click this recent explains a blur
+      var AD = '#fixed_container_bottom, .mv-ad-box, [class*="universalPlayer"], [class*="adhesion"], [data-google-query-id], [id^="google_ads_iframe"]';
+      var lastKey = 0, lastDown = 0, downOnField = false, lastTyped = 0, lastRestore = 0;
+      // Phones and tablets: the keyboard's own Done button drops focus to nothing with no key or tap the page
+      // can see, so "nothing has focus" is only treated as taken where a mouse is the main pointer.
+      var touchFirst = false;
+      try { touchFirst = window.matchMedia('(pointer: coarse)').matches; } catch (e0) {}
+      function isField(el) { return el === nameEl || el === bodyEl; }
+      document.addEventListener('keydown', function (e) {
+        var t = Date.now();
+        // AltGr types characters on many keyboards and reports Ctrl+Alt: that is typing, not a shortcut.
+        var altGr = !!(e.getModifierState && e.getModifierState('AltGraph'));
+        var shortcut = (e.ctrlKey || e.metaKey || e.altKey) && !altGr;
+        if (e.key === 'Tab' || e.key === 'Escape' || shortcut || (e.key === 'Enter' && e.target !== bodyEl)) lastKey = t;
+        else if (isField(e.target)) lastTyped = t;
+      }, true);
+      ['pointerdown', 'mousedown', 'touchstart'].forEach(function (type) {
+        document.addEventListener(type, function (e) { lastDown = Date.now(); downOnField = isField(e.target); }, { capture: true, passive: true });
+      });
+      // 'frame', 'ad' or 'nothing' when focus was taken from the field; '' when the reader moved it.
+      function takenBy(field) {
+        if (!field.isConnected || field.disabled || document.hidden) return '';
+        if (document.querySelector('dialog[open]')) return '';
+        var a = document.activeElement;
+        var nothing = !a || a === document.body || a === document.documentElement;
+        var frame = !nothing && a.tagName === 'IFRAME';
+        var ad = false;
+        if (!nothing && !frame) { try { ad = !!a.closest(AD); } catch (e) {} }
+        if (!nothing && !frame && !ad) return '';
+        if (nothing && touchFirst) return '';
+        var t = Date.now();
+        if (t - lastKey < HOLD) return '';
+        if (t - lastDown < HOLD && !downOnField) return '';
+        // The pointer resting on that frame or ad box means the reader may have clicked inside it, which this
+        // page cannot see. Typing a moment ago rules a click out.
+        if ((frame || ad) && t - lastTyped > 1500) { try { if (a.matches(':hover')) return ''; } catch (e2) {} }
+        return frame ? 'frame' : ad ? 'ad' : 'nothing';
+      }
+      function restore(field, tries) {
+        var by = takenBy(field);
+        if (!by) {
+          // Moved in the page by another script: look again once it is back in place.
+          if (!field.isConnected && tries > 0) setTimeout(function () { restore(field, tries - 1); }, 120);
+          return;
+        }
+        var t = Date.now();
+        if (t - lastRestore < 1000) return;
+        lastRestore = t;
+        try { field.focus({ preventScroll: true }); } catch (e) { field.focus(); }
+        // Counts how often this happens and what took the focus (no text, no personal data).
+        try { if (typeof gtag === 'function') gtag('event', 'comment_focus_restored', { taken_by: by }); } catch (e3) {}
+      }
+      [nameEl, bodyEl].forEach(function (field) {
+        field.addEventListener('blur', function () { setTimeout(function () { restore(field, 3); }, 0); });
+      });
+    })();
   })();
 </script>
 
