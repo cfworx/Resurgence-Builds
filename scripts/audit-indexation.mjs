@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { checkPath } from '../lib/comments.mjs';
+import { KINDS, checkKind, checkItem } from '../lib/votes.mjs';
 
 const SITE = 'https://resurgencebuilds.com';
 const dist = path.resolve('dist');
@@ -381,6 +383,42 @@ check('Amazon affiliate links are marked rel="sponsored"', notSponsored.length =
   `${notSponsored.length} affiliate links without rel="sponsored"`);
 notSponsored.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Affiliate links: ${affiliateLinks} on ${affiliatePages.size} pages (ID ${AMAZON_TAG || 'not set'})`);
+
+/* ── 9. Comment and vote boxes ───────────────────────────── */
+// The comment box and the "rank this" box are drawn by the layouts, but the server decides which pages may use
+// them (lib/comments.mjs checkPath, lib/votes.mjs KINDS). When the two disagree the reader sees a form that
+// answers "Comments aren't open on this page" (the review pages did, from November 15 to December 8, 2026: they
+// use the Guide layout and /reviews/ was missing from the server's list). So every box in the built site is
+// checked against the server's own rules here.
+
+console.log('\n=== 9. Comment and vote boxes ===');
+const commentsRefused = [];
+const votesRefused = [];
+let commentBoxes = 0;
+let voteBoxes = 0;
+for (const p of allPages) {
+  const htmlPath = path.join(dist, p.slice(1), 'index.html');
+  const html = pageHtmlMap.get(p) || (fs.existsSync(htmlPath) ? fs.readFileSync(htmlPath, 'utf8') : '');
+  if (!html) continue;
+  if (/<section\b[^>]*\sdata-comments[\s>]/.test(html)) {
+    commentBoxes++;
+    if (checkPath(p) !== p) commentsRefused.push(p);
+  }
+  for (const m of html.matchAll(/<section\b[^>]*\sdata-tv\s[^>]*>/g)) {
+    voteBoxes++;
+    const kind = checkKind((m[0].match(/\sdata-kind="([^"]*)"/) || [])[1]);
+    const item = checkItem((m[0].match(/\sdata-id="([^"]*)"/) || [])[1]);
+    const target = kind && item ? KINDS[kind](item) : null;
+    if (!target || !allPages.includes(target)) votesRefused.push(`${p} (${m[0].slice(0, 120)})`);
+  }
+}
+check('Every page with a comment box is one the comment server accepts', commentsRefused.length === 0,
+  `${commentsRefused.length} pages show a comment box the server refuses (add the section to PATH_RE in lib/comments.mjs)`);
+commentsRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+check('Every vote box names an item the vote server accepts', votesRefused.length === 0,
+  `${votesRefused.length} vote boxes the server refuses (see KINDS in lib/votes.mjs)`);
+votesRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+console.log(`  Comment boxes: ${commentBoxes} (${commentsRefused.length} refused). Vote boxes: ${voteBoxes} (${votesRefused.length} refused)`);
 
 /* ── Summary ─────────────────────────────────────────────── */
 

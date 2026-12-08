@@ -66,10 +66,11 @@ test('hasLink catches links, emails and spam domains but not normal text', () =>
 
 test('checkPath only accepts real comment sections', () => {
   for (const p of ['/builds/tech-aegis-engineering-build-tampishach/', '/news/angry-joe-division-resurgence-response/',
-    '/guides/division-resurgence-beginner-guide/', '/patch-notes/season-2-phase-2/']) {
+    '/guides/division-resurgence-beginner-guide/', '/patch-notes/season-2-phase-2/',
+    '/reviews/gamesir-g8-plus-division-resurgence/']) {
     assert.equal(checkPath(p), p);
   }
-  for (const p of ['/builds/', '/builds/x', '/builds/../etc/passwd/', '/Builds/x/', '/database/weapons/m4/', '/builds/a_b/',
+  for (const p of ['/builds/', '/reviews/', '/builds/x', '/builds/../etc/passwd/', '/Builds/x/', '/database/weapons/m4/', '/builds/a_b/',
     '/builds/x/?q=1', '/builds/x/#c', "/builds/x'/", '/builds/-x/', '/builds/x-/', `/builds/${'a'.repeat(200)}/`, null, 7]) {
     assert.equal(checkPath(p), null, String(p));
   }
