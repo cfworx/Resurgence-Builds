@@ -34,6 +34,7 @@ sources:
   - '<a href="https://help.backbone.com/hc/en-us/articles/40397813174039-Can-I-use-headphones-with-the-Backbone-One" target="_blank" rel="noopener noreferrer">Backbone help center</a> (headphone jack, phone compatibility)'
   - 'Controller roundups: <a href="https://www.wired.com/story/best-mobile-gaming-controllers/" target="_blank" rel="noopener noreferrer">WIRED</a> (May 8, 2026), <a href="https://www.techradar.com/gaming/best-mobile-controllers" target="_blank" rel="noopener noreferrer">TechRadar</a> (April 9, 2026), <a href="https://www.tomsguide.com/best-picks/best-mobile-game-controllers" target="_blank" rel="noopener noreferrer">Tom''s Guide</a> (May 1, 2026), <a href="https://www.ign.com/articles/best-phone-controller" target="_blank" rel="noopener noreferrer">IGN</a> (February 6, 2026), <a href="https://www.gamesradar.com/best-mobile-controller/" target="_blank" rel="noopener noreferrer">GamesRadar</a> (November 12, 2026)'
   - '<a href="https://www.youtube.com/watch?v=leZcmMuO5ik" target="_blank" rel="noopener noreferrer">TikTokAndy: BEST 2-Finger Mobile Settings</a>, YouTube, December 5, 2026 (the Controller Mapping tab at 31:55)'
+  - '<a href="https://www.youtube.com/watch?v=BwUHynx-D_k" target="_blank" rel="noopener noreferrer">TeleKey: This is Disappointing | The Division Resurgence</a>, YouTube, December 2026 (the Controller Mapping tab on the PC version at 5:04)'
   - '<a href="https://www.techradar.com/gaming/the-division-resurgence-review" target="_blank" rel="noopener noreferrer">TechRadar: The Division Resurgence review</a>, May 10, 2026'
 ---
 
@@ -105,9 +106,9 @@ Then open the game. With our pad connected, the HUD showed controller prompts.
 
 ## The game's controller settings
 
-![The Controller Mapping tab in The Division Resurgence settings: an Xbox-style controller with LT Aim, LB Combat Skill 1, LB plus RB Derived Skills, RT Fire, RB Combat Skill 2, Map, Agent Menu, Sprint (Toggle) on L3, Switch Weapons on Y, Climb/Vault on B, Enter Cover on A, and Combat Skill 3 and Grenade on the D-pad](/images/guides/division-resurgence-controller-default-button-map.webp "The Controller Mapping tab, from TikTokAndy's settings video.")
+![The Controller Mapping tab in The Division Resurgence settings: an Xbox-style controller with every button labeled. LT Aim, LB Combat Skill 1, LB plus RB Derived Skills, RT Fire, RB Combat Skill 2, Map, Agent Menu, Sprint (Toggle) on L3, Switch Weapons on Y, Climb/Vault on B, Enter Cover on A, Reload/Interact on X, Melee on R3, and Combat Skill 3, Grenade, Chat and Medical Kit on the four D-pad directions](/images/guides/division-resurgence-controller-mapping-tab-full-layout.webp "The whole Controller Mapping tab, here on the PC version (TeleKey's video). The phone version shows the same layout.")
 
-The settings screen has a Controller section with two tabs, **Controller Mapping** and **Controller Sensitivity**. The mapping tab shows this layout:
+The settings screen has a Controller section with two tabs, **Controller Mapping** and **Controller Sensitivity**. The mapping tab shows this layout, the same on the phone version ([TikTokAndy's settings video](https://www.youtube.com/watch?v=leZcmMuO5ik)) and the PC version ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=304s)):
 
 | Button | Action |
 |---|---|
@@ -116,7 +117,10 @@ The settings screen has a Controller section with two tabs, **Controller Mapping
 | LB | Combat Skill 1 |
 | RB | Combat Skill 2 |
 | LB + RB | Derived Skills |
-| D-pad | Combat Skill 3, Grenade, Chat and Quick Wheel/Emotes (Hold), Medical Kit, one per direction |
+| D-pad up | Combat Skill 3 |
+| D-pad left | Grenade |
+| D-pad down | Chat, Quick Wheel/Emotes (Hold) |
+| D-pad right | Medical Kit |
 | L3 | Sprint (Toggle) |
 | R3 | Melee, Switch between 1st Person and 3rd Person while aiming |
 | A | Enter Cover, Switch Between Cover |
@@ -126,7 +130,7 @@ The settings screen has a Controller section with two tabs, **Controller Mapping
 | View button | Map |
 | Menu button | Agent Menu, Accept invite (Hold) |
 
-The screen we have shows the layout but not whether you can change it, so we can't say yet whether buttons can be remapped. Generic Settings also has a **Preferred UI Mode** switch (Dynamic, Keyboard & Mouse or Controller). Every other setting, and one player's full touch setup, is in our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/).
+Neither video changes a button on this tab, so we can't say yet whether controller buttons can be remapped in the game. Keyboard keys can: the PC version's key list, and how rebinding behaves, is in the [PC guide](/guides/division-resurgence-steam-pc-guide/#pc-controls-every-key-binding). Generic Settings also has a **Preferred UI Mode** switch (Dynamic, Keyboard & Mouse or Controller). Every other setting, and one player's full touch setup, is in our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/).
 
 ## PC and Steam Deck
 

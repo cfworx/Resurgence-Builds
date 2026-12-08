@@ -272,6 +272,35 @@ def main(out):
     sheet(wb, 'Armory Gear', ['Name', 'Slot', 'Armory Tier', 'Season', 'Gear Sets', 'Set Family', 'Gear Sets Note',
                               'Recording', 'Seconds'], ag)
 
+    # ---- Weapon cards: RPM, magazine and handling numbers read off a weapon's own card
+    wc = load('weapon-cards.json')
+    armory = {r['Name']: r for r in rows_csv('armory-weapons.csv')}
+    wc_rows = []
+    for c in wc['cards']:
+        wc_rows.append([c['name'], c['class'], c['armoryTier'], c['rpm'], c['magazine'], None, None, None, None, None,
+                        'Build-Making Database card', f"{wc['recording']} at {c['seconds']} s", None])
+    seen = {}
+    for c in wc.get('footageCards', []):      # one row per weapon: the fullest card wins, the copies are listed in the note
+        seen.setdefault(c['name'], []).append(c)
+    fs = wc.get('footageSource', {})
+    for name, cs in seen.items():
+        full = max(cs, key=lambda c: sum(k in c for k in ('accuracy', 'reloadSpeed', 'optimalRange', 'movementSpeed', 'stability')))
+        pick = lambda k: next((c[k] for c in [full] + cs if k in c), None)
+        copies = '; '.join(f"{c['quality']} Level {c['level']} at {c['timestamp']}" for c in cs)
+        wc_rows.append([name, full['class'], full['armoryTier'], full['rpm'], full['magazine'], pick('accuracy'), pick('reloadSpeed'),
+                        pick('optimalRange'), pick('movementSpeed'), pick('stability'), 'Fresh copy, no weapon mods',
+                        f"{fs.get('creator', '')} {fs.get('videoId', '')}: {copies}",
+                        ' '.join(c['note'] for c in cs if c.get('note')) or None])
+    for w in wc.get('loadoutRpm', {}).get('weapons', []):
+        if any(r[0] == w['name'] for r in wc_rows):
+            continue
+        a = armory.get(w['name'], {})
+        wc_rows.append([w['name'], a.get('Class'), a.get('Armory Tier'), w['rpm'], None, None, None, None, None, None,
+                        'Level 50 copies in creator loadouts (RPM only)', '; '.join(w['readings']), None])
+    sheet(wb, 'Weapon Cards', ['Name', 'Class', 'Armory Tier', 'RPM', 'Magazine', 'Accuracy', 'Reload Speed', 'Optimal Range',
+                               'Movement Speed', 'Stability', 'Read From', 'Where', 'Note'], wc_rows,
+          widths={'Where': 60, 'Read From': 34})
+
     # ---- What the database cards don't show: creator readings and the recalibration fix
     cr = [[r['Topic'], r['Item'], r['Reading'], r['Creator'], r['Video Date'], r['Timestamp'], r['URL'], r['Note']]
           for r in rows_csv('creator-readings.csv')]
@@ -317,6 +346,9 @@ def main(out):
         ('Bonus Attributes', 'The 24 Weapon/Gear Bonus Attributes with the card\'s description.'),
         ('Armory Weapons', 'Every weapon in the Armory (86 standard, 6 exotic) with its tier page and damage type.'),
         ('Armory Gear', 'Every gear piece in the Armory (72) with its tier page and the sets it carries.'),
+        ('Weapon Cards', 'RPM and magazine (and, on fresh copies with no mods, Accuracy, Reload Speed, Optimal Range, Movement '
+                         'Speed and Stability) read off a weapon\'s own card: four from the Build-Making Database, four from a new '
+                         'account\'s first hours, seven RPM-only from level 50 loadouts. A blank cell means not read yet.'),
         ('Creator Readings', 'On-screen values from creator videos and the owner\'s screenshots that the database cards don\'t '
                              'show: rank II values, upgraded and level 50 OS Protocols, inventory counters and more, with the '
                              'video and timestamp.'),

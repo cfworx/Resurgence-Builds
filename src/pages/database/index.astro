@@ -133,7 +133,8 @@ const olderStamp =
   osProtocols.filter((p: any) => !p.verifiedInGame).length +
   skillModCombos.filter((m: any) => !m.verifiedInGame).length +
   weaponTalents.filter((t: any) => !t.verifiedInGame).length +
-  standardWeapons.filter((w: any) => OLD_STAT_KEYS.some((k) => w[k])).length +
+  // (stats read off a weapon card since the May import carry statsRead and count as checked)
+  standardWeapons.filter((w: any) => !w.statsRead && OLD_STAT_KEYS.some((k) => w[k])).length +
   backpackTalents.filter((t: any) => !t.verifiedInGame).length +
   bodyArmorTalents.filter((t: any) => !t.verifiedInGame).length +
   gearSetEffects.filter((g: any) => !g.verifiedInGame).length +

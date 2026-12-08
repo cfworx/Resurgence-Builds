@@ -43,7 +43,7 @@ Open the agent menu (the panel with Character, Store, Armory and the rest) and t
 | Sound | Sound Settings and Advanced Sound Settings |
 | Graphics | Graphics Settings |
 
-A keyboard and mouse icon sits between Controller and Sound; it isn't opened in the video. **Quick Settings** repeats the options people change most from the other tabs, so you can set cover, Auto-ADS, ADS View, Aim Assist, Gyro and vaulting there in one place.
+A keyboard and mouse icon sits between Controller and Sound; it isn't opened in the video. On the PC version it holds two tabs, Keyboard + mouse Mapping and Mouse Sensitivity, and the full key list is in our [PC guide](/guides/division-resurgence-steam-pc-guide/#pc-controls-every-key-binding). **Quick Settings** repeats the options people change most from the other tabs, so you can set cover, Auto-ADS, ADS View, Aim Assist, Gyro and vaulting there in one place.
 
 **Unstuck** sits in the bottom right corner of the settings screens. If your agent is stuck in an animation or in the world, it resets you with a short loading screen. It has a cooldown: right after TikTokAndy used it, the button read Unstuck(155s) and counted down.
 

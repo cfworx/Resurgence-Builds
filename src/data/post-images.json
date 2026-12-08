@@ -1009,6 +1009,30 @@
   "small": "/images/guides/division-resurgence-beginner-guide-new-york-street-480.webp",
   "thumb": "/images/guides/division-resurgence-beginner-guide-new-york-street-thumb.webp"
  },
+ "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1200.webp": {
+  "width": 1200,
+  "height": 609,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1200.webp"
+   ],
+   [
+    1538,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1538.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-480.webp",
+  "thumb": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-thumb.webp"
+ },
  "/images/guides/division-resurgence-best-pve-dps-builds-damage-numbers-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -1123,26 +1147,6 @@
   "small": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-480.webp",
   "thumb": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-thumb.webp"
  },
- "/images/guides/division-resurgence-controller-default-button-map-880.webp": {
-  "width": 880,
-  "height": 455,
-  "srcset": [
-   [
-    480,
-    "/images/guides/division-resurgence-controller-default-button-map-480.webp"
-   ],
-   [
-    800,
-    "/images/guides/division-resurgence-controller-default-button-map-800.webp"
-   ],
-   [
-    880,
-    "/images/guides/division-resurgence-controller-default-button-map-880.webp"
-   ]
-  ],
-  "small": "/images/guides/division-resurgence-controller-default-button-map-480.webp",
-  "thumb": "/images/guides/division-resurgence-controller-default-button-map-thumb.webp"
- },
  "/images/guides/division-resurgence-controller-guide-gamesir-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -1166,6 +1170,30 @@
   ],
   "small": "/images/guides/division-resurgence-controller-guide-gamesir-480.webp",
   "thumb": "/images/guides/division-resurgence-controller-guide-gamesir-thumb.webp"
+ },
+ "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1200.webp": {
+  "width": 1200,
+  "height": 744,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1200.webp"
+   ],
+   [
+    1490,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1490.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-480.webp",
+  "thumb": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-thumb.webp"
  },
  "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-1200.webp": {
   "width": 1200,
@@ -1416,6 +1444,30 @@
   "small": "/images/guides/division-resurgence-error-codes-fix-guide-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-error-codes-fix-guide-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-events-center-an-agents-journey-1200.webp": {
+  "width": 1200,
+  "height": 476,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-events-center-an-agents-journey-480.webp",
+  "thumb": "/images/guides/division-resurgence-events-center-an-agents-journey-thumb.webp"
  },
  "/images/guides/division-resurgence-exotic-sealed-caches-armory-exotics-1200.webp": {
   "width": 1200,
@@ -1678,6 +1730,30 @@
   "small": "/images/guides/division-resurgence-pc-emulator-comparison-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-pc-emulator-comparison-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1200.webp": {
+  "width": 1200,
+  "height": 744,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1200.webp"
+   ],
+   [
+    1490,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1490.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-480.webp",
+  "thumb": "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-thumb.webp"
  },
  "/images/guides/division-resurgence-phoenix-credits-gift-store-1200.webp": {
   "width": 1200,
@@ -2068,6 +2144,30 @@
   ],
   "small": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-480.webp",
   "thumb": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-thumb.webp"
+ },
+ "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1200.webp": {
+  "width": 1200,
+  "height": 827,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1200.webp"
+   ],
+   [
+    1480,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1480.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp",
+  "thumb": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-thumb.webp"
  },
  "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-1200.webp": {
   "width": 1200,

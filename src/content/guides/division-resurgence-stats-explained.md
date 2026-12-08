@@ -197,7 +197,7 @@ Weapons deal **Blast, Shredding or Piercing** damage, and enemies with colored a
 ## Gear tiers, item level and mods
 
 - **Tiers:** T0 (story gear), T1 (the main build tier) and T2 (endgame) are separate from rarity and level. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers where each drops.
-- **Item level:** your agent caps at 40, but gear can be upgraded up to 10 levels above you (AgentHuntzman), so item level 50 at 40. The last ten levels need purple Superior materials.
+- **Item level:** your agent caps at 40, but gear can be upgraded past you, to item level 50 at 40. Each item's upgrade screen shows the cap for your level ("Upgrade Cap"), and the Upgrade Station says it rises with Character Level. The last ten levels need purple Superior materials.
 - **Mods:** since Season 2 Phase 1, new weapon mods have their **main stat values increased by 100%** and **attribute bonus values reduced by 25%**, and their bonus pool includes Weapon Damage, Skill Intensity, Headshot Damage and Weapon and Skill Critical Damage. Gear mods gained Health, Armor, crit, multi-shot and skill rolls in the same patch. Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the details.
 - **Tactical Augmentation Modules** add the biggest late-game stat jumps, up to +100% Health and Armor on a gear piece by creator readings. See our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 

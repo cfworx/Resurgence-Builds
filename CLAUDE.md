@@ -15,7 +15,9 @@ from the owner (Cory) and override anything older in those files.
   `research/build-database/` (the "spreadsheet": JSON and CSV per section). Builds, the Build Planner and the database
   pages must agree with it. `node scripts/check-rolls.mjs` (part of `npm run build`) checks every build sheet, "these
   roll it too" swap list and planner link against those lists. Lines like "the only X that rolls Y" or "Z can't roll it"
-  are checked by hand against the same data before they ship.
+  are checked by hand against the same data before they ship. A fixed copy seen in the game with a talent outside its
+  model's list (the tutorial's blue Military 416 comes with Target Acquisition) goes in `src/data/roll-exceptions.json`,
+  which the weapon's and the talent's pages both show; the lists themselves stay as the game's Source lists have them.
 - When a claim can't be checked yet, say less rather than guess.
 - Write for readers: use the game's names (no notes correcting what a creator called something) and leave out how we
   worked something out from a screenshot unless the reader needs it.

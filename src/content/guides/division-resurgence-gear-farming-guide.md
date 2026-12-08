@@ -148,7 +148,7 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 
 ## What to Upgrade, and When
 
-- **Before level 40:** Oldfartsgaming upgrades freely to item level 40. AgentHuntzman is more careful: in April he upgraded a set once, when its bonus was what he needed, after running out of resources in the beta. Items can go up to 10 levels above your own level, he says.
+- **Before level 40:** Oldfartsgaming upgrades freely to item level 40. AgentHuntzman is more careful: in April he upgraded a set once, when its bonus was what he needed, after running out of resources in the beta. Items can go up to 10 levels above your own level, he says; that holds at 40 (item level 50), but the cap starts lower: a new account at character level 2 read "Upgrade Cap: Level 3", and the Upgrade Station says the cap rises with Character Level.
 - **At level 40:** take your keepers to 50. That stretch needs the purple materials (he names Superior Metal Components and Superior Fabric), which mostly come from repeating Heroic missions.
 - **What's a keeper?** Oldfartsgaming's answer for his skill build: a tier one piece from the right set, with Engineering (his core stat) and at least one skill-related stat. When one drops, upgrade it as high as you can. Everything else waits. Our [endgame tips](/guides/division-resurgence-endgame-tips/) have his full list.
 

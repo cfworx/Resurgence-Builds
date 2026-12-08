@@ -12,6 +12,7 @@ import DbIcon from '../../../components/DbIcon.astro';
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
 import talentSources from '../../../data/weapon-talent-sources.json';
+import rollExceptionData from '../../../data/roll-exceptions.json';
 import standardWeapons from '../../../data/standard-weapons.json';
 import exoticWeapons from '../../../data/exotic-weapons.json';
 
@@ -38,6 +39,8 @@ const siteUrl = 'https://resurgencebuilds.com';
 const sources: { name: string; classOrder: string[]; weapons: { name: string; slug: string; class: string; tier: string }[] } | undefined =
   (talentSources as any).talents[slug];
 const sourcesRecorded = new Date(`${(talentSources as any).checked}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
+// A copy seen in the game that carries this talent although its model isn't on the Source list (a fixed item, not a roll).
+const rollExceptions = ((rollExceptionData as any).exceptions as any[]).filter((e) => e.talent === slug);
 // Every standard weapon has its own page.
 const pagedWeapons = new Set((standardWeapons as any[]).map((w) => w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')));
 const classPlural: Record<string, string> = { 'Assault Rifle': 'Assault rifles', SMG: 'SMGs', LMG: 'LMGs', 'Marksman Rifle': 'Marksman rifles', Rifle: 'Rifles', Shotgun: 'Shotguns' };
@@ -147,6 +150,9 @@ const talentLd = {
         <section class="talent-sources" aria-labelledby="talent-sources-title">
           <h2 id="talent-sources-title" class="talent-sources__title">Weapons That Can Roll {talent.name}</h2>
           <p class="talent-sources__lead">{sources.weapons.length} weapons in {sourceGroups.length} {sourceGroups.length === 1 ? 'class' : 'classes'}, at every rarity. A weapon that isn't listed can't roll {talent.name} (the game's Source list, recorded {sourcesRecorded}).</p>
+          {rollExceptions.map((e: any) => (
+            <p class="talent-sources__lead">One fixed copy sits outside the list: {e.what} comes with {talent.name} ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). The <a href={`/database/weapons/${e.weapon}/`} style="color: var(--accent);">{e.weaponName}</a> is not on the game's list, and we have not seen the talent on any other copy of it.</p>
+          ))}
           {sourceGroups.map((g) => (
             <div class="talent-sources__group">
               <h3 class="talent-sources__class">{classPlural[g.cls]} <span>{g.weapons.length}</span></h3>

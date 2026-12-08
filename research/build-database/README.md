@@ -64,8 +64,8 @@ formulas) is built by `tools/make_workbook.py OUT.xlsx`.
 - `armory-gear.json` / `.csv`: every gear piece in the Armory (72: 12 each for holster, gloves, backpack, knee pads, body armor
   and mask), with its tier page and the gear sets it can roll (`gearSets`), plus the piece family (`gearSetFamily`, A to D)
   it belongs to.
-- `creator-readings.json` / `.csv`: 41 on-screen readings from creator videos (checked 2026-10-31) that the database
-  screens don't show: rank II talent values, the top tier of three skill mod sets (the database lists the lowest), level 50
+- `creator-readings.json` / `.csv`: 392 on-screen readings from creator videos (checked 2026-12-08; 41 when this list was
+  first written on 2026-10-31) that the database screens don't show: rank II talent values, the top tier of three skill mod sets (the database lists the lowest), level 50
   OS Protocols and talent upgrade steps, a weapon mod card, a gear blueprint's talent grid, how a loadout screen marks each
   piece's gear set, Tactical Augmentation Module
   tracks per gear piece, inventory counters, focus core stats, and activity rules. Each row has the creator, video,
@@ -80,8 +80,15 @@ formulas) is built by `tools/make_workbook.py OUT.xlsx`.
   in `2026-10-29_11-33-53`, 14 by eye in `Screen_Recording_20261029_131044`. They confirm the position naming and name the
   extra tiles.
 - `weapon-cards.json`: the four standard weapon cards opened from Source lists (ACE 52, Military MK46, M12, Tavor TS12), with
-  the RPM and magazine size each card shows. The database shows those two stats only on a weapon's card, so the other
-  standard weapons' magazines aren't recorded yet.
+  the RPM and magazine size each card shows, and (`footageCards`, December 8, 2026) the cards of fresh copies with no weapon
+  mods in TeleKey's first-hours video: Military 416, Naval MP5, M700 and PP-19, which also show Accuracy, Reload Speed,
+  Optimal Range and Movement Speed (and Stability on a Blueprint screen). The database shows RPM and magazine only on a
+  weapon's card, so the other standard weapons' magazines aren't recorded yet. `loadoutRpm` lists the RPM read off level 50
+  copies in creator loadouts (seven more weapons); their magazines are left out because an extended magazine mod changes the
+  number on the card. The site copy is the stat fields in `src/data/standard-weapons.json`, each with a `statsRead` note
+  (`footage`, `database` or `loadouts`).
+- `src/data/roll-exceptions.json` (site data, no research copy): copies seen in the game with a talent outside their model's
+  Source list. One so far: the tutorial's blue Military 416 carries Target Acquisition (TeleKey's video, December 6, 2026).
 - `recalibration-fixes.json`: the four guns (First Wave Vector 45 ACP, RPD, M700 Carbon, M700) whose recalibration pulled
   talents from the wrong pool until Season 2 Phase 1 fixed it. Copies recalibrated before then can carry a talent outside
   their pool, as GGReborn's First Wave Vector does with Fully Charged, so the planner shows those as a note, not a warning,

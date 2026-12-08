@@ -114,3 +114,22 @@ menus are cropped past his name where it shows.
 | `dark-zone-pve-snow-contaminated-bag-15.webp` | PYM GameCat `p3fvs2P1kso` 4:40 | Dark Zone PvE in snow, the agent with the yellow contaminated bag; HUD counter 3/15, timer 15:32. Cropped to y 0 to 960 (leaves out the chat). | |
 | `dark-zone-pve-restricted-area-sign.webp` | PYM GameCat `p3fvs2P1kso` 9:12 | WARNING RESTRICTED AREA DEADLY FORCE AUTHORIZED sign, Feat achieved: Enemy Leader Killer, counter 13/15. Cropped to y 0 to 960 (leaves out the chat). | |
 | `chinatown-holiday-lights-fight.webp` | PYM GameCat `rPqYUyO9F_o` 1:00 | Chinatown Rescue on Heroic: a fight under strings of holiday lights and snowflakes across the street (festive decorations after Winter Blossom). Cropped to y 0 to 960 (leaves out the chat). | |
+
+## telekey-first-hours-2026-12/
+
+From TeleKey's "This is Disappointing | The Division Resurgence" (`BwUHynx-D_k`), the video file the owner sent on December 8,
+2026: a new PC account's first hours (the mail on screen is dated December 6). 1920 x 1080. His TV-head avatar sits at the
+bottom left of every frame (about x 160 to 410, y 775 to 1080) and his name shows on the inventory and Agent Menu screens, so
+every frame here is cropped right of or above them. Never use his commentary or the video's title as a caption. Five more
+frames from this video are in `masters/guides/` (see `README.md`).
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `military-416-blueprint-weapon-attributes-mods.webp` | 13:04 | The blue Military 416 on its Blueprint screen: Accuracy 50, Reload Speed 2.2s, Optimal Range 23m, Movement Speed 52, Stability 50 and four empty mod slots (1920 x 745). | Military 416 database page (`public/images/weapons/military-416-blueprint-weapon-attributes.webp`, 1600 wide) |
+| `military-416-inventory-card-target-acquisition.webp` | 11:06 | The inventory with the blue Military 416's card open: Level 1, Power Score 377, RPM 750, MAG 30, Target Acquisition; tabs Mods 0/700 and Equipment 3/300 (1270 x 880). The mouse cursor sits on the talent text. | |
+| `jtf-quartermaster-shop-free-military-416.webp` | 10:25 | The JTF Quartermaster's Purchase tab: the blue Military 416 at 0 credits with the tooltip "Select this Weapon, a higher quality version of your currently equipped Assault Rifle.", green T0 weapons at 1,200 (1300 x 1030). Cursor on the tile. | |
+| `upgrade-panel-level-1-to-2-upgrade-cap-level-3.webp` | 11:24 | The upgrade panel: Level 1 to Level 2, "Upgrade Cap: Level 3", Power Score 377 to 385, cost 120 credits and one material (1130 x 1020). | |
+| `level-up-military-416-level-2.webp` | 11:29 | The "Level Up" screen: the Military 416 on the bench, "Level up to Level 2", Power Score 385, Blast Damage 126 (1920 x 770). | |
+| `main-mission-2-starts-solo-or-team-dialog.webp` | 14:08 | The "Main Mission 2 Starts" dialog with Solo Start and Team Matchmaking (1040 x 540). Cursor on the text. | |
+| `agents-reporting-for-duty-8-day-login-event.webp` | 8:53 | The 8-Day Login Event: days 3 to 8 (ACOG Scope (4x), Regular SHD Key, Phoenix Credits x160, Navy parade). Days 1 and 2 are behind the avatar, so the crop starts at x 575 and cuts the agent art (1325 x 1040). | |
+| `pc-quick-settings-entering-cover-ads-view-aim-assist.webp` | 4:55 | PC Quick Settings: Entering Cover, ADS View, Aim Assist, the Unstuck button and the section icons (1490 x 924). Cursor near First Person. | |

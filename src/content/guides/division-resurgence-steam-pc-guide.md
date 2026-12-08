@@ -21,6 +21,8 @@ faqs:
     answer: "Yes. Ubisoft's Help Center says the game is fully cross-play on PC and mobile, as long as you're on the same regional server. Since Season 2 Phase 1 there's a crossplay matchmaking selector, and mobile-only groups can stay in mobile Dark Zone instances. Phone squads can now opt out of being the appetizer."
   - question: "What are the Division Resurgence PC system requirements?"
     answer: "Per the Steam page: minimum is 64-bit Windows 11, an Intel i5-8400 or AMD Ryzen 5 3400G, 8 GB RAM and integrated graphics (Intel UHD 630 or AMD Vega 11). Recommended swaps in an AMD Ryzen 3 3100 option and an Nvidia GTX 1650 (4GB), AMD RX 5500 (4GB) or Intel Arc A380 (6GB). DirectX 11, broadband, 30 GB of storage."
+  - question: "What are the PC controls in Division Resurgence?"
+    answer: "Mouse and keyboard, with keys you can rebind in the settings. On a new PC account in December 2026 the list read: W, A, S and D to move, Left Mouse Button to fire, Right Mouse Button to aim, Left Shift to sprint, Space for cover, Left Ctrl to climb or vault, R to reload, E for melee, F to interact, 1 for the Signature Ability, 2 and 3 for Combat Skills, G for a grenade, V for a Medical Kit, M for the map, I for the inventory and Tab for the Quick Wheel. The full 36-row list is in the guide."
   - question: "Does Division Resurgence work on Steam Deck?"
     answer: "It's on Steam now, so there's no more Ubisoft Connect workaround, and Season 2 Phase 2 specifically improved the Steam Deck control configuration. We haven't tested it on a Deck ourselves, so treat community performance claims as claims. Your Deck's fan will have opinions either way."
 ---
@@ -41,7 +43,7 @@ faqs:
 | Cross-progression | Yes, through your Ubisoft Connect account |
 | Ubisoft Connect needed on Steam? | Yes, Steam prompts you to install a light version of the Ubisoft Connect launcher |
 | Download size | About 17 GB for the PC version; Ubisoft recommends at least 30 GB free |
-| Mouse and keyboard | Yes, or a controller |
+| Mouse and keyboard | Yes, with keys you can rebind ([the full list](#pc-controls-every-key-binding)), or a controller |
 | Steam features | Steam Achievements, Steam Trading Cards and Points Shop items |
 | Offline mode | No, it's always online |
 | Console version | Not announced as of October 24, 2026 |
@@ -136,9 +138,62 @@ Most of these arrived with Season 2 Phase 1, alongside the full PC launch:
 
 Our [center-ADS peek guide](/guides/center-ads-release-cover-peek-guide/) covers the control settings that matter in fights.
 
+## PC controls: every key binding
+
+Open the agent menu (Esc), click the gear in its bottom left corner, then the keyboard and mouse icon on the right side of the settings screen. It has two tabs, **Keyboard + mouse Mapping** and **Mouse Sensitivity**. This is the mapping tab as a new PC account showed it in December 2026, before any key was changed ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=306s), at 5:06):
+
+![The Keyboard + mouse Mapping tab in The Division Resurgence's PC settings, with the first rows of the key list: Fire on Left Mouse Button, Aim/ADS on Right Mouse Button, Move Forward on W, Move Backward on S, Move to the Left on A, Move to the Right on D and Sprint on Left Shift](/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys.webp "The top of the key list in the PC settings. It scrolls; all 36 rows are in the table below.")
+
+| Action | Key |
+|---|---|
+| Fire | Left Mouse Button |
+| Aim/ADS | Right Mouse Button |
+| Move Forward | W |
+| Move Backward | S |
+| Move to the Left | A |
+| Move to the Right | D |
+| Sprint | Left Shift |
+| Interact | F |
+| Enter/Exit Cover | Space |
+| Climb/Vault | Left Ctrl |
+| Toggle Shoulder/Scope mode | Middle Mouse Button |
+| Reload | R |
+| Melee Attack | E |
+| Signature Ability | 1 |
+| Combat Skill 1 | 2 |
+| Combat Skill 2 | 3 |
+| Derived Skills | 4 |
+| Throw Grenade | G |
+| Use Medical Kit | V |
+| Open Chat / Send Message | Enter |
+| Change to Auto Sprint | X |
+| Map | M |
+| Missions | L |
+| Inventory | I |
+| Agent Menu | Esc (locked) |
+| Go Rogue | T |
+| Show Cursor | Left Alt (locked) |
+| Push To Talk | Y |
+| Voice Menu | C |
+| Show Quick Wheel | Tab |
+| Move To Target | ] |
+| Stop Move To Target | K |
+| Toggle Walk | Backspace |
+| Next Weapon | Mouse Wheel Up |
+| Previous Weapon | Mouse Wheel Down |
+| Show Emote Wheel | H |
+
+What the same video shows about changing them:
+
+- **Keys can be rebound.** He selects Climb/Vault and sets it to Space. Agent Menu (Esc) and Show Cursor (Left Alt) carry a lock icon and can't be changed.
+- **A key holds one action at a time.** Enter/Exit Cover, which had Space, dropped to "None" the moment Space went to Climb/Vault. He gave cover Left Ctrl, and the key hints on the HUD swapped to match. If you move a key, check the action you took it from.
+- **The Quick Wheel is hold and release.** Hold Tab, point at a slot and let go; the wheel's own hint reads "Tab: Release to confirm".
+
+The gear icon's **Quick Settings** tab has the options that change how the game handles: Entering Cover (Manual or Auto), ADS View (Third Person, First Person or Mixed), Aim Assist (On or Off), Vaulting options (Full Auto, Semi-Auto or Manual) and Auto-climb (Yes or No). On that new account they read Manual, Mixed, On, Manual and No. What each one does is in our [settings guide](/guides/division-resurgence-best-mobile-settings/); it was written from the phone version, and these options carry the same names there.
+
 ## Controllers, mouse and keyboard
 
-Ubisoft's Help Center says you can play with **mouse and keyboard or a controller** on PC, without listing specific pads. (On phones, Ubisoft officially supports PlayStation, Xbox and Backbone controllers; see the [device compatibility guide](/guides/division-resurgence-device-compatibility/).) The UI was designed for touch first, so some menus feel chunky on a monitor, but in our play, combat, inventory and the map work fine on mouse and keyboard (some Steam reviewers did report mouse bugs; see below).
+Ubisoft's Help Center says you can play with **mouse and keyboard or a controller** on PC, without listing specific pads. (On phones, Ubisoft officially supports PlayStation, Xbox and Backbone controllers; see the [device compatibility guide](/guides/division-resurgence-device-compatibility/).) The UI was designed for touch first, so some menus feel chunky on a monitor, but in our play, combat, inventory and the map work fine on mouse and keyboard (some Steam reviewers did report mouse bugs; see below). The key list is [above](#pc-controls-every-key-binding).
 
 Everything Ubisoft has said about controllers, on PC and on phones, is in the [controller guide](/guides/division-resurgence-controller-guide/). Ubisoft does not name pads for PC. Of the controllers it names for the game, Xbox and PlayStation 5 pads also connect to a Windows PC, according to Microsoft and Sony: the [Xbox wireless controller](https://www.amazon.com/dp/B08DF248LD?tag=resurgencebuilds-20) and the [DualSense](https://www.amazon.com/dp/B0CQKLS4RP?tag=resurgencebuilds-20). Those two links go to Amazon and earn us a commission.
 
@@ -211,4 +266,5 @@ Steam lists 11 supported languages, with full audio in English. French, Italian,
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [PC Gamer: Free-to-play Division game launches on Steam to mixed reviews](https://www.pcgamer.com/games/third-person-shooter/free-to-play-division-game-launches-on-steam-to-mixed-reviews-calling-it-slop-disrespects-actual-slop/)
 - [Ubisoft official PC info page (April 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know)
+- [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: Quick Settings at 4:53, the Controller Mapping tab at 5:04, the Keyboard + mouse Mapping tab from 5:06)
 - Ubisoft's July 30 developer diary, as replayed in [Died Again Gaming: The Big Horn Is Coming, Steam Launch Update, Twitch Drops (YouTube, July 30, 2026)](https://www.youtube.com/watch?v=UVtGdT0p3Uo) (Steam Deck)

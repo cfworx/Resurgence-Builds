@@ -1,0 +1,19 @@
+{
+  "_about": "Copies seen in the game that carry a talent outside their model's Source list. Each is a fixed item (a tutorial reward, for example), not a roll, so the pool lists stay as the game's Source lists show them. The weapon's page and the talent's page both show the entry. Research record: research/build-database/creator-readings.json.",
+  "exceptions": [
+    {
+      "weapon": "military-416",
+      "weaponName": "Military 416",
+      "talent": "target-acquisition",
+      "talentName": "Target Acquisition",
+      "what": "the blue Military 416 that the JTF Quartermaster gives a new agent for free during the tutorial",
+      "seen": "2026-12-06",
+      "seenText": "seen December 6, 2026",
+      "source": {
+        "label": "TeleKey's first-hours video",
+        "url": "https://www.youtube.com/watch?v=BwUHynx-D_k&t=628s"
+      },
+      "note": "The game's Source list for Target Acquisition does not include the Military 416, and we have not seen the talent on any other copy."
+    }
+  ]
+}
