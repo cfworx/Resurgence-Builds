@@ -17,7 +17,7 @@ videoUploadDate: "2026-09-26T02:39:49-07:00"
 videoDuration: "PT14M21S"
 faqs:
   - question: "Where is the best place to farm mods in Division Resurgence?"
-    answer: "Hostile Nests. Ubisoft increased their Weapon Mod and Gear Mod rewards in Season 2 Phase 2, and Hostile Nest daily quests pay mods too. TikTokAndy's favorite is a Heroic nest with a named boss that only appears for a limited time; he reports a purple every run. The best nest is still the one your matchmaking queue actually fills."
+    answer: "Hostile Nests. Ubisoft increased their Weapon Mod and Gear Mod rewards in Season 2 Phase 2, and Hostile Nest daily quests pay mods too. TikTokAndy's favorite is a Heroic nest with a named boss that only appears for a limited time; he reports a purple every run. Winter Blossom added two more Heroic nests: PYM GameCat's solo clear of the Condemned Subway Station paid gold weapon mods and gold Tier 1 gear. The best nest is still the one your matchmaking queue actually fills."
   - question: "How do I get gold mods in Division Resurgence?"
     answer: "Volume, mostly. Ubisoft doesn't publish nest drop rates, but TikTokAndy reports roughly one gold in three runs on that Heroic named-boss nest, and says regular nests rarely give him even purple attachments. Ubisoft's patch notes call that rarity yellow, if you were wondering where the gold went. Gold is just yellow with a better agent."
   - question: "How do I get exotic mods now that exotics don't come with them?"
@@ -25,12 +25,12 @@ faqs:
   - question: "Should I upgrade every mod I find?"
     answer: "No. Oldfartsgaming maxes only the mods with the stats his build wants and saves materials for the next good one, and TikTokAndy says to spend upgrades on your best mods only. Upgrading a mediocre purple is how you end up broke and still mediocre."
   - question: "Can you solo the Heroic Hostile Nest?"
-    answer: "TikTokAndy doesn't recommend it unless your build is really good. He estimates the enemies hit 50 to 60 percent harder than in a normal nest and says there are more of them. Use team matchmaking, stay in cover, and let the agent with the shiny build pull aggro."
+    answer: "TikTokAndy doesn't recommend it unless your build is really good. He estimates the enemies hit 50 to 60 percent harder than in a normal nest and says there are more of them. Use team matchmaking, stay in cover, and let the agent with the shiny build pull aggro. It can be done: PYM GameCat soloed Winter Blossom's Condemned Subway Station in 1:49, but with a 28.2k Power Score against the card's recommended 15.7k."
   - question: "Where do skill mods come from in Season 2?"
     answer: "Dark Zone daily quests reward skill mods since Season 2 Phase 2. Dismantle the ones you don't need: Ubisoft's notes say that pays 15, 75 or 750 DZ Credits for blue, purple or yellow, so four yellows cover one 2,500-credit exotic mod crate. Math: the only thing in this game with a 100% drop rate."
 ---
 
-**The short answer: farm Hostile Nests.** Since Season 2 Phase 2 (September 16, 2026), Ubisoft says Hostile Nests give more Weapon Mod and Gear Mod rewards, and Hostile Nest daily quests now pay out weapon and gear mods on top. The richest version of that farm, according to creator TikTokAndy, is a **Heroic Hostile Nest with a named boss** that only appears for a limited time but can be replayed through team matchmaking while it's up. He reports a purple on every run and a gold roughly one run in three. Skill mods come from a different farm (Dark Zone dailies), exotic mods have their own sources, and none of it helps if you spend your materials upgrading the wrong mods. Below, Ubisoft's facts and creator claims are kept clearly apart.
+**The short answer: farm Hostile Nests.** Since Season 2 Phase 2 (September 16, 2026), Ubisoft says Hostile Nests give more Weapon Mod and Gear Mod rewards, and Hostile Nest daily quests now pay out weapon and gear mods on top. The richest version of that farm, according to creator TikTokAndy, is a **Heroic Hostile Nest with a named boss** that only appears for a limited time but can be replayed through team matchmaking while it's up. He reports a purple on every run and a gold roughly one run in three. Skill mods come from a different farm (Dark Zone dailies), exotic mods have their own sources, and none of it helps if you spend your materials upgrading the wrong mods. Winter Blossom added two more Heroic nests, and PYM GameCat's solo run through one of them, the Condemned Subway Station, is [below](#winter-blossoms-new-heroic-nest-condemned-subway-station). Ubisoft's facts and creator claims are kept clearly apart.
 
 > [!INFO] Purple, gold or yellow?
 > Ubisoft's patch notes call the top mod rarity yellow: Season 1 Phase 2 lists "Blue/Purple/Yellow Skill Mods," and the Season 2 Phase 1 rework mentions "a yellow mod." Most players, TikTokAndy included, say gold. As far as we can tell it's the same rarity, so this guide says gold.
@@ -49,6 +49,7 @@ Everything in this table comes from Ubisoft's patch notes and its official drop 
 | Dark Zone vendor | A random exotic mod crate for each exotic weapon, one per week each, 2,500 DZ Credits | Season 2 Phase 1 |
 | Classified Ops Pass | Exotic mods, added when exotics stopped shipping with them | Season 2 Phase 2 |
 | Exotic Sealed Caches | A Weapon Mod Selection for each exotic, 4.19% each | Season 2 Phase 2 |
+| New Hostile Nests | Three more: Condemned Subway Station (Heroic), Deserted Nightclub (Heroic), Ravaged Lounge (Challenging) | Winter Blossom |
 
 Phase 2 also "added new Random Exotic Mod Caches and expanded Exotic Mod reward sources," without listing where those caches drop. What Ubisoft hasn't published, as far as we can find, is drop rates for Hostile Nests or quests: the official drop rate article covers sealed caches. So any "1 in X" number you hear about nests, including the one below, is somebody's personal tally. Full context is in our [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
 
@@ -93,6 +94,24 @@ His loadout in the video is a Lightweight M4 with Vanguard's Tactical Link doing
 ### Finding nests on our map
 
 TikTokAndy names the nest but doesn't give a map spot, and since it comes and goes, we can't pin it for you. Our [interactive map](/division-resurgence-interactive-map/) has a **Hostile Nests** layer and a **Nest Investigations** layer: open Layers and tick both (they're off by default). Both are flagged as partial layers because the community is still mapping them, and neither shows which nest is Heroic on a given day. Use the map to learn the regular nest locations, and keep an eye out for the named-boss version.
+
+## Winter Blossom's new Heroic nest: Condemned Subway Station
+
+Winter Blossom added three Hostile Nests, according to Ubisoft's [patch notes](/patch-notes/winter-blossom-update/): **Condemned Subway Station** (Heroic), **Deserted Nightclub** (Heroic) and **Ravaged Lounge** (Challenging). PYM GameCat's December 9 video is our first look at one of them in the game, cleared solo.
+
+![The card for the Condemned Subway Station Hostile Nest in The Division Resurgence: Disappears in 20h 30m, Heroic, Requires Level 30, Recommended Power Score 15.7k (Yours: 28.2k), a gold Key Rewards tile, Regular Rewards of 30194 XP, 3600 SXP, 130 Pass XP and 5000 credits with gold T1 and T0 gear tiles and a purple lubricant, and Team Matchmaking and Solo Start buttons, next to the nest's sign at a subway entrance](/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card.webp "The Condemned Subway Station's card. Frame from PYM GameCat's video.")
+
+- **The card:** Heroic, Requires Level 30, Recommended Power Score 15.7k (his read 28.2k), and "Disappears in: 20h 30m", which fits the 24-hour window for Heroic nests [below](#work-the-nest-clock). Key Rewards: one gold tile with a question mark. Regular Rewards: 30,194 XP, 3,600 SXP, 130 Pass XP and 5,000 credits, plus a gold Tier 1 and a gold Tier 0 gear tile and a purple Specialized Maintenance Lubricant. You can start it with Team Matchmaking or Solo Start.
+- **The run:** reach the target location, then secure the area, where the tracker adds "Eliminate 'Rhino'" with a health bar (the nest's named boss), then leave the area. He was done in 1:49.
+- **The banners on the way out:** 5,000 Basic Credits, a Specialized Maintenance Lubricant, two Specialized Maintenance Tools and a Field Proficiency Caches item, then a gold Black Market Barrel and a gold Chemical Trap Chipset - Fly Trap, a skill mod.
+
+![Nest Cleared after the Condemned Subway Station on Heroic in 1:49 in The Division Resurgence: 130 Pass XP, a gold chipset, three level 40 gold T1 items (two guns and gloves), two gold caches, gold weapon mods, a purple grip, a blue lubricant, Specialization Level 30 Max and a progress bar at +30724](/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards.webp "One solo Heroic clear: gold T1 gear and gold mods. Frame from PYM GameCat's video.")
+
+The end screen adds up to 130 Pass XP, three level 40 gold Tier 1 items (two guns and a pair of gloves), three gold weapon mods (a barrel and two magazines), a purple grip, the gold chipset, two gold caches and a couple more tiles cut off at the bottom. That's one run, so no drop rate, but it's in line with what TikTokAndy reports from his Heroic nest.
+
+The run also filled PYM GameCat's Field Proficiency bar (+30,724), and the **Field Proficiency Cache** banner showed a [Black Market RPK-74 E](/database/weapons/black-market-rpk-74-e/) and a Machine Gun Extended Magazine before the Nest Cleared screen covered it. Ubisoft's Winter Blossom notes say a cache now holds 2 yellow Tier 1 equipment pieces (with a chance of Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources, so the banner likely had more lines to go.
+
+We haven't placed the Condemned Subway Station on our [interactive map](/division-resurgence-interactive-map/) yet: the video starts at the nest's entrance, not on the map. Like other Heroic nests, it may not be up when you look.
 
 ## Work the nest clock
 
@@ -157,6 +176,7 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 ## Sources
 
+- [PYM GameCat: High-End Mods Farming Location, Condemned Subway Station (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1yP9iVtBFP8) (the nest's card at 0:00, Rhino at 0:32 to 1:30, the reward banners at 1:55 to 1:59, the end screen at 2:02)
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=32s) (the Transfer Equipment Mods box at 0:33)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)

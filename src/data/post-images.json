@@ -1147,6 +1147,54 @@
   "small": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-480.webp",
   "thumb": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-thumb.webp"
  },
+ "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-thumb.webp"
+ },
  "/images/guides/division-resurgence-controller-guide-gamesir-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -2168,6 +2216,150 @@
   ],
   "small": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp",
   "thumb": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1200.webp": {
+  "width": 1200,
+  "height": 719,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1200.webp": {
+  "width": 1200,
+  "height": 634,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1200.webp": {
+  "width": 1200,
+  "height": 717,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1200.webp": {
+  "width": 1200,
+  "height": 426,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-thumb.webp"
  },
  "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-1200.webp": {
   "width": 1200,

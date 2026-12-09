@@ -192,7 +192,7 @@ Boom-Shakalaka's two pieces add -6.0% Skill Cooldown Recovery; Fire Cycle's four
 ## What He Says
 
 - **Engineering first.** He calls his Warlord's Firepower core (+397 Firepower, +40 Engineering) a bad roll and is hunting an Engineering one, mods included.
-- **Pressing Matter is a quick farm:** he got a few copies from one or two days of weekly bounties.
+- **Pressing Matter is a quick farm:** he got a few copies from one or two days of [weekly bounties](/guides/division-resurgence-weekly-bounties-guide/).
 - **His mod farm:** stand outside a Hostile Nest, complete the area for the sub-reward, and repeat it without entering the main objective. Season 2 Phase 2 added more mod rewards to Hostile Nests ([mod farming guide](/guides/how-to-farm-purple-gold-mods/)).
 
 ## Sources

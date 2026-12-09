@@ -1509,5 +1509,29 @@
   "subtitle": "Winter Blossom main mission",
   "align": "left",
   "titleY": 0.56
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-weekly-bounties-frag-man-burning-street.webp",
+  "video": "Weekly_Bounties_Week_2_Boss__2_Take_down_Frag_Man_Tactical_Layering_The_Division_Resurgence__1btCgxIIlrY_.mp4",
+  "t": 174.6,
+  "crop": [
+   410,
+   100,
+   1136
+  ],
+  "hud": [
+   [
+    912,
+    500,
+    1030,
+    580,
+    "white"
+   ]
+  ],
+  "title": "Weekly Bounties",
+  "subtitle": "Targets, weaknesses and loot",
+  "align": "right",
+  "titleY": 0.47,
+  "bar": false
  }
 ]

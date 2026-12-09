@@ -258,7 +258,7 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 5. **Exotic mods** are their own hunt now: the pass, weekly quests, the Elite Mission Challenge chest, and weekly exotic mod crates at the Dark Zone vendor (2,500 DZ Credits each). Since Winter Blossom they also drop in the Dark Zone (2% to 10% from bosses and landmarks), and the vendor sells a Random Exotic Mod Cache for 500 DZ Credits, 5 a week.
 6. **Duplicates aren't worthless:** since Season 2 Phase 2, dismantling an exotic grants 420 Encrypted Data on top of the usual materials.
 
-Pass XP tip from our Season 1 testing: Weekly Bounties were among the best pass XP sources. Weekly Rewards are a separate thing, and Season 2 Phase 1 increased the pass XP they give, so check both every week.
+Pass XP tip from our Season 1 testing: [Weekly Bounties](/guides/division-resurgence-weekly-bounties-guide/) were among the best pass XP sources. Weekly Rewards are a separate thing, and Season 2 Phase 1 increased the pass XP they give, so check both every week.
 
 ## Can you recalibrate exotic weapons?
 

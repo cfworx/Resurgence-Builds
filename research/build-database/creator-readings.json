@@ -4295,7 +4295,7 @@
   {
    "topic": "Missions",
    "item": "Main Mission 2 (Wall Street Woes), first playthrough: objectives",
-   "reading": "(1/4) Reach Trinity Church: Secure the area, Reach the street, Cover Agent Kelly, Reach the street, Clear the way to Trinity Church, Investigate the JTF Outpost (a cutscene with JTF Private Mays), Clear the way to Trinity Church, Secure the area. (2/4) Secure the NYSE: Enter the NYSE, Secure the area, Exit the NYSE. (3/4) Reach Trinity Church: Clear the way to Trinity Church, Secure the area, Enter Trinity Church. (4/4) Find out where Jax went: Locate the ECHO (the video ends here). \"Checkpoint reached\" banners; a \"Military 416 / F Loot All\" pickup prompt; a pickup named \"Lucky\" Hand Savers. In the church: Gabrielle Liu, Jessica Kandel.",
+   "reading": "(1/4) Reach Trinity Church: Secure the area, Reach the street, Cover Agent Kelly, Reach the street, Clear the way to Trinity Church, Investigate the JTF Outpost (a cutscene with JTF Private Mays), Clear the way to Trinity Church, Secure the area. (2/4) Secure the NYSE: Enter the NYSE, Secure the area, Exit the NYSE. (3/4) Reach Trinity Church: Clear the way to Trinity Church, Secure the area, Enter Trinity Church. (4/4) Find out where Jax went: Locate the ECHO (the video ends here). \"Checkpoint reached\" banners; a \"Military 416 / F Loot All\" pickup prompt; a pickup named \"Lochy\" Hand Savers. In the church: Gabrielle Liu, Jessica Kandel.",
    "creator": "TeleKey",
    "videoId": "BwUHynx-D_k",
    "videoDate": "2026-12-08",
@@ -4313,6 +4313,83 @@
    "timestamp": "13:24-14:04, 23:40",
    "url": "https://www.youtube.com/watch?v=BwUHynx-D_k&t=804s",
    "note": "Read from the video file the owner sent on December 8, 2026. A new PC account (Demolitionist) on keyboard and mouse; the in-game mail on screen is dated 2026/12/06 12:19. The creator's overlay covers the bottom left of every frame."
+  },
+  {
+   "topic": "Weekly Bounties",
+   "item": "Target Instance: Frag Man (week of December 6 to 13)",
+   "reading": "Weekly Bounties tab. Target Instance: Clinton-Rikers Compound; 'Head to mission location to defeat targets for weekly bounty rewards and to further unlock main targets'; Solo; Enemy Armor Weakness Type: an orange Blast icon and a green Shredding icon; Difficulty Normal; Target resets in: 4 d 20 h. Behind the card the board lists Arturo 'Juggernaut' Paredes, Frag Man (Clinton-Rikers Compound) and a third target that reads Unknown.",
+   "creator": "PYM GameCat",
+   "videoId": "1btCgxIIlrY",
+   "videoDate": "2026-12-09",
+   "timestamp": "0:00-0:01",
+   "url": "https://www.youtube.com/watch?v=1btCgxIIlrY",
+   "note": "Read from the video file the owner sent on December 9, 2026 (PC client, game audio only, no narration)."
+  },
+  {
+   "topic": "Weekly Bounties",
+   "item": "Take down Frag Man, Normal, solo: objectives and rewards",
+   "reading": "Objective Neutralize Frag Man with the steps Enter the apartment, Go through the basement, Find a way across the shops along the street, Neutralize Frag Man (with his health bar) and Secure the area; 'Checkpoint reached' just before the street fight, which ends among burning cars; no 'No Respawn Zone' warning (2:16 to 2:28 checked). On the kill: +2000 Basic Credits, +1080 Specialization XP, +80 Pass XP, then 'Objective completed: Obtained Target Investigation Results'. Drops: +1 Standard Fabric, +1 Standard Metal Components, +4 Worn Fabric, +1 Specialized Algorithm Data, +1 \"Lochy\" Hand Savers (gold), +1 OS Protocol - Overclocking (green), +1 M700 (purple), +1 Guardrail VI Facerig (purple). Mission Completed: Take down Frag Man, Normal, 02:51. Rewards: 80 Pass XP; level 40 T0 gold gloves, purple mask and purple rifle; blue Algorithm Data; green level 01 OS Protocol; green Algorithm Data x3; green fabric; green metal; grey fabric x6; grey metal. Specialization Level 30 Max; Field Proficiency +18606 (156090/187156). The HUD tracker lists an open world Hostage Rescue the whole time.",
+   "creator": "PYM GameCat",
+   "videoId": "1btCgxIIlrY",
+   "videoDate": "2026-12-09",
+   "timestamp": "0:06-3:02",
+   "url": "https://www.youtube.com/watch?v=1btCgxIIlrY&t=161s",
+   "note": "Read from the video file the owner sent on December 9, 2026 (PC client, game audio only, no narration)."
+  },
+  {
+   "topic": "Hostile Nests",
+   "item": "Condemned Subway Station (Heroic): nest card",
+   "reading": "Card: Condemned Subway Station; Disappears in: 20h 30m; Heroic; Requires Level 30; Recommended Power Score 15.7k (Yours: 28.2k). Key Rewards: one gold tile with a question mark. Regular Rewards: XP 30194, SXP 3600, Pass XP 130, credits 5000; tiles: gold T1 gear (question mark), gold T0 gear (question mark), purple Specialized Maintenance Lubricant. Buttons Team Matchmaking and Solo Start. The sign at the subway entrance reads Condemned Subway Station, Hostile, Heroic, Requires Level 30.",
+   "creator": "PYM GameCat",
+   "videoId": "1yP9iVtBFP8",
+   "videoDate": "2026-12-09",
+   "timestamp": "0:00",
+   "url": "https://www.youtube.com/watch?v=1yP9iVtBFP8",
+   "note": "Read from the video file the owner sent on December 9, 2026 (PC client, game audio only, no narration). One of the three Hostile Nests Winter Blossom added; the video does not show where it is on the map."
+  },
+  {
+   "topic": "Hostile Nests",
+   "item": "Condemned Subway Station, Heroic, solo: objectives and rewards",
+   "reading": "Objectives: Reach the target location; Secure the area (Secure the area, Eliminate 'Rhino' with a health bar); Leave the area. Banners at the end: +5000 Basic Credits, +1 Specialized Maintenance Lubricant, +2 Specialized Maintenance Tools, +1 Field Proficiency Caches; then +1 Black Market Barrel and +1 Chemical Trap Chipset - Fly Trap (both gold). 'Field Proficiency Cache Obtained': +1 Black Market RPK-74 E, +1 Machine Gun Extended Magazine (the Nest Cleared banner then covers the list). Nest Cleared: Condemned Subway Station, Heroic, 01:49. Rewards: 130 Pass XP; a gold chipset; level 40 gold T1 items: an AK-pattern gun, gloves and a rifle; two gold caches; a gold barrel; a gold magazine; a gold box magazine; a purple vertical grip; a blue lubricant; two more tiles cut off. Specialization Level 30 Max; Field Proficiency +30724, ending at 18243/187156.",
+   "creator": "PYM GameCat",
+   "videoId": "1yP9iVtBFP8",
+   "videoDate": "2026-12-09",
+   "timestamp": "0:06-2:02",
+   "url": "https://www.youtube.com/watch?v=1yP9iVtBFP8&t=115s",
+   "note": "Read from the video file the owner sent on December 9, 2026 (PC client, game audio only, no narration)."
+  },
+  {
+   "topic": "Weekly Bounties",
+   "item": "Main Target reveal, Claim buttons and the Main Target rewards (Ziegler, Hard, co-op)",
+   "reading": "Board (0:01-0:03): Frag Man (top, cut off) and Trey (Chelsea) ELIMINATED with Replay buttons; Fredrick \"Gearhead\" Montano (Wall Street Woes) ELIMINATED with an orange Claim button. Possible Rewards: a blue OS Protocol tile, a gold T0 gear tile, XP 27175 and a fourth tile cut off (Gearhead: blue and green OS Protocol tiles, then a gold T0 gear tile). Main Target: 3/3, 'Unknown location', a dotted silhouette; Rewards: purple, gold and blue OS Protocol tiles and a gold gear tile; button Reveal. At 0:04 the button reads Hunt and the card 'Main Target: Ziegler', Spring Blossom Greenhouse. 'Main target neutralized.' at 2:55. The board at 3:36: Main Target: Ziegler ELIMINATED with a Claim button. Claiming (3:39), Obtained: 80 Pass XP; 300 of a currency with a purple biohazard icon (blue tile); 10000 credits; a gold OS Protocol; a gold T1 rifle; a purple tile with a white diamond and claw-mark icon; purple T1 gear piece, purple T1 gloves, purple T1 shotgun; purple Algorithm Data x2; Field Proficiency +18116 (124266/187156). The gold protocol's card (3:42-3:48): OS Protocol - Surgical Engineering Level 1, Power Score 1,096, Skill Intensity +15.00%, Engineering +97, Skill Damage +77, Health +2,554; talent Surgical Engineering, 'Skill Critical Hits have a 60% chance of granting +16% Skill Critical Damage for 10 seconds, up to' (cut off), the same values as our OS Protocol data.",
+   "creator": "AbahKucingT",
+   "videoId": "6XuYKLji07Y",
+   "videoDate": "2026-12-03",
+   "timestamp": "0:01-3:48",
+   "url": "https://www.youtube.com/watch?v=6XuYKLji07Y&t=3s",
+   "note": "Read again from the video file the owner sent on December 4, 2026, for the Weekly Bounties guide (December 9). Player names in the team list and scoreboard are not used in pictures."
+  },
+  {
+   "topic": "Weekly Quests",
+   "item": "Weekly Quests tab with two Weekly Bounties quests",
+   "reading": "Timer 70 hour(s) 36 min. Conflict: '...re 1 domination point(s).' 0/1, Step 1/3, 4 points. Weekly Bounties: 'Eliminate the Main Target in Weekly Bounties 1 time(s).' 1/1, 40 points, Claim. Weekly Bounties: 'Assist in killing 15 enemy personnel using Assault Rifles in Weekly Bounties on any difficulty.' 13/15, Step 1/3, 6 points. Clan: 'Complete 1 Hostile Nest Investigation(s).' 0/1, Step 1/4, 10 points. Clan: 'Donate 10000 Clan Fund your clan.' 4500/10000, Step 3/3, 6 points. Weekly Quest Points 80, then 120 after the claim. Points track: 30 Standard Metal Components x10, 60 Superior Metal Components x2 (both claimed), 90 Standard Weapon Parts x5, 120 Superior Weapon Parts x3, 150 Skill Mods Rewards x1, 180 Superior Maintenance Lubricant x4, more off screen.",
+   "creator": "AbahKucingT",
+   "videoId": "6XuYKLji07Y",
+   "videoDate": "2026-12-03",
+   "timestamp": "3:30-3:34",
+   "url": "https://www.youtube.com/watch?v=6XuYKLji07Y&t=210s",
+   "note": "Read again from the video file the owner sent on December 4, 2026, for the Weekly Bounties guide (December 9). Player names in the team list and scoreboard are not used in pictures."
+  },
+  {
+   "topic": "Teams",
+   "item": "Team Finder objectives",
+   "reading": "Tabs Teams Nearby and Team Finder. Objective filter: All Objectives, then No Active Objective, Main Mission, World Events, PVP, Weekly Bounties, Hostile Nest, Legendary Instance, each with a dropdown; buttons Refresh, Create Team, Quick Join. My Team panel: Objective: No Active Objective, Requests: Auto Approve, Privacy: Hidden; buttons Leave Team, Request List, Recruitment.",
+   "creator": "AbahKucingT",
+   "videoId": "6XuYKLji07Y",
+   "videoDate": "2026-12-03",
+   "timestamp": "3:16-3:24",
+   "url": "https://www.youtube.com/watch?v=6XuYKLji07Y&t=196s",
+   "note": "Read again from the video file the owner sent on December 4, 2026, for the Weekly Bounties guide (December 9). Player names in the team list and scoreboard are not used in pictures."
   }
  ]
 }
