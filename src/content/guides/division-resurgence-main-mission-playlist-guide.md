@@ -132,15 +132,7 @@ Encrypted Data is the part worth planning around. The game calls it a "special c
 4. **Pick the highest difficulty you clear comfortably.** The lobby shows the Recommended Power Score next to yours.
 5. **Weekly quests count.** A Playlist run ticked up the "Complete Mission Replay on any difficulty" weekly quest in GGReborn's video.
 
-## What we don't know yet
-
-- What unlocks Heroic.
-- The numbers on the Normal and Hard cards.
-- What two modifiers add (one is +10%, three is +30%).
-- What "Owned" counts on the Targeted Loot card.
-- The text of Electronic Grenade and Last Stand, and how many modifiers are in the rotation.
-
-We'll fill those in as footage comes in. For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/); for where else T1 and T2 gear comes from, the [gear farming guide](/guides/division-resurgence-gear-farming-guide/); and for the rest of the level 40 routine, our [endgame tips](/guides/division-resurgence-endgame-tips/).
+For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/); for where else T1 and T2 gear comes from, the [gear farming guide](/guides/division-resurgence-gear-farming-guide/); and for the rest of the level 40 routine, our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
 ## Sources
 

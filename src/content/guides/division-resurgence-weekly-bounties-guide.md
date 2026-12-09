@@ -156,15 +156,6 @@ On GGReborn's board all three eliminated targets had a Replay button, and so did
 
 So targets come back: Frag Man has been on three of these boards, and the Main Target changed from Teardown to Ziegler. AgentHuntzman says the reset comes on Sundays, and the countdowns on the cards (2 d 22 h on AbahKucingT's on December 3, 1 d 9 h on hossAIN's two days later) both point to around Sunday, December 6.
 
-## What we don't know yet
-
-- Whether the open world step comes back every week at level 40, or only on lower levels.
-- What a replay pays, and whether the Main Target comes in difficulties other than Hard.
-- The third target and the Main Target for the week of December 6 to 13, and Teardown's weakness.
-- The hour of the weekly reset.
-
-If you've recorded any of these, the comments below are open.
-
 ## Sources
 
 - [PYM GameCat: Weekly Bounties Week 2 Boss #2, Take down Frag Man (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1btCgxIIlrY) (the Target Instance card at 0:00, the kill and drops at 2:41 to 2:51, the end screen at 3:02)

@@ -42,7 +42,9 @@ the game shows is the truth, so each one gets a full audit, every time, without 
 5. Keep the spreadsheet and the assets current: when the records change, rebuild the workbook with
    `tools/make_workbook.py`, recalculate it and send the owner the new copy; keep database icons and post images in step
    with the game.
-6. Note anything it can't settle and ask the owner for a recording of it. When a build guide needs a screenshot from a
+6. Note anything it can't settle and ask the owner for a recording of it. Log it in `research/open-questions.md`, not in a
+   "What we don't know yet" section on the page (owner, December 9, 2026), and check that list on every audit: when something
+   settles an item, update the pages it names and delete it from the list. When a build guide needs a screenshot from a
    creator's YouTube video, give the owner the link and timestamp; he captures it (we can't download YouTube).
 
 ## Images: in-game only

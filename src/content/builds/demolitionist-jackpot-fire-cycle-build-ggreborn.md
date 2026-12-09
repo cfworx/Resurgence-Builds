@@ -197,15 +197,6 @@ A day later GGReborn posted a second Legendary Water is Life duo with another De
 
 The Open in Build Planner button at the top loads this into the [Build Planner](/builder/), where you can fill in the slots he didn't show.
 
-## What We Can't Tell You Yet
-
-- His attribute rolls on gear and guns.
-- The talents on his body armor and backpack.
-- Which skill mods he runs, beyond their colors.
-- Which skill landed the 2,092,864.
-
-If you run this and can send a recording of the cards, we'll fill those in and credit you.
-
 ## Sources
 
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), read frame by frame from the video file. Loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
