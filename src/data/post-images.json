@@ -1267,6 +1267,26 @@
   "small": "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-480.webp",
   "thumb": "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-thumb.webp"
  },
+ "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-860.webp": {
+  "width": 860,
+  "height": 824,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-800.webp"
+   ],
+   [
+    860,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-860.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-thumb.webp"
+ },
  "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -1290,6 +1310,22 @@
   ],
   "small": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-480.webp",
   "thumb": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-thumb.webp"
+ },
+ "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-720.webp": {
+  "width": 720,
+  "height": 790,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-480.webp"
+   ],
+   [
+    720,
+    "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-720.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-thumb.webp"
  },
  "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-565.webp": {
   "width": 565,

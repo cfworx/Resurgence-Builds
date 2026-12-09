@@ -21,7 +21,7 @@ faqs:
   - question: "How do I get gold mods in Division Resurgence?"
     answer: "Volume, mostly. Ubisoft doesn't publish nest drop rates, but TikTokAndy reports roughly one gold in three runs on that Heroic named-boss nest, and says regular nests rarely give him even purple attachments. Ubisoft's patch notes call that rarity yellow, if you were wondering where the gold went. Gold is just yellow with a better agent."
   - question: "How do I get exotic mods now that exotics don't come with them?"
-    answer: "Five places. Since Season 2 Phase 1: one random exotic mod from the Weekly Quest, one from the Elite Mission Challenge chest, and a weekly crate per exotic at the Dark Zone vendor for 2,500 DZ Credits. Since Season 2 Phase 2: the Classified Ops Pass and Weapon Mod Selections in Exotic Sealed Caches. Five sources, and somehow you'll still be one mod short."
+    answer: "Seven places. Since Season 2 Phase 1: one random exotic mod from the Weekly Quest, one from the Elite Mission Challenge chest, and a weekly crate per exotic at the Dark Zone vendor for 2,500 DZ Credits. Since Season 2 Phase 2: the Classified Ops Pass and Weapon Mod Selections in Exotic Sealed Caches. Since Winter Blossom: drops in the Dark Zone (2% from Challenging bosses, 5% from Heroic bosses, 2% to 10% from landmarks, 1% from Contaminated Loot boxes) and a Random Exotic Mod Cache at the Dark Zone vendor, 500 DZ Credits, up to 5 a week. Seven sources, and somehow you'll still be one mod short."
   - question: "Should I upgrade every mod I find?"
     answer: "No. Oldfartsgaming maxes only the mods with the stats his build wants and saves materials for the next good one, and TikTokAndy says to spend upgrades on your best mods only. Upgrading a mediocre purple is how you end up broke and still mediocre."
   - question: "Can you solo the Heroic Hostile Nest?"
@@ -47,6 +47,8 @@ Everything in this table comes from Ubisoft's patch notes and its official drop 
 | Weekly Quest | One random exotic mod | Season 2 Phase 1 |
 | Elite Mission Challenge chest | One random exotic mod | Season 2 Phase 1 |
 | Dark Zone vendor | A random exotic mod crate for each exotic weapon, one per week each, 2,500 DZ Credits | Season 2 Phase 1 |
+| Dark Zone vendor | A Random Exotic Mod Cache, 500 DZ Credits, up to 5 a week | Winter Blossom |
+| Dark Zone bosses, landmarks and Contaminated Loot boxes | Exotic mods at 1% to 10%, by source and difficulty | Winter Blossom |
 | Classified Ops Pass | Exotic mods, added when exotics stopped shipping with them | Season 2 Phase 2 |
 | Exotic Sealed Caches | A Weapon Mod Selection for each exotic, 4.19% each | Season 2 Phase 2 |
 | New Hostile Nests | Three more: Condemned Subway Station (Heroic), Deserted Nightclub (Heroic), Ravaged Lounge (Challenging) | Winter Blossom |
@@ -133,10 +135,11 @@ Since Season 2 Phase 2, exotic weapons no longer come with exotic mods pre-insta
 
 1. **Weekly Quest:** one random exotic mod.
 2. **Elite Mission Challenge chest:** one random exotic mod.
-3. **Dark Zone vendor:** a random exotic mod crate for each exotic weapon, once per week each, 2,500 DZ Credits apiece.
+3. **Dark Zone vendor:** a random exotic mod crate for each exotic weapon, once per week each, 2,500 DZ Credits apiece, and since Winter Blossom a Random Exotic Mod Cache for 500 DZ Credits, up to 5 a week.
 4. **Exotic Sealed Caches:** a Weapon Mod Selection for each exotic sits in the bottom tier at 4.19% each. Odds and math are in our [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
+5. **The Dark Zone itself,** since Winter Blossom: Ubisoft lists 2% from Challenging bosses, 5% from Heroic bosses, 2%, 5%, 7% or 10% from landmarks by difficulty, and 1% from Contaminated Loot boxes. How to farm it is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#exotic-mods-in-the-dark-zone).
 
-Funding tip, using Ubisoft's own numbers: dismantling skill mods pays 15, 75 or 750 DZ Credits for blue, purple or yellow (since Season 1 Phase 2). Four yellow skill mods (3,000 credits) cover one 2,500-credit exotic mod crate; three (2,250) don't quite. Check your skill mod pile before you sell anything.
+Funding tip, using Ubisoft's own numbers: dismantling skill mods pays 15, 75 or 750 DZ Credits for blue, purple or yellow (since Season 1 Phase 2). Four yellow skill mods (3,000 credits) cover one 2,500-credit exotic mod crate; three (2,250) don't quite. One yellow (750) covers a 500-credit Random Exotic Mod Cache. Check your skill mod pile before you sell anything.
 
 ## Don't waste the loot: upgrade discipline
 

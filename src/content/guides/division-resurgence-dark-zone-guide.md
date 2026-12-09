@@ -27,7 +27,9 @@ faqs:
   - question: "Can you play the Dark Zone only against mobile players?"
     answer: "Yes. Season 2 Phase 1 added a crossplay matchmaking selector and mobile-only Dark Zone instances, and Season 2 Phase 2 improved Dark Zone matchmaking for mobile and cross-platform groups. TikTokAndy kept crossplay on while he was leveling (early on, he says, you need it just to find players), switched it off at level 40 to play only against other phone players, and turned it back on in October 'just to make it a little bit more challenging.'"
   - question: "What should I farm in the Dark Zone?"
-    answer: "Skill mods first: Dark Zone daily quests reward them since Season 2 Phase 2, and dismantling the spares pays 15, 75 or 750 DZ Credits by rarity. TikTokAndy says reaching the level 40 Dark Zone gave him access to T0, T1 and T2 gear; the Q Building is the spot he most wants to farm, and he goes after an underground boss for gold chips (creator slang for gold skill mods), which he says you find fairly often. Bank the DZ Credits for the vendor's exotics, 15,000 each since Season 2 Phase 2."
+    answer: "Skill mods first: Dark Zone daily quests reward them since Season 2 Phase 2, and dismantling the spares pays 15, 75 or 750 DZ Credits by rarity. TikTokAndy says reaching the level 40 Dark Zone gave him access to T0, T1 and T2 gear; the Q Building is the spot he most wants to farm, and he goes after an underground boss for gold chips (creator slang for gold skill mods), which he says you find fairly often. Bank the DZ Credits for the vendor's exotics, 15,000 each since Season 2 Phase 2. And since Winter Blossom, exotic mods drop in the Dark Zone too (Ubisoft's odds run from 1% in Contaminated Loot boxes to 10% from landmarks on the top difficulty), with a Random Exotic Mod Cache at the vendor for 500 DZ Credits, up to 5 a week."
+  - question: "Is there a PvE Dark Zone in Division Resurgence?"
+    answer: "Yes. Winter Blossom (December 1, 2026) added Dark Zone PvE for a limited time: the same map, enemies, loot and extraction, but no Rogue agents, so nobody can hunt you or cut your rope. Pick it in the Activities Playlist or on the Dark Zone screen, solo or with a team. Dying to NPCs can still cost you some of the loot you carry, so extract often."
 ---
 
 ## The Dark Zone in One Minute
@@ -55,6 +57,20 @@ Ubisoft calls the Dark Zone a "PvPvE extraction mode": you fight NPCs for loot, 
 
 ---
 
+## Dark Zone PvE
+
+Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the same map, enemies, loot and extraction, with "no Rogue behavior at all", so nobody can hunt you or cut your rope. Its card in the Activities Playlist reads "PvE activity", matchmaking for 20 players, solo or team-based, and you can also pick it on the Dark Zone screen. The lobby in GGReborn's December 2 video read level range 40 to 40, with level 40 enemies and a Targeted Loot row. More in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/).
+
+What carries over, going by the mode's own tutorial and AgentHuntzman's December 9 guide:
+
+- **The whole loop:** landmarks, bosses and contaminated areas, a contaminated bag that holds 15 items, and the helicopter or the Smuggler to get loot out. Everything below about contamination, loot and extraction applies.
+- **Other agents are still there.** The instance matchmakes up to 20 players; they just can't shoot you.
+- **It isn't risk-free.** AgentHuntzman's point: die to NPCs and you can still lose some of the contaminated loot you carry, so extract in small batches instead of waiting for a full bag.
+
+His farming advice for the mode: go in with one goal (gear, skill mods, DZ Credits or exotic mods), stick to landmarks you can clear consistently, and learn where the landmarks, bosses, Safe Rooms and extraction zones are. It's one map, and not a big one.
+
+---
+
 ## Contamination
 
 Contamination is the Dark Zone's way of saying "hurry up."
@@ -62,6 +78,7 @@ Contamination is the Dark Zone's way of saying "hurry up."
 - **Contaminated areas** raise a contamination meter while you're inside. At 100%, AllThings.How says you die a few seconds later, even if you've already left. The Dark Zone is the eastern part of our [interactive map](/division-resurgence-interactive-map/), which marks 23 Extremely Contaminated Areas; that layer is off by default, so switch on **Extremely Contaminated** under Dark Zone.
 - **It climbs faster than you expect.** On his second Dark Zone video, TikTokAndy went underground to take on a boss, made a grab for the loot with his contamination at 93% and died: "I didn't realize my contamination's going up that fast." Earlier he walked out of one at 92% and lived to complain about it.
 - **What it looks like on the clock.** In hossAIN's December run, clearing Q Building on Heroic with the HUD reading "Contamination Intensity: Low", his meter went from 13% to 97% in a little over seven minutes (17:57 to 10:44 on the run timer), about 12 points a minute. At 100% ISAC says "Contaminant exceeded maximum respirator capacity, suffocation imminent," his Health drained from about 25,500 to nothing within seconds, and the end screen said he received no rewards.
+- **That's Winter Blossom's slower pace.** The update's notes put Low at 8:20 from 0% to 100% (it was 6:40), Medium at 5:08 and High at 3:00, and made the areas around the Heroic boss and the Heroic landmark Low; small contaminated areas are now High and medium ones Medium. hossAIN's 12 points a minute is right on the Low pace. Details in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 - **The clock does the same thing.** When the 20-minute timer ends, AllThings.How says a short countdown starts, then contamination drains your Health in about five to seven seconds. The game's own loading tip ("Dark Zone Restrictions", in [TikTokAndy's November 14 video](https://www.youtube.com/watch?v=4GoB017732U&t=1348s)) says the same in fewer words: you can only stay in the Dark Zone for a limited time at once, and staying past it brings an infection that leads to death. The Dark Zone PvE introduction added in Winter Blossom puts a number on it: "up to 20 minutes before your Gas Mask stops protecting you from infection and death." Anything you haven't extracted by then stays in the Dark Zone, which is why TikTokAndy doesn't care if he dies at the very end, as long as the bag already left.
 - **The Smuggler can reset it.** AllThings.How says the Smuggler in a Safe Room can also clear your contamination meter.
 
@@ -71,7 +88,7 @@ Contamination is the Dark Zone's way of saying "hurry up."
 
 - **15 slots, in both Dark Zones.** The Dark Zone PvE tutorial that arrived with Winter Blossom says the bag "can carry up to 15 Contaminated Loot items", and the counter under the biohazard icon in PYM GameCat's December 3 solo run agrees: it reads out of 15 the whole run (13/15 before his first helicopter, 0/15 after it). Before the update, AllThings.How listed the regular Dark Zone backpack at nine items and TikTokAndy's "9 out of 9 on me again" agreed. Since Winter Blossom the regular Dark Zone counts to 15 too: in hossAIN's level 22 run (the PvP Dark Zone, with the Go Rogue button next to the timer) the counter under the biohazard icon reads 0/15.
 - **Contaminated means unusable.** Dark Zone items can't be used on the regular map until they're extracted (AllThings.How).
-- **Die and you drop loot.** AllThings.How describes a normal death as dropping the whole backpack where you fell, for anyone to loot. The game's tutorial words it more gently: "some of the Contaminated Loot you were carrying will be dropped on the ground."
+- **Die and you drop loot.** AllThings.How describes a normal death as dropping the whole backpack where you fell, for anyone to loot. The game's tutorial words it more gently: "some of the Contaminated Loot you were carrying will be dropped on the ground." Winter Blossom's notes add that loot no longer rerolls on death.
 - **Loot is shared.** TikTokAndy says that when someone on your team opens a crate, everyone gets something, and ammo boxes refill the whole team.
 - **Mods follow your specialization.** AllThings.How says most of the skill mods that drop in the Dark Zone are tied to the specialization you have active, so switch before you go in. Died Again Gaming believes it's around 80 to 90 percent for the daily's skill mods, and his advice is to swap to the specialization you want to level up first.
 - **Tiers:** TikTokAndy says the level 40 Dark Zone gave him access to T0, T1 and T2 gear.
@@ -88,6 +105,10 @@ Contamination is the Dark Zone's way of saying "hurry up."
 3. Hook your backpack to the rope within about a minute of its arrival.
 4. A second rope takes you out of the session, if you want to leave. Ignore it and the helicopter leaves, and the zone goes on a short cooldown.
 5. The items land in your storage, and you stay in the run with an empty backpack.
+
+The game's own description of an extraction zone, from its map: "In an Extraction Zone, you can signal the SHD helicopter for extraction. When it arrives, interact with the rope dangling from it to attach your bag of Contaminated Loot and have it extracted. When the Loot Extraction procedure is completed you can use the rope to climb in the Helicopter and leave the DZ." Winter Blossom also fixed teams of more than two not being able to attach all their loot to the rope.
+
+![Extraction Zone H selected on the Dark Zone map in The Division Resurgence: Extraction Zone, Extraction Available, the game's text on signaling the SHD helicopter and attaching your bag of Contaminated Loot to the rope, and a Track button over the map](/images/guides/division-resurgence-dark-zone-extraction-zone-map-card.webp "An extraction zone on the Dark Zone map, with the game's own instructions. Frame from AgentHuntzman's video.")
 
 The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy goes for a rope himself in his October 15 Tactical Pharma video, so it's not a hypothetical. He thinks the extraction turret stopped him, though he allows he may have just run out of time.
 
@@ -113,13 +134,30 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 - **Hard:** Midtown Music, Abandoned Office, Refueling Station
 - **Normal:** The Pit, Arch Plaza, Garden War, Blockade, Korean Shopping Street, The Library
 
-The Q Building is the one TikTokAndy keeps coming back to; in his September 19 build video he points out you can get "a free farm on heroic" there.
+The Q Building is the one TikTokAndy keeps coming back to; in his September 19 build video he points out you can get "a free farm on heroic" there. Its card on the Dark Zone PvE map, in AgentHuntzman's December video, reads Suggested Agents 1-4 Players, Key Rewards of two gold tiles (one of them T1 gear), and Regular Rewards of 36,233 XP, 4,280 SXP, 160 Pass XP and two Dark Zone currencies (150 and 120). The game's description: "Landmarks are dangerous hostile locations that are occupied by enemy factions. They often contain valuable loot that can only be acquired after securing the place." The pickups at his Heroic clear: a purple Police M4, a gold Breathe-Easy Mask, a purple Element Outdoors Rucksack and four skill mod pieces (two purple, two blue).
+
+![The Q Building - Heroic landmark card on the Dark Zone PvE map in The Division Resurgence: Remaining Time 03:28, Suggested Agents 1-4 Players, two gold Key Rewards tiles (one T1 gear), Regular Rewards of 36233 XP, 4280 SXP, 160 Pass XP and 150 and 120 of two Dark Zone currencies, the landmark description and a Track button](/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card.webp "Q Building, the Heroic landmark, on the Dark Zone PvE map. Frame from AgentHuntzman's video.")
 
 **See a red pillar of light?** Going by community answers on the official subreddit, it marks a landmark where a fight is happening right now. Ubisoft hasn't documented it. More in our [June 16 Reddit roundup](/news/reddit-weekly-highlights-june-16/).
 
 **Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default).
 
 **The underground.** Not every subway section is open, but TikTokAndy found that a lot of them are. AllThings.How mentions a Juggernaut boss in a contaminated subway that it doesn't think is worth soloing. TikTokAndy farms an underground boss for gold chips (gold skill mods), and warns that he's seen players kill the people farming it from above ground with a signature ability.
+
+---
+
+## Exotic Mods in the Dark Zone
+
+Since Winter Blossom, exotic mods drop in the Dark Zone. Ubisoft's notes give the odds:
+
+| Source | Exotic mod drop chance |
+|---|---|
+| Challenging bosses | 2% |
+| Heroic bosses | 5% |
+| Landmarks | 2%, 5%, 7% or 10%, by difficulty |
+| Contaminated Loot boxes | 1% |
+
+The vendor adds a steadier route: a **Random Exotic Mod Cache** for **500 DZ Credits**, up to 5 a week, next to the per-exotic crates listed below. AgentHuntzman's read on the odds: Heroic bosses pay the best, but a fight that takes too long, or keeps costing you your bag, can pay less than clearing an easier landmark several times. Either way the mod is random. Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#exotic-mods-are-their-own-farm) has every other exotic mod source.
 
 ---
 
@@ -147,6 +185,7 @@ The Q Building is the one TikTokAndy keeps coming back to; in his September 19 b
 - **Tiered weapons**, with the talents and attributes shown before you buy, plus Tactical Augmentation Manuals, per TikTokAndy.
 - **Exotic weapons at 15,000 DZ Credits** since [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (down from 17,500): the Warlord since Season 1 Phase 2 and the Scorpio since Season 2 Phase 1. Exotics no longer come with exotic mods.
 - **A weekly exotic mod crate for each exotic weapon**, 2,500 DZ Credits each, since Season 2 Phase 1.
+- **A Random Exotic Mod Cache**, 500 DZ Credits, up to 5 a week, since Winter Blossom.
 - **Tactical Augmentation Modules:** a weekly random module crate (Season 1 Phase 2) and exotic weapon Tactical Augmentation caches. TikTokAndy bought one of those caches and pulled a Bighorn module.
 - **Diamondback rewards**, added in Season 2 Phase 2.
 
@@ -186,13 +225,14 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 
 ## Sources
 
+- [AgentHuntzman: The Dark Zone Explained, The Ultimate PvE Guide (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=ULxlEkIjGog) (Dark Zone PvE at 1:37, the landmark list and Q Building's card at 1:12 to 1:17, exotic mod odds and the vendor cache at 8:03 to 8:48, the extraction zone text at 8:45, the Q Building clear at 8:34)
 - In-game, the Dark Zone Currency loading tip: [PYM GameCat: Water is Life Legendary Duo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4) (at 0:00)
 - [Ubisoft: The Division Resurgence is out now on Android and iOS](https://www.ubisoft.com/pt-br/game/the-division/news-updates/6jthFjnz4FcXBGUVQUCrlt/the-division-resurgence-out-now-on-android-and-ios-play-for-free-today) (game modes)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (the 2023 preview's Dark Zone format)
 - [Ubisoft Help Center: How can I report a player?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2490-how-can-i-report-a-player-for-breaking-the-game-s-terms-and-conditions-harassment-inappropriate-conduct-or-other-offenses/)
 - [Dot Esports: All PvP activities in The Division Resurgence](https://dotesports.com/mobile/guides/the-division-resurgence-pvp) (August 5, 2026, updated August 6)
 - [AllThings.How: How to farm the Dark Zone solo](https://allthings.how/the-division-resurgence-how-to-farm-the-dark-zone-solo/) (updated August 7, 2026)
-- Our patch notes for [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/), [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/) and [1.1.2.2](/patch-notes/patch-1-1-2-2/), each with links to its sources
+- Our patch notes for [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/), [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/), [1.1.2.2](/patch-notes/patch-1-1-2-2/) and [Winter Blossom](/patch-notes/winter-blossom-update/), each with links to its sources
 - [TikTokAndy: They NEED To Re-Add This Area IMMEDIATELY (YouTube, September 8, 2026)](https://www.youtube.com/watch?v=znP27XOvKdw)
 - [TikTokAndy: Why Is The Dark Zone So Dead?? (YouTube, September 11, 2026)](https://www.youtube.com/watch?v=u5zX0J3kaaw)
 - [TikTokAndy: My First Time In The Level 40 Dark Zone (YouTube, September 16, 2026)](https://www.youtube.com/watch?v=lBIQT-SeBZg)

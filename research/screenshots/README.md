@@ -104,6 +104,8 @@ other picture. What was done to each, so it can be redone:
 | `guides/division-resurgence-safe-codes-map-base-of-operations`, `...-map-clinton-autumns-hope`, `...-map-dantes-run-kerman-spring-blossom`, `...-map-times-square-the-cavern` | the game's map | | The same script's four close-ups (crates 14 to 20; 1 to 5; 6, 8, 9, 11, 13; 7, 10, 12), with markers and names big enough to read at phone width. Safe codes guide, one per area. |
 | `guides/division-resurgence-safe-codes-artifact-pickup-go-to-database` | `VOZD9huBi2c` | 0:45.6 | The artifact pickup card (Handmade dreamcatcher, Hudson Yards) with Go to the Database and Confirm, and the pickup loot lines; bottom 40 px cropped, the recorder's touch dot painted out. Creator not credited (owner's request). Safe codes guide. |
 
+| `guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card` | `ULxlEkIjGog` (AgentHuntzman, The Dark Zone Explained, The Ultimate PvE Guide, the file the owner sent on December 9, 2026; 1864 x 864) | 1:17 | The Q Building - Heroic landmark card on the Dark Zone PvE map, cropped to x 0 to 720, y 40 to 830 (leaves out the burned-in word caption in the middle of the frame and a touch dot). The game draws the top of the title under the currency row at this aspect ratio. Dark Zone guide. |
+| `guides/division-resurgence-dark-zone-extraction-zone-map-card` | `ULxlEkIjGog` | 8:46.6 | Extraction Zone H selected on the Dark Zone map with the game's extraction text, cropped to x 0 to 860, y 40 to 864 (leaves out the caption and a touch dot). Dark Zone guide. |
 Frames saved for later posts, not on any page yet, are in `library/` with their own index (`library/README.md`). They stay out
 of `masters/` until a post uses them, so they cost the site nothing.
 

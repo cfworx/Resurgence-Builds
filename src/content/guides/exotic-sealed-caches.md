@@ -104,7 +104,7 @@ Before you sink keys into a 0.29% roll, check whether you can just buy or unlock
 |---|---|---|
 | Dark Zone vendor | Warlord (since Season 1 Phase 2), Scorpio (since Season 2 Phase 1) and Diamondback-related rewards (Season 2 Phase 2), at 15,000 DZ Credits for an exotic | Price cut from 17,500 in Season 2 Phase 2 |
 | Classified Ops Passes | Every pass is back with no timers. Deadlock is the level 25 free reward of Run & Gun ([every level](/news/run-and-gun-pass-rewards/)), and the older passes carry their exotics | Winter Blossom, December 1, 2026 |
-| Exotic mods | No longer pre-installed on exotics; they come from the pass, weekly quests, Elite Mission Challenge chests and the DZ vendor's weekly exotic mod crates (2,500 DZ Credits each) | Season 2 Phases 1 and 2 |
+| Exotic mods | No longer pre-installed on exotics; they come from the pass, weekly quests, Elite Mission Challenge chests and the DZ vendor's weekly exotic mod crates (2,500 DZ Credits each), and since Winter Blossom from Dark Zone drops and a 500-credit Random Exotic Mod Cache | Season 2 Phases 1 and 2, Winter Blossom |
 
 Full details are in the [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) patch notes, and the [exotics database](/database/exotic-weapons/).
 

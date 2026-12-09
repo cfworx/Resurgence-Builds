@@ -84,7 +84,7 @@ From Ubisoft's Season 1 Phase 2, Season 2 Phase 1 and Season 2 Phase 2 notes:
 
 - **Weekly Rewards** include SHD Keys and Exclusive SHD Keys, and give more Classified Ops Pass XP than they used to.
 - **Weekly Quest** and **Elite Mission Challenge chest:** one random exotic mod each.
-- **Dark Zone vendor:** a random exotic mod crate for each exotic weapon every week (2,500 DZ Credits each), exotic weapons at 15,000 DZ Credits (down from 17,500), the Scorpio (added in Season 2 Phase 1) and a weekly Random Tactical Augmentation Module Crate (added in Season 1 Phase 2).
+- **Dark Zone vendor:** a random exotic mod crate for each exotic weapon every week (2,500 DZ Credits each), a Random Exotic Mod Cache for 500 DZ Credits up to 5 times a week (since Winter Blossom), exotic weapons at 15,000 DZ Credits (down from 17,500), the Scorpio (added in Season 2 Phase 1) and a weekly Random Tactical Augmentation Module Crate (added in Season 1 Phase 2).
 - **Weekly Bounties:** new mission sets arrived with Season 2 Phase 1. The tab sits next to Map and Missions and lists three targets, each in a mission area, then a Main Target that opens at 3/3. How the whole loop works (finding targets, each one's armor weakness, what a kill pays, the weekly rotation) is in our [Weekly Bounties guide](/guides/division-resurgence-weekly-bounties-guide/).
 
 **What one target run looks like.** Picking a target opens its Target Instance card: the mission area (here **Wall Street Woes**), the target (**Fredrick "Gearhead" Montano**), a Solo or Co-op dropdown, the target's Enemy Armor Weakness Type, a Difficulty setting and a countdown to the weekly reset.
