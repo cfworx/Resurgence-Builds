@@ -16,7 +16,9 @@ faqs:
   - question: "What do you get for registering?"
     answer: "Everyone who registers gets the Empty File weapon spray and the Grey Puffer Jacket, whether or not they're selected. Ubisoft's registration image also shows 200 Phoenix Credits. The Winter Blossom patch notes call the spray Checker Pattern instead, so the name in your inventory may differ."
   - question: "Does Horde Experiment give loot or XP?"
-    answer: "No. The test gives no loot and no experience. What you play for is a leaderboard that compares squads."
+    answer: "No loot: GGReborn's end screen after all 20 waves listed no rewards. Ubisoft's notes say no experience either, but in his run kills still popped Character XP +10 and the end screen added 5,520 to his Field Proficiency bar (his agent is level 40, where character XP turns into Field Proficiency); his Specialization XP didn't move. The real prize is the leaderboard, and the mode's intro says you climb it by finishing as fast as possible."
+  - question: "Can you play Horde Experiment solo?"
+    answer: "Yes. GGReborn's first-day video is a solo run through all 20 waves in about 17 minutes, and Ubisoft's Help Center says the mode is designed for solo or squad play."
   - question: "Can I play Horde Experiment if I wasn't selected?"
     answer: "Yes, if a selected player invites you: Ubisoft's Help Center says selected players can bring others into their session even if those players weren't selected."
   - question: "Is the Horde Experiment under NDA?"
@@ -53,23 +55,39 @@ Ubisoft's registration image also shows **200 Phoenix Credits**. One naming wrin
 
 You and your squad hold a position against waves of enemies that get harder each round. From Ubisoft's posts and the [Winter Showcase](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=600s):
 
-- **Twenty waves.** The early gameplay footage counts them on screen: "Enemy wave 1/20", then "Enemy wave 2/20", with a timer running. In the French clip, the first wave asks you to eliminate 8 enemies.
+- **Twenty waves.** The early gameplay footage counts them on screen: "Enemy wave 1/20", then "Enemy wave 2/20", with a timer running. In the French clip, the first wave asks you to eliminate 8 enemies. The live mode says it in its intro: "Horde Experiment is a SHD-mandated simulation program where Agents are tasked to overcome 20 successive waves of enemies."
 - **A breather between waves.** Survive one and you get a short break and a **supply drop**.
 - **Bosses** show up at regular intervals the further you push.
 - **An AI director, not a script.** In the showcase, Lead Online Programmer Alexandre Fugier explains that the system checks your squad at regular intervals (who's under pressure, who's out of ammo, whether you're holding together or spread across the map), then picks a move, such as a rush or a flank from behind, to keep you on the edge. Ubisoft's tagline is that no two runs play out the same way.
-- **Solo or squad.** The Help Center says the mode is "designed for solo or squad play", and the patch notes' known issues mention a **Solo Leaderboard**, though everything Ubisoft has shown is built around a squad.
+- **Solo or squad.** The Help Center says the mode is "designed for solo or squad play", and the patch notes' known issues mention a **Solo Leaderboard**. Ubisoft's own footage was built around a squad, but the first live video, GGReborn's, is a solo clear (more below).
 - **Where to find it:** the patch notes place it in a **Horde tab in the Events Center** (which, for now, labels it "Horde Mode").
-- **The map:** "an iconic Division map", the patch notes say. Ubisoft hasn't named it.
+- **The map:** "an iconic Division map", the patch notes say. Ubisoft hasn't named it. In GGReborn's run you start on a rooftop helipad with supply crates and a raised walkway, looking down on a street, and hold that roof the whole way.
 
 ![Horde Experiment early gameplay footage in The Division Resurgence: an agent with an assault rifle advances past sandbags toward a cloud of smoke where level 42 enemies charge, with the objective Enemy wave 2/20 and a 00:07 timer](/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight.webp "Wave 2 of 20 in Ubisoft's early footage. The enemies are level 42; the agent is level 40.")
 
 One detail from that footage: the enemies' health bars read **level 42** against the agent's 40, so expect the mode to push past your level.
 
+## What the first live run shows
+
+GGReborn posted a full run on December 8, the test's first day: **solo, all 20 waves, about 17 minutes**, with no commentary, just the game. What it adds to Ubisoft's description:
+
+- **The brief.** The intro screen: "ISAC will automatically adjust the intensity of the hostile waves to provide a tense challenge throughout the exercise. Complete the simulation as fast as possible to climb through the leaderboard!" So the leaderboard is a race against the clock.
+- **The objective:** "Defeat all enemies within the area (enemies will respawn multiple times)." Then the tracker counts "Enemy wave 1/20" up to "Enemy wave 20/20", and the timer at the top times each wave on its own.
+- **Level 42 enemies** against his level 40 agent, the same gap as Ubisoft's footage.
+- **A breather and a drop.** When a wave ends, its timer stops (wave 15 stopped at 01:09) until the next one starts. During wave 5 an orange marker came down over the crates on the roof, which fits the supply drop Ubisoft described.
+
+![Horde Experiment in The Division Resurgence: an agent on a rooftop during Enemy wave 5/20 with a 00:36 wave timer, an orange drop marker coming down over supply crates, and city buildings around](/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop.webp "Wave 5 of 20 on the rooftop, with a drop marker coming in. Frame from GGReborn's video.")
+
+- **The end screen** reads "Mission Completed" with the subtitle "Experimental SHD simulation program". No reward tiles, as promised. The known placeholder bug shows too: the two lines in the top corner read "TEXT NOT FOUND", and the time reads -29945599:39.
+- **XP after all?** The patch notes say no XP, but kills still popped "Character XP +10", and the end screen added **5,520** to his Field Proficiency bar (at level 40, character XP turns into Field Proficiency, which pays out [Field Proficiency Caches](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)). His Specialization XP didn't move. It's a test, so this may change.
+
+![The Horde Experiment end screen in The Division Resurgence: Mission Completed, Experimental SHD simulation program, TEXT NOT FOUND twice in the corner with a time of -29945599:39, no reward tiles, Specialization Level 28 and a Field Proficiency bar at +5520](/images/news/division-resurgence-horde-experiment-mission-completed-placeholder.webp "The end screen after wave 20, placeholder text and all. Frame from GGReborn's video.")
+
 ## What's different about a test run
 
 The [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) list a few rules for the test:
 
-- **No loot and no XP.** The leaderboard is the reward.
+- **No loot and no XP.** The leaderboard is the reward. (GGReborn's run did show character XP turning into Field Proficiency; see above.)
 - **No XP Boost** while you play it.
 - **Backup, friend and revive requests are refused** during a run.
 - **No NDA.** Testers can stream it, post clips and share opinions publicly.
@@ -88,10 +106,11 @@ Ubisoft wants it in the dedicated Horde Experiment channel on the official Divis
 
 ## What we'll do next
 
-Because there's no NDA, footage will show up fast once the test starts. As it does, we'll check it against everything above (the map, the wave count, the bosses, what the supply drops hold) and add what's new here. Everything else from the update is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
+Because there's no NDA, footage is showing up fast. GGReborn's run settled the wave count, the solo option and the rooftop arena. We're still watching for the bosses and what the supply drops hold, and we'll add them here. Everything else from the update is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
 
 ## Sources
 
+- [GGReborn: Horde Experiment Is HERE! New Horde Mode Gameplay (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=vREAvDC3gWc) (the intro text at 0:07, wave 1 at 0:12, the drop marker at 3:06, wave 20 at 17:10, the end screen at 17:22)
 - [Ubisoft: Introducing the Horde Experiment (December 2, 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/4QbgH6PwdTgZsAZWx9uana/introducing-the-horde-experiment)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (the Horde rules and known issues)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)

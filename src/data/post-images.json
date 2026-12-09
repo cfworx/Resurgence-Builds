@@ -197,6 +197,30 @@
   "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp",
   "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-thumb.webp"
  },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1200.webp": {
+  "width": 1200,
+  "height": 525,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-thumb.webp"
+ },
  "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-1200.webp": {
   "width": 1200,
   "height": 613,
@@ -2933,6 +2957,54 @@
   ],
   "small": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp",
   "thumb": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1200.webp": {
+  "width": 1200,
+  "height": 591,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1200.webp": {
+  "width": 1200,
+  "height": 591,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-thumb.webp"
  },
  "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp": {
   "width": 1200,

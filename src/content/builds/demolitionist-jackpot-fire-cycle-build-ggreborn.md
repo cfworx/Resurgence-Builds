@@ -23,7 +23,7 @@ faqs:
   - question: "Where do the Fire Cycle pieces come from?"
     answer: "Fire Cycle only rolls on Tier 2 gear, and in the backpack and holster slots exactly one piece each can carry it: the AMP24 backpack and the Jaivardhan Thigh Rig. Jackpot is easier: every slot has a Tier 0, Tier 1 and Tier 2 piece that rolls it."
   - question: "How fast did it clear Legendary?"
-    answer: "Water is Life on Legendary, two players, 10:58 on the Mission Completed screen, with no deaths and no revives for either agent. GGReborn dealt 86.17M damage and his teammate, also a Demolitionist, dealt 151.81M."
+    answer: "Water is Life on Legendary, two players, 10:58 on the Mission Completed screen, with no deaths and no revives for either agent. GGReborn dealt 86.17M damage and his teammate, also a Demolitionist, dealt 151.81M. His second duo run on the same mission a day later took 12:02."
 videoId: "ReacXkcaPRI"
 videoTitle: "GGReborn: Demolitionist Made Legendary Even Easier!"
 videoChannel: "GGReborn"
@@ -184,6 +184,10 @@ His teammate out-damaged him by a wide margin and we never see that agent's gear
 
 The run paid 300 Pass XP and five level 40 T2 High-End cards: an LMG, an SMG, a shotgun, a mask and gloves. The pickup banners at the boss name four of them: Military MK46, SG16-12G, Javelina Mask and "Neptune" Protection Gloves. More on what Legendary pays in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
 
+A day later GGReborn posted a second Legendary Water is Life duo with another Demolitionist: **12:02** on the Mission Completed screen, with an SMG and an assault rifle on his HUD and the launcher, turret and mine on his skill bar. That end screen paid 300 Pass XP and **eight level 40 Tier 2 pieces**, seven gold and one purple. Two carry the Fire Cycle emblem, a backpack and a pair of knee pads, so they can only be an AMP24 and "Patella" Knee Cups, the one backpack and the one knee pad that roll the set. One more carries Jackpot's 777. Both runs added the same **68,417** Field Proficiency, which is what Legendary Water is Life pays toward a [Field Proficiency Cache](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially).
+
+![The Mission Completed screen in The Division Resurgence for Water is Life on Legendary in 12:02: 300 Pass XP and eight level 40 T2 cards (backpacks, a mask, an LMG, two pairs of gloves, knee pads and a piece with the Jackpot emblem; a green backpack and the knee pads carry the Fire Cycle emblem), materials, Specialization Level 30 Max and Field Proficiency +68417](/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2.webp "The second run, 12:02: eight level 40 T2 pieces. Frame from GGReborn's video.")
+
 ## Swaps
 
 - **No Lightweight M4:** the only other assault rifle that rolls both In Sync and Revitalize is the Classic FAL. Outside assault rifles, the PPSH-41, Copperhead and PP-19 (SMGs) and the PKM and Stoner LAMG (LMGs) roll both too.
@@ -205,5 +209,6 @@ If you run this and can send a recording of the cards, we'll fill those in and c
 ## Sources
 
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), read frame by frame from the video file. Loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
+- [GGReborn: DEMOLITIONIST Duo Legendary (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=GPaqzlyVOyk), the second run: his HUD at 2:01 and the end screen at 11:31.
 - [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) for the skill changes.
 - Our [gear set database](/database/gear-set-effects/), [weapon talent database](/database/weapon-talents/) and [OS Protocols database](/database/os-protocols/), recorded from the game's Build-Making Database, for the set bonuses, talent text and which weapons and pieces can roll what.
