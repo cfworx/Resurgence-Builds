@@ -17,12 +17,10 @@ faqs:
     answer: "Per the official announcement, both regular XP and Specialization XP are doubled. The in-game notification states all regular and Specialization Experience gains are doubled across all activities."
   - question: "Do I need to buy anything to get Double XP?"
     answer: "No. The official post does not mention any premium activation or purchase. It is a server-side weekend event applied to all players."
-  - question: "Does the 2x multiplier stack with XP boost consumables or Classified Ops Pass bonuses?"
-    answer: "Ubisoft never clarified, and the event is long over, so we can't tell you. If another Double XP event shows up, read the announcement wording before you plan a weekend around stacking."
   - question: "What is the best activity to grind during Double XP?"
     answer: "In our experience, weekly bounties and Hostile Nest runs are among the most efficient for raw XP per hour, and Died Again Gaming's June pick for XP per run was Chinatown Rescue on Normal. If you are pushing a specific Specialization, play it in whatever content you clear fastest with it. And since Season 2 Phase 2 removed the daily XP cap, long grind sessions no longer hit a wall, double XP or not."
   - question: "Will there be another Double XP weekend?"
-    answer: "Nothing announced as of October 24, 2026: we haven't seen another Double XP weekend in Ubisoft's official news or Steam posts since this one. Follow the official @TheDivMobile X account, which is where this one was announced. Meanwhile, Season 2 Phase 2 removed the daily XP cap, which is the next best thing."
+    answer: "Nothing announced as of October 24, 2026. Follow the official @TheDivMobile X account, which is where this one was announced. Meanwhile, Season 2 Phase 2 removed the daily XP cap, which is the next best thing."
   - question: "Is this event running on both mobile and PC?"
     answer: "The post didn't specify platform restrictions. Since mobile and PC share servers and progression through your Ubisoft Connect account, it should have applied across both, and the team never mentioned a platform exclusion."
 ---
@@ -30,7 +28,7 @@ faqs:
 Division Resurgence is running a Double XP weekend right now. Both regular XP and Specialization XP are doubled, the event is already live, and it ends Sunday at midnight. If you have been sitting on a half-leveled Specialization or a build you have been meaning to push, this is your window.
 
 > [!INFO] Update (October 2026)
-> This event ended on Sunday, June 14, 2026, and Ubisoft never clarified the timezone or whether the multiplier stacked with other bonuses. We haven't seen another Double XP weekend in Ubisoft's official news or Steam posts since, but [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) removed the daily XP cap entirely. For current events, check our [news page](/news/).
+> This event ended on Sunday, June 14, 2026. [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) later removed the daily XP cap entirely. For current events, check our [news page](/news/).
 
 ## The Official Announcement
 
@@ -51,12 +49,6 @@ Quoting only what the official post and in-game notification actually state:
 - **The event started on June 12, 2026** (the post went live at 9:00 AM that morning).
 - **The event runs until Sunday at midnight.** That puts the end of the window at the conclusion of Sunday, June 14, 2026.
 - **No additional cost.** This is a server-side weekend event applied to all players.
-
-What the post does NOT specify:
-- The exact timezone for "midnight" (most live service events run on UTC, but the post does not state which)
-- Whether the multiplier stacks with any active XP boost consumables or Classified Ops Pass bonuses
-
-We are not going to guess on either of those. If the team posts a clarification, we will update this article.
 
 ## What "Double Specialization XP" Actually Means
 
@@ -116,7 +108,7 @@ A few things to keep in mind so you do not torch your weekend chasing the wrong 
 
 ## When Does the Double XP Weekend End?
 
-The official post says "Sunday at midnight." The in-game notification confirms the same. Treating that at face value means the event ends at the conclusion of Sunday, June 14, 2026. If you are running this article on Saturday or early Sunday, you still have time. If you are reading this on Monday, the event is over but we will update this post if any extension is announced.
+The official post says "Sunday at midnight." The in-game notification confirms the same. Treating that at face value means the event ends at the conclusion of Sunday, June 14, 2026. If you are running this article on Saturday or early Sunday, you still have time. If you are reading this on Monday, the event is over.
 
 ---
 

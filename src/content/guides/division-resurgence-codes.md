@@ -120,7 +120,7 @@ Codes use a four-by-four format (`XXXX-XXXX-XXXX-XXXX`), same as other Ubisoft m
 
 ## History of Division Resurgence Reward Drops
 
-Every reward Ubisoft has put on a redemption-style track since the game launched. We'll add to this as new ones drop.
+Every reward Ubisoft has put on a redemption-style track since the game launched.
 
 ### Launch Twitch Drops (March 31 to Early April 2026)
 

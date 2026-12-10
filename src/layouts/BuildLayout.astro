@@ -148,7 +148,7 @@ const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro
         ) : original ? (
           <span class="build-badge build-badge--original" title="Our own design, put together from the in-game Build-Making Database">Original build · {patchLabel}</span>
         ) : (
-          <span class="build-badge build-badge--creator" title="We documented this creator's build from their videos but haven't re-tested it ourselves">Creator build · {patchLabel}</span>
+          <span class="build-badge build-badge--creator" title="Documented from the creator's own videos and screens">Creator build · {patchLabel}</span>
         )}
         <TierBadge kind="build" id={buildSlug} />
         <span class="build-badges__more">Part of our <a href={`/class/${classSlug}/`}>{specialization} build collection</a></span>

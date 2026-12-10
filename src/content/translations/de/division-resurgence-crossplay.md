@@ -89,8 +89,6 @@ Du bist nicht gezwungen, gegen Spieler auf einer anderen Art von Gerät anzutret
 - [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (auf Englisch) vom 16. September 2026 verbesserte das Dark Zone-Matchmaking für mobile und plattformübergreifende Gruppen und behob das Problem, dass die Crossplay-Einstellung manchmal den falschen Status anzeigte.
 - Das Spiel zeigt die Einstellung auf dem Bildschirm: GGReborns Durchgang von On The Radio auf Legendary am 12. November 2026 endet mit einem Mission Completed-Bildschirm, auf dem "Crossplay Off" steht, und in TikTokAndys Durchgang derselben Mission zwei Tage später steht in der offenen Welt ein "Crossplay Off"-Schild über den Namen anderer Agenten.
 
-Die Auswahl selbst haben wir noch nicht aufgezeichnet, deshalb beschreiben wir ihre Optionen hier nicht. Ein Bild davon kommt auf diese Seite, sobald wir eins haben.
-
 ## Was nicht übernommen wird
 
 - **Konsolen.** Das Spiel gibt es für iOS, Android und PC. Eine Version für PlayStation, Xbox oder Switch hat Ubisoft nicht angekündigt. Ein Konsolen-Controller funktioniert trotzdem: siehe [welche Controller mit The Division Resurgence funktionieren](/guides/division-resurgence-controller-guide/) (auf Englisch).

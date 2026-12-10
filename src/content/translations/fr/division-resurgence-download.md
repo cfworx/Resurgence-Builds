@@ -33,7 +33,7 @@ faqs:
   - question: >-
       Dans quels pays The Division Resurgence n'est-il pas disponible ?
     answer: >-
-      Le communiqué de presse de lancement d'Ubisoft, daté du 30 mars 2026, indiquait que le jeu n'était pas disponible en Biélorussie, en Chine, à Cuba, en Iran, en Russie, au Soudan et au Vietnam. Depuis, nous n'avons vu aucune annonce d'Ubisoft modifiant cette liste.
+      Le communiqué de presse de lancement d'Ubisoft, daté du 30 mars 2026, indiquait que le jeu n'était pas disponible en Biélorussie, en Chine, à Cuba, en Iran, en Russie, au Soudan et au Vietnam.
 sources:
   - >-
     <a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft : page du jeu The Division Resurgence</a> (les liens vers les boutiques), consultée le 16 novembre 2026
@@ -83,7 +83,7 @@ Les résultats de recherche pour « The Division Resurgence APK » sont des si
 
 ## Pays où le jeu n'est pas sorti
 
-Le communiqué de presse de lancement d'Ubisoft (30 mars 2026) présentait le jeu comme disponible dans le monde entier, avec une note de bas de page : "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam." (Non disponible en Biélorussie, en Chine, à Cuba, en Iran, en Russie, au Soudan et au Vietnam.) Nous n'avons vu aucune annonce d'Ubisoft modifiant cette liste.
+Le communiqué de presse de lancement d'Ubisoft (30 mars 2026) présentait le jeu comme disponible dans le monde entier, avec une note de bas de page : "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam." (Non disponible en Biélorussie, en Chine, à Cuba, en Iran, en Russie, au Soudan et au Vietnam.)
 
 Partout ailleurs, ce qu'il faut savoir, c'est que les serveurs sont régionaux. Vous pouvez changer de serveur, mais les personnages et les achats restent sur le serveur où ils ont été créés ou effectués : choisissez donc le même que vos amis avant de commencer. Notre [guide des comptes et des serveurs](/guides/division-resurgence-account-server-guide/) (en anglais) explique tout cela.
 

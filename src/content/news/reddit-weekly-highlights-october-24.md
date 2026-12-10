@@ -88,9 +88,9 @@ The most important question of Season 2. Why isn't the cat an agent? Why can't t
 
 **u/Rock3tPunch · September 28 · [Original post](https://www.reddit.com/r/thedivisionresurgence/comments/1ws41gs/logged_over_300_hours_since_steam_launch_i_had/)**
 
-Is it gated behind Power Score? Something else? The thread had 19 comments and no confirmed answer we could verify.
+Is it gated behind Power Score? Something else? The thread had 19 comments of theories.
 
-**Our take:** if you know how Elite Patrols unlock, [tell us](/contact/) and we'll write it up (with credit) once we can confirm it.
+**Our take:** part of the fix came in December. The [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) cut the Elite Patrol respawn from every 4 hours to every **15 minutes** and removed a proximity check that could stop them from spawning at all.
 
 ## 9. "Vulkan vs OpenGL"
 

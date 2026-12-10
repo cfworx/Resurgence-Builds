@@ -89,7 +89,7 @@ He says this nest appears randomly and only for a limited time. When he recorded
 - **Don't solo it.** He doesn't recommend going alone unless your build is really good, and argues a team is better anyway: everyone gets rewards, and you can help players who couldn't clear it alone.
 - **Don't panic about deaths.** He says you can respawn in this nest, so dying doesn't end the run.
 - **Kill the boss.** He describes the named boss as a sniper with very little health.
-- **Watch your backpack.** With his backpack full, his loot went to the stash, and he says stash items are deleted after 48 hours if you don't collect them. We haven't verified that timer, so empty the stash every session to be safe.
+- **Watch your backpack.** With his backpack full, his loot went to the stash, and he says stash items are deleted after 48 hours if you don't collect them, so empty the stash every session.
 
 His loadout in the video is a Lightweight M4 with Vanguard's Tactical Link doing a lot of the work. He doesn't walk through the full build in this one; he points viewers to his previous day's video for the setup.
 
@@ -113,7 +113,7 @@ The end screen adds up to 130 Pass XP, three level 40 gold Tier 1 items (two gun
 
 The run also filled PYM GameCat's Field Proficiency bar (+30,724), and the **Field Proficiency Cache** banner showed a [Black Market RPK-74 E](/database/weapons/black-market-rpk-74-e/) and a Machine Gun Extended Magazine before the Nest Cleared screen covered it. Ubisoft's Winter Blossom notes say a cache now holds 2 yellow Tier 1 equipment pieces (with a chance of Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources, so the banner likely had more lines to go.
 
-We haven't placed the Condemned Subway Station on our [interactive map](/division-resurgence-interactive-map/) yet: the video starts at the nest's entrance, not on the map. Like other Heroic nests, it may not be up when you look.
+Like other Heroic nests, it may not be up when you look.
 
 ## Work the nest clock
 

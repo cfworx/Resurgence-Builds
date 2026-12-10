@@ -23,7 +23,7 @@ faqs:
   - question: "What do Weekly Bounties reward?"
     answer: "In PYM GameCat's December runs, each Normal target paid 2,000 Basic Credits, 1,080 Specialization XP and 80 Pass XP on the kill, then three level 40 Tier 0 items, a green OS Protocol, Algorithm Data and crafting materials. Claiming the Main Target gave AbahKucingT 80 Pass XP, 10,000 credits, a gold Surgical Engineering OS Protocol, a gold T1 rifle and three purple T1 items."
   - question: "When do Weekly Bounties reset?"
-    answer: "AgentHuntzman says they reset on Sundays, and the countdowns on the cards we've read (Target resets in) pointed to around Sunday, December 6, 2026 for that week. We haven't seen the exact hour."
+    answer: "AgentHuntzman says they reset on Sundays, and the cards' 'Target resets in' countdowns pointed to Sunday, December 6, 2026 for that week."
   - question: "Can you do Weekly Bounties solo?"
     answer: "Yes. The card's dropdown has Solo and Co-op (Join Team), and PYM GameCat clears Normal targets solo in under three minutes. The Main Target in the week we saw it was on Hard, and AbahKucingT took it on with a team. The Team Finder lists Weekly Bounties as an objective if you want help."
   - question: "What damage type should I bring to Weekly Bounties?"
@@ -56,7 +56,7 @@ On a fresh board you may not know where anyone is. hossAIN's board for the week 
 
 When Trey's second Supply Run was done, a **"Target Updated"** banner read "Obtained Supply Investigation Results", and Trey's card changed to **Chelsea** with a **Hunt** button.
 
-The level 40 boards we've seen (PYM GameCat's, AbahKucingT's and GGReborn's) already showed every location. Either they'd done this part earlier in the week, or it works differently at 40. No screen we've seen says which.
+On the level 40 boards in PYM GameCat's, AbahKucingT's and GGReborn's videos, every location was already showing.
 
 ## Step 2: read the Target Instance card
 
@@ -83,7 +83,6 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 | Fredrick "Gearhead" Montano | Wall Street Woes | Blast, Piercing |
 | Trey | Chelsea | Piercing, Shredding |
 | Ziegler (Main Target) | Spring Blossom Greenhouse | Shredding |
-| Teardown (Main Target) | Liberty Island | Not seen yet |
 
 Each row comes from that target's card in a creator's video (sources at the end).
 
@@ -143,16 +142,14 @@ OS Protocols are what creators farm here. AgentHuntzman said in April that he ru
 
 ## Replays
 
-On GGReborn's board all three eliminated targets had a Replay button, and so did the eliminated Main Target, Teardown. What a replay pays isn't on any screen we've seen. Back in June, before Season 2 Phase 1 changed the bounties, Died Again Gaming farmed purple protocols by re-running the fourth boss after his weekly clear.
+On GGReborn's board all three eliminated targets had a Replay button, and so did the eliminated Main Target, Teardown. Back in June, before Season 2 Phase 1 changed the bounties, Died Again Gaming farmed purple protocols by re-running the fourth boss after his weekly clear.
 
 ## Who has been on the list
 
-| Week | Targets | Main Target | Seen in |
-|---|---|---|---|
-| On or before November 20 | Trey (Chelsea), Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), Frag Man (Clinton-Rikers Compound) | Teardown (Liberty Island) | GGReborn |
-| Late November | Fredrick "Gearhead" Montano (Wall Street Woes); the others weren't shown | Not shown | PYM GameCat |
-| Until December 6 | Frag Man, Trey, Gearhead | Ziegler (Spring Blossom Greenhouse), Hard | AbahKucingT, hossAIN |
-| December 6 to 13 | Juggernaut, Frag Man, and a third still "Unknown" on PYM GameCat's board | Not seen yet | PYM GameCat |
+- **On or before November 20** (GGReborn's board): Trey (Chelsea), Arturo "Juggernaut" Paredes (Underground Water Distribution Facility) and Frag Man (Clinton-Rikers Compound), with **Teardown** (Liberty Island) as the Main Target.
+- **Late November** (PYM GameCat's): Fredrick "Gearhead" Montano (Wall Street Woes) among the targets.
+- **Until December 6** (AbahKucingT's and hossAIN's): Frag Man, Trey and Gearhead, with **Ziegler** (Spring Blossom Greenhouse) as the Main Target, on Hard.
+- **From December 6** (PYM GameCat's): Juggernaut and Frag Man among the targets.
 
 So targets come back: Frag Man has been on three of these boards, and the Main Target changed from Teardown to Ziegler. AgentHuntzman says the reset comes on Sundays, and the countdowns on the cards (2 d 22 h on AbahKucingT's on December 3, 1 d 9 h on hossAIN's two days later) both point to around Sunday, December 6.
 

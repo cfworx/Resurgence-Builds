@@ -119,8 +119,8 @@ const CRATE_CODES = {
   17: '2010', 18: '0078', 19: '1105', 20: 'Randomized (read Code Clue 04)', 21: '0123',
 };
 const CRATE_NOTES = {
-  2: 'Not verified: guides give 7223 or 7723. The code is on a note on the board in the gym.',
-  10: 'Not verified: guides give 0115 or 7223. Read your Wedding invitation card clue.',
+  2: 'Guides give two codes, 7223 or 7723, so try both. The code is on a note on the board in the gym.',
+  10: 'Guides give two codes, 0115 or 7223, so try both. Read your Wedding invitation card clue.',
 };
 
 /* ---------- Build ---------- */
@@ -263,7 +263,7 @@ for (const g of merged) {
   } else if (cat === 'encrypted_crate') {
     const n = Number((/Encrypted Crate (\d+)/.exec(g.name) || [])[1]);
     if (n && CRATE_CODES[n]) extra.code = CRATE_CODES[n];
-    if (n && !CRATE_CODES[n]) extra.codeNote = CRATE_NOTES[n] || 'Code not listed: community sources disagree on this crate. Read the clue in-game.';
+    if (n && !CRATE_CODES[n]) extra.codeNote = CRATE_NOTES[n] || 'Guides give different codes for this crate, so read its clue in the game.';
     extra.crateNumber = n || undefined;
   } else if (cat === 'instance') {
     if (insideInstances[g.name]) extra.inside = insideInstances[g.name];

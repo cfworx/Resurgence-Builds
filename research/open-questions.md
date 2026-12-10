@@ -1,25 +1,27 @@
 # Open questions
 
-What a page needs but no recording or official source has settled yet. Pages don't carry a "What we don't know yet"
-section (owner, December 9, 2026); the gaps live here instead. Check this list during every audit: when a recording or
-source settles an item, update the pages it names, add the reading to `build-database/creator-readings.json` and `.csv`,
-and delete the item here. Each item says what would settle it, so the owner knows what to record.
+What a page needs but no recording or official source has settled yet. Pages never tell readers what we don't know
+(owner, December 9, 2026): no "What we don't know yet" sections, no "we haven't seen" or "we'll add it once we've found
+it" lines. The gaps live here instead. Check this list during every audit: when a recording or source settles an item,
+update the pages it names, add the reading to `build-database/creator-readings.json` and `.csv`, and delete the item
+here. Each item says what would settle it, so the owner knows what to record.
 
 ## Weekly Bounties
 
 Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in endgame tips).
 
 - **Does the open world find step come back every week at level 40?** hossAIN's level 22 board (December 5) had every
-  target at "Unknown location" with two activities each; the level 40 boards we've seen (PYM GameCat, AbahKucingT,
-  GGReborn) already showed every location. Settles it: a level 40 board right after the Sunday reset.
+  target at "Unknown location" with two activities each; the level 40 boards of PYM GameCat, AbahKucingT and GGReborn
+  already showed every location. Settles it: a level 40 board right after the Sunday reset.
 - **What a Replay pays,** for a regular target and for the Main Target. Settles it: a replay and its end screen.
 - **Can the Main Target be set to another difficulty than Hard?** The card has a Difficulty dropdown. Settles it: the
   Main Target card with the dropdown open.
-- **The board for December 6 to 13:** the third target ("Unknown" on PYM GameCat's board) and the Main Target. Settles
-  it: this week's board. Add a row to the rotation table and the weakness table.
-- **Teardown's armor weakness** (Main Target, Liberty Island). Settles it: Teardown's Target Instance card.
-- **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to around Sunday,
-  December 6. Settles it: a countdown with the time it was recorded, or Ubisoft.
+- **The board for the week from December 6:** the third target ("Unknown" on PYM GameCat's board) and the Main Target.
+  Settles it: this week's board. Add it to the "Who has been on the list" bullets and the weakness table.
+- **Teardown's armor weakness** (Main Target, Liberty Island). The row was taken out of the weakness table. Settles it:
+  Teardown's Target Instance card.
+- **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to Sunday, December 6.
+  Settles it: a countdown with the time it was recorded, or Ubisoft.
 
 ## Dark Zone currencies
 
@@ -32,46 +34,118 @@ Zone guide (Q Building's card: "two Dark Zone currencies (150 and 120)").
 
 ## Winter Blossom's Hostile Nests
 
-Pages: `/guides/how-to-farm-purple-gold-mods/` (the Condemned Subway Station section says we haven't placed it),
-`/division-resurgence-interactive-map/`, the Winter Blossom patch notes and roundup (both say we'll add the nests to
-the map).
+Pages: `/guides/how-to-farm-purple-gold-mods/` (the Condemned Subway Station section), `/division-resurgence-interactive-map/`
+(the Hostile Nests layer), the Winter Blossom patch notes and roundup (the nest lines). Add the nests to the map once
+they're placed.
 
 - **Where the Condemned Subway Station is.** PYM GameCat's video starts at its entrance. Settles it: the map with its
   marker.
-- **Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging):** not seen in the game yet. Settles it: their cards,
-  bosses and map spots.
+- **Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging):** their cards, bosses and map spots.
 - **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
   Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
   Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. Settles it: opening one with the whole
   banner, or the inventory before and after.
 
+## Interactive map
+
+Page: `/division-resurgence-interactive-map/`. The "partial" flags came off the filter list and the popups on December
+9, 2026; `wip: true` stays on the categories in `scripts/build-map-data.mjs` so we know which layers are incomplete.
+
+- **World Events, Hostile Nests, Nest Investigations and Missing Signals** are not fully mapped. Settles it: map
+  captures of each district with those layers' markers.
+
 ## Main Mission Playlist
 
-Page: `/guides/division-resurgence-main-mission-playlist-guide/` (moved here from its old "What we don't know yet"
-section).
+Page: `/guides/division-resurgence-main-mission-playlist-guide/`.
 
-- What unlocks Heroic.
+- What unlocks Heroic (locked on GGReborn's screen on December 2, open by December 7).
 - The numbers on the Normal and Hard cards.
 - What two modifiers add (one is +10%, three is +30%).
 - What "Owned" counts on the Targeted Loot card.
 - The text of Electronic Grenade and Last Stand, and how many modifiers are in the rotation.
 
-## Demolitionist Jackpot build (GGReborn)
+## Deadlock
 
-Page: `/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/` (moved here from its old "What We Can't Tell You Yet"
-section). Settles all four: his item cards, or a reader's recording of the same build.
+Pages: `/news/deadlock-exotic-what-we-know/`, `/guides/division-resurgence-exotic-weapons-list-2026/`, the Winter
+Blossom roundup, `/news/run-and-gun-pass-rewards/`. Settles most of it: Deadlock in the Build-Making Database (level 1
+card and its talent Source list) and a copy at another level.
 
-- His attribute rolls on gear and guns.
-- The talents on his body armor and backpack.
-- Which skill mods he runs, beyond their colors.
-- Which skill landed the 2,092,864.
+- **Why the magazine differs:** 60 on Afflicted Gamer's level 20 copy, 70 on AimersX Remanzo's level 1 copy, both with
+  no mods fitted.
+- **Whether Incessant Chatter's numbers grow with level.** +4% per enemy (up to +20%) on the level 20 copy; Ubisoft's
+  trailer counter showed +24%.
+- **Which talents its two rolled slots can get.**
+- **Its level 1 Build-Making Database numbers,** for the exotic list's tables (the quick comparison uses the level 1
+  copy's 242 Piercing for now).
 
-## Horde Experiment (live test, December 8 to 15)
+## Story and collectibles
 
-Page: `/news/horde-experiment-live-test-december-8/` (its "What we'll do next" says we're watching for these).
+- **What the Trust Draper answer leads to** in Ambushed. Afflicted Gamer picked Don't trust Draper. Page:
+  `/guides/division-resurgence-ambushed-mission-walkthrough/`. Settles it: a run that picks Trust Draper.
+- **ECHO 02 (Squab) and ECHO 03 (Building Spring Blossom):** their Collectibles entries (district and scene). Their
+  table cells are blank. Page: `/guides/division-resurgence-echo-locations/`. Settles it: the ECHOs page of the
+  Collectibles screen with each one selected.
+- **Whether the Collectibles screen counts Ambushed's two ECHOs** (the guide counts 24). Same page. Settles it: the
+  ECHOs counter before and after the mission.
+- **The other 12 encrypted crates.** The developers said 33 and the New York City Collector commendation asks for 33;
+  the community map lists 21. Page: `/guides/division-resurgence-safe-codes/`.
+- **Do SHD crates refill after opening?** The FAQ was taken out. Can SHD crate 12 (Chelsea courtyard, blue barriers)
+  be reached now? Page: `/guides/division-resurgence-shd-crate-locations/` (and the crate 12 note in `pois.json` and
+  `map-sources/game-checks.json`). Settles it: a revisit after opening; a recording at crate 12.
 
-- **The bosses:** who shows up, at which waves. GGReborn's solo run didn't show a named boss bar.
-- **What the supply drops hold.** His run showed a drop marker during wave 5, not what was in it.
+## Specializations, attributes and new players
+
+- **The Field Medic's difficulty stars** on the Change Specialization screen (Tech Operator 1, Demolitionist 2, Vanguard
+  3, Bulwark 3.5). Page: `/guides/division-resurgence-beginner-guide/`. Settles it: the Field Medic card on that
+  screen.
+- **How Ubisoft schedules New Agent Training** (does it start with a new account?). Porps's ran October 26 to November
+  9. Same page.
+- **The 48-hour stash timer** (TikTokAndy's claim; TDR-600 shows packages can expire). Pages: the beginner guide, the
+  mod farming guide, `/news/inventory-expansion-planned/`. Settles it: a stash package's expiry text, or Ubisoft.
+- **A table of SHD level bonuses.** Porps's stream shows one level-up adding +0.50% Max Health and +40 Health. Page:
+  `/guides/division-resurgence-endgame-tips/`. Settles it: the SHD level screen.
+- **Did Season 2 Phase 2's "enemy takes increased damage" fixes include Corrosion?** Page:
+  `/guides/which-specialization-to-pick/`.
+- **The crossplay selector's options** (added in Season 2 Phase 1). Page: `/guides/division-resurgence-crossplay/` and
+  its five translations. Settles it: a capture of the selector.
+- **What gates Elite Patrols** for players who never see them (u/Rock3tPunch, 300 hours). Page:
+  `/news/reddit-weekly-highlights-october-24/`.
+
+## Builds and talents
+
+- **Tier II text for 39 weapon talents.** Their pages hide the "Upgraded" block until `upgradedDescription` is filled in
+  `src/data/weapon-talents.json`. Settles it: each talent's rank II card in the Build-Making Database.
+- **Neverending's new tooltip in the game** (Winter Blossom rewrote it; our text is the patch notes'). Page:
+  `/database/weapon-talents/neverending/`.
+- **GGReborn's Demolitionist Jackpot build:** his attribute rolls on gear and guns, the talents on his body armor and
+  backpack, which skill mods he runs beyond their colors, the rank (I or II) of his weapon talents, and which skill
+  landed the 2,092,864. Page: `/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`. Settles it: his item cards,
+  or a recording of the same build.
+- **PYM GameCat's Tactical Pharma build:** which skill mod sets he runs (he never opens the mod cards). Page:
+  `/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/`.
+- **How iFozzy's Enhanced ACR-E got In Sync,** which isn't in the ACR-E's pool. A roll exception candidate for
+  `src/data/roll-exceptions.json` once we see the card. Page: `/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/`.
+- **Noise Complaint's real blast radius,** and whether the Field Grenadier mods Area Denial and Thermobaric Grenades
+  help it. Page: `/builds/noise-complaint-skill-radius-demolitionist-build/`. Settles it: a measured blast in game.
+- **Builds to run again after the balance changes:** AgentHuntzman's leaderboard Vanguard (last run in May 2026),
+  Involuntary Nap Time, the Milkshake Machine (Dominating Presence's Multi-Shot is tooltip math), the Scorpio verdict
+  and the Milkshake DoT read on the exotic weapon database pages.
+
+## Events and news
+
+- **Was the Bighorn weekend's 300,000 headshot goal reached, and did the extra Tactical Augmentation go out?** Page:
+  `/news/bighorn-headshot-weekend-event/`.
+- **Horde Experiment (live test, December 8 to 23):** the bosses and at which waves (GGReborn's solo run showed no named
+  boss bar), what the supply drops hold (his run showed a drop marker during wave 5), the arena's name, the start time,
+  and which spray name lands in an inventory (patch notes: Checker Pattern; registration page and Help Center: Empty
+  File). Page: `/news/horde-experiment-live-test-december-8/`.
+
+## PC and devices
+
+- **Ultrawide monitor support on PC.** The Steam guide's ultrawide Q&A came out on December 9, 2026; no reliable source
+  yet. Page: `/guides/division-resurgence-steam-pc-guide/`.
+- **A Steam Deck rating or test.** The pages point to Valve's compatibility badge on the Steam page. Pages: the Steam
+  guide, device compatibility, the PC emulator comparison.
 
 ## Asked the owner on December 8, still open
 
@@ -81,4 +155,4 @@ Page: `/news/horde-experiment-live-test-december-8/` (its "What we'll do next" s
 - **Safe codes:** which of the two codes guides give is right for Crate 2 and for Crate 10 (or whether they differ per
   player, like Crate 12), and where Code Clue 08 (the Missing daughter note) really is. Settles it: captures of those
   keypads and clues; the owner was pointed to Shiv's `ljFeKCV0ZII` and GCROCK's `HjXUKlklXNE` for them. Page:
-  `/guides/division-resurgence-safe-codes/`.
+  `/guides/division-resurgence-safe-codes/` (the table says "try both"; the crate map's key reads "Two codes: try both").

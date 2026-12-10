@@ -81,13 +81,13 @@ If you only get weeknights, these are the dates that matter:
 
 ## Before you hit start
 
-We haven't timed A New Enemy ourselves, so there's no secret route in this post. The boring advice still works:
+No secret route here, just the advice that works:
 
 - **Bring a build you already know.** A timed run is the worst place to learn a new rotation. Pick something from our [builds page](/builds/) that you can pilot half asleep, which is how most of us play after 10 PM anyway.
 - **Do a practice lap.** Learn where the fights are before the clock matters.
 - **Pick your squad and stick with it,** since squad-hopping for extra leaderboard rewards no longer works.
 
-One more thing worth noticing: the Season 2 Countdown runs until August 10. Ubisoft's April roadmap ties Season 2 to the official PC launch, which it said is coming in August. We haven't seen a firmer date than that yet, so for now August is the target. We'll post the moment there's a day to circle.
+One more thing worth noticing: the Season 2 Countdown runs until August 10. Ubisoft's April roadmap ties Season 2 to the official PC launch, which it said is coming in August. (It landed on August 5, as our [Season 2 launch coverage](/news/season-2-the-call-live-bighorn/) has it.)
 
 ## Sources
 

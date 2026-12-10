@@ -102,7 +102,7 @@ So this is on the record from a Ubisoft community moderator on the official Disc
 
 ### What about the players who used it?
 
-Per community moderator messaging on Discord, **players who used the GM menu will face account action.** No specific bans have been publicly confirmed yet, and we haven't seen a rollback (the exposure window appears to have been short, and most accounts were never affected). If you're seeing a player with a full god-roll set across every slot with zero recalibrations, that's the kind of profile the team will likely be looking at. Report it through the in-game support button.
+Per community moderator messaging on Discord, **players who used the GM menu will face account action.** If you're seeing a player with a full god-roll set across every slot with zero recalibrations, that's the kind of profile the team will likely be looking at. Report it through the in-game support button.
 
 ### Should you be worried?
 
@@ -150,8 +150,6 @@ This was a tough patch day. The fixes themselves are good ones that players had 
 - They shipped the actual patch the same day
 
 Not every studio handles a misstep that cleanly. We've watched live service games sit on backend exposures for days. We've watched studios refuse to acknowledge anything went wrong. Today's response was bumpy, but it was honest, and that's worth something while the game continues to grow.
-
-We'll be tracking the follow-up notes through the weekend. If anything material drops, we'll update this post and link the new patch notes here.
 
 ---
 

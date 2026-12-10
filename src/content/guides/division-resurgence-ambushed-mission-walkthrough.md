@@ -18,7 +18,7 @@ faqs:
   - question: "Can you play Ambushed solo?"
     answer: "Yes. The lobby has Solo Start next to Team Matchmaking, and Ubisoft says the new mission plays solo or with a squad."
   - question: "Should you trust Draper in Division Resurgence?"
-    answer: "The game makes you pick Trust Draper or Don't trust Draper after he says he never spoke to Angela. The run we watched picked Don't trust Draper, so we haven't seen the other answer play out, and we can't say yet whether the choice changes anything later."
+    answer: "The game makes you pick Trust Draper or Don't trust Draper after he says he never spoke to Angela. Afflicted Gamer picked Don't trust Draper, and Draper shrugged it off and said he'd join once the doctor had patched him up."
   - question: "What are the rewards for Ambushed?"
     answer: "The mission lists 21,514 XP, 3,620 SXP, 60 Phoenix Credits and 10,000 credits, plus a random skill mod and stacks of crafting materials. Replaying it on Heroic lists 57,369 XP, 6,800 SXP and 8,000 credits."
   - question: "Can you replay Ambushed?"
@@ -56,7 +56,7 @@ The mission log files Investigations under **Main Missions** with the line "Ange
 
 ![A dialogue choice in The Division Resurgence: the player's agent in a silver hooded jacket and yellow headphones, with two options, Trust Draper and Don't trust Draper](/images/guides/division-resurgence-ambushed-trust-draper-choice.webp "Step 4: the game asks you to trust Draper or not.")
 
-At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper and said he hadn't expected a choice at all. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up. We haven't seen the Trust Draper answer play out, so we can't tell you yet whether the choice changes anything later.
+At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper and said he hadn't expected a choice at all. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up.
 
 ## Ambushed: three objectives inside the Garden
 

@@ -151,7 +151,7 @@ const talentLd = {
           <h2 id="talent-sources-title" class="talent-sources__title">Weapons That Can Roll {talent.name}</h2>
           <p class="talent-sources__lead">{sources.weapons.length} weapons in {sourceGroups.length} {sourceGroups.length === 1 ? 'class' : 'classes'}, at every rarity. A weapon that isn't listed can't roll {talent.name} (the game's Source list, recorded {sourcesRecorded}).</p>
           {rollExceptions.map((e: any) => (
-            <p class="talent-sources__lead">One fixed copy sits outside the list: {e.what} comes with {talent.name} ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). The <a href={`/database/weapons/${e.weapon}/`} style="color: var(--accent);">{e.weaponName}</a> is not on the game's list, and we have not seen the talent on any other copy of it.</p>
+            <p class="talent-sources__lead">One fixed copy sits outside the list: {e.what} comes with {talent.name} ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). The <a href={`/database/weapons/${e.weapon}/`} style="color: var(--accent);">{e.weaponName}</a> is not on the game's list.</p>
           ))}
           {sourceGroups.map((g) => (
             <div class="talent-sources__group">
@@ -201,14 +201,14 @@ const talentLd = {
         </div>
       )}
 
-      {talent.upgradedName && (
+      {talent.upgradedName && talent.upgradedDescription && (
         <div style="margin-bottom: var(--sp-8);">
           <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: var(--accent); margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; gap: var(--sp-3);">
             {talent.icon && <img src={talent.icon.replace('.webp', '2.webp')} alt={talent.upgradedName} width="24" height="24" loading="lazy" style="width: 24px; height: 24px; object-fit: contain;" onerror="this.style.display='none'" />}
             Upgraded: {talent.upgradedName}
           </h2>
           <div style="padding: var(--sp-5); background: rgba(242,104,34,0.05); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0;">
-            <p style="margin: 0; color: #e8e8f0; line-height: 1.75; font-size: var(--text-base); font-weight: 500;">{talent.upgradedDescription || 'Tier II values not recorded yet.'}</p>
+            <p style="margin: 0; color: #e8e8f0; line-height: 1.75; font-size: var(--text-base); font-weight: 500;">{talent.upgradedDescription}</p>
             {talent.upgradedDescription && talent.upgradedSource && (
               <p style="margin: var(--sp-3) 0 0; color: var(--ink-muted); line-height: 1.6; font-size: var(--text-xs);">
                 Read off <a href={talent.upgradedSource.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{talent.upgradedSource.label}</a>.

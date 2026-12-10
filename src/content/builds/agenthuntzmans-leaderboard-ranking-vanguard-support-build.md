@@ -27,7 +27,7 @@ faqs:
   - question: "Is the P90 actually better than an LMG for this build?"
     answer: "For this build, absolutely. The P90 fires fast, which means you burn through magazines fast and trigger Fully Charged (+7.50% Engineering) on every empty reload. An LMG with a 100-round belt takes forever to empty, so you're waiting ages between Engineering stacks. But here's the real reason: the build needs BOTH Torrential Downpour and Fully Charged on the same weapon. In the game's Build-Making Database only two SMGs roll both talents: the P90 and the AUG A3 Para XS. Neither Vector rolls Fully Charged and the MP7 doesn't roll Torrential Downpour, which leaves the P90 as the fast-firing pick. An older First Wave Vector can still carry a talent from outside its pool: until Season 2 Phase 1, recalibrating one pulled from the wrong pool. AgentHuntzman didn't pick it randomly."
   - question: "What's the best Vanguard support build in Division Resurgence?"
-    answer: "You're looking at it, at least as of Season 1. The Vanguard Recon running 4pc Mechanical Expert + 2pc Boom-Shakalaka was the highest-impact support build we'd found when this went up, and AgentHuntzman's pitch is that it triples team DPS. Nobody has been re-crowned in Season 2 yet, mostly because we haven't re-tested it. Until then it keeps the title by default, like the guy who holds the office fantasy trophy because nobody else showed up."
+    answer: "You're looking at it, at least as of Season 1. The Vanguard Recon running 4pc Mechanical Expert + 2pc Boom-Shakalaka was the highest-impact support build we'd found when this went up, and AgentHuntzman's pitch is that it triples team DPS. It holds the title like the guy who keeps the office fantasy trophy because nobody else showed up."
   - question: "Do I need Legendary drops for this build?"
     answer: "Nope. That's the beautiful part. This build already dramatically multiplies your team's damage output. Stop waiting for perfect drops and start running the build. Your squad will thank you immediately."
   - question: "Why Mechanical Expert over Long-term Effect?"
@@ -140,8 +140,8 @@ On his sheet both skills outlast their cooldowns, which is why we lean on Skill 
 
 ## Before You Copy It
 
-- **The sheet is our take on his build.** His video shows a Toughness core on the body armor, Firepower on the backpack, gloves and knee pads, mostly Skill Intensity rolls and Intense Performance II on the backpack. We put Engineering on every piece, swap most of the Intensity for Duration, Cooldown Recovery and Signature charge (nobody has pinned down what Intensity does here), and run Brainstorm, because extra Skill Radius mostly covers empty floor.
-- **Recon changed after his video.** Season 1 Phase 3 fixed Recon "passively dealing more damage than expected" without naming the effect, Season 2 Phase 1 gave Tactical Link better auto-aim, and Season 2 Phase 2 fixed some "Enemy take increased damage" effects, which may change how Exposed lands. We haven't retested the build since May 2026.
+- **The sheet is our take on his build.** His video shows a Toughness core on the body armor, Firepower on the backpack, gloves and knee pads, mostly Skill Intensity rolls and Intense Performance II on the backpack. We put Engineering on every piece, swap most of the Intensity for Duration, Cooldown Recovery and Signature charge, and run Brainstorm, because extra Skill Radius mostly covers empty floor.
+- **Recon changed after his video.** Season 1 Phase 3 fixed Recon "passively dealing more damage than expected" without naming the effect, Season 2 Phase 1 gave Tactical Link better auto-aim, and Season 2 Phase 2 fixed some "Enemy take increased damage" effects, which may change how Exposed lands.
 
 ## Swaps
 

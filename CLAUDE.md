@@ -19,6 +19,12 @@ from the owner (Cory) and override anything older in those files.
   model's list (the tutorial's blue Military 416 comes with Target Acquisition) goes in `src/data/roll-exceptions.json`,
   which the weapon's and the talent's pages both show; the lists themselves stay as the game's Source lists have them.
 - When a claim can't be checked yet, say less rather than guess.
+- Don't tell readers what we don't know (owner, December 9, 2026): it costs credibility, above all when the answer is
+  well known. No "What we don't know yet" sections and no "we haven't seen", "we can't tell you yet", "we haven't
+  tested it ourselves" or "we'll add it once we've found it" lines, and don't ask readers to send what we're missing. If
+  the answer is out there, find it and source it; if not, leave the point out and log the gap in
+  `research/open-questions.md`. Attributing and hedging a creator's claim ("he says", "in his run") stays; so does a
+  review saying what we haven't tested (see "Reviews, gear and gift pages").
 - Write for readers: use the game's names (no notes correcting what a creator called something) and leave out how we
   worked something out from a screenshot unless the reader needs it.
 

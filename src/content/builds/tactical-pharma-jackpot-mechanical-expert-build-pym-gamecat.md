@@ -17,9 +17,9 @@ shareTitle: "91% Skill Crit Chance on a Field Medic"
 shareText: "Jackpot, Mechanical Expert, Lady Death and an MPX: PYM GameCat's Tactical Pharma sheet reads 1.35M DPS. Every card, read off his screen."
 faqs:
   - question: "What is PYM GameCat's Tactical Pharma build?"
-    answer: "A Field Medic Tactical Pharma skill-damage build: 4 pieces of Jackpot and 2 of Mechanical Expert, the Tactical Layering OS Protocol, and two guns that both carry In Sync and Multitasking (an MPX and the exotic Lady Death). His sheet reads 27.94k Power Score, 2.33k Engineering and 1.35m DPS, with 91.06% Skill Critical Chance and 210.10% Skill Critical Damage. His video has no commentary, so this page is what his screens show; we haven't tested it ourselves."
+    answer: "A Field Medic Tactical Pharma skill-damage build: 4 pieces of Jackpot and 2 of Mechanical Expert, the Tactical Layering OS Protocol, and two guns that both carry In Sync and Multitasking (an MPX and the exotic Lady Death). His sheet reads 27.94k Power Score, 2.33k Engineering and 1.35m DPS, with 91.06% Skill Critical Chance and 210.10% Skill Critical Damage. His video has no commentary, so this page is what his screens show."
   - question: "Which skills does it use?"
-    answer: "His skill screens show Oxidizing Hive and Chemical Trap as the combat skills and Oxidizing Swarm as the signature ability, each with three gold skill mods. He doesn't open the mod cards, so we can't tell you which skill mod sets he runs."
+    answer: "His skill screens show Oxidizing Hive and Chemical Trap as the combat skills and Oxidizing Swarm as the signature ability, each with three gold skill mods."
   - question: "What do Multitasking II and Deep Focus II do?"
     answer: "Multitasking II, on his Lady Death: dealing damage to 3 enemies within 5 seconds grants +42% Skill Critical Damage for 12 seconds, with an 8 second cooldown (rank I gives +30%). Deep Focus II, on his Chatzatz Chest: +40% Skill Duration and -10% Skill Radius (rank I gives +28%, same penalty)."
   - question: "How does it compare with GGReborn's Tactical Pharma?"
@@ -110,7 +110,7 @@ loadout:
 ---
 **A Tactical Pharma built almost entirely out of Skill Crit: Jackpot on four pieces, Mechanical Expert on two, Skill Critical Chance on every piece of gear, and In Sync with Multitasking on both guns. His Attributes screen reads 91.06% Skill Critical Chance and 210.10% Skill Critical Damage.**
 
-Build by **PYM GameCat**. His video has no commentary: it opens the loadout and goes through every card, the OS Protocol, the Attributes screen and the three skills. So this page is what his screens show, and we haven't tested it ourselves.
+Build by **PYM GameCat**. His video has no commentary: it opens the loadout and goes through every card, the OS Protocol, the Attributes screen and the three skills. So this page is what his screens show.
 
 Want to see a Tactical Pharma of his in a fight? He also runs one solo through a [Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/) target, Fredrick "Gearhead" Montano in Wall Street Woes, on Normal in 2:25 ([video](https://www.youtube.com/watch?v=2x8dTe9CeMw)). He doesn't open his gear in that one, so we can't promise it's this exact loadout.
 

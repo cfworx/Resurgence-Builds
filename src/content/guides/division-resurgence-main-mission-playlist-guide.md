@@ -22,7 +22,7 @@ faqs:
   - question: "What power score do you need for the Main Mission Playlist?"
     answer: "The lobby recommends 12.3k for Challenging and 15.7k for Heroic, both against level 40 enemies. Those are the game's numbers before modifiers; every modifier you turn on adds 10% to enemy damage and health."
   - question: "Is Heroic locked in the Main Mission Playlist?"
-    answer: "It was on GGReborn's screen on December 2, the day after the update, and open on his screen by December 7. The game shows four difficulties (Normal, Hard, Challenging, Heroic); we haven't seen the text that says what unlocks Heroic."
+    answer: "It was locked on GGReborn's screen on December 2, the day after the update, and open on his screen by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
 ---
 
 **The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day. This guide covers how the lobby works, what the modifiers do and what a run actually pays, from the game's own screens.
@@ -60,7 +60,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Enemies are level 4
 
 Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. What they change is the gear, which is the next section.
 
-Heroic was locked on GGReborn's screen on December 2, the day after the update, and open by his December 7 video. We haven't seen the game say what unlocks it.
+Heroic was locked on GGReborn's screen on December 2, the day after the update, and open by his December 7 video.
 
 ## Daily Modifiers
 

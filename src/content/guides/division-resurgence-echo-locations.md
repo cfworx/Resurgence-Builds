@@ -34,7 +34,7 @@ The district and the description in quotes are what the game's Collectibles scre
 | # | ECHO | District | What it shows | Where | Notes |
 |---|---|---|---|---|---|
 | 01 | False Leads | Pennsylvania Plaza | Desperate civilians steal JTF supplies and try to frame someone else for the deed. | [On the map](/division-resurgence-interactive-map/#poi=echo-false-leads-echo-01) | Near the side mission Desperate Measures |
-| 02 | Squab |  |  | [On the map](/division-resurgence-interactive-map/#poi=echo-squab-echo-02) |  |
+| 02 | Squab |  |  | [On the map](/division-resurgence-interactive-map/#poi=echo-squab-echo-02) | Next to Encrypted Crate 17 and its statue |
 | 03 | Building Spring Blossom |  |  | [On the map](/division-resurgence-interactive-map/#poi=echo-building-spring-blossom-echo-03) | Outside the N.Y.C. Base of Operations |
 | 04 | Begging for Mercy | Tenderloin | An elderly civilian tries to convince the Cleaners that he and his friends are not contagious. | [On the map](/division-resurgence-interactive-map/#poi=echo-begging-for-mercy-echo-04) | Near the side mission Father And Son |
 | 05 | Cleaners on the Ropes | Tenderloin | An encounter between Cleaners and a JTF patrol. | [On the map](/division-resurgence-interactive-map/#poi=echo-cleaners-on-the-ropes-echo-05) |  |
@@ -57,8 +57,6 @@ The district and the description in quotes are what the game's Collectibles scre
 | 22 | Baby | Hudson Yards | Two Cleaners argue over killing a baby. | [On the map](/division-resurgence-interactive-map/#poi=echo-baby-echo-22) |  |
 | 23 | A Difference of Opinion | Garment District | Freemen fight over supplies. | [On the map](/division-resurgence-interactive-map/#poi=echo-a-difference-of-opinion-echo-23) |  |
 | 24 | Up Close and Personal | Chelsea | Rogue Agent Javier Kajika ambushes a squad of JTF soldiers. | [On the map](/division-resurgence-interactive-map/#poi=echo-up-close-and-personal-echo-24) |  |
-
-ECHOs 02 (Squab) and 03 (Building Spring Blossom) are pinned, but we haven't seen their Collectibles entries yet, so their districts are left blank for now. Squab sits next to Encrypted Crate 17 and its statue. Building Spring Blossom is just outside the NYC Base of Operations.
 
 ## Which districts have the most ECHOs
 
@@ -86,7 +84,7 @@ The game names some districts more than one way: "Garment" and "Garment District
 
 The three mission ECHOs come with the mission. Triage plays in Take The Castle (Clinton), Kidnapped in Precious Cargo (Chelsea) and Liberty Island in Wall Street Woes. If you rushed past one, replay the mission from its map icon.
 
-Winter Blossom's main mission, [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/), has two ECHOs of its own as part of an objective ("Activate the ECHO"). We haven't seen yet whether the Collectibles screen counts them, so the count above stays at 24 until we do.
+Winter Blossom's main mission, [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/), has two ECHOs of its own as part of an objective ("Activate the ECHO").
 
 ## Related
 

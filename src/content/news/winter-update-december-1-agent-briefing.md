@@ -45,14 +45,6 @@ So this is that update. December 1 also keeps the promise of "later this year" w
 
 Ubisoft also says "the blog post and full patch notes will be published right after the showcase." That means we should get the full list of changes on November 30, a day before it goes live, instead of finding out what changed by noticing that our build suddenly hits like a wet paper towel.
 
-## What we don't know yet
-
-- **What's in it.** The November 24 post is dates only: "That's all we can say for now." The November 27 reminder adds a hint, not a list: the showcase covers "what's new, what's changed, and what you asked for," and if you've posted about the game on Steam, Reddit, Discord or X, "chances are you'll recognize some of it."
-- **Whether it's Season 3.** Ubisoft calls it the Winter Update. The April roadmap said Season 3 "this winter will bring a major story expansion to the game," but the November 24 post doesn't use the words Season 3 or story expansion, so we won't either.
-- **What happens to the current pass.** The post doesn't mention the Season 2 Phase 2 pass or the Diamondback. If you still have tiers left, the in-game timer is the only clock that counts, and finishing it before December 1 is the safe play.
-- **Whether Deadlock arrives.** Ubisoft's Season 2 trailer showed a Deadlock exotic as the free reward of a Classified Ops Pass 2.3 that never started. [What we know about Deadlock](/news/deadlock-exotic-what-we-know/).
-- **Patch size, downtime and platforms.** Not announced. Ubisoft says to "keep an eye on our channels this week."
-
 ## What to do before December 1
 
 1. **Watch the showcase** on November 30, on Twitch or as the YouTube premiere, or read our write-up after it. We'll cover the patch notes the moment they're published on our [patch notes page](/patch-notes/).
@@ -69,7 +61,7 @@ Ubisoft also says "the blog post and full patch notes will be published right af
 > [!INFO] YouTube premiere
 > Ubisoft has also set the showcase up as a YouTube premiere, ["The Division Resurgence Winter Showcase 2026"](https://www.youtube.com/watch?v=WtdLpIB02Xc), posted November 26. Its description: "Join us November 30th at 9am PT for The Division Resurgence Winter Showcase 2026 and discover everything you can expect for next update!" 9 AM Pacific is the same 6 PM CET as the Twitch stream, so "Agent Briefing" and "Winter Showcase" are one show: pick Twitch or YouTube.
 
-We'll update this post with the showcase details on November 30.
+The showcase details are in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
 
 ## Sources
 

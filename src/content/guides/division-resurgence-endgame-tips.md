@@ -23,7 +23,7 @@ faqs:
   - question: "Is there still a daily XP cap in Division Resurgence?"
     answer: "No. Season 2 Phase 2 (September 16, 2026) removed it 'to support longer progression sessions.' Your 2 a.m. self is thrilled. Your 7 a.m. self has notes."
   - question: "What is SHD level in Division Resurgence?"
-    answer: "A progression level that, according to Oldfartsgaming, you raise through commendations (clearing missions on every difficulty, crafting high-end items, playing every mode, collecting things) and that gives bonuses like armor, max health and signature ability charge efficiency. GGReborn lists not understanding it early as one of his seven mistakes. We haven't found a published table of SHD level bonuses, so check yours in game."
+    answer: "A progression level that, according to Oldfartsgaming, you raise through commendations (clearing missions on every difficulty, crafting high-end items, playing every mode, collecting things) and that gives bonuses like armor, max health and signature ability charge efficiency. GGReborn lists not understanding it early as one of his seven mistakes. On Porps's October 28 stream, one SHD level-up added +0.50% Max Health and +40 Health."
   - question: "How long does crafting take in Division Resurgence?"
     answer: "15 hours base since Season 2 Phase 1 (it used to be 24), and the clan reduction tops out at 50%, so a fully boosted craft takes 7.5 hours. Start one before bed and let the bench take the night shift."
   - question: "Are clan credits worth farming in Division Resurgence?"
@@ -127,7 +127,7 @@ Oldfartsgaming says upgrading a decent OS Protocol that fits his build as far as
 - **Oldfartsgaming:** your SHD level gives bonuses (on his account at the time, 11% armor, 10.5% max health, a flat health bonus and signature ability charge efficiency), and its level rewards add more. He raises it through commendations: clearing missions on every difficulty, crafting high-end items, playing every mode and collecting things.
 - **GGReborn:** not understanding SHD level early is one of the seven mistakes on his list.
 - **What the screens show:** on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (Portuguese client, our translation), one SHD level-up added +0.50% Max Health and +40 Health. The SHD Commendations menu splits into general and specialization commendations, sorted into categories (his Main Missions category held 64 and Character Progress 51), and each one pays 10, 15 or 20 SHD points. The Character Progress ones he scrolled past included reaching level 20, upgrading any gear to level 30, traveling 10,000 meters and owning five of each weapon type.
-- **Official:** Ubisoft's Season 1 Phase 3 notes say achievements sync based on SHD commendations. We haven't found a published table of SHD level bonuses, so check yours in game.
+- **Official:** Ubisoft's Season 1 Phase 3 notes say achievements sync based on SHD commendations.
 
 ### Weapon proficiency
 

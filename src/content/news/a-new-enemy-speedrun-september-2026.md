@@ -45,7 +45,7 @@ One specific heads-up: if your July speedrun build was a Vanguard Double Barrel 
 
 ## Speedrun prep
 
-We haven't timed this version, so no route guide. The basics:
+The basics:
 
 1. **Bring a build that clears fast today,** not the one that cleared fast in July. Our [builds page](/builds/) is a good place to start.
 2. **Do one practice run** so the Freemen don't surprise you on the clock.

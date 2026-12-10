@@ -12,7 +12,7 @@ shareTitle: "Division 2 codes, without the filler"
 shareText: "The Division 2 has a real code site and no public code list. Here is what is actually free right now."
 faqs:
   - question: "Are there any free The Division 2 redeem codes right now?"
-    answer: "None that we could confirm as of December 7, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
+    answer: "Not as a public list, as of December 7, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
   - question: "Where do I redeem a code for The Division 2?"
     answer: "On Ubisoft's official code site for the game, redeem.ubisoft.com/thedivision2. Log in with your Ubisoft account, type the code and submit it. Ubisoft says the content is available the next time you start the game. The site covers PC, PlayStation and Xbox."
   - question: "What does a The Division 2 code look like?"
@@ -36,7 +36,7 @@ sources:
 > [!INFO]
 > This page is about **The Division 2** on PC, PlayStation and Xbox. For the mobile and PC game this site covers, see [The Division Resurgence codes](/guides/division-resurgence-codes/).
 
-**Checked December 7, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it, and we could not confirm any public code that works this month. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the new Spearfall season (its free Season Pass track and a login reward), referrals and the rewards for also playing The Division Resurgence.
+**Checked December 7, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the new Spearfall season (its free Season Pass track and a login reward), referrals and the rewards for also playing The Division Resurgence.
 
 ## Where codes are redeemed
 
@@ -51,7 +51,7 @@ Two addresses that other pages send people to do not exist: `redeem.ubisoft.com`
 
 | Code | What it is said to give | Where it comes from | Our read |
 |---|---|---|---|
-| `QXD2-CV0G-DRBA-15UB` | 2 Exotic Caches, a Standard Material Pack, a Specialized Material Pack | Reported for the Battle for Brooklyn launch by Sportskeeda (May 27, 2025) and others | Matches a real promotion: the Battle for Brooklyn Cache is in Ubisoft's reward list. We have not tested the code, and it may have expired |
+| `QXD2-CV0G-DRBA-15UB` | 2 Exotic Caches, a Standard Material Pack, a Specialized Material Pack | Reported for the Battle for Brooklyn launch by Sportskeeda (May 27, 2025) and others | Matches a real promotion: the Battle for Brooklyn Cache is in Ubisoft's reward list. The promotion was in May 2025, so the code may have expired |
 | `GCR-OCK-K2L-DNW` | A creator arm patch | A December 2025 blog post with no Ubisoft source | Not confirmed |
 | `FPS-SKN-PCP-SXB` | A weapon skin | A fan page dated June 2026 that gives no source and links a redeem address that does not exist | Not confirmed |
 

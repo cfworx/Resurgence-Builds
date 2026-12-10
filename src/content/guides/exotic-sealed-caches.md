@@ -74,27 +74,15 @@ Our math, assuming duplicates can drop and the pity resets after any S result (t
 
 If you already own most of the pool, the math gets a little better in spirit but not on paper: a duplicate is still a duplicate. Ubisoft did make duplicates less painful in Season 2 Phase 2, when dismantling an exotic started granting **420 Encrypted Data** on top of the usual materials.
 
-## The Deadlock mystery
+## Deadlock in the cache pool
 
-> [!INFO] Solved on December 1
-> Deadlock arrived with the Winter Blossom update as the Run & Gun pass exotic, free and premium track. The [patch notes](/patch-notes/winter-blossom-update/) add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool. The rest of this section is how it looked before.
-
-The Exotic Cache table lists a **seventh exotic, Deadlock**, with its own cache, its own Tactical Augmentation Module and its own mod selection. No patch note, article, Steam post or X post we've checked mentions it, but [Ubisoft's Season 2 "The Call" launch trailer](https://www.youtube.com/watch?v=LsL2vqPnIac&t=148s) does: its closing card lists **Classified Ops Pass 2.3** with the Jogging Enthusiast apparel set, the Stickers Galore weapon skin and **Deadlock as the free exotic weapon**. Pass 2.3 never started, because Season 2 Phase 2 was extended. We don't know its weapon type, its talent or when it arrives.
-
-What we can say without turning it into a rumor:
-
-- Every other exotic in the table is already in the game; Deadlock is the one still waiting for its pass.
-- On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Whether Deadlock belongs to that update is anyone's guess, including ours.
+Deadlock arrived with the Winter Blossom update on December 1 as the exotic of the Run & Gun pass, on the free and the premium track, and the [patch notes](/patch-notes/winter-blossom-update/) add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool. Ubisoft's Exotic Cache table listed it months earlier, with its own cache, Tactical Augmentation Module and mod selection, and [Ubisoft's Season 2 "The Call" launch trailer](https://www.youtube.com/watch?v=LsL2vqPnIac&t=148s) closed on a card naming it the free exotic of **Classified Ops Pass 2.3**, the pass that became Run & Gun after Season 2 Phase 2 was extended. It's an SMG with the Incessant Chatter talent; everything about it is in our [Deadlock post](/news/deadlock-exotic-what-we-know/).
 
 ## How do you get Exotic Sealed Caches?
-
-Ubisoft's patch notes don't spell out every source, so here's only what's on the record:
 
 - **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Ubisoft's Season 2 Phase 2 article also listed an Exotic SHD Keys daily login event from September 16 to October 26.
 - Season 2 Phase 1 added **SHD Keys and Exclusive SHD Keys to Weekly Rewards**, and Phase 2 event rewards include Regular and Exclusive SHD Keys.
 - **Phoenix Credits.** In Afflicted Gamer's December 1 video, the Exotic Sealed Cache screen offers one cache for an Exotic SHD Key or **10 caches for 1,600 Phoenix Credits**, and shows the pity counter: "1 A Tier item is guaranteed after 10 openings."
-
-If you've seen a cache source we haven't, [tell us](/contact/) and we'll add it after we verify it.
 
 ## Cheaper routes to an exotic
 

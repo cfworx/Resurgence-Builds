@@ -89,8 +89,6 @@ Ninguém obriga você a jogar contra pessoas que usam outro tipo de dispositivo.
 - A [Temporada 2 Fase 2](/patch-notes/season-2-phase-2/) (em inglês), de 16 de setembro de 2026, melhorou o matchmaking da Zona Cega para grupos de dispositivos móveis e grupos multiplataforma, e corrigiu a configuração de crossplay, que às vezes mostrava o estado errado.
 - O jogo mostra a configuração na tela: a partida de GGReborn em On The Radio na dificuldade Legendary, em 12 de novembro de 2026, termina em uma tela de Mission Completed marcada com "Crossplay Off", e na de TikTokAndy na mesma missão, dois dias depois, uma etiqueta "Crossplay Off" aparece sobre os nomes de outros agentes no mundo aberto.
 
-Ainda não gravamos o seletor em si, então não descrevemos as opções dele aqui. Uma imagem dele entra nesta página quando tivermos uma.
-
 ## O que não vai junto
 
 - **Consoles.** O jogo está no iOS, no Android e no PC. A Ubisoft não anunciou nenhuma versão para PlayStation, Xbox ou Switch. Mesmo assim, um controle de console funciona: veja [quais controles funcionam com The Division Resurgence](/guides/division-resurgence-controller-guide/) (em inglês).

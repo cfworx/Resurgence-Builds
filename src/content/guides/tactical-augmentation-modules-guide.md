@@ -130,8 +130,6 @@ Since Season 1 Phase 2, Weapon, Gear and Exotic modules **dismantle into Encrypt
 
 Creators talk about manuals as their own item. TikTokAndy, on September 19, after realizing he had never slotted his: one would have added **+10% Health**, "you could change these for free," and "those tactical augmentation manuals are the easiest stat gain you're ever gonna get." His lesson: every time you change a piece of gear, check that your manuals came along. He also lists them among the Dark Zone vendor's stock, and on October 27 he got one as a Lone Wolf Challenge floor reward.
 
-Ubisoft's notes don't describe manuals separately, so we can't tell you the full rules, only what creators show.
-
 ## What to augment first
 
 Creator consensus, from the builds on this site:

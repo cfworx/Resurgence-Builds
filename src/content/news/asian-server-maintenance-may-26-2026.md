@@ -13,7 +13,7 @@ faqs:
   - question: "When is the Asian server maintenance for Division Resurgence?"
     answer: "It was scheduled for May 26, 2026, starting at 1PM CET, and Ubisoft expected it to last a couple of hours. The rule for any future maintenance on the Asian server stays the same: do not start a Dark Zone extraction ten minutes before downtime."
   - question: "Why are the Asian servers going down?"
-    answer: "Per Ubisoft's announcement, the servers were being moved closer to players in the region to reduce latency. This was infrastructure work, not a patch deployment. The goal was lower ping for Asia-Pacific players; we haven't seen Ubisoft publish before-and-after numbers, so your own ping is the best scoreboard."
+    answer: "Per Ubisoft's announcement, the servers were being moved closer to players in the region to reduce latency. This was infrastructure work, not a patch deployment. The goal was lower ping for Asia-Pacific players, and your own ping is the best scoreboard."
   - question: "Will I lose progress during the maintenance?"
     answer: "No. Your character data is saved server-side (if you play as a guest, link the account to Ubisoft Connect so it's tied to something you can log back into). Just make sure you are not mid-mission or mid-extraction when the servers go down, or you risk losing unsaved session progress like Dark Zone loot that has not been extracted yet."
 ---
@@ -21,7 +21,7 @@ faqs:
 Heads up, agents on Asian servers. The game is going down tomorrow.
 
 > [!INFO] Update (October 2026)
-> This maintenance was scheduled for May 26, 2026. We haven't seen Ubisoft publish before-and-after latency numbers, though its [June 26 hotfix](/news/server-hotfix-june-26-2026/) later fixed an issue that was causing server latency. Servers are still regional: per Ubisoft's Help Center you can play with friends on any device, PC via Steam or Ubisoft Connect included, as long as you're on the same regional server.
+> This maintenance was scheduled for May 26, 2026. Ubisoft's [June 26 hotfix](/news/server-hotfix-june-26-2026/) later fixed an issue that was causing server latency. Servers are still regional: per Ubisoft's Help Center you can play with friends on any device, PC via Steam or Ubisoft Connect included, as long as you're on the same regional server.
 
 The Division Resurgence team confirmed maintenance will begin **May 26 at 1PM CET**. Expect the Asian servers to be unavailable for a couple of hours.
 

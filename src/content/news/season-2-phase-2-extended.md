@@ -13,7 +13,7 @@ faqs:
   - question: "Is Division Resurgence Season 2 Phase 2 extended?"
     answer: "Yes. On October 21, 2026 the official @TheDivMobile account posted: 'We have decided to extend Season 2 Phase 2 until we are ready to release a much bigger update later this year.' So the current phase, pass and Diamondback stay put for now."
   - question: "How long will Season 2 Phase 2 last?"
-    answer: "Ubisoft didn't give a date, only 'until we are ready to release a much bigger update later this year.' Read literally, that points to something before the end of 2026. No date yet; we'll update this the moment Ubisoft gives one."
+    answer: "Ubisoft didn't give a date, only 'until we are ready to release a much bigger update later this year.' Read literally, that points to something before the end of 2026. It arrived on December 1 as the Winter Blossom update."
   - question: "Is Season 3 delayed?"
     answer: "Ubisoft hasn't said. The April roadmap promised that Season 3 'this winter' would bring a major story expansion, and the October 21 post only mentions a bigger update later this year. Whether those are the same thing is a guess, and we don't publish guesses as news."
   - question: "Is Division Resurgence shutting down?"
@@ -48,19 +48,6 @@ Six weeks after September 16 would have landed around **October 28**. Instead, P
 - **The scheduled events wrap up as planned.** Ubisoft's Phase 2 lineup ended with Liberty & Justice For All (October 16 to 19), and the Exotic SHD Keys daily login event runs until **October 26**. Ubisoft hasn't announced new events for the extension yet.
 - **The patch you're on is the patch you're on.** All the Season 2 Phase 2 changes stay in place: the Demolitionist buffs, the Dominating Presence cap, the Exotic Sealed Caches. See the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
 
-## What we don't know yet
-
-- **When the "much bigger update" lands.** "Later this year" is all Ubisoft has said.
-- **Whether it's Season 3.** The April roadmap said Season 3 "this winter will bring a major story expansion to the game." A bigger update later this year could be that, or something on the way to it. Ubisoft hasn't connected the two, so neither will we.
-- **What's in the video.** The October 21 post includes a video with more details. We'll add anything specific once we've confirmed it.
-
-Two breadcrumbs are on the record, and we're labeling them as exactly that:
-
-- On October 19, @TheDivMobile posted "We have a letter for you! Can we count on you to help us save New York?" with a link to the game's website. What the letter is about, we can't say yet.
-- Ubisoft's official Exotic Cache drop table lists a seventh exotic, **Deadlock**. Ubisoft's Season 2 launch trailer had shown it as the free exotic of a third pass, Classified Ops Pass 2.3, which this extension puts on hold ([details](/guides/exotic-sealed-caches/)).
-
-Neither one is confirmation of anything. If they turn into real news, you'll read it here.
-
 ## What to do while you wait
 
 1. **Finish the Diamondback pass** without rushing.
@@ -69,7 +56,7 @@ Neither one is confirmation of anything. If they turn into real news, you'll rea
 4. **Patch up your build** for Season 2. Every [build on the site](/builds/) now lists what Season 2 changed.
 5. **Clear your inventory**, because the expansion you want is on Ubisoft's bug reporter as "Planned," not shipped ([details](/news/inventory-expansion-planned/)).
 
-We'll update this post when Ubisoft shares a date or details.
+The update arrived on December 1 as Winter Blossom; everything in it is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
 
 ## Sources
 

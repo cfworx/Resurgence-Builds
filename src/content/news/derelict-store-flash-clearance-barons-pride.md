@@ -46,11 +46,9 @@ That's the whole description. The post doesn't say what kind of item The Baron's
 
 ## Where this leaves the season
 
-- **Still Season 2 Phase 2.** Ubisoft [extended the phase](/news/season-2-phase-2-extended/) on October 21 "until we are ready to release a much bigger update later this year." Nothing in this post changes that, and there's still no date for the bigger update.
+- **Still Season 2 Phase 2.** Ubisoft [extended the phase](/news/season-2-phase-2-extended/) on October 21 "until we are ready to release a much bigger update later this year." Nothing in this post changes that. (The bigger update arrived on December 1 as [Winter Blossom](/news/winter-blossom-update-everything-announced/).)
 - **The first event on Ubisoft's Steam feed since the extension.** The schedule Ubisoft published for Phase 2 ended with the Exotic SHD Keys login event on October 26 ([the full list](/news/season-2-phase-2-live-diamondback/)). An extended phase with something to do in it beats an extended phase without.
 - **No patch.** No new patch notes on Steam or in Ubisoft's Help Center as of November 16. The current rules are still the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
-
-We'll add the dates and rewards here once we've confirmed them.
 
 ## Sources
 

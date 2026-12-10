@@ -43,7 +43,7 @@ faqs:
   - question: "Will Ubisoft refund items lost to bugs?"
     answer: "Sometimes. Patch 1.2.1 (May 20) came with 500,000 Basic Credits and 750 Phoenix Credits for every account, alongside fixes for vendor, inventory, and Ops Pass purchase bugs. For individual item losses, file a support ticket with screenshots and a description. Screenshots are your receipts. No receipts, no refund, same as at the hardware store."
   - question: "Does using a VPN get my account banned?"
-    answer: "We haven't seen any confirmed bans for using a VPN solely to resolve connection errors, but Ubisoft hasn't officially blessed it either, so treat it as a workaround and turn it off once you're connected. The game launched globally on March 31, 2026, so you're not sneaking past a geo-lock. If you ever do get banned, Ubisoft's Help Center says to appeal through the in-game contact button, that support 'cannot make exceptions to remove sanctions,' and that false appeals 'might cause an extension on the ban durations.'"
+    answer: "Ubisoft hasn't officially blessed using a VPN, so treat it as a workaround and turn it off once you're connected. The game launched globally on March 31, 2026, so you're not sneaking past a geo-lock. If you ever do get banned, Ubisoft's Help Center says to appeal through the in-game contact button, that support 'cannot make exceptions to remove sanctions,' and that false appeals 'might cause an extension on the ban durations.'"
   - question: "How do I avoid losing my progress when reinstalling?"
     answer: "Your character and progress live on your Ubisoft Connect account, not the local install. As long as you log back into the same Ubisoft account, everything comes back. The one exception is an unlinked guest account: Ubisoft tells guests to link to Ubisoft Connect ('Link to Ubisoft Connect' in the options), so do that before you reinstall or switch devices. Otherwise the only thing you lose is the download time."
 ---
@@ -229,7 +229,7 @@ You equip a Golden OS Protocol and the icon shows as locked in the Character Men
 
 ## iOS Gamepad / Controller UI Broken
 
-Patch 1.2.1 explicitly listed this as still under investigation. Players using controllers on iOS lose the dedicated controller UI and the input wheel after the update. Later patches improved controller navigation (Season 2 Phase 2 lists controller navigation and Steam Deck configuration work), but we haven't seen a patch note that explicitly closes the iOS issue. Check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for its current status.
+Patch 1.2.1 explicitly listed this as still under investigation. Players using controllers on iOS lose the dedicated controller UI and the input wheel after the update. Later patches improved controller navigation (Season 2 Phase 2 lists controller navigation and Steam Deck configuration work). Check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for its current status.
 
 ### Community Workaround
 

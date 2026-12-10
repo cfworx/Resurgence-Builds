@@ -25,7 +25,7 @@ faqs:
     answer: "Partially, as far as we can tell. The unique exotic talent is fixed; the other two talents roll from that exotic's own pool of 18, which each exotic's database page lists. Exotic Weapon Recalibration Booklets and Manuals are the materials for recalibrating the rest of the gun. Season 2 Phase 1 fixed them so they can be looted in the Dark Zone as intended, and they're also in the bottom tier of Exotic Sealed Caches."
 ---
 
-Seven exotic weapons are live in Division Resurgence: **Lady Death** (SMG), **Warlord** (assault rifle), **Strawberry Milkshake** (LMG), **Scorpio** (shotgun), **The Bighorn** (assault rifle), **Diamondback** (rifle) and, since the Winter Blossom update on **December 1, 2026**, **Deadlock** (SMG), free at level 25 of the new Run & Gun pass. This page is our single source of truth for every exotic: what it does, how to get it today, and what's still unconfirmed.
+Seven exotic weapons are live in Division Resurgence: **Lady Death** (SMG), **Warlord** (assault rifle), **Strawberry Milkshake** (LMG), **Scorpio** (shotgun), **The Bighorn** (assault rifle), **Diamondback** (rifle) and, since the Winter Blossom update on **December 1, 2026**, **Deadlock** (SMG), free at level 25 of the new Run & Gun pass. This page is our single source of truth for every exotic: what it does and how to get it today.
 
 > [!INFO] Update (December 1, 2026)
 > Winter Blossom changes how you get almost every exotic. Ubisoft says "every Pass we have ever released is back in the game" with no timers, and its showcase lists six passes by key reward: Ops 1: First Blood (Warlord), Ops 2: Ignition (Strawberry Milkshake), Ops 3: Prime Assembly (Scorpio), Ops 4: Style and Substance (The Bighorn), Ops 5: Might and Blight (Diamondback) and the new Run & Gun (Deadlock). Lady Death isn't one of them. We'll confirm which track each exotic sits on, and what upgrading an old pass costs, in game. Details in [everything Ubisoft announced](/news/winter-blossom-update-everything-announced/).
@@ -218,7 +218,7 @@ Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-ev
 | Movement Speed | 95 |
 | Stability | 50 |
 
-The handling numbers come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). AimersX Remanzo's level 1 copy, in a video from December 5, reads 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty; we don't know yet why the two magazines differ. None of this is from the Build-Making Database at level 1 like the tables above, so we'll add the full Level 1 table when we record Deadlock there.
+The handling numbers come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). AimersX Remanzo's level 1 copy, in a video from December 5, reads 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty. Unlike the tables above, these numbers are read off inventory cards, not the Build-Making Database.
 
 **Its mods:** the Deadlock Grip "Increases Weapon Handling by 12.0%", and Modified Optics "Increases Critical Hit Chance by 7.2%" (level 1 cards in AimersX Remanzo's video).
 
@@ -227,7 +227,7 @@ The handling numbers come from Afflicted Gamer's level 20 copy with no attachmen
 **Talent · Incessant Chatter**
 "Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine." (level 20 copy)
 
-That's up to +20% fire rate for a whole magazine, and kills stretch it. Ubisoft's trailer counter ticked up to +24%, and we haven't confirmed whether the numbers grow with the weapon's level. His copy rolled Steady Suppression II and Tactical Reload II in its two other talent slots; which talents those slots can get comes from the database, once we've recorded it.
+That's up to +20% fire rate for a whole magazine, and kills stretch it. Ubisoft's trailer counter ticked up to +24%. His copy rolled Steady Suppression II and Tactical Reload II in its two other talent slots.
 
 **How to get it now:** level **25 of the free track** of the Run & Gun pass, or level **5 of the premium track**. The free track also gives its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules ([every level](/news/run-and-gun-pass-rewards/)). The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
 
@@ -247,7 +247,7 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 | Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3 pass from Dec 1 |
 | The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4 pass from Dec 1, caches |
 | Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Its pass (Ops 5, free and premium track) |
-| Deadlock | SMG | Piercing (level 1 value not recorded yet) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
+| Deadlock | SMG | 242 Piercing (a level 1 copy's card) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
 
 ## How to get exotic weapons in Season 2
 

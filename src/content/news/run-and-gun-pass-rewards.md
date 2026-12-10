@@ -54,7 +54,7 @@ Afflicted Gamer already had the gun when he recorded (he thanks Ubisoft for prov
 | Magazine | 60 |
 | Attribute bonuses | Headshot Damage +16.72%, Skill Multi-Shot Chance +4.0% |
 
-A level 1 copy in AimersX Remanzo's December 5 video reads Power Score 1601, 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty, and different attribute bonuses (Weapon Damage +9.26%, Damage to Elites +6.56%), so those two are rolled. We don't know yet why the magazines differ.
+A level 1 copy in AimersX Remanzo's December 5 video reads Power Score 1601, 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty, and different attribute bonuses (Weapon Damage +9.26%, Damage to Elites +6.56%), so those two are rolled.
 
 The same video shows what two of the pass mods do. The **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%"; when he fitted the Optics, his Weapon Critical Hit Chance went up by exactly 7.2%.
 

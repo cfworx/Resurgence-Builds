@@ -8,13 +8,13 @@ tags: ["Roadmap", "Season 1", "Season 2", "Season 3"]
 featuredImage: "/images/news/division-resurgence-season-1-2-3-roadmap-hero.jpg"
 imageAlt: "A Division Resurgence agent checking a map on a snowy New York street for the Season 1, 2, and 3 content roadmap"
 shareTitle: "Settle the group chat debate"
-shareText: "Tweet this so your group chat stops asking us when Season 3 is. We don't know either."
+shareText: "Season 1 and Season 2 in one place, and every word Ubisoft has said about Season 3."
 
 faqs:
   - question: "What's on the Division Resurgence roadmap?"
-    answer: "The April 28 roadmap promised new content every six weeks, a new season every four months, Season 1 Phase 2 (Strawberry Milkshake) and Phase 3 (Scorpio), the official PC launch with Season 2, and a major story expansion for Season 3 'this winter'. Most of it landed: Phase 2 in May, Phase 3 on June 24, and Season 2 plus the Steam launch on August 5. On October 21 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year'. No Season 3 date yet. A roadmap that mostly arrived on schedule is rare enough in this genre that we're considering framing it."
+    answer: "The April 28 roadmap promised new content every six weeks, a new season every four months, Season 1 Phase 2 (Strawberry Milkshake) and Phase 3 (Scorpio), the official PC launch with Season 2, and a major story expansion for Season 3 'this winter'. Most of it landed: Phase 2 in May, Phase 3 on June 24, and Season 2 plus the Steam launch on August 5. On October 21 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year', and that update arrived on December 1 as Winter Blossom. A roadmap that mostly arrived on schedule is rare enough in this genre that we're considering framing it."
   - question: "Will there be new specializations in Division Resurgence?"
-    answer: "Nothing announced. As of October 2026 the five specializations are still Demolitionist, Tech Operator, Bulwark, Vanguard and Field Medic, and the roadmap only promises a 'major story expansion' for Season 3. Some players speculate about a marksman or sniper specialization based on datamines and stream hints; we haven't seen anything official to back it up. If one is announced, expect a build guide here fast. We don't sleep. We caffeinate."
+    answer: "Nothing announced. As of October 2026 the five specializations are still Demolitionist, Tech Operator, Bulwark, Vanguard and Field Medic, and the roadmap only promises a 'major story expansion' for Season 3. If one is announced, expect a build guide here fast. We don't sleep. We caffeinate."
   - question: "How long will Division Resurgence be supported?"
     answer: "Ubisoft hasn't announced an end date or a multi-year promise, so anyone quoting you a number is guessing. What we do know: the public roadmap runs through Season 3 'this winter', and on October 21 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year', which reads like a team still building. For comparison, Bungie ended Destiny 2 development with its final content update on June 9, 2026. Resurgence is still in its first year. The future looks promising, assuming the inventory stays intact."
 ---
@@ -22,7 +22,7 @@ faqs:
 Ubisoft published the full seasonal roadmap on April 28. New seasons land every **four months**; phases within a season arrive every **six weeks**.
 
 > [!INFO] Update (October 2026)
-> Here's how it played out: Phase 2 went live in May, [Phase 3 "A New Fire"](/patch-notes/season-1-phase-3-a-new-fire/) on June 24, and [Season 2 "The Call"](/patch-notes/season-2-phase-1-the-call/) on August 5 together with the full PC launch on Steam and Ubisoft Connect. Season 2 Phase 2 (September 16) was [extended on October 21](/news/season-2-phase-2-extended/) "until we are ready to release a much bigger update later this year". Season 3 still has no date beyond the original "this winter" story-expansion plan.
+> Here's how it played out: Phase 2 went live in May, [Phase 3 "A New Fire"](/patch-notes/season-1-phase-3-a-new-fire/) on June 24, and [Season 2 "The Call"](/patch-notes/season-2-phase-1-the-call/) on August 5 together with the full PC launch on Steam and Ubisoft Connect. Season 2 Phase 2 (September 16) was [extended on October 21](/news/season-2-phase-2-extended/) "until we are ready to release a much bigger update later this year", and that update arrived on December 1 as [Winter Blossom](/news/winter-blossom-update-everything-announced/).
 
 ## Phase-by-Phase Roadmap
 

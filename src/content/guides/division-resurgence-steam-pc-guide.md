@@ -24,7 +24,7 @@ faqs:
   - question: "What are the PC controls in Division Resurgence?"
     answer: "Mouse and keyboard, with keys you can rebind in the settings. On a new PC account in December 2026 the list read: W, A, S and D to move, Left Mouse Button to fire, Right Mouse Button to aim, Left Shift to sprint, Space for cover, Left Ctrl to climb or vault, R to reload, E for melee, F to interact, 1 for the Signature Ability, 2 and 3 for Combat Skills, G for a grenade, V for a Medical Kit, M for the map, I for the inventory and Tab for the Quick Wheel. The full 36-row list is in the guide."
   - question: "Does Division Resurgence work on Steam Deck?"
-    answer: "It's on Steam now, so there's no more Ubisoft Connect workaround, and Season 2 Phase 2 specifically improved the Steam Deck control configuration. We haven't tested it on a Deck ourselves, so treat community performance claims as claims. Your Deck's fan will have opinions either way."
+    answer: "It's on Steam now, so there's no more Ubisoft Connect workaround, and Season 2 Phase 2 specifically improved the Steam Deck control configuration. Valve's compatibility badge is on the game's Steam page. Your Deck's fan will have opinions either way."
 ---
 
 **Division Resurgence is on Steam.** It launched there on **Wednesday, August 5, 2026**, free to play, alongside the start of Season 2 Phase 1 "The Call." It's also on PC through **Ubisoft Connect**, where it ran in early access from April 28 until that same full launch. This guide covers what you need on PC today: specs, how to bring your phone progress with you, crossplay, controllers, the settings worth changing, and the rough edges.
@@ -201,7 +201,7 @@ Everything Ubisoft has said about controllers, on PC and on phones, is in the [c
 
 ## Steam Deck
 
-The Steam release ended the old Ubisoft Connect workaround on Deck (NonSteamLaunchers plus Proton-GE) that the community used in the spring. Ubisoft had the Deck on its radar before launch: in a July 30 developer diary, Ubisoft Singapore said the team was exploring the possibility of making the game Steam Deck compatible ([replayed by Died Again Gaming](https://www.youtube.com/watch?v=UVtGdT0p3Uo)). **Season 2 Phase 2 then improved the Steam Deck control configuration.** We haven't tested the game on a Deck ourselves and we don't have Valve's compatibility rating on record, so check the badge on the Steam store page before you buy, er, download.
+The Steam release ended the old Ubisoft Connect workaround on Deck (NonSteamLaunchers plus Proton-GE) that the community used in the spring. Ubisoft had the Deck on its radar before launch: in a July 30 developer diary, Ubisoft Singapore said the team was exploring the possibility of making the game Steam Deck compatible ([replayed by Died Again Gaming](https://www.youtube.com/watch?v=UVtGdT0p3Uo)). **Season 2 Phase 2 then improved the Steam Deck control configuration.** Check Valve's compatibility badge on the Steam store page before you buy, er, download.
 
 ## Steam achievements, trading cards and Points Shop
 
@@ -238,10 +238,6 @@ Yes, as long as both are signed into the same Ubisoft Connect account. Link your
 ### Is there a console version?
 
 Not announced as of October 24, 2026. The platforms are iOS, Android, and PC (Steam and Ubisoft Connect).
-
-### Does it support ultrawide monitors?
-
-We haven't seen Ubisoft confirm ultrawide support, and we haven't tested it. If you have, [tell us](/contact/) what you see.
 
 ### What languages does the Steam version support?
 

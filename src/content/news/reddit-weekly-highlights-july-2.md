@@ -69,7 +69,7 @@ Right after the Phase 3 patch dropped, this quiet little discovery showed up. Fu
 
 > "It isn't visible from the mission list but is if you go to matchmaking. Kelly's Betrayal."
 
-That is it. That is the post. A brand new story mission called Kelly's Betrayal, only findable through matchmaking, spotted by a player who happened to be poking around the menus. We do not know who Kelly is or what she did, but based on the mission name alone, Kelly did something unforgivable. Sometimes the community finds content before the community manager can even announce it.
+That is it. That is the post. A brand new story mission called Kelly's Betrayal, only findable through matchmaking, spotted by a player who happened to be poking around the menus. Based on the mission name alone, Kelly did something unforgivable. (Agent Kelly is the voice that talks you through missions like A New Enemy, and in December's [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/) she turns on you.) Sometimes the community finds content before the community manager can even announce it.
 
 **Update, December 2026:** we know now. In **Ambushed**, Winter Blossom's main mission, Agent Kelly turns on you. Our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/) has every step, with the story spoilers at the end.
 

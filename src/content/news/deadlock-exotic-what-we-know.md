@@ -16,7 +16,7 @@ faqs:
   - question: "What type of weapon is Deadlock?"
     answer: "An SMG with Piercing Damage and 700 RPM. Afflicted Gamer's level 20 copy read 413 Piercing Damage and a 60-round magazine on December 1; AimersX Remanzo's level 1 copy, with no mods fitted, reads 242 Piercing Damage and a 70-round magazine in his December 5 video."
   - question: "What does Deadlock's talent do?"
-    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' So five enemies in range when you reload means +20% fire rate for the whole magazine. Ubisoft's trailer counter showed +24%, and we don't know yet whether the numbers grow with the weapon's level."
+    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' So five enemies in range when you reload means +20% fire rate for the whole magazine. Ubisoft's trailer counter showed +24%."
   - question: "Can you get Deadlock from Exotic Sealed Caches right now?"
     answer: "Yes, since December 1: the Winter Blossom patch notes add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool, at the same 0.29% per exotic cache as the others. The free track of Run & Gun is the far cheaper route: level 25, no luck required."
   - question: "Will Deadlock be free?"
@@ -53,7 +53,7 @@ Ubisoft's [New Classified Ops Pass video](https://www.youtube.com/watch?v=N6jc4x
 
 ![Ubisoft's Winter Showcase: an agent with the Deadlock exotic advancing on enemies past a police car at night in Times Square, with an on-screen bar reading Rate of fire +24%](/images/news/division-resurgence-deadlock-rate-of-fire-24-percent.webp "The trailer's counter tops out at +24%. A trailer graphic, so the in-game numbers may differ.")
 
-The trailer's +24% is more than the +20% five stacks give on a level 20 copy. We don't know yet whether the talent's numbers grow with the weapon's level, so we'll check a higher-level copy before calling either one the cap. The play pattern is the same either way: get close, reload on purpose, then hold the trigger.
+The trailer's +24% is more than the +20% five stacks give on a level 20 copy. The play pattern is the same either way: get close, reload on purpose, then hold the trigger.
 
 ## Where Deadlock shows up
 
@@ -75,18 +75,17 @@ Each Season 2 phase brought one pass and one free exotic: The Bighorn on August 
 
 That update is Winter Blossom, and on November 30 Ubisoft confirmed Deadlock comes with it: Pass 2.3 became **Classified Ops: Run & Gun**, with the same Jogging Enthusiast set and Stickers Galore skin the Season 2 trailer card promised.
 
-## What we know now, and what we don't
+## Deadlock's stats, talent and mods
 
 ![The Deadlock exotic's inventory card in The Division Resurgence: Deadlock, Level 20, SMG, Power Score 1750, Piercing Damage 413, RPM 700, MAG 60, attribute bonuses Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%](/images/news/division-resurgence-run-and-gun-deadlock-smg-card.webp "Deadlock's card in Afflicted Gamer's December 1 review.")
 
 - **Its class: SMG**, with Piercing Damage. On Afflicted Gamer's level 20 copy (December 1) the card reads Power Score 1750, 413 Piercing Damage, 700 RPM and a 60-round magazine, with no attachments fitted.
-- **At level 1:** AimersX Remanzo's copy, in his December 5 video, reads Power Score 1601, 242 Piercing Damage, 700 RPM and a **70-round** magazine, every mod slot empty. We don't know yet why the two magazines differ.
+- **At level 1:** AimersX Remanzo's copy, in his December 5 video, reads Power Score 1601, 242 Piercing Damage, 700 RPM and a **70-round** magazine, every mod slot empty.
 - **Its two attribute bonuses are rolled.** Afflicted Gamer's copy has Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%; AimersX Remanzo's has Weapon Damage +9.26% and Damage to Elites +6.56%.
 - **Where it unlocks:** level 25 of Run & Gun's free track, level 5 of its premium track. The free track also gives its Magazine (27), Muzzle (32), Barrel (37), Grip (42) and Tactical Augmentation Modules (40 and 50).
 - **Its talent:** Incessant Chatter, +4% Rate of Fire per enemy within 20 meters on reload, up to 5 stacks, until the magazine is empty. Kills refill 10% of the current magazine.
 - **Its mods' effects** (level 1 cards in AimersX Remanzo's video): the **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%". Fitting the Optics raised his Weapon Critical Hit Chance by exactly +7.2%. Each mod also carries two small attribute bonuses (+1.98% and +0.99% on his).
 - **Its handling, on Afflicted Gamer's copy:** Reload Speed 1.53s, Optimal Range 15m, Accuracy 50, Stability 50, Movement Speed 95.
-- **Still unknown:** whether the talent's numbers change with level, which talents its two rolled slots can get, and Deadlock's level 1 numbers from the in-game Build-Making Database, which is where the stats on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) come from.
 
 ## How to get it
 

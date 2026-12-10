@@ -14,7 +14,7 @@ faqs:
   - question: "Is Deadlock free?"
     answer: "Yes. On the new Classified Ops Pass, Run & Gun, Deadlock is the level 25 reward on the free track, or level 5 on the premium track. Every level is in our Run & Gun pass rewards page."
   - question: "What does Deadlock's talent do?"
-    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' That's up to +20% on his copy. Ubisoft's trailer counter showed +24%, and we don't know yet whether the bonus grows with the weapon's level."
+    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' That's up to +20% on his copy. Ubisoft's trailer counter showed +24%."
   - question: "What is Dark Zone PvE?"
     answer: "A limited-time Dark Zone with no Rogue Agents: nobody can hunt you or cut your extraction rope. Ubisoft says the enemies and loot are the same as the regular Dark Zone. Enter it from the Activity Playlist or the Dark Zone screen. The normal Dark Zone stays available."
   - question: "Can I still get old Classified Ops Pass rewards?"
@@ -121,7 +121,7 @@ Ubisoft's pass explainer, posted on update day, answers the rest:
 - **Main Mission Playlist:** replay Main Missions with randomized modifiers and **targeted loot**. The playlist card reads "1-4 players" and "Highest Difficulty Tier: Heroic", and the lobby shows the day's **Daily Modifiers**, a **Targeted Loot** slot where you pick a weapon type or a gear piece, and Team Matchmaking or Solo Start. Our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/) has the live version.
 - **Dark Zone loot:** item stats are **no longer re-rolled** when another player picks up your drop, and the pool now includes **contaminated Exotic Mods**.
 - **Elite Patrols** spawn "significantly" more often: every **15 minutes** instead of every 4 hours, per the patch notes. The showcase's map lists seven by name: Tess "The Chilly" Mcgill, Grant "The Cook" Rucher, Sal, Ed "The Bull" Simms, Song, Frag Man and Madrig, each with a Track button and key rewards.
-- **Three new Hostile Nests:** Condemned Subway Station (Heroic), Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging). The showcase clears one in a neon-lit lounge. We'll add them to our [interactive map](/division-resurgence-interactive-map/) once we've found them. PYM GameCat's solo run through the Condemned Subway Station is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#winter-blossoms-new-heroic-nest-condemned-subway-station).
+- **Three new Hostile Nests:** Condemned Subway Station (Heroic), Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging). The showcase clears one in a neon-lit lounge. PYM GameCat's solo run through the Condemned Subway Station is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#winter-blossoms-new-heroic-nest-condemned-subway-station).
 
 ![The Main Mission Playlist lobby in The Division Resurgence from Ubisoft's Winter Showcase: three Daily Modifiers (Blinding Grenade, Seth Guecko, On the Move) and the Heroic difficulty card with enemy level 40, recommended Power Score 15.7k, daily reward caches and possible rewards](/images/news/division-resurgence-winter-blossom-main-mission-playlist-heroic.webp "The Main Mission Playlist lobby: daily modifiers on the left, Heroic difficulty on the right.")
 
@@ -157,7 +157,7 @@ Before signing off, the showcase gives "one tiny bit of insight into another fun
 2. **Enjoy the space, then fill it.** The showcase doubles equipment space to 300, which feels huge until Deadlock and the new Dark Zone drops arrive.
 3. **Register for Horde Experiment** now for the free cosmetics.
 
-The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insurance nerf) are in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/). We'll update our build pages and the database as we see it in game.
+The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insurance nerf) are in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 
 ## Sources
 

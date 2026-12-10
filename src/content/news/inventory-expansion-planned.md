@@ -19,7 +19,7 @@ faqs:
   - question: "Should I sell or dismantle mods in Division Resurgence?"
     answer: "Creator Oldfartsgaming says dismantle, because you'll want the materials to upgrade the mods worth keeping. For skill mods, Ubisoft's notes say dismantling pays Dark Zone Credits: 15, 75 or 750 for blue, purple or yellow. Selling feels productive. So does reorganizing the garage."
   - question: "Do items in the stash expire in Division Resurgence?"
-    answer: "TikTokAndy says stash items are deleted after 48 hours if you don't collect them. We haven't verified that timer or found it in Ubisoft's notes, but stash packages do expire: a player's report on Ubisoft's bug tracker (TDR-600) describes a package he couldn't claim that was 'about to expire.' So the safe move is to empty your stash every session. Treat it like the office fridge."
+    answer: "TikTokAndy says stash items are deleted after 48 hours if you don't collect them, and stash packages do expire: a player's report on Ubisoft's bug tracker (TDR-600) describes a package he couldn't claim that was 'about to expire.' So the safe move is to empty your stash every session. Treat it like the office fridge."
   - question: "How many items have Division Resurgence players dismantled?"
     answer: "34.5 million weapons and gear pieces in the first 33 days, according to Ubisoft's October 23 Fun Fact Friday. That's roughly 1.05 million a day, or about 12 every second. The dismantle button has seen things."
 ---
@@ -29,7 +29,7 @@ faqs:
 
 ![The inventory tabs in The Division Resurgence from Ubisoft's Winter Showcase, reading Mods 177/700 and Equipment 100/300](/images/news/division-resurgence-winter-blossom-inventory-300-equipment-700-mods.webp "Ubisoft's showcase: the counters after the update, 300 equipment and 700 mods.")
 
-Good news for every agent who spends more time in the dismantle menu than in the Dark Zone: Ubisoft's official bug reporter now lists **TDR-537, "Expand Inventory Capacity,"** as **Planned**, updated **Friday, October 23**. The one thing to keep in mind: Planned is a status on Ubisoft's tracker, **not a release date**, and there's no word yet on how much space, when, or in which update. The same day, the official account's Fun Fact Friday said agents dismantled **34.5 million weapons and gear pieces** in the game's first 33 days, which explains a lot about everyone's backpack.
+Good news for every agent who spends more time in the dismantle menu than in the Dark Zone: Ubisoft's official bug reporter now lists **TDR-537, "Expand Inventory Capacity,"** as **Planned**, updated **Friday, October 23**. The one thing to keep in mind: Planned is a status on Ubisoft's tracker, **not a release date**. The same day, the official account's Fun Fact Friday said agents dismantled **34.5 million weapons and gear pieces** in the game's first 33 days, which explains a lot about everyone's backpack.
 
 ## What Planned means, and what it doesn't
 
@@ -39,7 +39,7 @@ Planned is one of the statuses Ubisoft sets on its tracker, alongside Done, In P
 - a number of extra slots
 - the update it ships in
 
-On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Is inventory expansion part of that? Ubisoft hasn't said, so anyone who tells you it is, is guessing.
+On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Is inventory expansion part of that? It was: Ubisoft's Winter Showcase put it in Winter Blossom (above).
 
 Want to show support? Ubisoft has asked players to search for existing reports and contribute to them before filing new ones, so upvote TDR-537 rather than posting a duplicate ([how the tracker works](/news/bug-reporter-fixes-september-22/)). Other community suggestions include mod recalibration, which a [community post](https://www.reddit.com/r/thedivisionresurgence/comments/1x5osoi/can_we_please_get_mod_recalibration_our_sanity/) on October 14 pointed to on the tracker as TDR-652. That one didn't get the same news: Ubisoft set it to Deprioritized on October 22 ([our bug reporter roundup](/news/bug-reporter-fixes-october-23/)).
 
@@ -68,7 +68,7 @@ Twelve a second, around the clock, for a month. Somewhere right now, a dad is di
 ### What creators recommend
 
 - **Dismantle mods, don't sell them.** That's Oldfartsgaming's advice in his October 11 endgame video: you'll want the materials to upgrade the mods worth keeping. More of his rules are in our [endgame tips guide](/guides/division-resurgence-endgame-tips/).
-- **Empty your stash.** TikTokAndy says that when his backpack was full, loot from his Hostile Nest runs went to his stash, and that stash items are deleted after 48 hours if you don't collect them. We haven't verified that timer or found it in Ubisoft's notes, though a player's report on the official bug tracker ([TDR-600](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues/TDR-600)) confirms packages can expire: he couldn't claim one because of a false "inventory full" error, and he wrote that it was about to expire. Treat it as "check the stash every session" rather than gospel. His nest farm, which fills a backpack fast, is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/).
+- **Empty your stash.** TikTokAndy says that when his backpack was full, loot from his Hostile Nest runs went to his stash, and that stash items are deleted after 48 hours if you don't collect them. A player's report on the official bug tracker ([TDR-600](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues/TDR-600)) confirms packages can expire: he couldn't claim one because of a false "inventory full" error, and he wrote that it was about to expire. Check the stash every session. His nest farm, which fills a backpack fast, is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/).
 - **There's a paid option.** The **Warden Field Supplies** pack in the store lists four perks in the game: "Inventory capacity increased by 30," 30 Phoenix Credits a day (up to 900 over 30 days), 10% bonus Basic Credits on activities and 40% shorter crafting timers. We're not telling you to buy it, only what it does.
 
 ### How much space you have now

@@ -1019,7 +1019,7 @@
    "y": 1668,
    "description": "Location: East end of the courtyard between the buildings.",
    "verified": true,
-   "note": "Players reported in April that this crate could not be reached. Tell us if you open it."
+   "note": "Players have reported since April that blue barriers in the courtyard block the climb."
   },
   {
    "id": "shd_crate-shd-crate-13",
@@ -1045,7 +1045,7 @@
    "x": 887,
    "y": 407,
    "description": "Location: Inside the school gym Solution: Note on the board",
-   "codeNote": "Not verified: guides give 7223 or 7723. The code is on a note on the board in the gym.",
+   "codeNote": "Guides give two codes, 7223 or 7723, so try both. The code is on a note on the board in the gym.",
    "crateNumber": 2
   },
   {
@@ -1135,7 +1135,7 @@
    "x": 1317,
    "y": 883,
    "description": "Location: Inside the apartment building, which you can enter from the east side. Track the nearby artifact. · Solution: Code Clue 02 \"Wedding invitation card\"",
-   "codeNote": "Not verified: guides give 0115 or 7223. Read your Wedding invitation card clue.",
+   "codeNote": "Guides give two codes, 0115 or 7223, so try both. Read your Wedding invitation card clue.",
    "crateNumber": 10
   },
   {

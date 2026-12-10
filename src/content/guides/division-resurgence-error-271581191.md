@@ -39,7 +39,7 @@ faqs:
   - question: "Do I need to reinstall Division Resurgence to fix 271581191?"
     answer: "No. Reinstalling is not part of the 271581191 fix flow and almost never resolves it on its own."
   - question: "Is using a VPN to fix 271581191 safe for my Ubisoft account?"
-    answer: "We haven't seen any confirmed bans for using a VPN just to get a download through, but Ubisoft hasn't officially blessed it either, so treat it as a download workaround and switch it off once you're in. The game launched globally on March 31, 2026, so routing through the UK, France, Germany, the Netherlands, or the US isn't sneaking past a geo-lock. It's just taking the scenic route."
+    answer: "Ubisoft hasn't officially blessed using a VPN, so treat it as a download workaround and switch it off once you're in. The game launched globally on March 31, 2026, so routing through the UK, France, Germany, the Netherlands, or the US isn't sneaking past a geo-lock. It's just taking the scenic route."
   - question: "How much free storage do I need to avoid 271581191?"
     answer: "Ubisoft's official help page recommends 17 GB total available space even though the install itself is around 10.5 GB. Practically, having at least 5 GB of free space beyond the install is enough to avoid storage-related download failures."
   - question: "When should I file a support ticket for 271581191?"
@@ -131,7 +131,7 @@ Launch the game with the VPN active. Let the download complete. Once you reach t
 
 Any reputable VPN works. Free tiers of ProtonVPN, Windscribe, and similar services all include servers in these regions.
 
-> **Is using a VPN safe for your account?** We haven't seen any confirmed bans for using a VPN solely to get past a download error, but Ubisoft hasn't officially blessed it either, so use it for the download and turn it off once you're in. The game launched globally on March 31, 2026, so connecting through one of these regions isn't circumventing a geo-restriction.
+> **Is using a VPN safe for your account?** Ubisoft hasn't officially blessed using a VPN, so use it for the download and turn it off once you're in. The game launched globally on March 31, 2026, so connecting through one of these regions isn't circumventing a geo-restriction.
 
 ### Fix 5: Restart the device, free up storage, then retry the full stack
 

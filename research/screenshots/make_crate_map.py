@@ -10,7 +10,7 @@ area with markers big enough to read on a phone. Rerun it whenever the crate lis
   node scripts/build-post-images.mjs
 
 Marker colours: orange = one code for everyone, blue = the code differs per player (the crate's `code` starts with
-"Randomized"), grey = we list no verified code (`codeNote` instead of `code`). Markers that would overlap are pushed
+"Randomized"), grey = guides give two codes (`codeNote` instead of `code`). Markers that would overlap are pushed
 apart and joined to their real spot by a thin line.
 """
 import json
@@ -168,7 +168,7 @@ def draw(name, numbers=None, margin=(150, 110, 110, 120), r=15, num_size=19, hub
         kx, ky = pad, H - 150 * SS
         d.rounded_rectangle([kx - 10 * SS, ky - 12 * SS, kx + 420 * SS, ky + 132 * SS], radius=10 * SS, fill=(12, 12, 16))
         d.text((kx, ky - 4 * SS), title or 'Encrypted crates 1 to 21', font=f_title, fill=(255, 255, 255))
-        rows = [(ORANGE, 'Same code for everyone'), (BLUE, 'Code differs per player'), (GREY, 'Code not verified yet')]
+        rows = [(ORANGE, 'Same code for everyone'), (BLUE, 'Code differs per player'), (GREY, 'Two codes: try both')]
         for i, (col, text) in enumerate(rows):
             yy = ky + 42 * SS + i * 28 * SS
             d.ellipse([kx, yy, kx + 20 * SS, yy + 20 * SS], fill=col)

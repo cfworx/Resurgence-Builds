@@ -37,13 +37,13 @@ What Ubisoft did: the October 2 patch fixed it, and TDR-556 is marked Done.
 
 ## The Dark Zone respawn fix (TDR-175)
 
-TDR-175 covers agents who couldn't respawn in the Dark Zone after being killed by another player, "since the new update two days ago," per its title. The tracker information we have doesn't show when the report was filed, so we can't say which update that refers to. Ubisoft marked it Done on October 2 as well. The October 2 subreddit post lists only the revive fix, so the Done status is the official word on this one.
+TDR-175 covers agents who couldn't respawn in the Dark Zone after being killed by another player, "since the new update two days ago," per its title. Ubisoft marked it Done on October 2 as well. The October 2 subreddit post lists only the revive fix, so the Done status is the official word on this one.
 
 For context: since Season 1 Phase 3, Dark Zone spawns and respawns grant a 10-second immunity buff that firing, using skills or throwing grenades cancels. Details are in our [Season 1 Phase 3 patch notes](/patch-notes/season-1-phase-3-a-new-fire/).
 
 ## What was the "September 24 patch"?
 
-It's the players' name for it, straight from the TDR-556 title, and we couldn't find official patch notes under that name. Ubisoft's Help Center patch notes section has nothing newer than the Season 2 Phase 2 notes from September 15, and the game's Steam news feed has no hotfix post for it. The bug reporter did move a separate batch of issues to Done on September 22 ([our coverage](/news/bug-reporter-fixes-september-22/)). Whatever that update was called, the revive problem players blamed on it now has an official fix.
+It's the players' name for it, straight from the TDR-556 title, not the name of any official patch notes. Ubisoft's Help Center patch notes section had nothing newer than the Season 2 Phase 2 notes from September 15, and the game's Steam news feed had no hotfix post for it. The bug reporter did move a separate batch of issues to Done on September 22 ([our coverage](/news/bug-reporter-fixes-september-22/)). Whatever that update was called, the revive problem players blamed on it now has an official fix.
 
 ## If it still happens to you
 
@@ -59,7 +59,7 @@ The same post said Ubisoft was investigating a possible change to the **Heavy We
 
 Wall Street Woes is back as a Season 2 Phase 2 limited-time event, running **October 2 to 5**, with Ubisoft's brief: "Finish the mission within the time limit to collect rewards." That makes at least three speedrun outings for this mission in 2026: June 26 to July 1 in Season 1 Phase 3, August 7 to 11 in Season 2 Phase 1 (where the rewards included the "Lightspeed Agent" title), and now this one.
 
-Rewards: Ubisoft's Phase 2 article lists the event rewards for the whole phase together (the Diamondback Tactical Augmentation Module, Regular and Exclusive SHD Keys, Electronic components and Encrypted Data) rather than per event, so we can't tell you exactly what this run pays.
+Rewards: Ubisoft's Phase 2 article lists the event rewards for the whole phase together: the Diamondback Tactical Augmentation Module, Regular and Exclusive SHD Keys, Electronic components and Encrypted Data.
 
 Season 2 Phase 2's event calendar:
 

@@ -41,7 +41,7 @@ faqs:
 ---
 
 > [!INFO] Update (October 2026)
-> Season 2 Phase 1 (August 5) added a field of view slider, a proper PC resolution selector with borderless and windowed modes, and a crossplay matchmaking selector. Mobile-only groups can now stay in mobile Dark Zone instances instead of getting thrown in with PC players, which matters because the game launched on Steam the same day. We haven't re-tested every setting below on the current build, so if a menu has moved, trust the menu. Full notes: [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
+> Season 2 Phase 1 (August 5) added a field of view slider, a proper PC resolution selector with borderless and windowed modes, and a crossplay matchmaking selector. Mobile-only groups can now stay in mobile Dark Zone instances instead of getting thrown in with PC players, which matters because the game launched on Steam the same day. If a menu has moved since, trust the menu. Full notes: [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
 
 > **Q: Why do I keep dying the instant I peek?**
 > A: Because your Entering Cover is set to Auto, your Auto-ADS is on Enable All, and your ADS View isn't on Mixed. Fix the settings, then learn the input. In that order. Anything else is cope.
@@ -87,7 +87,7 @@ Walk this list top to bottom. The cover toggles live in **Combat Settings** and 
 
 That's the checklist. If you got this far and just realized Auto Enter Cover has been *Yes* on your account for two months: yes, that's why. Welcome. You're one of us now.
 
-One newcomer: Season 2 Phase 1 added a **field of view slider** after we wrote this list. We haven't tested how it interacts with the peek, so it isn't one of the 14. Set it wherever you can see the cover edge without everything turning into a fish-eye lens.
+One newcomer: Season 2 Phase 1 added a **field of view slider** after we wrote this list, so it isn't one of the 14. Set it wherever you can see the cover edge without everything turning into a fish-eye lens.
 
 ---
 
@@ -141,7 +141,7 @@ You will miss a lot on the first day. That's fine. The settings are the actual u
 Center-ADS Release is weapon-agnostic in theory, but in practice the payoff scales hard with damage-per-shot. You only get one or two bullets per peek, so make them count.
 
 - **Bolt-action snipers and DMRs** are the perfect home for this tech. One shot, one peek, one kill. Look for weapons with the **Cover Shooter** talent (per the tooltip when we wrote this: cover crits grant +16% CHD up to 3 stacks at an 80% proc rate) and pair with the **Cover Shooter Gold Firepower OS** for a +15% Weapon Damage baseline.
-- **High-damage ARs** like the Warlord work if you can discipline yourself to fire two- to three-round bursts instead of holding the trigger. The peek is too short for sustained fire anyway. Trigger discipline is the real endgame boss. The **Bighorn** (Season 2 Phase 1's exotic AR) looks made for this on paper: Ubisoft says it switches to semi-auto when you aim down sights and stacks a damage bonus with every headshot. We haven't tested it with the peek yet.
+- **High-damage ARs** like the Warlord work if you can discipline yourself to fire two- to three-round bursts instead of holding the trigger. The peek is too short for sustained fire anyway. Trigger discipline is the real endgame boss. The **Bighorn** (Season 2 Phase 1's exotic AR) looks made for this on paper: Ubisoft says it switches to semi-auto when you aim down sights and stacks a damage bonus with every headshot.
 - **Shotguns** are the wildcard. Double Barrel in particular benefits because the entire payload lands in the release window, but only at close-to-mid range, which means you're picking your cover spots carefully.
 
 Avoid full-auto LMGs and SMGs for this specifically. Their DPS is in sustained fire, and sustained fire is what Center-ADS Release explicitly avoids. If you're holding the trigger down, you're not peeking. You're posing.

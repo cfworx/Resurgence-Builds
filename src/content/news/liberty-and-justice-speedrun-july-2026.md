@@ -17,7 +17,7 @@ faqs:
   - question: "What is the Trigger Happy event in Division Resurgence?"
     answer: "A weapon-training event. Ubisoft describes it as 'Test your aim in this weapon-training event.' It ran July 21 to August 5, 2026 in Season 1 Phase 3 and again September 16 to October 13 in Season 2 Phase 2. The event tab in-game lists the actual tasks, and we'd rather send you there than make them up for clicks."
   - question: "What's the best build for the Liberty and Justice for All speedrun?"
-    answer: "The one you already play well. We haven't timed this mission, so we won't pretend to have a route-tested loadout. Grab a full PvE build from our builds page, run the mission once at a normal pace, then go for time."
+    answer: "The one you already play well. Grab a full PvE build from our builds page, run the mission once at a normal pace, then go for time."
   - question: "Can I get speedrun leaderboard rewards with more than one squad?"
     answer: "Not since Season 1 Phase 3. The patch notes say there are no more multiple rewards from ranking in the Speedrun Challenge Team Leaderboard with different teams. Monogamy, but for fireteams."
 ---
@@ -39,9 +39,9 @@ faqs:
 
 Ubisoft describes it as: "Test your aim in this weapon-training event." The in-game event tab has the task list, so that's the place to look rather than our guesses. Open it, read the tasks, and knock out whatever fits how you already play. It runs **July 21 to August 5**, so it's the longer window of the two, and the one you can safely do on a random Tuesday.
 
-## Speedrun tips that don't require us to make things up
+## Speedrun tips
 
-We haven't timed this mission, so there's no route guide and no magic loadout here. The generic stuff that holds for any timed run:
+What holds for any timed run:
 
 1. **Bring a build you can clear fast with.** Not the one you theorycrafted at lunch. The one you've actually run. Our [builds page](/builds/) has full setups if you need a starting point.
 2. **Know your damage types.** If enemy armor bars and damage colors are still a mystery, read our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) before you blame the timer.

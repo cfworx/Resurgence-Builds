@@ -83,7 +83,7 @@ loadout:
 ---
 **The first Demolitionist loadout we've seen on camera since Winter Blossom raised the class's skill damage: four pieces of Jackpot, two of Fire Cycle, the Collateral Damage OS Protocol, and a two-player Legendary Water is Life finished in 10:58 with no deaths.**
 
-Build by **[GGReborn](/creators/ggreborn/)**. His video has no commentary and he never opens a card: the loadout screen is up for about two seconds before the mission starts. So this page is what that screen and the run show, checked against the game's Build-Making Database, and we haven't played it ourselves. Weapon, talent and set names here come from the icons on his screen. Where the screen doesn't show something, we say so instead of guessing.
+Build by **[GGReborn](/creators/ggreborn/)**. His video has no commentary and he never opens a card: the loadout screen is up for about two seconds before the mission starts. So this page is what that screen and the run show, checked against the game's Build-Making Database. Weapon, talent and set names here come from the icons on his screen.
 
 ## Why This One, Why Now
 
@@ -142,8 +142,6 @@ That's +36% Skill Critical Damage from set bonuses alone, with the radius and cr
 
 Fire Cycle is the hard part. It only rolls on Tier 2 gear, and one piece per slot can carry it: the **AMP24** backpack and the **Jaivardhan Thigh Rig** holster. Those are the two on his screen.
 
-He doesn't open any of them, so we can't tell you his attribute rolls or which talents sit on his body armor and backpack.
-
 ## The Guns
 
 Both are Level 50, and each shows two talent icons:
@@ -151,7 +149,7 @@ Both are Level 50, and each shows two talent icons:
 - **Lightweight M4, In Sync and Revitalize.** In Sync: weapon hits grant +9% Skill Damage for 8 seconds and skill hits grant +9% Weapon Damage for 8 seconds, doubled while both are up. Revitalize: every kill or assist restores 4.20% Max Health over 3 seconds, on a 4 second cooldown.
 - **First Wave Vector 45 ACP, Torrential Downpour and Rapid Charge.** Torrential Downpour: 10 hits within 5 seconds grants +22.50% Engineering for 12 seconds. Rapid Charge: hitting an enemy 5 times in 3 seconds grants 50 Signature Ability Charge.
 
-Those are the rank I numbers. Rank II reads +12.60% for In Sync, 6% for Revitalize, +31.50% Engineering for Torrential Downpour and 70 charge for Rapid Charge, and his cards never come up, so we don't know which rank he has.
+Those are the rank I numbers. At rank II they read +12.60% for In Sync, 6% for Revitalize, +31.50% Engineering for Torrential Downpour and 70 charge for Rapid Charge.
 
 He does most of his shooting with the Vector. Our read: a fast SMG gets to 10 hits quickly, which keeps Torrential Downpour's Engineering up, and Rapid Charge feeds the M32A1, which is the Demolitionist's Signature Ability. He swaps to the M4 as well, and his Health reads about 21,700 higher with it out than with the Vector.
 

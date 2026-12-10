@@ -79,9 +79,9 @@ We missed this one when we wrote the post. The date was first revealed a day ear
 - **A new bug tracker** was taking over from the Trello board, as a place to report issues, suggest improvements and add to existing reports.
 - **Ubisoft Singapore**, a development partner studio, talked through the PC port (mouse and keyboard, anti-cheat, cross-play through Ubisoft Connect), said the team was working on letting players turn cross-play on and off by platform, and was exploring the possibility of making the game Steam Deck compatible.
 
-## Not announced yet
+## What came next
 
-As of July 31, we haven't seen Ubisoft detail what's in Season 2 Phase 1 (new pass, new exotic, events) or any Steam-specific extras such as achievements or trading cards. We'll cover them the moment they're posted. (The developer diary above had already touched on some of it: the Bighorn, a new pass, new events, trading cards and Points Shop items, though not achievements. We just hadn't watched it yet.)
+The developer diary above touched on what Season 2 Phase 1 would bring: the Bighorn, a new pass, new events, trading cards and Points Shop items. Everything that launched on August 5 is in our [Season 2 launch coverage](/news/season-2-the-call-live-bighorn/).
 
 Meanwhile, the [Season 2 Countdown](/news/season-2-countdown-login-event/) daily login event keeps going until August 10, and Trigger Happy weapon training runs until August 5.
 

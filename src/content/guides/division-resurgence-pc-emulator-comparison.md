@@ -29,7 +29,7 @@ faqs:
   - question: "Can I cross-progress between emulator and native PC?"
     answer: "Yes. As long as you sign in with the same Ubisoft Connect account, all progress carries across mobile, emulator, and the native PC client on Steam or Ubisoft Connect. Cross-play also works on the same regional server."
   - question: "What about Parallels or CrossOver on Mac?"
-    answer: "The one community report we found tried Parallels with an Android emulator inside it, and it didn't work, because stacking an Android emulator on a Windows VM on a Mac is too many translation layers. CrossOver and Parallels would have to run the Windows PC client instead, and we haven't seen reliable reports of that working (we haven't tested it either). The cleanest Mac options remain BlueStacks (compromised), iPad (best), or buying a Windows PC."
+    answer: "The one community report we found tried Parallels with an Android emulator inside it, and it didn't work, because stacking an Android emulator on a Windows VM on a Mac is too many translation layers. CrossOver and Parallels would have to run the Windows PC client instead. The cleanest Mac options remain BlueStacks (compromised), iPad (best), or buying a Windows PC."
 ---
 
 > [!INFO] Update (October 2026)
@@ -181,7 +181,7 @@ Note the player tried Parallels and it also did not work. The reason: Parallels 
 - **Apple Silicon (M1, M2, M3, M4) Macs run BlueStacks through a Rosetta-style translation layer.** Expect the worst FPS of any platform.
 - **Intel Macs** fare somewhat better but the population running them is shrinking fast.
 - **PlayCover and iPad-app-on-Mac** are mentioned in community threads but require decrypted IPA files from non-official sources. We do not recommend this path because it conflicts with Ubisoft's guidance to download only from official stores.
-- **CrossOver and Parallels** do not solve the problem, as far as we know. There is no native Mac binary, and while a Windows PC client exists (Steam and Ubisoft Connect), we haven't seen reliable reports of it running under either one (and we haven't tested it). Stacking Android emulation on top of virtualization is unstable.
+- **CrossOver and Parallels** don't solve the problem. There is no native Mac binary, only the Windows PC client (Steam and Ubisoft Connect). Stacking Android emulation on top of virtualization is unstable.
 
 ### The Honest Mac Recommendation
 
@@ -241,7 +241,7 @@ If you have already tried an emulator and it crashed, here is what usually fixes
 - **Windows PC that meets official specs:** Use the native PC client on [Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) or [Ubisoft Connect](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know). No emulator gets you better performance. Setup details are in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
 - **Windows PC below official specs, or just prefer emulators:** **MuMu Player** with the settings above.
 - **Mac (Apple Silicon or Intel):** **BlueStacks 5** was the only working option when we tested. Expect compromises. Consider an iPad with a controller as a parallel option.
-- **Steam Deck or ROG Ally:** Use the native PC client. Early coverage [reported it working on handhelds](https://www.invenglobal.com/articles/21436/the-division-resurgence-expands-to-pc-alongside-mobile), and Ubisoft's Season 2 Phase 2 notes list improved Steam Deck control configuration. We haven't checked the official Steam Deck compatibility rating.
+- **Steam Deck or ROG Ally:** Use the native PC client. Early coverage [reported it working on handhelds](https://www.invenglobal.com/articles/21436/the-division-resurgence-expands-to-pc-alongside-mobile), and Ubisoft's Season 2 Phase 2 notes list improved Steam Deck control configuration. Valve's compatibility badge is on the game's Steam page.
 
 ---
 

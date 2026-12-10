@@ -10,7 +10,7 @@ shareTitle: "Horde Experiment starts December 8"
 shareText: "Twenty waves, an AI that reads your squad, no loot, one leaderboard. How to register for Division Resurgence's Horde test and what everyone gets."
 faqs:
   - question: "When does the Division Resurgence Horde Experiment start?"
-    answer: "The first live test runs from December 8 to December 23, 2026. Ubisoft hasn't given a start time. Only selected players get in at first, and Ubisoft says it will invite more as the test goes on and share a wider release window after it ends."
+    answer: "The first live test runs from December 8 to December 23, 2026. Only selected players get in at first, and Ubisoft says it will invite more as the test goes on and share a wider release window after it ends."
   - question: "How do I sign up for the Horde Experiment?"
     answer: "Register at register.ubisoft.com/TDR-horde-experiment with the email tied to your Ubisoft Connect account. Registering doesn't guarantee a spot; selected players are told by email at that address."
   - question: "What do you get for registering?"
@@ -49,7 +49,7 @@ Registering is worth it even if you're never picked. Ubisoft gives every registe
 - the **Empty File** weapon spray, and
 - the **Grey Puffer Jacket**.
 
-Ubisoft's registration image also shows **200 Phoenix Credits**. One naming wrinkle: the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) call the spray **Checker Pattern**, while the registration page and the Help Center call it Empty File. We'll update this once we've seen which name lands in an inventory.
+Ubisoft's registration image also shows **200 Phoenix Credits**. One naming wrinkle: the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) call the spray **Checker Pattern**, while the registration page and the Help Center call it Empty File.
 
 ## How Horde works
 
@@ -61,7 +61,7 @@ You and your squad hold a position against waves of enemies that get harder each
 - **An AI director, not a script.** In the showcase, Lead Online Programmer Alexandre Fugier explains that the system checks your squad at regular intervals (who's under pressure, who's out of ammo, whether you're holding together or spread across the map), then picks a move, such as a rush or a flank from behind, to keep you on the edge. Ubisoft's tagline is that no two runs play out the same way.
 - **Solo or squad.** The Help Center says the mode is "designed for solo or squad play", and the patch notes' known issues mention a **Solo Leaderboard**. Ubisoft's own footage was built around a squad, but the first live video, GGReborn's, is a solo clear (more below).
 - **Where to find it:** the patch notes place it in a **Horde tab in the Events Center** (which, for now, labels it "Horde Mode").
-- **The map:** "an iconic Division map", the patch notes say. Ubisoft hasn't named it. In GGReborn's run you start on a rooftop helipad with supply crates and a raised walkway, looking down on a street, and hold that roof the whole way.
+- **The map:** "an iconic Division map", the patch notes say. In GGReborn's run you start on a rooftop helipad with supply crates and a raised walkway, looking down on a street, and hold that roof the whole way.
 
 ![Horde Experiment early gameplay footage in The Division Resurgence: an agent with an assault rifle advances past sandbags toward a cloud of smoke where level 42 enemies charge, with the objective Enemy wave 2/20 and a 00:07 timer](/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight.webp "Wave 2 of 20 in Ubisoft's early footage. The enemies are level 42; the agent is level 40.")
 
@@ -104,9 +104,7 @@ It's a test, and Ubisoft already lists known issues. The ones you're most likely
 
 Ubisoft wants it in the dedicated Horde Experiment channel on the official Division Discord (discord.gg/thedivisiongame). The point of the test is to shape the mode before a wider release, and Ubisoft says it will share that release window after December 23.
 
-## What we'll do next
-
-Because there's no NDA, footage is showing up fast. GGReborn's run settled the wave count, the solo option and the rooftop arena. We're still watching for the bosses and what the supply drops hold, and we'll add them here. Everything else from the update is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
+Everything else from the update is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
 
 ## Sources
 

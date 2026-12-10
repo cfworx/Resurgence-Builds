@@ -55,7 +55,7 @@ The positive side is easy to find too. GameJoy Explained's launch-day video, "On
 
 ## The monetization question, precisely
 
-GameJoy is careful here, so we will be too. In GameJoy's telling, Ubisoft says you cannot directly buy a weapon, gear piece, ability or upgrade that gives an immediate advantage, so the store isn't selling power outright. GameJoy adds that premium currency can buy keys and limited upgrade materials, and that a monthly subscription adds currency, inventory space, a credit bonus and 40% faster crafting (GameJoy's description; we haven't verified the subscription contents ourselves). Because the game has PvP, GameJoy thinks those progression boosts are worth weighing. GameJoy's bottom line: free players can access the game, and paying "reduces parts of the grind."
+GameJoy is careful here, so we will be too. In GameJoy's telling, Ubisoft says you cannot directly buy a weapon, gear piece, ability or upgrade that gives an immediate advantage, so the store isn't selling power outright. GameJoy adds that premium currency can buy keys and limited upgrade materials, and that a monthly subscription adds currency, inventory space, a credit bonus and 40% faster crafting (the in-game store's [Warden Field Supplies](/news/inventory-expansion-planned/) pack lists those perks: 30 more inventory slots, 30 Phoenix Credits a day, 10% bonus Basic Credits and 40% shorter crafting timers). Because the game has PvP, GameJoy thinks those progression boosts are worth weighing. GameJoy's bottom line: free players can access the game, and paying "reduces parts of the grind."
 
 ## The mobile-first design, on a big screen
 

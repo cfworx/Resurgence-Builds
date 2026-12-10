@@ -37,7 +37,7 @@ Per Ubisoft's article, it's 50 tiers with a free and a paid track:
 | **Football League** apparel set | Premium |
 | **Milky Way** weapon cosmetic | Premium |
 
-Ubisoft's notes also say the Diamondback got rewards across Dark Zone vendors, reward caches, weekly reward pools and exotic mod sources. Ubisoft's patch notes don't name the weapon class (the article's page summary calls it an assault rifle, while one player reports a 5-round magazine), and The Division 2's Diamondback is a different gun in a different game, so we're not borrowing its stats. We'll add verified numbers to the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) as soon as we have them.
+Ubisoft's notes also say the Diamondback got rewards across Dark Zone vendors, reward caches, weekly reward pools and exotic mod sources. The in-game card lists it as a **Rifle**: 100 RPM, a 5-round magazine and 1.95k Shredding Damage at level 1, with the Agonizing Bite talent. Its full card is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## Exotic Sealed Caches
 

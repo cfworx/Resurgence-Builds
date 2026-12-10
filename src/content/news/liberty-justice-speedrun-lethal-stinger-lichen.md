@@ -15,17 +15,17 @@ faqs:
   - question: "What is the Lethal Stinger Lichen cosmetic draw?"
     answer: "A cosmetic draw Ubisoft announced on Steam on October 19, pitched as a 'venomous look.' The post doesn't list the contents. The names go back to Season 1 Phase 3, when Lethal Stinger was an exotic skin for the Scorpio shotgun and Lichen was a weapon skin set. Pricing is shown on the draw screen in game, so look before you pull. Your wallet has no venom resistance."
   - question: "Is the Milky Way weapon skin in the battle pass or the store?"
-    answer: "Ubisoft's September 16 article lists it as a Premium Track reward in the Phase 2 Classified Ops Pass. On October 16 the official X account said it is 'now available' and linked a Coda Shop web store without detailing the offer, and we couldn't confirm what it includes. If you own the premium pass, check your track before you spend a cent."
+    answer: "Ubisoft's September 16 article lists it as a Premium Track reward in the Phase 2 Classified Ops Pass. On October 16 the official X account said it is 'now available' and linked a Coda Shop web store without detailing the offer. If you own the premium pass, check your track before you spend a cent."
   - question: "What does 'We have a letter for you' mean in Division Resurgence?"
     answer: "Nothing has been explained in text yet. The October 19 post links thedivisionresurgence.com and has a video attached, and that's the whole public record. Ubisoft extended Season 2 Phase 2 two days later but didn't tie the letter to it in text, so we won't either. Pinning red string between tweets is a hobby, not journalism."
   - question: "What events are left in Season 2 Phase 2?"
-    answer: "As of October 19, Ubisoft's Phase 2 schedule lists only the Exotic SHD Keys daily login event, through October 26. Ubisoft extended the phase on October 21, and we'll add new events as they're announced. Until then, log in daily and keep your speedrun legs warm."
+    answer: "As of October 19, Ubisoft's Phase 2 schedule lists only the Exotic SHD Keys daily login event, through October 26. Ubisoft extended the phase on October 21. Until then, log in daily and keep your speedrun legs warm."
 ---
 
 **Liberty & Justice For All**, the last speedrun on Ubisoft's Season 2 Phase 2 schedule, runs **October 16 to 19**, which makes today the final day on that schedule. Today's Steam post also announced a **Lethal Stinger Lichen** cosmetic draw. On Friday the official X account promoted the **Milky Way** weapon cosmetic with a web store link, and today it posted a teaser that opens with "We have a letter for you!" Here's what we can confirm, and where we can't.
 
 > [!INFO] Update (October 2026)
-> Two days later, on October 21, Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Ubisoft's text didn't connect the extension to the letter teaser, and we haven't confirmed what either video shows, so we're not connecting them either.
+> Two days later, on October 21, Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Ubisoft's text didn't connect the extension to the letter teaser.
 
 ## Liberty & Justice For All: October 16 to 19
 
@@ -39,7 +39,7 @@ Been here before? Liberty and Justice for All (listed as MM03 in Ubisoft's Seaso
 
 From Ubisoft's Steam post: "Get your venomous look with the Lethal Stinger Lichen cosmetic draw. This deadly design leaves a lasting mark, combining striking detail with a look tailored for close encounters."
 
-The names will ring a bell. In Season 1 Phase 3, Ubisoft introduced **Lethal Stinger** as an exotic weapon skin for the **Scorpio** shotgun and ran a "Lethal Stinger Exotic Weapon Skin and Lichen Weapon Skin Set" cosmetic draw from June 24 to August 4. Today's post doesn't list the October draw's contents, so we can't tell you whether it's the same set returning or something new. "Venomous" and "close encounters" certainly sound like the Scorpio, which fires venomous rounds, but that's us reading tea leaves, not Ubisoft confirming anything. More on the Scorpio in our [exotics database](/database/exotic-weapons/).
+The names will ring a bell. In Season 1 Phase 3, Ubisoft introduced **Lethal Stinger** as an exotic weapon skin for the **Scorpio** shotgun and ran a "Lethal Stinger Exotic Weapon Skin and Lichen Weapon Skin Set" cosmetic draw from June 24 to August 4. Today's post doesn't list the October draw's contents. More on the Scorpio in our [exotics database](/database/exotic-weapons/).
 
 Before you pull: since Season 2 Phase 1, Cosmetic Draw screens show detailed pricing directly in game. Read it, then decide with your head instead of your trigger finger.
 
@@ -47,14 +47,14 @@ Before you pull: since Season 2 Phase 1, Cosmetic Draw screens show detailed pri
 
 On Friday, October 16, @TheDivMobile posted that "The Milky Way Weapon Cosmetic is now available," pointing players to a Coda Shop web store (thedivisionresurgencestore.codashop.com) "for the best deals."
 
-Worth knowing: Ubisoft's September 16 article lists Milky Way as a **Premium Track** reward in the Season 2 Phase 2 Classified Ops Pass. The October 16 post doesn't spell out what the offer is, and we couldn't confirm it. So before you spend anything:
+Worth knowing: Ubisoft's September 16 article lists Milky Way as a **Premium Track** reward in the Season 2 Phase 2 Classified Ops Pass. The October 16 post doesn't spell out what the offer is. So before you spend anything:
 
 - If you already own the Phase 2 premium pass, check your pass track first, since Milky Way is listed there.
 - If you shop through the web store, check exactly what the offer contains before you buy.
 
 ## "We have a letter for you!"
 
-Today's other official post, in full: "We have a letter for you! Can we count on you to help us save New York? Gear up at thedivisionresurgence.com." A video is attached. The text doesn't say what the letter is, and we're not going to build a theory out of a teaser. If Ubisoft shares more details, we'll add them here.
+Today's other official post, in full: "We have a letter for you! Can we count on you to help us save New York? Gear up at thedivisionresurgence.com." A video is attached. The text doesn't say what the letter is.
 
 ## What's left on the Phase 2 calendar
 

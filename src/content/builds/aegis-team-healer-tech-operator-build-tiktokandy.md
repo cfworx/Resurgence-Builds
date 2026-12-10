@@ -17,7 +17,7 @@ shareTitle: "Your DPS player's favorite teammate"
 shareText: "A Defender Drone, four Mender Drones that never seem to run out, and heals every few seconds. TikTokAndy's Aegis team healer, explained."
 faqs:
   - question: "Is the Aegis team healer build good in Season 2?"
-    answer: "TikTokAndy calls it his personal favorite PvE build right now and says it's 'definitely viable again' now that downed teammates can be revived properly. That lines up with Ubisoft's October 2 patch, which fixed players not being revivable in No Respawn Zones. His video went up on October 10, during Season 2 Phase 2, and he says the build isn't finished: he still needs Electronics Omega Components to complete the talent tree. We haven't re-tested it ourselves."
+    answer: "TikTokAndy calls it his personal favorite PvE build right now and says it's 'definitely viable again' now that downed teammates can be revived properly. That lines up with Ubisoft's October 2 patch, which fixed players not being revivable in No Respawn Zones. His video went up on October 10, during Season 2 Phase 2, and he says the build isn't finished: he still needs Electronics Omega Components to complete the talent tree."
   - question: "How do you give a Mender Drone to a teammate?"
     answer: "Tap the teammate's name so it highlights, then press the Mender Drone skill and the drone goes to them. First-Aid Firefly targets the same way. Keeping every drone for yourself is 'a big mistake,' says TikTokAndy, and one he sees from too many drone players: it helps nobody. His one exception: always keep at least one Mender Drone on yourself, because a healer who goes down can take the whole team with them."
   - question: "What gear sets does the Aegis healer build use?"

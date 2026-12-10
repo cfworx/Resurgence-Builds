@@ -123,7 +123,7 @@ Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selec
 
 ### Hostile Nests and Elite Patrols
 
-Three new Hostile Nests: **Condemned Subway Station** (Heroic), **Deserted Nightclub** (Heroic) and **Ravaged Lounge** (Challenging). Elite Patrols now respawn every **15 minutes** instead of every 4 hours, and Ubisoft removed a proximity check that could stop them from spawning. We'll add the nests to the [interactive map](/division-resurgence-interactive-map/) once we've found them. PYM GameCat's solo run through the Condemned Subway Station, card and loot included, is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#winter-blossoms-new-heroic-nest-condemned-subway-station).
+Three new Hostile Nests: **Condemned Subway Station** (Heroic), **Deserted Nightclub** (Heroic) and **Ravaged Lounge** (Challenging). Elite Patrols now respawn every **15 minutes** instead of every 4 hours, and Ubisoft removed a proximity check that could stop them from spawning. PYM GameCat's solo run through the Condemned Subway Station, card and loot included, is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#winter-blossoms-new-heroic-nest-condemned-subway-station).
 
 ### Inventory
 
