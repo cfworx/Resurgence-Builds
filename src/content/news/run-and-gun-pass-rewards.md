@@ -153,7 +153,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 
 ## Make the most of it
 
-1. **Spend Pass XP on purpose.** Since Winter Blossom you store Pass XP (up to 25,000) and choose which pass gets it. The details are in the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
+1. **Spend Pass XP on purpose.** Since Winter Blossom you store Pass XP (up to 25,000) and choose which pass gets it. On an older pass, Ops 4: Style and Substance, each level cost **1,000 Pass XP** in a December stream: three levels took a stored 3,200 down to 200, and the Level Up screen has a + button to buy several at once. The details are in the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 2. **Free players: aim for 25 and 42.** Level 25 is the gun, and the Grip at 42 finishes its free parts. Your SHD Keys pile up along the way.
 3. **Check the old passes too.** Every Classified Ops Pass is back with no timers, so an exotic you missed may be one pass away. Our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/) lists each pass's key reward.
 
@@ -165,3 +165,4 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line at 0:26, Porcelain Dreams marked Cosmetic Draw at 1:21)
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (leveling Ops 4: Style and Substance at 1:31:06 to 1:31:18)

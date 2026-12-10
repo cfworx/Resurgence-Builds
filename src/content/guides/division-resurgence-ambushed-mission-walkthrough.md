@@ -47,7 +47,7 @@ The mission log files Investigations under **Main Missions** with the line "Ange
 | Step | Objective | What happens |
 |---|---|---|
 | 1/5 Report to Engineer Moss | Talk to Engineer Moss | Moss tells you Angela left and should have been back by now. He asks you to ask around while he gets into her office. |
-| 2/5 Investigate Angela Chan's disappearance | Talk to Doc O'Neill | Sean O'Neill says Angela was looking into supplies, and that he saw her talk to Agent Draper before she left. |
+| 2/5 Investigate Angela Chan's disappearance | Talk to Doc O'Neill | O'Neill is at a patient's bedside with Kevin Zeng, Angela's nephew, who shrugs it off: "My aunt can handle herself." Outside, O'Neill says Angela was looking into supplies, and that he saw her talk to Agent Draper before she left. |
 | 3/5 Look for clues in Angela Chan's office | Reach Angela Chan's office, then investigate the recorder on the desk | Angela's recording tells you where she went: Madison Square Garden, alone. |
 | 4/5 Investigate Angela Chan's disappearance | Talk to Agent Draper | Draper, hurt after "some punk" jumped him, says he never talked to her. Then the game asks you to decide about him. |
 | 5/5 Find Angela Chan | Find out what happened to Angela | Head to Madison Square Garden. Moss offers to back you up over the radio. |
@@ -56,7 +56,7 @@ The mission log files Investigations under **Main Missions** with the line "Ange
 
 ![A dialogue choice in The Division Resurgence: the player's agent in a silver hooded jacket and yellow headphones, with two options, Trust Draper and Don't trust Draper](/images/guides/division-resurgence-ambushed-trust-draper-choice.webp "Step 4: the game asks you to trust Draper or not.")
 
-At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper and said he hadn't expected a choice at all. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up.
+At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper and said he hadn't expected a choice at all, and so did the duo in a December stream. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up.
 
 ## Ambushed: three objectives inside the Garden
 
@@ -124,6 +124,7 @@ Mission Replay has its own weekly quests, like "Complete Mission Replay on any d
 ## Sources
 
 - In-game, Afflicted Gamer's first run: [The Division Resurgence: NEW MISSION "AMBUSHED" (I DIDN'T EXPECT THIS!) (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Reverse Engineering from 0:00, Investigations from 5:38, the Draper choice at 10:27, the Ambushed card and lobby at 12:38 to 12:48, the Kelly cutscene from 15:35, the Mission Replay card at 25:20, the weekly quests at 25:30)
+- In-game, a duo's run: [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=3893s) (Kevin Zeng and Sean O'Neill at 1:04:53, the Draper choice at 1:08:02)
 - In-game, GGReborn's run: [Ambusher Story Mode Gameplay (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=bomLSzgDK9w) (the ECHO scans of Angela Chan and Agent Paul Draper at 1:05 to 1:30, the Kelly cutscene from 2:20, the First Light line at 8:06)
 - In-game, GGReborn's mission log: [The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the Investigations mission log at 0:34)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Angela "has suddenly vanished", the Madison Square Field Hospital)

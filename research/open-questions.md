@@ -17,7 +17,9 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
 - **Can the Main Target be set to another difficulty than Hard?** The card has a Difficulty dropdown. Settles it: the
   Main Target card with the dropdown open.
 - **The board for the week from December 6:** the third target ("Unknown" on PYM GameCat's board) and the Main Target.
-  Settles it: this week's board. Add it to the "Who has been on the list" bullets and the weakness table.
+  In the stream `oQcXtZj08OM` the Unknown target read "Unlocks in 7 h 19 m" and the Main Target "Unlocks in 2 d 7 h".
+  Settles it: this week's board after those unlock. Add it to the "Who has been on the list" bullets and the weakness
+  table.
 - **Teardown's armor weakness** (Main Target, Liberty Island). The row was taken out of the weakness table. Settles it:
   Teardown's Target Instance card.
 - **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to Sunday, December 6.
@@ -40,7 +42,10 @@ they're placed.
 
 - **Where the Condemned Subway Station is.** PYM GameCat's video starts at its entrance. Settles it: the map with its
   marker.
-- **Deserted Nightclub (Heroic) and Ravaged Lounge (Challenging):** their cards, bosses and map spots.
+- **Ravaged Lounge (Challenging):** its card, boss and map spot.
+- **The Deserted Nightclub pin on our map.** The December stream `oQcXtZj08OM` shows its card, its boss ('Rhino') and its
+  marker just west of the Pennsylvania Plaza label (master `guides/division-resurgence-deserted-nightclub-heroic-nest-map`,
+  720 x 480). Settles it: a sharper map capture with the marker, to place the pin.
 - **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
   Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
   Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. Settles it: opening one with the whole
@@ -156,6 +161,13 @@ card and its talent Source list) and a copy at another level.
   yet. Page: `/guides/division-resurgence-steam-pc-guide/`.
 - **A Steam Deck rating or test.** The pages point to Valve's compatibility badge on the Steam page. Pages: the Steam
   guide, device compatibility, the PC emulator comparison.
+
+## Asked the owner on December 10
+
+- **Which channel posted `oQcXtZj08OM`** ("Tom Clancy's The Division Resurgence farming and a new mission", a duo's
+  stream from the week of December 6)? Pages credit it as "a duo's stream" with the link: the mod farming guide, the
+  Dark Zone guide, the Weekly Bounties guide, endgame tips, the Ambushed walkthrough, the Run & Gun pass post and the
+  Winter Blossom patch notes. Its upload date would date the board and the daily quest numbers too.
 
 ## Asked the owner on December 8, still open
 

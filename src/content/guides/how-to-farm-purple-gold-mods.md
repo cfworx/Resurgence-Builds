@@ -26,6 +26,8 @@ faqs:
     answer: "No. Oldfartsgaming maxes only the mods with the stats his build wants and saves materials for the next good one, and TikTokAndy says to spend upgrades on your best mods only. Upgrading a mediocre purple is how you end up broke and still mediocre."
   - question: "Can you solo the Heroic Hostile Nest?"
     answer: "TikTokAndy doesn't recommend it unless your build is really good. He estimates the enemies hit 50 to 60 percent harder than in a normal nest and says there are more of them. Use team matchmaking, stay in cover, and let the agent with the shiny build pull aggro. It can be done: PYM GameCat soloed Winter Blossom's Condemned Subway Station in 1:49, but with a 28.2k Power Score against the card's recommended 15.7k."
+  - question: "Where is the Deserted Nightclub in Division Resurgence?"
+    answer: "On the map it sits just west of Pennsylvania Plaza, south of Hudson Yards and the Garment District. It's one of the Heroic Hostile Nests Winter Blossom added (Requires Level 30, recommended Power Score 15.7k), held by the Cleaners, and its boss is 'Rhino'. A duo cleared it on Heroic in 06:20 for 130 Pass XP, gold Tier 1 gear, a gold cache and gold mods."
   - question: "Where do skill mods come from in Season 2?"
     answer: "Dark Zone daily quests reward skill mods since Season 2 Phase 2. Dismantle the ones you don't need: Ubisoft's notes say that pays 15, 75 or 750 DZ Credits for blue, purple or yellow, so four yellows cover one 2,500-credit exotic mod crate. Math: the only thing in this game with a 100% drop rate."
 ---
@@ -95,7 +97,7 @@ His loadout in the video is a Lightweight M4 with Vanguard's Tactical Link doing
 
 ### Finding nests on our map
 
-TikTokAndy names the nest but doesn't give a map spot, and since it comes and goes, we can't pin it for you. Our [interactive map](/division-resurgence-interactive-map/) has a **Hostile Nests** layer and a **Nest Investigations** layer: open Layers and tick both (they're off by default). Both are flagged as partial layers because the community is still mapping them, and neither shows which nest is Heroic on a given day. Use the map to learn the regular nest locations, and keep an eye out for the named-boss version.
+TikTokAndy names the nest but doesn't give a map spot, and the named-boss version comes and goes. Our [interactive map](/division-resurgence-interactive-map/) has a **Hostile Nests** layer and a **Nest Investigations** layer: open Layers and tick both (they're off by default). Neither shows which nest is Heroic on a given day, so use it to learn the regular nest locations and check the in-game map for the Heroic one: its card says the difficulty and how long it stays.
 
 ## Winter Blossom's new Heroic nest: Condemned Subway Station
 
@@ -114,6 +116,22 @@ The end screen adds up to 130 Pass XP, three level 40 gold Tier 1 items (two gun
 The run also filled PYM GameCat's Field Proficiency bar (+30,724), and the **Field Proficiency Cache** banner showed a [Black Market RPK-74 E](/database/weapons/black-market-rpk-74-e/) and a Machine Gun Extended Magazine before the Nest Cleared screen covered it. Ubisoft's Winter Blossom notes say a cache now holds 2 yellow Tier 1 equipment pieces (with a chance of Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources, so the banner likely had more lines to go.
 
 Like other Heroic nests, it may not be up when you look.
+
+## Winter Blossom's other new Heroic nest: Deserted Nightclub
+
+The second of the new Heroic nests turned up in a duo's stream from the week of December 6, card, run and end screen.
+
+![The map in The Division Resurgence with the Deserted Nightclub Hostile Nest tracked: its Heroic nest marker sits just west of the Pennsylvania Plaza label, south of Hudson Yards and the Garment District, with Tracking Deserted Nightclub and a Stop Tracking button on the left](/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map.webp "Where it is: just west of Pennsylvania Plaza. Frame from the duo's stream.")
+
+- **Where:** on the map it sits just west of the Pennsylvania Plaza label, south of Hudson Yards and the Garment District. The way in is up a flight of stone steps.
+- **The card:** Heroic, Requires Level 30, Recommended Power Score 15.7k, one gold Key Rewards tile with a question mark, and the same Regular Rewards as the Condemned Subway Station: 30,194 XP, 3,600 SXP, 130 Pass XP and 5,000 credits.
+- **Who's inside:** the Cleaners. The loading screen on the way in is their faction card ("a crazed group of sanitation workers hellbent on eradicating the smallpox virus"), and the nest is a neon-lit club.
+- **The run:** "Clear the Hostile Nest", which is several rounds of "Secure the area" through the club, two "Reach the target location" legs, then "Eliminate 'Rhino'" with a health bar: the same boss name as the Condemned Subway Station. After him it's more "Secure the area", one more "Reach the target location" and "Leave the area". The duo was done in **06:20**.
+- **The pickups on the way out:** a Gear Module - Toughness, a 552 Holo Sight, an SMG Quick Release Magazine and a Small Laser Pointer.
+
+![Nest Cleared after the Deserted Nightclub on Heroic in 06:20 in The Division Resurgence: 130 Pass XP, level 40 gold T1 guns and gear, a gold T0 piece, a gold cache, two gold mods, two purple T1 gear pieces, Specialization Level 30 Max and a progress bar at +31014](/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards.webp "The duo's Heroic clear: gold T1 gear, a gold cache and gold mods. Frame from their stream.")
+
+The end screen paid 130 Pass XP, six level 40 gold pieces (five T1, among them two guns and a body armor, and one T0), a gold cache, two gold weapon mods and two purple T1 gear pieces, plus +31,014 toward a Field Proficiency Cache. Compare PYM GameCat's solo Condemned Subway Station above: gold T1 gear and gold mods both times.
 
 ## Work the nest clock
 
@@ -181,6 +199,7 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 - [PYM GameCat: High-End Mods Farming Location, Condemned Subway Station (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1yP9iVtBFP8) (the nest's card at 0:00, Rhino at 0:32 to 1:30, the reward banners at 1:55 to 1:59, the end screen at 2:02)
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=32s) (the Transfer Equipment Mods box at 0:33)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=208s) (the Deserted Nightclub card at 3:28, the run from 3:50, Rhino at 8:16, Nest Cleared at 10:17)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2511-patch-note---season-1-phase-2/)

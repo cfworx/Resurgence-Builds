@@ -1459,6 +1459,38 @@
   "small": "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-480.webp",
   "thumb": "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-thumb.webp"
  },
+ "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-720.webp": {
+  "width": 720,
+  "height": 480,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-480.webp"
+   ],
+   [
+    720,
+    "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-720.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-480.webp",
+  "thumb": "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-thumb.webp"
+ },
+ "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-720.webp": {
+  "width": 720,
+  "height": 480,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-480.webp"
+   ],
+   [
+    720,
+    "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-720.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-thumb.webp"
+ },
  "/images/guides/division-resurgence-device-compatibility-guide-hero.jpg": {
   "width": 1200,
   "height": 630,

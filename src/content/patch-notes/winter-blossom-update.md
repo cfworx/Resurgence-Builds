@@ -110,6 +110,8 @@ Every reward on the new pass, free and premium, is in our [Run & Gun pass reward
 - A **premium track** you bought stays unlocked on that pass. **Elite Passes** you bought are not applied to the revised passes.
 - You spend Pass XP on one pass at a time.
 
+In game, the Level Up button on a pass shows the cost. On Ops 4: Style and Substance in a duo's December stream, each level cost 1,000 Pass XP (three levels took a stored 3,200 down to 200), with a + button to buy several levels at once.
+
 ### Horde Experiment (December 8 to 23)
 
 Survive escalating waves on "an iconic Division map." Per Ubisoft's [Horde explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/):
@@ -176,3 +178,4 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: Run & Gun trailer frame, from the Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (the Level Up cost on Ops 4: Style and Substance at 1:31:06 to 1:31:18)

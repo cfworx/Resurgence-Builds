@@ -134,13 +134,15 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 - **Hard:** Midtown Music, Abandoned Office, Refueling Station
 - **Normal:** The Pit, Arch Plaza, Garden War, Blockade, Korean Shopping Street, The Library
 
+The tracker in game uses the same labels and counts the waves. In a duo's Dark Zone run from the week of December 6 it read "[Hard] Abandoned Office" and "Refueling Station - Hard", each with "Secure the area - Wave 1/3", and "Arch Plaza - Normal" with "Wave 2/2": three waves on Hard and two on Normal, as AllThings.How says.
+
 The Q Building is the one TikTokAndy keeps coming back to; in his September 19 build video he points out you can get "a free farm on heroic" there. Its card on the Dark Zone PvE map, in AgentHuntzman's December video, reads Suggested Agents 1-4 Players, Key Rewards of two gold tiles (one of them T1 gear), and Regular Rewards of 36,233 XP, 4,280 SXP, 160 Pass XP and two Dark Zone currencies (150 and 120). The game's description: "Landmarks are dangerous hostile locations that are occupied by enemy factions. They often contain valuable loot that can only be acquired after securing the place." The pickups at his Heroic clear: a purple Police M4, a gold Breathe-Easy Mask, a purple Element Outdoors Rucksack and four skill mod pieces (two purple, two blue).
 
 ![The Q Building - Heroic landmark card on the Dark Zone PvE map in The Division Resurgence: Remaining Time 03:28, Suggested Agents 1-4 Players, two gold Key Rewards tiles (one T1 gear), Regular Rewards of 36233 XP, 4280 SXP, 160 Pass XP and 150 and 120 of two Dark Zone currencies, the landmark description and a Track button](/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card.webp "Q Building, the Heroic landmark, on the Dark Zone PvE map. Frame from AgentHuntzman's video.")
 
 **See a red pillar of light?** Going by community answers on the official subreddit, it marks a landmark where a fight is happening right now. Ubisoft hasn't documented it. More in our [June 16 Reddit roundup](/news/reddit-weekly-highlights-june-16/).
 
-**Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default).
+**Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default). When one goes down the game names who did it ("DZ Enemy Leader neutralized by ..."), the tracker switches to "Open DZ Enemy Leader cache", and the chest is labeled **Boss Loot**. It comes back on a timer like a landmark: right after the duo above opened one, the tracker read "Enemy Leader cache claimed, Resets in: 09:55", so about ten minutes.
 
 **The underground.** Not every subway section is open, but TikTokAndy found that a lot of them are. AllThings.How mentions a Juggernaut boss in a contaminated subway that it doesn't think is worth soloing. TikTokAndy farms an underground boss for gold chips (gold skill mods), and warns that he's seen players kill the people farming it from above ground with a signature ability.
 
@@ -226,6 +228,7 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 ## Sources
 
 - [AgentHuntzman: The Dark Zone Explained, The Ultimate PvE Guide (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=ULxlEkIjGog) (Dark Zone PvE at 1:37, the landmark list and Q Building's card at 1:12 to 1:17, exotic mod odds and the vendor cache at 8:03 to 8:48, the extraction zone text at 8:45, the Q Building clear at 8:34)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=1664s) (the Dark Zone run from 27:44: the landmark labels and waves, the Enemy Leader at 30:06 to 30:36 and its cache timer, the 47th Street extraction at 34:04)
 - In-game, the Dark Zone Currency loading tip: [PYM GameCat: Water is Life Legendary Duo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4) (at 0:00)
 - [Ubisoft: The Division Resurgence is out now on Android and iOS](https://www.ubisoft.com/pt-br/game/the-division/news-updates/6jthFjnz4FcXBGUVQUCrlt/the-division-resurgence-out-now-on-android-and-ios-play-for-free-today) (game modes)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (the 2023 preview's Dark Zone format)

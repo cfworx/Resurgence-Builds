@@ -58,6 +58,8 @@ One more, in the game's own words. The Field Proficiency Caches item reads: "Aft
 | Hostile Nest | Weapon and Gear Mods | The mod farm ([our guide](/guides/how-to-farm-purple-gold-mods/)) |
 | World Event | Upgrade Materials | Fuel for upgrading keepers |
 
+What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP and 240 Pass XP** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty).
+
 Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
 Phase 2 also increased weapon and gear rewards from replaying Main Missions, which makes the Main Mission daily a little sweeter.
@@ -164,6 +166,8 @@ GGReborn's list includes treating his clan as a purely social thing and ignoring
 - Crafting levels now come faster early and slower later, with fewer crafts needed overall to reach max level, and rarities per level went up slightly, so purple items show up earlier (Season 2 Phase 1).
 - Oldfartsgaming points out that crafting high-end items also earns commendations toward your SHD level. Died Again Gaming's May checklist for those: take at least one item in every weapon class and gear slot to crafting rank 10, which a clan bench makes much quicker. The pure-luck one is crafting three high-end items in a row. Season 2 Phase 1 says fewer crafts are now needed to reach max crafting level, so it may go faster than it did for him.
 
+Crafting levels also change what you can make. The game's own loading tip, "Crafting II": "Upgrading your Crafting Expertise increases the Attribute values and quality of your crafted equipment items. When crafting an equipment item with a high Crafting Expertise Level, you can also directly customize its Attributes - this is called Focused Crafting."
+
 Our tip: start a craft before bed and let the bench take the night shift.
 
 ## Rule 6: spend Phoenix Credits with a plan
@@ -192,7 +196,7 @@ GGReborn's other gear mistakes deserve a line each: judging gear by level and ra
 
 ## Rule 8: learn the missions you'll farm
 
-Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x and PerfectGame add runs of their own, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
+Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame and a duo's December stream add runs of their own, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
 
 ### Chinatown Rescue (Heroic)
 
@@ -219,7 +223,7 @@ For the finale his two videos disagree: solo with a shotgun he fights from a noo
 
 The mission card in the Elite Mission Challenge list says what you're walking into: **Recommended Power Score 19.2k**, three damage type icons (Blast, Piercing and Shredding) and two instance features. **No Respawn** means you can't respawn during the instance, and only allies can revive you when you're downed. **Multi-Armored Enemy** means every battle has enemies with 3 different armor types, so bring more than one damage type. The team check on the same screen flags a missing Piercing damage dealer, tank or healer, and a team of fewer than 4 (that's from [Smakt's two-player run](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s), at 28.9k).
 
-[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (12:41 on the clock, nobody downed) shows the steps by name. The mission has ten (the video picks up at the second), most of them headed "Rescue Gabrielle Liu": clear the Freemen reinforcements, open the hostages' cells, activate an ECHO, reach the bridge, survive a Freemen ambush ("Defend Kevin"), take the elevator, then **(9/10) Hold the Freemen off** against four named bosses. When the last one drops the game calls "Mission Completed" right away, while step 10, extracting Sean O'Neill's blood samples, still says to leave the Freemen Headquarters. TikTokAndy's tip holds.
+[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (12:41 on the clock, nobody downed) shows the steps by name, and a [duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=648s) that starts from the door adds the first. The mission has ten. It opens with **(1/10) Find an access to the Freemen ship**, where you meet up with Kevin, and most of the rest are headed "Rescue Gabrielle Liu": clear the Freemen reinforcements, open the hostages' cells, activate an ECHO, reach the bridge, survive a Freemen ambush ("Defend Kevin"), take the elevator, then **(9/10) Hold the Freemen off** against four named bosses. When the last one drops the game calls "Mission Completed" right away, while step 10, extracting Sean O'Neill's blood samples, still says to leave the Freemen Headquarters. TikTokAndy's tip holds. The duo cleared it on Challenging in 16:07 for 210 Pass XP.
 
 ![The objective tracker in The Division Resurgence's Precious Cargo mission on Legendary: (9/10) Hold the Freemen off, with four bosses and their bars, Arthur "Exit Guy" King, Bert "RC" Lindstrom with a red bar, Kyrone "Sawbones" Small and Keith "Flashbulb" Donner](/images/guides/division-resurgence-precious-cargo-four-bosses.webp "The finale's four bosses on the tracker. Frame from GGReborn's video.")
 
@@ -259,6 +263,16 @@ The six steps:
 | GGReborn, December 9 | Two Demolitionists | 12:02 |
 
 PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two purple (gloves and an assault rifle), plus materials. Nobody died (Deceases 0 across the scoreboard), but the Assists tab counts three Rescues: on a No Respawn mission a teammate's revive is the only way back up. He dealt 150.71M of the team's 323.85M. What the duo runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+
+### On The Radio
+
+Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the way. [GGReborn's four-player Legendary run](https://www.youtube.com/watch?v=m6RW59IND00) and a [duo's Challenging run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2140s) in the same December stream as above show the same three steps:
+
+1. **Enter the radio station:** climb onto the rooftop and work across toward the station, securing the area on the way. On Legendary the game first waits for the other agents.
+2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstation before the upload finishes.
+3. **Give Chloe access to the mainframe:** reach the broadcast mainframe. After a short cutscene "Mission Completed" comes up, with "Exit the building" still on the tracker.
+
+TikTokAndy's four-player Legendary run took 17:23, and the duo's Challenging run 11:57 for 210 Pass XP. What the Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
 
 ### Lone Wolf Challenge
 
@@ -307,6 +321,9 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s) (the Precious Cargo mission card at 1:26:17)
 - [GGReborn: Aegis + Vanguard, The BEST Duo Combo for Legendary (YouTube)](https://www.youtube.com/watch?v=niOtrLdkPrI) (a two-player Legendary Precious Cargo: its steps, the four bosses, the scoreboard; the tracker picture is a frame from it)
 - [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (a four-player Legendary Take The Castle: its steps, Ken Ito's bar, the Assists tab)
+- [GGReborn: AEGIS The ULTIMATE TANK (YouTube, November 12, 2026)](https://www.youtube.com/watch?v=m6RW59IND00) (a four-player Legendary On The Radio: its steps from 0:22)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) (a four-player Legendary On The Radio, Mission Completed at 17:41)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM) (a duo's daily quests at 1:30:39, Precious Cargo from 10:48, On The Radio from 35:40, the Crafting II loading tip at 1:31:51)
 - [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52, the Heroic Chinatown Rescue end screen at 11:10)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (the Target Instance card at 0:00, the drops at 2:24 to 2:36 and the end screen at 2:42)

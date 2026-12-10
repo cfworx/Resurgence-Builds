@@ -27,7 +27,7 @@ faqs:
   - question: "Can you do Weekly Bounties solo?"
     answer: "Yes. The card's dropdown has Solo and Co-op (Join Team), and PYM GameCat clears Normal targets solo in under three minutes. The Main Target in the week we saw it was on Hard, and AbahKucingT took it on with a team. The Team Finder lists Weekly Bounties as an objective if you want help."
   - question: "What damage type should I bring to Weekly Bounties?"
-    answer: "Whatever the target's card shows under Enemy Armor Weakness Type. On the cards we've read: Frag Man is weak to Blast and Shredding, Trey to Piercing and Shredding, Juggernaut and Gearhead to Blast and Piercing, and the Main Target Ziegler only to Shredding."
+    answer: "Whatever the target's card shows under Enemy Armor Weakness Type. On the cards so far: Frag Man is weak to Blast and Shredding, Trey to Piercing and Shredding, Juggernaut and Gearhead to Blast and Piercing, and the Main Target Ziegler only to Shredding."
 ---
 
 **Weekly Bounties are Division Resurgence's weekly manhunt:** three named targets, a fourth Main Target that opens up once they're down, and a reward board you have to remember to claim. This guide walks through the whole loop from creators' recordings of the game: finding a target, reading its card, what one kill pays, the Main Target and its gold OS Protocol, and who has been on the list each week.
@@ -58,14 +58,16 @@ When Trey's second Supply Run was done, a **"Target Updated"** banner read "Obta
 
 On the level 40 boards in PYM GameCat's, AbahKucingT's and GGReborn's videos, every location was already showing.
 
+Targets also open on a timer. On a level 40 board in a duo's stream from the week of December 6, Juggernaut was down and waiting to be claimed, the next target still read **Unknown** and "Unknown location" with **"Unlocks in 7 h 19 m"** where its picture goes, and the Main Target read **"Unlocks in 2 d 7 h"**.
+
 ## Step 2: read the Target Instance card
 
-Picking a target opens its **Target Instance** card. Every card we've read has the same parts:
+Picking a target opens its **Target Instance** card. Every card has the same parts:
 
 - **The location:** a mission area such as Wall Street Woes, the Underground Water Distribution Facility, Clinton-Rikers Compound or Chelsea.
 - **Solo or Co-op (Join Team)**, in a dropdown.
 - **Enemy Armor Weakness Type:** one or two damage type icons (the table is below).
-- **Difficulty:** Normal on every regular target we've seen, Hard on the Main Target.
+- **Difficulty:** Normal on the regular targets' cards, Hard on the Main Target's.
 - **Target resets in:** the countdown to the weekly reset.
 
 Start brings up a confirm box, for example "Enter the Weekly Bounty Instance Take down Juggernaut (Normal)?"
@@ -91,7 +93,7 @@ Each row comes from that target's card in a creator's video (sources at the end)
 PYM GameCat's three solo runs on Normal show what a regular target looks like (his Frag Man run is embedded above):
 
 - **Gearhead** (late November): through Wall Street Woes to the NYSE and on to Trinity Church's Cemetery, where Gearhead is. 2:25.
-- **Juggernaut** (week of December 6 to 13): into the underground water supply hub where Water is Life takes place, through the filter room, valve room, lounge and Napalm Room. 2:47.
+- **Juggernaut** (week of December 6 to 13): into the underground water supply hub where Water is Life takes place, through the filter room, valve room, lounge, Bio-Diesel Room and Napalm Room. 2:47.
 - **Frag Man** (same week): into an apartment, through the basement and across the shops along the street, to a fight on a burning street. 2:51.
 
 On the kill, Juggernaut and Frag Man each paid **2,000 Basic Credits, 1,080 Specialization XP and 80 Pass XP** (the November Gearhead run paid 3,240 Specialization XP), and the screen added "Objective completed: Obtained Target Investigation Results". That's your step toward the Main Target: after hossAIN's team took down Trey, his tracker read "Ziegler: Obtained Target Investigation Results 1/3".
@@ -106,13 +108,15 @@ At max level each run also fills **Field Proficiency**, the bar that pays out [F
 
 Part of the reward waits for you on the tab. On AbahKucingT's board, two eliminated targets showed a grey **Replay** button, but Gearhead showed an orange **Claim** button, and the Main Target did the same after its kill. Go back to the tab after every target and claim.
 
+What a regular target's claim pays: in the duo's stream, claiming Juggernaut gave **80 Pass XP, 150 of the purple biohazard currency, 5,000 credits**, a gold Tier 0 body armor, two purple Tier 0 gear pieces and two more items, and +18,116 on the Field Proficiency bar. That's on top of what the kill itself paid, and it's the same currency as the 300 in the Main Target's claim below.
+
 ## Step 5: the Main Target
 
 With three targets down, the Main Target reads **3/3** and its button says **Reveal**. Press it, and the card shows the name and place (for AbahKucingT, **Main Target: Ziegler** at the **Spring Blossom Greenhouse**) with a **Hunt** button.
 
 ![The Target Instance card for the Main Target Ziegler in The Division Resurgence: Spring Blossom Greenhouse, Co-op (Join Team) selected, Enemy Armor Weakness Type with one green Shredding icon, Difficulty Hard, Target resets in 2 d 22 h, and Ziegler in a green cap, goggles and a respirator](/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard.webp "The Main Target in the week that ended December 6: Hard, Shredding only. Frame from AbahKucingT's video.")
 
-Ziegler's card read **Hard**, where every regular target we've seen read Normal, and showed a single weakness: **Shredding**. AbahKucingT took him on with a co-op team ("Enter the Weekly Bounty Instance Take down Ziegler (Hard)?"). Back on the board, Ziegler read ELIMINATED with a Claim button, and claiming paid this:
+Ziegler's card read **Hard**, where the regular targets' cards read Normal, and showed a single weakness: **Shredding**. AbahKucingT took him on with a co-op team ("Enter the Weekly Bounty Instance Take down Ziegler (Hard)?"). Back on the board, Ziegler read ELIMINATED with a Claim button, and claiming paid this:
 
 ![Rewards obtained from claiming the Main Target Ziegler in The Division Resurgence: 80 Pass XP, 300 of a currency with a purple biohazard icon, 10,000 credits, a gold OS Protocol, a gold T1 rifle, a purple item, a purple T1 gear piece, purple T1 gloves, a purple T1 shotgun, two Algorithm Data and a progress bar at +18116](/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained.webp "Claiming the Main Target, gold OS Protocol included. Frame from AbahKucingT's video.")
 
@@ -155,6 +159,7 @@ So targets come back: Frag Man has been on three of these boards, and the Main T
 
 ## Sources
 
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5170s) (a duo's Juggernaut run from 1:26:10, the board and the claim at 1:30:41 to 1:30:46)
 - [PYM GameCat: Weekly Bounties Week 2 Boss #2, Take down Frag Man (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1btCgxIIlrY) (the Target Instance card at 0:00, the kill and drops at 2:41 to 2:51, the end screen at 3:02)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1, Take down Juggernaut (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs) (the Target Instance card at 0:00, the kill rewards at 2:52, the end screen at 2:58)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (Gearhead: the card at 0:00, the drops at 2:24 to 2:36, the end screen at 2:42)
