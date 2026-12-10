@@ -144,7 +144,18 @@
     "name": "Lightweight M4",
     "type": "Assault Rifle",
     "armoryTier": "T2",
-    "dmgType": "Blast"
+    "dmgType": "Blast",
+    "rpm": "850",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "a Level 50 copy",
+      "sources": [
+        {
+          "label": "GGReborn's",
+          "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=62s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-8",

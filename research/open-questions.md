@@ -60,9 +60,20 @@ Page: `/guides/division-resurgence-main-mission-playlist-guide/`.
 
 - What unlocks Heroic (locked on GGReborn's screen on December 2, open by December 7).
 - The numbers on the Normal and Hard cards.
-- What two modifiers add (one is +10%, three is +30%).
+- The Key Rewards row with no modifier and with one (December 10, Heroic, body armor targeted: two modifiers T2, T1
+  and T0; three modifiers T2, T2 and T1). Settles it: the lobby with zero and one box ticked.
 - What "Owned" counts on the Targeted Loot card.
-- The text of Electronic Grenade and Last Stand, and how many modifiers are in the rotation.
+- The text of Electronic Grenade and Last Stand (December 3, TikTokAndy), and how many modifiers are in the rotation.
+  The guide names them without their text.
+
+## Elite Mission Challenge
+
+Pages: endgame tips (Precious Cargo and Water is Life sections), the gear farming guide.
+
+- **The full Multi-Armored Enemy text.** Every capture so far cuts it off after "In every battle, you'll face enemies
+  with 3 different"; the pages say armor types, after the feature's name. Settles it: the tooltip opened in full.
+- **What the Lone Wolf Buff is.** The Lone Wolf Challenge card read "Lone Wolf Buff time left: 18d 22hr" on December 10
+  (GGReborn). Page: endgame tips (Lone Wolf section, which quotes the card only).
 
 ## Deadlock
 
@@ -117,10 +128,9 @@ card and its talent Source list) and a copy at another level.
   `src/data/weapon-talents.json`. Settles it: each talent's rank II card in the Build-Making Database.
 - **Neverending's new tooltip in the game** (Winter Blossom rewrote it; our text is the patch notes'). Page:
   `/database/weapon-talents/neverending/`.
-- **GGReborn's Demolitionist Jackpot build:** his attribute rolls on gear and guns, the talents on his body armor and
-  backpack, which skill mods he runs beyond their colors, the rank (I or II) of his weapon talents, and which skill
-  landed the 2,092,864. Page: `/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`. Settles it: his item cards,
-  or a recording of the same build.
+- **GGReborn's Demolitionist Jackpot build:** which skill landed the 2,092,864 on Lena Kowalski in the December 8 run
+  (the December 10 video settled the rest: every card is on the page). Also the second mod on his backpack, holster and
+  knee pads, which he hovers past. Page: `/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`.
 - **PYM GameCat's Tactical Pharma build:** which skill mod sets he runs (he never opens the mod cards). Page:
   `/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/`.
 - **How iFozzy's Enhanced ACR-E got In Sync,** which isn't in the ACR-E's pool. A roll exception candidate for

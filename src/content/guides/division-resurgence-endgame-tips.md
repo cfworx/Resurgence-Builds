@@ -46,7 +46,7 @@ Not at 40 yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/)
 - **Tier 2 chances on dailies:** Weapon Kill quests reward weapons matching the quest's weapon type, and Main Mission quests reward random weapons and gear, both "with chances of T2 at level 40" (Season 2 Phase 2).
 - **No daily XP cap:** Phase 2 removed it "to support longer progression sessions."
 
-One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they could roll T2. Winter Blossom settled it: the [patch notes](/patch-notes/winter-blossom-update/) say a cache now gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. And they come quickly now that the daily XP cap is gone. In [GGReborn's December 8 run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s) the bar needed 187,156 Field Proficiency for a cache and one Legendary Water is Life paid 68,417 of it (his [December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) paid exactly the same), so that's a cache a little under every three Legendary missions.
+One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they could roll T2. Winter Blossom settled it: the [patch notes](/patch-notes/winter-blossom-update/) say a cache now gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. And they come quickly now that the daily XP cap is gone. In [GGReborn's December 8 run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s) the bar needed 187,156 Field Proficiency for a cache and one Legendary Water is Life paid 68,417 of it (his [December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) paid exactly the same), so that's a cache a little under every three Legendary missions. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) of the same mission on December 10 paid 68,457, and a solo Heroic run of the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) with three modifiers pays a little over 58,000 (58,719 and 58,389 in GGReborn's and PYM GameCat's December 10 runs).
 
 ## Your daily routine
 
@@ -192,7 +192,7 @@ GGReborn's other gear mistakes deserve a line each: judging gear by level and ra
 
 ## Rule 8: learn the missions you'll farm
 
-Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn and Demø2x add a run each, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
+Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x and PerfectGame add runs of their own, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
 
 ### Chinatown Rescue (Heroic)
 
@@ -203,6 +203,8 @@ TikTokAndy calls Chinatown Rescue the main mission you'll want to be able to sol
 - **Leave the truck alone during the final boss.** He says you get more Tactical Link headshots without blowing it up.
 
 He calls about 6,300 Armor and 100,000 Health the bare minimum to solo it. His build for it: [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
+
+It's also a mission the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) hands out. GGReborn's Demolitionist soloed it from there on Heroic with all three of the day's modifiers on: 09:54 on December 7, and 06:53 on December 10 with the loadout on our [Demolitionist Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) page.
 
 ### Precious Cargo (Legendary)
 
@@ -234,12 +236,37 @@ The bar colors give away their weaknesses: Bert "RC" Lindstrom's is red, Blast b
 
 The result screen is worth a look if you play support. Next to Damage Dealt and Damage Taken it has an **Assists** tab with Healing, Defense Buff and Rescues. Demø2x's Aegis Operations build logged 30.84M of Defense Buff against 123.08K of healing, while nobody else on the team reached 1M. His loadout from that run is on our [Triple Threat Aegis Hybrid](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/) page.
 
+### Water is Life (Legendary)
+
+On December 10 the Elite Mission Challenge was **Water is Life**, and [PerfectGame's four-player Legendary run](https://www.youtube.com/watch?v=O3MztrCs52c) shows the whole mission. The card asks for the same as Precious Cargo's: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, and the No Respawn and Multi-Armored Enemy features. It lists 66,427 XP, 7,880 SXP, 300 Pass XP and 10,000 credits, a T2 item and materials, and two weekly chests. His team passed the check on damage types, numbers and power, and it still flagged the missing tank and healer.
+
+![The Elite Mission Challenge card in The Division Resurgence for Water is Life: Blast, Piercing and Shredding damage types, the No Respawn and Multi-Armored Enemy instance features, Recommended Power Score 19.2k, two weekly reward chests, and possible rewards of 66427 XP, 7880 SXP, 300 Pass XP, 10000 credits, a T2 item and materials](/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card.webp "Water is Life on the Elite Mission Challenge card, December 10. Frame from PerfectGame's video.")
+
+The six steps:
+
+1. **Investigate the water distribution facility.**
+2. **Help Moss repair the water filters:** defend Engineer Moss while he turns the three valves, then secure the area.
+3. **Evict the Cleaners from the facility:** search for them and secure the area.
+4. **Shut down the Cleaners' napalm production:** destroy the napalm tanks.
+5. **Evict the Cleaners:** you fight Lena Kowalski twice. After the first round the tracker asks you to **shoot the sprinkler to put out the fire**, then to pursue her and finish her.
+6. **Initiate the emergency purge protocol,** then leave the facility.
+
+| Run | Team | Time |
+|---|---|---|
+| PerfectGame, December 10 | Four players | 09:57 |
+| GGReborn, December 8 | Two [Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) | 10:58 |
+| PYM GameCat, December 7 | Two players, his [Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) | 11:03 |
+| GGReborn, December 9 | Two Demolitionists | 12:02 |
+
+PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two purple (gloves and an assault rifle), plus materials. Nobody died (Deceases 0 across the scoreboard), but the Assists tab counts three Rescues: on a No Respawn mission a teammate's revive is the only way back up. He dealt 150.71M of the team's 323.85M. What the duo runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+
 ### Lone Wolf Challenge
 
 - **The format:** Ubisoft's launch article calls it "a series of training stages that increase in difficulty" (and describes its sibling, the Legendary Challenge, as "a random main mission set to Ultimate difficulty level"). TikTokAndy counts 20 floors with up to six stars each, 120 stars in all. Officially, it refreshes every three weeks (the Season 1 Phase 2 notes fixed it to refresh on that schedule, and [patch 1.2.1](/patch-notes/patch-1-2-1/) fixed the reset schedule again), and since a [June 26 hotfix](/news/server-hotfix-june-26-2026/) the timer starts as soon as an enemy takes damage, even if the doors are still closed.
 - **There's a leaderboard:** TikTokAndy says his floor 20 run (his video calls it "Lone Star Stage 20") placed third in NA, and he didn't know the leaderboard existed until someone told him.
 - **His floor 20 tip:** the boss sometimes parks at one spot (about one run in ten, he estimates). When it does, crouch on the boxes beside it, go for headshots, and save Tactical Link for the wave that follows.
 - **Claim on the spec you want:** Died Again Gaming says the rewards include two gold skill mods, and that they come for whichever specialization you have equipped when you claim them. So clear the floors on whatever you play best, then switch to the spec whose skill mods you need before you collect.
+- **The card:** on December 10 the Lone Wolf Challenge card in the Activities Playlist read PvE activity, Solo, Current Stage: 13 and Lone Wolf Buff time left: 18d 22hr, on GGReborn's account.
 - **A good test bench:** GGReborn uses Lone Wolf runs to compare builds, which is how he tested stat setups and OS Protocols on our [Tactical Pharma Season 2](/builds/tactical-pharma-season-2-build-ggreborn/) page.
 
 ### Heroic Hostile Nests and the Dark Zone
@@ -280,6 +307,8 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s) (the Precious Cargo mission card at 1:26:17)
 - [GGReborn: Aegis + Vanguard, The BEST Duo Combo for Legendary (YouTube)](https://www.youtube.com/watch?v=niOtrLdkPrI) (a two-player Legendary Precious Cargo: its steps, the four bosses, the scoreboard; the tracker picture is a frame from it)
 - [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (a four-player Legendary Take The Castle: its steps, Ken Ito's bar, the Assists tab)
+- [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52, the Heroic Chinatown Rescue end screen at 11:10)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (the Target Instance card at 0:00, the drops at 2:24 to 2:36 and the end screen at 2:42)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) (the Field Proficiency Caches item text)
 - [TikTokAndy: Most Overpowered Team Healer Build, Striker + Aegis (YouTube, October 10, 2026)](https://www.youtube.com/watch?v=VHKfmW4BtEk)

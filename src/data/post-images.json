@@ -149,6 +149,50 @@
   "small": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-418.webp",
   "thumb": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-thumb.webp"
  },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-1030.webp": {
+  "width": 1030,
+  "height": 734,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-800.webp"
+   ],
+   [
+    1030,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-1030.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1200.webp": {
+  "width": 1200,
+  "height": 655,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1200.webp"
+   ],
+   [
+    1540,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1540.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-thumb.webp"
+ },
  "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -173,6 +217,30 @@
   "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-480.webp",
   "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-thumb.webp"
  },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1200.webp": {
+  "width": 1200,
+  "height": 509,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1200.webp"
+   ],
+   [
+    1580,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1580.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-thumb.webp"
+ },
  "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1200.webp": {
   "width": 1200,
   "height": 468,
@@ -196,6 +264,30 @@
   ],
   "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp",
   "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-thumb.webp"
  },
  "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1200.webp": {
   "width": 1200,
@@ -1718,6 +1810,54 @@
   "small": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-480.webp",
   "thumb": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-thumb.webp"
  },
+ "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1200.webp": {
+  "width": 1200,
+  "height": 735,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1200.webp"
+   ],
+   [
+    1282,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1282.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1200.webp": {
+  "width": 1200,
+  "height": 599,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1200.webp"
+   ],
+   [
+    1282,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1282.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-thumb.webp"
+ },
  "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp": {
   "width": 880,
   "height": 455,
@@ -2276,6 +2416,26 @@
   ],
   "small": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp",
   "thumb": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-thumb.webp"
+ },
+ "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-1075.webp": {
+  "width": 1075,
+  "height": 820,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-800.webp"
+   ],
+   [
+    1075,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-1075.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-thumb.webp"
  },
  "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1200.webp": {
   "width": 1200,

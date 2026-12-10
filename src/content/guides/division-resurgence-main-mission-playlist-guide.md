@@ -3,6 +3,7 @@ title: "Main Mission Playlist: Modifiers and Rewards"
 category: "Endgame"
 publishDate: 2026-12-07
 lastUpdated: 2026-12-07T18:00:00Z
+reviewed: 2026-12-10
 tags: ["Winter Blossom", "Season 2", "farming", "endgame"]
 description: "How Division Resurgence's Main Mission Playlist works: difficulties, the three daily modifiers, Targeted Loot, daily caches and Heroic rewards."
 author: "RapidF5"
@@ -14,9 +15,9 @@ faqs:
   - question: "What is the Main Mission Playlist in Division Resurgence?"
     answer: "A PvE activity added in the Winter Blossom update (December 1, 2026). The game picks a random Main Mission for you to replay, solo or with up to four players, with up to three Daily Modifiers you switch on yourself and a Targeted Loot slot that raises your odds on one weapon class or gear piece."
   - question: "How do the Daily Modifiers work?"
-    answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: with one on, enemies deal +10% damage and have +10% Max Health; with all three, +30% of both."
+    answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic on December 10, with body armor targeted, two modifiers listed T2, T1 and T0 body armor and three listed T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. In GGReborn's solo Heroic run with all three modifiers, the end screen paid 250 Pass XP, seven level 40 High-End items (one T2 weapon, one T2 and five T1 gear pieces) and crafting materials."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid 250 Pass XP, crafting materials and 7 to 14 level 40 items with one or two T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, and PYM GameCat's December 10 run two T2 body armors."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
@@ -37,9 +38,9 @@ faqs:
 
 ## Where to find it
 
-Open the **Activities Playlist**. The Main Mission Playlist card reads "Daily Modifiers", "PvE", "1-4 players" and "Highest Difficulty Tier: Heroic". It sits next to the Dark Zone, Dark Zone PvE and Elite Mission Challenge cards.
+Open the **Activities Playlist**. The Main Mission Playlist card reads "Daily Modifiers", "PvE", "1-4 players" and "Highest Difficulty Tier: Heroic". On December 10 it sat beside four other cards: Dark Zone, Dark Zone PvE, Elite Mission Challenge and Lone Wolf Challenge.
 
-Ubisoft's patch notes describe it as a random Main Mission, solo or with a team, with 1 to 3 Daily Modifiers of your choice: more modifiers, more difficulty, more rewards. You don't choose the mission. So far we've seen it hand out A New Enemy, Water is Life and Chinatown Rescue.
+Ubisoft's patch notes describe it as a random Main Mission, solo or with a team, with 1 to 3 Daily Modifiers of your choice: more modifiers, more difficulty, more rewards. You don't choose the mission. Creators' runs have drawn A New Enemy, Water is Life, Chinatown Rescue and Wall Street Woes.
 
 ## The lobby
 
@@ -51,7 +52,7 @@ The picture at the top of this page is the lobby on Heroic with all three modifi
 
 ## Difficulties
 
-The dropdown lists **Normal, Hard, Challenging and Heroic**. Enemies are level 40 on the two we've seen in full:
+The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Heroic both put you against level 40 enemies:
 
 | Difficulty | Recommended Power Score | XP | SXP | Pass XP | Credits |
 |---|---|---|---|---|---|
@@ -68,19 +69,20 @@ Three modifiers show up each day, and you tick the ones you want. Each is a trad
 
 | Modifier | What it does (the game's text) | Seen |
 |---|---|---|
-| Headache | Headshot Damage is increased by 50%, but enemies' Damage Reduction is increased by 25% | December 3, December 7 |
+| Headache | Headshot Damage is increased by 50%, but enemies' Damage Reduction is increased by 25% | December 3, 7 and 10 |
 | Undecided | Gain x1.5 Weapon Damage, decreasing by 0.1 every second (up to a minimum of x0.1). Swapping weapons resets the effect. | December 7 |
 | Calculated | Headshots reduce Skill Cooldown by 1%, but Skill Cooldown is increased by 100%. | December 2, December 7 |
 | Weakening Blast | Enemies hit by a Grenade receive x1.5 Incoming Damage for 10 seconds and Grenade's Cooldown is reduced by 65%, but Grenades deal -80% Damage. | December 2 |
 | Nomad | Gain +50% Damage Reduction while moving. Enemies deal +20% Damage. | December 2 |
-| Electronic Grenade | Text not captured yet | December 3 |
-| Last Stand | Text not captured yet | December 3 |
+| War Tech | Headshots grant x1.2 Weapon Damage on body shots for 5 seconds, up to 5 stacks. | December 10 |
+| Flashbang | Grenades apply Stun for 5 seconds and their Cooldown is reduced by 65%, but they deal -80% Damage. | December 10 |
 
-The dates are the dates of the creator videos that show that modifier in the lobby. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
+The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade and Last Stand were the other two on December 3, beside Headache. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
 
 **On top of each modifier's own rule, every one you select makes enemies tougher.** The lobby spells it out:
 
 - **1 Modifier selected:** "Enemies deal +10% Damage and have +10% Max Health."
+- **2 Modifiers selected:** "Enemies deal +20% Damage and have +20% Max Health."
 - **3 Modifiers selected:** "Enemies deal +30% Damage and have +30% Max Health."
 
 A few things follow from the text itself:
@@ -88,6 +90,17 @@ A few things follow from the text itself:
 - **Undecided rewards weapon swapping.** The bonus starts at x1.5 and drops by 0.1 a second, so after five seconds you're back to normal damage and after that you're below it. Swapping weapons resets it, so two guns you're happy to alternate keep you near the top of the range.
 - **Calculated punishes skill builds that don't land headshots.** Cooldowns double, and each headshot gives 1% back.
 - **Headache is a headshot check.** Enemies take 25% less from everything, and only headshots get the +50%.
+- **War Tech pays headshots forward.** Each headshot makes your body shots hit x1.2 harder for 5 seconds, up to 5 stacks, so it suits guns that land a headshot and then spray.
+- **Flashbang turns grenades into crowd control.** A 5 second Stun on a cooldown 65% shorter, at -80% damage.
+
+### More modifiers, better Key Rewards
+
+The lobby shows what each extra modifier buys before you start. On December 10 GGReborn and PYM GameCat had the same three modifiers on Heroic, both with body armor as Targeted Loot. GGReborn's lobby with two of them ticked listed **T2, T1 and T0** body armor as Key Rewards; PYM GameCat's with all three listed **T2, T2 and T1**.
+
+![The Main Mission Playlist lobby in The Division Resurgence on Heroic with War Tech and Flashbang ticked: 2 Modifiers selected, enemies deal +20% damage and have +20% max health, and Key Rewards of T2, T1 and T0 body armor](/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang.webp "Two modifiers: Key Rewards T2, T1 and T0. Frame from GGReborn's December 10 video.")
+![The same day's Main Mission Playlist lobby on Heroic with War Tech, Flashbang and Headache all ticked: 3 Modifiers selected, enemies deal +30% damage and have +30% max health, and Key Rewards of T2, T2 and T1 body armor](/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards.webp "Three modifiers: Key Rewards T2, T2 and T1. Frame from PYM GameCat's December 10 video.")
+
+The third modifier cost another +10% enemy damage and health, and in the Key Rewards row it turned a T1 into a T2 and the T0 into a T1.
 
 ## Targeted Loot
 
@@ -95,20 +108,28 @@ A few things follow from the text itself:
 
 Tap the Targeted Loot slot and pick one **weapon class** or one **gear piece**. The card says what you get: "When looting, the chance of obtaining a Light Machine Gun is increased." Ubisoft calls it "our first introduction of targeted loot for equipment", and says quality and quantity go up with difficulty and the number of modifiers.
 
-It works the way it reads. GGReborn ran Heroic with **body armor** targeted, the Key Rewards row showed three body armor pieces (T2, T2 and T1), and three of the seven items on his end screen were body armor.
+It works the way it reads. GGReborn ran Heroic with **body armor** targeted on December 7, the Key Rewards row showed three body armor pieces (T2, T2 and T1), and three of the seven items on his end screen were body armor. On December 10 the same setup gave him three body armors out of seven again.
 
 ## What a Heroic run pays
 
 ![The Mission Completed screen in The Division Resurgence after Chinatown Rescue on Heroic in 09:54: 250 Pass XP, a level 40 T2 assault rifle, a T2 body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads, crafting materials, +6800 Specialization XP and +58739 XP](/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown.webp "Chinatown Rescue on Heroic with three modifiers, solo, in 09:54.")
 
-GGReborn's December 7 run is the clearest example we have: **Chinatown Rescue, Heroic, all three modifiers, solo, 09:54.** The end screen paid:
+GGReborn's December 7 run is a clear example: **Chinatown Rescue, Heroic, all three modifiers, solo, 09:54.** The end screen paid:
 
 - **250 Pass XP**
 - **7 level 40 High-End (gold) items:** a **T2** assault rifle, a **T2** body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads
 - **Crafting materials:** fabric in three rarities and metal components
 - **+6,800 Specialization XP** and **+58,739 XP** (the card listed 57,369)
 
-One run isn't a drop table, so treat that as what a good run looks like, not what every run gives.
+Two more solo Heroic runs with all three modifiers went up on December 10, both with body armor targeted:
+
+| Run | Mission | Time | Level 40 items |
+|---|---|---|---|
+| GGReborn, December 7 (Demolitionist) | Chinatown Rescue | 09:54 | 7: a T2 assault rifle, a T2 body armor and five T1 pieces |
+| GGReborn, December 10 ([Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/)) | Chinatown Rescue | 06:53 | 7: a T2 body armor, five T1 pieces (two body armors, an assault rifle, a mask, a backpack) and a T0 backpack |
+| PYM GameCat, December 10 (Tactical Pharma) | Wall Street Woes | 07:15 | 14: two T2 body armors (one with the Jackpot emblem), eleven T1 pieces (among them an LMG, an SMG, a shotgun, a holster, a mask, knee pads and a body armor) and a T0 rifle, plus a gold skill mod |
+
+All three paid 250 Pass XP, and at level 40 the December 10 runs added 58,719 and 58,389 toward a Field Proficiency Cache. Three runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
 
 ## Daily rewards: two chests
 
@@ -139,6 +160,8 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=543s) (the Activities Playlist card at 4:03, the lobby at 9:03)
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc) (the Heroic lobby with three modifiers at 0:02, the end screen at 10:16)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1 (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s) (the pickup line that names the shield icon as Pass XP, at 2:52)

@@ -179,7 +179,8 @@
     "readings": [
      "Smakt Y7STYxiUCTc 1:10:37 (MAG 37)",
      "GGReborn cG0RNbQo75M 8:22 (MAG 31)",
-     "SannoNYC RVgOTMB4B8o 0:43 (MAG 25)"
+     "SannoNYC RVgOTMB4B8o 0:43 (MAG 25)",
+     "GGReborn dv2QX6U-pWM 1:20 (MAG 25, with an SMG Extended Magazine fitted)"
     ]
    },
    {
@@ -238,6 +239,14 @@
     "rpm": 550,
     "readings": [
      "TikTokAndy 4GoB017732U 54:19: MAG 130 with a +30% extended magazine, which matches the database card's 100"
+    ]
+   },
+   {
+    "name": "Lightweight M4",
+    "siteId": "sw-41",
+    "rpm": 850,
+    "readings": [
+     "GGReborn dv2QX6U-pWM 1:02 (MAG 31, with an Assault Rifle Extended Magazine fitted)"
     ]
    }
   ]

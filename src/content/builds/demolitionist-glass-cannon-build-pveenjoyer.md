@@ -142,7 +142,7 @@ PVE Enjoyer's Demolitionist parks 20 meters back and lets the skills do the shoo
 
 Build by **PVE Enjoyer**, posted in mid April 2026, before Patch 1.1.2.
 
-For a Demolitionist recorded after the Winter Blossom skill buffs, see [GGReborn's Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), which flips these two sets around: four Jackpot, two Fire Cycle.
+For a Demolitionist recorded after the Winter Blossom skill buffs, see [GGReborn's Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/). His December 8 version flips these two sets around (four Jackpot, two Fire Cycle), and by December 10 he had swapped the Fire Cycle pair for Mechanical Expert.
 
 ## How It Works
 

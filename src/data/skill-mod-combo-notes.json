@@ -164,5 +164,32 @@
         "url": "/builds/four-shell-double-barrel-vanguard-build-ggreborn/"
       }
     ]
+  },
+  "field-mortar": {
+    "usageNotes": "Field Mortar is the M32A1 Grenade Launcher set for a Demolitionist who still shoots: every enemy the launcher hits takes more Weapon Damage for 20 seconds, and your Artillery Turret stays out longer. The 3-piece text here is the lowest tier, 9.60% Weapon Damage and 2 extra seconds of turret. GGReborn's set in his December 10 HE Munitions build, a gold firmware, a gold software and a purple chipset, reads 19.20% and 4 seconds, twice the card, with +9.3% Armor at the top of the 2-piece range. All three of his pieces roll M32A1 Grenade Launcher Radius as their main attribute, from +9.64% to +12.31%. The Weapon Damage half pays off when your guns follow the grenades onto the same enemies, and the turret half stacks with the turret's own sets: GGReborn runs it with Cooling System on the Artillery Turret and Cooling Device on the Explosive Seeker Mine.",
+    "metaBuilds": [
+      {
+        "title": "Demolitionist Jackpot Build (GGReborn)",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/"
+      }
+    ]
+  },
+  "cooling-system": {
+    "usageNotes": "Cooling System shortens the Artillery Turret's cooldown by 1.20% each time a skill lands a critical hit, at most once a second. The wording matters: it says Skill Critical Hits, where Cooling Device on the Explosive Seeker Mine says Explosive Seeker Mine Critical Hits, so going by the text any skill's crits count toward the turret. That makes it a set for builds stacked with Skill Critical Chance. GGReborn's December 10 Demolitionist runs it next to four pieces of Jackpot, and his Attributes screen reads 49.75% Skill Critical Chance. His three pieces are all purple and read exactly the database text, 1.20%, with +4.0% Skill Health at the bottom of the 2-piece range; on other sets gold pieces have lifted the 3-piece number, as the tiers note on the skill mod combos page explains. His chipset rolls Artillery Turret Radius +12.98%, and his firmware and software roll Artillery Turret Duration.",
+    "metaBuilds": [
+      {
+        "title": "Demolitionist Jackpot Build (GGReborn)",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/"
+      }
+    ]
+  },
+  "cooling-device": {
+    "usageNotes": "Cooling Device cuts the Explosive Seeker Mine's cooldown when the mine itself lands a critical hit: 10% per crit at the lowest tier, with a 3 second talent cooldown between procs. The mine is the skill Winter Blossom raised most, +200% to 6,845 Base Damage at level 40, so getting it back sooner is worth more than it was. GGReborn's set in his December 10 Demolitionist build, one gold software and two purple pieces, reads 15%, one and a half times the card, with +6.0% Skill Health in the middle of the 2-piece range, and his mine card shows a 12.14 second cooldown. His firmware and chipset roll Explosive Seeker Mine Cooldown (+4.4% and +3.33%) and his software Explosive Seeker Mine Intensity (+6.43%). Season 2 Phase 2 had already cut the mine's cooldown from 18 seconds to 14.",
+    "metaBuilds": [
+      {
+        "title": "Demolitionist Jackpot Build (GGReborn)",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/"
+      }
+    ]
   }
 }

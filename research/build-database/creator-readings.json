@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -4489,6 +4489,270 @@
    "timestamp": "11:31",
    "url": "https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s",
    "note": "Read from the video file the owner sent on December 9, 2026 (1920 x 866, game audio only, no loadout screen). His channel logo sits at the bottom left; his teammate's name is in the team list."
+  },
+  {
+   "topic": "Builds",
+   "item": "GGReborn Demolitionist loadout screen (December 10)",
+   "reading": "Power Score 26.56k (Firepower 276 / Toughness 489 / Engineering 3.06k), DPS 957.91k, Armor 8,055, Health 133,549, with the First Wave Vector 45 ACP in hand. Mods 651/700, Equipment 134/300. Gear emblems: Jackpot on the mask, backpack, holster and knee pads; Mechanical Expert on the body armor and gloves. Specialization emblem with the Engineering badge (HE Munitions).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:05",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=5s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Skills",
+   "item": "M32A1 Grenade Launcher card (GGReborn)",
+   "reading": "Signature Ability. 'The M32A1 Grenade Launcher is a powerful, multi-shot weapon that can fire several grenades in a short period of time to annihilate an enemy position. When deployed, tap the Signature Ability button to store the weapon back and retrieve some Signature Ability Charge.' Duration 33.86s, Explosion Radius 7.23m, Base Damage 3,546, Cooldown 37.38s, Grenade capacity 6 shots. Mods: two gold, one purple. Combo Set Bonus Field Mortar (3/3): 2 Set Pieces +9.3% Armor; 3 Set Pieces 'Increases 19.20% Weapon Damage to enemies hit by M32A1 Grenade Launcher for 20 second(s) and extends the duration of Artillery Turret by 4 second(s).' (database lowest tier: 9.60% and 2 seconds, so twice).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:10-0:28",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=10s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Skills",
+   "item": "Artillery Turret card (GGReborn)",
+   "reading": "Combat Skills. Cooldown 23.36s, Duration 47.68s, Explosion Radius 6.16m, Shooting Duration 2s, Base Damage 1,048, Shooting Range 5-40m. Mods: three purple. Cooling System (3/3): 2 Set Pieces +4.0% Skill Health (bottom of the range); 3 Set Pieces 'Skill Critical Hits reduce Artillery Turret Cooldown by 1.20%.' Talent Cooldown 1 second(s). The 3-piece text matches the database.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:30-0:40",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=30s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Skills",
+   "item": "Explosive Seeker Mine card (GGReborn)",
+   "reading": "Combat Skills. 'The Explosive Seeker Mine is an SHD gadget which excels at driving enemies out of cover. Its automated tracking system allows it to be deployed from a secure location and then lock on the closest hostile.' Cooldown 12.14s, Base Damage 6,845. Mods: purple, gold, purple. Cooling Device (3/3): 2 Set Pieces +6.0% Skill Health; 3 Set Pieces 'Explosive Seeker Mine Critical Hits reduce Explosive Seeker Mine Cooldown by 15%.' Talent Cooldown 3 second(s) (database lowest tier: 10%, so one and a half times).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:42-0:50",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=42s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "OS Protocol, level 50 and talent upgrades",
+   "item": "Collateral Damage (os-2), level 50, 3 of 5 upgrades (GGReborn)",
+   "reading": "Engineering +45.00%; Engineering +447, Skill Damage +358, Health +11,753. 'When dealing Skill Damage, also deal damage equal to 4800% Engineering to enemies within 5 meters of the target.' Talent Cooldown 10 seconds. OS Protocols 61/300.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:58",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=58s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Weapons",
+   "item": "Lightweight M4 (sw-41), his copy",
+   "reading": "Level 50 T2 Assault Rifle, Power Score 2630, Blast Damage 1.47k; Firepower +59, Toughness +188, Engineering +370. RPM 850, MAG 31. Attribute Bonuses: Max Health +19.72%, Skill Multi-Shot Chance +7.01% (recalibrated mark). Talents: In Sync (rank I: weapon hits +9% Skill Damage and skill hits +9% Weapon Damage for 8 seconds, doubled while both are up) and Revitalize (rank I: every 1 kill or assist restores 4.20% Max Health over 3 seconds; cooldown 4 seconds). Accuracy 50, Reload Speed 2.4s, Optimal Range 27m, Movement Speed 54, Stability 81. Mods, all level 20: Omega Rifle Suppressor (gold muzzle; Horizontal Stability +20.0%, Skill Duration +4.0%; Toughness +65, Skill Critical Damage +7.80%, Skill Intensity +3.90%), Vertical Grip (purple underbarrel; Vertical and Horizontal Stability +16.0%; Engineering +52, Skill Intensity +3.12%, Skill Critical Damage +6.24%), VX1 Scope (12x) (purple optics; Stability +16.0%; Engineering +52, Skill Critical Damage +6.24%, Skill Intensity +3.12%), Assault Rifle Extended Magazine (gold; Magazine Size +30.0%; Engineering +65, Skill Critical Damage +7.80%, Weapon Damage +3.90%), Military Trigger (gold; Vertical and Horizontal Stability +20.0%; Engineering +65, Skill Critical Damage +7.80%, Skill Intensity +3.90%). TAM (4/5): Weapon Damage +10% and Skill Intensity +10%; +20%, +40% and +60% Damage; +80% Damage locked.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:02-1:18",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=62s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Weapons",
+   "item": "First Wave Vector 45 ACP (sw-50), his copy",
+   "reading": "Level 50 T2 SMG, Power Score 2612, Piercing Damage 1.31k; Firepower +129, Toughness +79, Engineering +436. RPM 1200, MAG 25. Attribute Bonuses: Skill Critical Damage +10.17% (recalibrated mark), Received Healing +22.24%. Talents: Torrential Downpour II ('Hitting enemies 10 times within 5 seconds grants +31.50% Engineering for 12 seconds') and Rapid Charge (rank I: 5 hits in 3 seconds grants 50 Signature Ability Charge). Accuracy 55, Reload Speed 1.96s, Optimal Range 16m, Movement Speed 71, Stability 64. Mods, all level 20: Tactical Upper Receiver (purple; Horizontal Stability +16.0%, Skill Duration +3.2%; Engineering +52, Skill Intensity +3.12%, Skill Critical Damage +6.24%), Rail Vertical Grip (gold underbarrel; Movement Speed +1.5%, Vertical Stability +20.0%; Engineering +65, Skill Intensity +3.90%, Skill Critical Damage +7.80%), 552 Holo Sight (gold optics; Accuracy +10.0%, Optimal Range +7.5%; Engineering +65, Skill Intensity +3.90%, Toughness +48), SMG Extended Magazine (purple; Magazine Size +24.0%; Engineering +52, Skill Intensity +3.12%, Skill Critical Damage +6.24%), Tactical Trigger (gold; Vertical Stability +20.0%, Reload Speed +5.0%; Engineering +65, Skill Critical Damage +7.80%, Headshot Damage +9.36%). TAM (3/5).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:20-1:34",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=80s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "Protective Tactical Mask (Jackpot), his copy",
+   "reading": "Level 50 T2, Power Score 615, Health 6.39k; Firepower +29, Toughness +49, Engineering +238. Skill Critical Damage +8.4% (recalibrated mark), Received Healing +8.88%. Jackpot (4/4): (2) Skill Radius +12.0%, (3) Skill Critical Chance +10.8%, (4) Skill Critical Damage +24.0%. Mods: Gear Module - Engineering (gold, level 20; Engineering +65, Skill Critical Damage +5.20%, Skill Intensity +2.60%) and Gear Module - Engineering (gold; Engineering +65, Skill Multi-Shot Chance +2.60%, Armor +289). TAM (1/3): Gain 5% Damage Reduction; Grants +50% Health and Grants +100% Health locked.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:40-1:52",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=100s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "Flimsy Body Armor v2 (Mechanical Expert), his copy",
+   "reading": "Level 50 T1, Power Score 1088, Health 5.29k, Armor 2.12k; Firepower +5, Toughness +67, Engineering +201. Skill Critical Damage +7.27%, Skill Cooldown Recovery -3.62%. Mechanical Expert (2/4): (2) Skill Duration +9.6%, (3) Skill Cooldown Recovery -9.0%, (4) Signature Ability Charge Efficiency +24.0%. Talent: Deep Focus ('Grants +28% Skill Duration but also inflicts -10% Skill Radius.'). Mods: two Gear Module - Engineering (gold; Engineering +65, Skill Multi-Shot Chance +2.60%, Skill Critical Chance +3.12%; and Engineering +65, Skill Critical Chance +3.12%, Weapon Critical Hit Chance +3.12%). TAM (3/4): Increase Total Health by 10%; Grants +40% and +70% Health and Armor; +100% locked.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:54-2:08",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=114s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "Mountain Hiking Pack (Jackpot), his copy",
+   "reading": "Level 50 T2, Power Score 1181, Health 12.61k; Firepower +18, Toughness +109, Engineering +214. Skill Critical Damage +8.56%, Skill Multi-Shot Chance +3.69%. Jackpot (4/4). Talent: Brainstorm II ('Grants +20% Skill Duration. Grants an additional +20% Skill Duration when within 20 meters of an ally.'). Mods: Gear Module - Toughness (gold; Toughness +65, Skill Critical Chance +3.12%, Engineering +32) and a second gold module. TAM (3/4): Increase Armor by 11.67%; Grants +40% and +70% Health; +100% locked.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "2:10-2:30",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=130s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "\"Neptune\" Protection Gloves (Mechanical Expert), his copy",
+   "reading": "Level 50 T2, Power Score 707, Health 6.84k, Armor 568; Firepower +41, Toughness +56, Engineering +203. Skill Intensity +3.44%, Skill Critical Chance +5.62% (recalibrated mark). Mechanical Expert (2/4). Mods: two Gear Module - Engineering (gold; Engineering +65, Skill Critical Chance +3.12%, Health +2,083; and Engineering +65, Weapon Critical Hit Damage +5.20%, Skill Multi-Shot Chance +2.60%). TAM (2/3): Increase Armor by 11.67%; Grants +50% Health and Armor; +100% locked.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "2:32-2:44",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=152s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "Jags Sidearm Mount (Jackpot), his copy",
+   "reading": "Level 50 T2, Power Score 543, Health 6.21k; Firepower +2, Toughness +73, Engineering +184. Skill Multi-Shot Chance +3.38% (recalibrated mark), Armor +7.18%. Jackpot (4/4). Mods: Gear Module - Engineering (gold; Engineering +65, Skill Multi-Shot Chance +2.60%, Headshot Damage +6.24%) and a second gold module. TAM (1/3).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "2:46-2:54",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=166s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Gear",
+   "item": "Urban Warfare Kneepads (Jackpot), his copy",
+   "reading": "Level 50 T2, Power Score 779, Health 6.07k, Armor 1.06k; Firepower +52, Toughness +56, Engineering +186. Skill Intensity +3.89%, Skill Multi-Shot Chance +3.83% (recalibrated mark). Jackpot (4/4). Mods: Gear Module - Engineering (purple; Engineering +52, Armor +4.85%, Skill Critical Chance +2.49%) and a gold module. TAM (2/3).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "2:56-3:10",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=176s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Skill mods",
+   "item": "His nine skill mods (GGReborn, December 10)",
+   "reading": "M32A1 Grenade Launcher, Field Mortar: Firmware (gold, 1 upgrade) Power Score 157, M32A1 Grenade Launcher Radius +10.64%, Skill Critical Chance +3.30%, Damage Reduction +2.48%; Software (gold, 0) 133, Radius +9.64%, Skill Critical Damage +4.40%, Max Health +4.09%; Chipset (purple, 4) 191, Radius +12.31%, Skill Radius +7.07%, Skill Duration +4.73%. Artillery Turret, Cooling System: Firmware (purple, 0) 96, Artillery Turret Duration +5.24%, Skill Critical Damage +3.18%, Skill Critical Chance +1.90%; Software (purple, 2) 134, Duration +7.42%, Skill Critical Chance +2.70%, Signature Ability Charge Efficiency +4.35%; Chipset (purple, 5) 194, Artillery Turret Radius +12.98%, Skill Cooldown Recovery -3.04%, Skill Critical Damage +6.86%. Explosive Seeker Mine, Cooling Device: Firmware (purple, 1) 115, Explosive Seeker Mine Cooldown +4.4%, Skill Duration +3.75%, Skill Critical Chance +2.34%; Software (gold, 0) 135, Explosive Seeker Mine Intensity +6.43%, Weapon Multi-Shot Chance +2.20%, Weapon Critical Hit Damage +4.89%; Chipset (purple, 0) 86, Cooldown +3.33%, Weapon Multi-Shot Chance +1.70%, Skill Critical Damage +3.00%.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "3:12-3:33",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=192s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Specialization",
+   "item": "HE Munitions tree (GGReborn, December 10)",
+   "reading": "Specialization Focus: HE Munitions, Level 30, 0 points left, Power Score 1160.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "3:36",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=216s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Attributes screen",
+   "item": "His Attributes tab (December 10)",
+   "reading": "Offensive: Weapon Critical Hit Chance 8.12%, Weapon Critical Hit Damage 60.09%, Weapon Multi-Shot Chance 13.90%, Headshot Damage 55.60%, Weapon Damage 12.20%, Reload Speed 5.00%, Skill Critical Chance 49.75%, Skill Critical Damage 164.32%, Skill Multi-Shot Chance 33.90%, Skill Cooldown Recovery -6.54%, Skill Duration 21.28%, Skill Radius 19.07%, Skill Intensity 36.17%, Signature Ability Charge Efficiency 12.35%. His caption over the screen: 'Stats are still low because of not having good chip attributes, farming still going.'",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "3:38-3:46",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Activities",
+   "item": "Activities Playlist (GGReborn, December 10)",
+   "reading": "Five cards: Main Mission Playlist (Daily Modifiers; PvE, 1-4 players, Highest Difficulty Tier: Heroic); Dark Zone (Available; PVPVE activity, Matchmaking - 20 players, Solo or team-based, Normalized PVP Attributes); Dark Zone PvE (Available; PvE activity, Matchmaking - 20 players, Solo or team-based); Elite Mission Challenge (Available; Ultimate Difficulty Challenge, Highest-value rewards, Co-op with 1-4 players); Lone Wolf Challenge (Available; PvE activity, Solo, Current Stage: 13, Lone Wolf Buff time left: 18d 22hr).",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "3:52",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Lobby on Heroic, December 10: War Tech, Flashbang, Headache",
+   "reading": "Daily Modifiers: War Tech ('Headshots grant x1.2 Weapon Damage on body shots for 5 seconds, up to 5 stacks.'), Flashbang ('Grenades apply Stun for 5 seconds and their Cooldown is reduced by 65%, but they deal -80% Damage.'), Headache ('Headshot Damage is increased by 50%, but enemies' Damage Reduction is increased by 25%'). With War Tech and Flashbang on: '2 Modifiers selected. Enemies deal +20% Damage and have +20% Max Health.' and Key Rewards T2, T1 and T0 body armor (Targeted Loot: body armor). With all three: '3 Modifiers selected. Enemies deal +30% Damage and have +30% Max Health.' and Key Rewards T2, T2 and T1. Heroic: enemy level 40, Recommended Power Score 15.7k (his 26.6k); Daily Rewards 1 time(s) and 2 time(s); Possible Rewards 57369 XP, 6800 SXP, 250 Pass XP, 8000 credits.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "3:54-4:00",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=234s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Chinatown Rescue, Heroic, 3 modifiers, solo (December 10): end screen",
+   "reading": "Mission Completed: Chinatown Rescue, Heroic, 06:53. Rewards: 250 Pass XP; level 40 items: a T1 body armor with the Jackpot emblem, a T1 assault rifle, a T0 backpack, a T1 body armor, a T1 mask, a T2 body armor and a T1 backpack; purple fabric, green metal, grey fabric x11, grey metal x2. Specialization Level 30 Max; +58719 on the Field Proficiency bar. Objectives as before: (1/3) Link up with Agent Kelly, (2/3) Clear the way to the JTF pickup point, (3/3) Defend the JTF pickup point.",
+   "creator": "GGReborn",
+   "videoId": "dv2QX6U-pWM",
+   "videoDate": "2026-12-10",
+   "timestamp": "11:10",
+   "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, game audio only). His channel logo sits at the bottom left of every frame."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Lobby on Heroic, 3 modifiers (PYM GameCat, December 10)",
+   "reading": "The same Daily Modifiers as GGReborn's December 10 lobby: War Tech, Flashbang, Headache, all three on ('3 Modifiers selected. Enemies deal +30% Damage and have +30% Max Health.'). Heroic, enemy level 40, recommended 15.7k (his 28.4k). Targeted Loot: body armor; Key Rewards T2, T2 and T1 body armor. Solo Start.",
+   "creator": "PYM GameCat",
+   "videoId": "2HOWV2mhxQQ",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:00",
+   "url": "https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=0s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, PC client, no commentary). His in-game name is in the lobby's team list and other players' names are in the world chat."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Wall Street Woes, Heroic, 3 modifiers, solo: end screen",
+   "reading": "Objectives on the way: (1/4) Reach Trinity Church (Secure the area), then Secure the NYFE inside the New York Financial Exchange. 'Field Proficiency Cache Obtained' banner at 7:24. Mission Completed: Wall Street Woes, Heroic, 07:15. Rewards: 250 Pass XP; a gold skill mod; level 40: T1 knee pads, T2 body armor, T1 LMG, T0 rifle, T2 body armor with the Jackpot emblem, T1 body armor, T1 SMG (P90-type), T1 holster, T1 shotgun, T1 mask; a third row cut off at the bottom of the screen (three more level 40 T1 cards, two gold cards without a level and a purple T1). Specialization Level 30 Max; +58389 on the Field Proficiency bar (129509/187156).",
+   "creator": "PYM GameCat",
+   "videoId": "2HOWV2mhxQQ",
+   "videoDate": "2026-12-10",
+   "timestamp": "7:20-7:36",
+   "url": "https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=440s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1920 x 1080, PC client, no commentary). His in-game name is in the lobby's team list and other players' names are in the world chat."
+  },
+  {
+   "topic": "Activities",
+   "item": "Elite Mission Challenge: Water is Life (PerfectGame, December 10)",
+   "reading": "Mission card: Water is Life; Damage Type icons Blast, Piercing and Shredding; Instance Features No Respawn ('Unable to respawn during the instance process. Only allies can revive you when you're downed.') and Multi-Armored Enemy ('In every battle, you'll face enemies with 3 different', cut off). Recommended Power Score 19.2k (his 25.5k). About Weekly Rewards: chests 1 time(s) and 2 time(s). About Possible Rewards: 66427 XP, 7880 SXP, 300 Pass XP, 10000 credits; a T2 item and materials. Team Information: Has 3 Damage Types; Team has sufficient allies; All allies at recommended power; Lack of Tank Specialization; Lack of Healing Specialization. Four level 40 team members.",
+   "creator": "PerfectGame",
+   "videoId": "O3MztrCs52c",
+   "videoDate": "2026-12-10",
+   "timestamp": "0:26-0:28",
+   "url": "https://www.youtube.com/watch?v=O3MztrCs52c&t=26s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1566 x 1080, phone client, no commentary). His teammates' names are in the lobby, the HUD and the scoreboard; they are left out here."
+  },
+  {
+   "topic": "Missions",
+   "item": "Water is Life, Legendary: the six steps (PerfectGame)",
+   "reading": "(1/6) Investigate the water distribution facility: Explore the water distribution facility. (2/6) Help Moss repair the water filters: Defend Moss while he finishes turning the valve (1/3), Secure the area. (3/6) Evict the Cleaners from the water distribution facility: Search for Cleaners in the facility, Secure the area. (4/6) Shut down the Cleaners' napalm production: Destroy the napalm tanks. (5/6) Evict the Cleaners from the water distribution facility: Neutralize Lena Kowalski, Secure the area, Shoot the sprinkler to put out the fire, Pursue Lena Kowalski, Neutralize Lena Kowalski, Secure the area. (6/6) Initiate the emergency purge protocol, then exit the water distribution facility.",
+   "creator": "PerfectGame",
+   "videoId": "O3MztrCs52c",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:05-9:42",
+   "url": "https://www.youtube.com/watch?v=O3MztrCs52c&t=65s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1566 x 1080, phone client, no commentary). His teammates' names are in the lobby, the HUD and the scoreboard; they are left out here."
+  },
+  {
+   "topic": "Missions",
+   "item": "Water is Life, Legendary, four players: end screen and scoreboard (PerfectGame)",
+   "reading": "Mission Completed: Water is Life, Legendary, 09:57 (a teammate's 'left' banner above the rewards). Rewards, three rows: nine level 40 T2 items, seven gold (gloves, a mask, two holsters, a rifle, a backpack, a body armor) and two purple (gloves, an assault rifle); purple metal x2, green fabric, green metal, grey metal x4, grey fabric x8. Specialization Level 30 Max; Field Proficiency +68457. Overview: Damage Dealt 150.71M (his row), 93.33M, 63.83M and 15.98M; Damage Taken 569.51K, 640.12K, 227.29K and 431.04K; Healing 146.09K, 313.92K, 148.91K and 138.47K; Rescues 0, 0, 2 and 1; Deceases 0 for all four. Tabs: Assists, Damage Taken, Damage Dealt, Overview.",
+   "creator": "PerfectGame",
+   "videoId": "O3MztrCs52c",
+   "videoDate": "2026-12-10",
+   "timestamp": "9:43-9:48",
+   "url": "https://www.youtube.com/watch?v=O3MztrCs52c&t=583s",
+   "note": "Read from the video file the owner sent on December 10, 2026 (1566 x 1080, phone client, no commentary). His teammates' names are in the lobby, the HUD and the scoreboard; they are left out here."
   }
  ]
 }

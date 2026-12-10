@@ -59,6 +59,8 @@ AgentHuntzman calls the character Attributes screen "your best friend throughout
 
 A Signature Ability weapon counts as its own thing. In [GGReborn's Demolitionist run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=151s) his Health reads 150,976 with his Lightweight M4 out, 129,292 with his First Wave Vector 45 ACP out and 125,705 once the M32A1 Grenade Launcher is in his hands, lower than with either gun. More on that loadout in our [Demolitionist Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
 
+**Gear talents don't show on it.** [GGReborn's December 10 Attributes screen](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) adds up to the last decimal without them. Skill Radius reads 19.07%: Jackpot's 12% plus 7.07% from one of his skill mods, with no -10% from the Deep Focus on his body armor. Skill Duration reads 21.28%: Mechanical Expert's 9.6%, plus 4.73% and 3.75% from two skill mods and 3.2% from the receiver on the Vector in his hands, with no +28% from Deep Focus and no +20% from the Brainstorm on his backpack. So the sheet undersells a build that leans on body armor and backpack talents, and it hides their penalties too, like Deep Focus's -10% Skill Radius.
+
 By what they do, the stats fall into three groups:
 
 | Group | What's in it | Who should live here |
@@ -231,6 +233,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [PYM GameCat: Tactical Pharma Build & Tactics (YouTube)](https://www.youtube.com/watch?v=-yH8RNiWBKQ) (Multitasking II at 0:22, Deep Focus II at 0:49)
 - [SannoNYC: The Division Resurgence Vanguard Build 2026 (YouTube)](https://www.youtube.com/watch?v=0c6ZAYPDsEE) (the same build later, with its full skill attributes at 0:25)
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (Health with each gun and with the M32A1 launcher in hand, at 0:01, 2:31 and 2:41)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) (the Attributes screen at 3:38, with his gear, skill mod and weapon cards from 1:02 to 3:33)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)
