@@ -150,3 +150,18 @@ are solo instances, so the only names on screen are in the world chat at the bot
 | `chelsea-rooftops-water-tower-night-snow.webp` | `3RXfI8D2F9I` 0:16.0 | Trey's run: snowy Chelsea rooftops at night with a water tower, patio furniture and an objective marker. | |
 | `water-is-life-lena-kowalski-napalm-fire.webp` | `q-ja7rFZyVo` 7:11.0 | Water is Life on Heroic: the fight with Lena Kowalski among napalm flames and damage numbers. | |
 | `water-is-life-napalm-fire-cover.webp` | `q-ja7rFZyVo` 7:25.0 | The agent in cover behind a crate while napalm burns across the room, Lena's health bar overhead. | |
+
+## horde-experiment-2026-12/
+
+From Afflicted Gamer's Horde Experiment video the owner sent on December 11, 2026: `9RCwrW1yPsA` (NEW HORDE MODE
+EXPERIMENT, recorded December 8). 1920 x 1080, PC client, no facecam or logo in these frames. The intro frames are cropped
+to y 100 to 1060, which leaves out the Skip button, and the mouse cursor's dot in the middle of the screen is filled in from
+the ground around it. The fight frame is cropped to y 0 to 960, which leaves out the clan chat; its HUD is still in it.
+AgentHuntzman's duo video (`GdBjBArcUNo`) has his partner's name over the partner's head and both names in the Total Damage
+panel, so no frame from it is saved here.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `helipad-intro-agent-orange-grid.webp` | `9RCwrW1yPsA` 0:41.0 | The Horde intro from above: the agent alone on the rooftop helipad's yellow H, orange simulation grid markers and supply crates around. | |
+| `intro-pan-police-booth-street.webp` | `9RCwrW1yPsA` 0:46.0 | The intro camera's pan: a POLICE booth, a forklift, a flatbed truck and concrete barriers on a dark street. | |
+| `lena-kowalski-fire-wall-fuel-truck.webp` | `9RCwrW1yPsA` 4:04.0 | Wave 3: a wall of napalm fire around Lena Kowalski beside a fuel truck, the agent in the foreground (HUD visible). The post uses a different frame of this fight (4:01). | |

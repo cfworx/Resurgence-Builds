@@ -3198,6 +3198,30 @@
   "small": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp",
   "thumb": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-thumb.webp"
  },
+ "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1200.webp"
+   ],
+   [
+    1360,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1360.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-thumb.webp"
+ },
  "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1200.webp": {
   "width": 1200,
   "height": 591,

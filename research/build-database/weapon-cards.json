@@ -238,7 +238,8 @@
     "siteId": "sw-63",
     "rpm": 550,
     "readings": [
-     "TikTokAndy 4GoB017732U 54:19: MAG 130 with a +30% extended magazine, which matches the database card's 100"
+     "TikTokAndy 4GoB017732U 54:19: MAG 130 with a +30% extended magazine, which matches the database card's 100",
+     "Afflicted Gamer 9RCwrW1yPsA 4:53, a level 46 copy (MAG 40)"
     ]
    },
    {
@@ -247,6 +248,14 @@
     "rpm": 850,
     "readings": [
      "GGReborn dv2QX6U-pWM 1:02 (MAG 31, with an Assault Rifle Extended Magazine fitted)"
+    ]
+   },
+   {
+    "name": "Enhanced ACR-E",
+    "siteId": "sw-38",
+    "rpm": 650,
+    "readings": [
+     "Afflicted Gamer 9RCwrW1yPsA 4:57 (MAG 30)"
     ]
    }
   ]

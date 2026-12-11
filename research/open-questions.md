@@ -166,15 +166,24 @@ card and its talent Source list) and a copy at another level.
 - **Builds to run again after the balance changes:** AgentHuntzman's leaderboard Vanguard (last run in May 2026),
   Involuntary Nap Time, the Milkshake Machine (Dominating Presence's Multi-Shot is tooltip math), the Scorpio verdict
   and the Milkshake DoT read on the exotic weapon database pages.
+- **Which mod cuts a Military MK46's magazine to 40?** The Build-Making Database card reads 100 (TikTokAndy's copy
+  with a +30% extended magazine read 130), but Afflicted Gamer's level 46 T2 copy reads MAG 40 on its inventory card
+  (`9RCwrW1yPsA` at 4:53). The site shows only the card's RPM for loadout copies, so nothing on a page depends on it yet.
 
 ## Events and news
 
 - **Was the Bighorn weekend's 300,000 headshot goal reached, and did the extra Tactical Augmentation go out?** Page:
   `/news/bighorn-headshot-weekend-event/`.
-- **Horde Experiment (live test, December 8 to 23):** the bosses and at which waves (GGReborn's solo run showed no named
-  boss bar), what the supply drops hold (his run showed a drop marker during wave 5), the arena's name, the start time,
-  and which spray name lands in an inventory (patch notes: Checker Pattern; registration page and Help Center: Empty
-  File). Page: `/news/horde-experiment-live-test-december-8/`.
+- **Horde Experiment (live test, December 8 to 23):** which bosses come at which waves, and whether that changes from run
+  to run (GGReborn's solo run showed no named boss bar; Afflicted Gamer's solo run, `9RCwrW1yPsA` from 3:49, met Lena
+  Kowalski in wave 3, skull and name over her bar, and that is on the page; AgentHuntzman's duo run, `GdBjBArcUNo` at
+  28:09, shows a skull-marked level 42 enemy with no readable name in wave 17), why some breaks between waves run 10
+  seconds and others about 20 (Afflicted Gamer's longer ones came with a menu open), how Time Spent on the leaderboard
+  is counted (top solo clears of all 20 waves read 4 to 5.5 minutes on December 8, where GGReborn's clear took about 17
+  minutes of video, and AgentHuntzman's own solo row read 4min 39s at wave 1), what the supply drops hold (his run showed
+  a drop marker during wave 5), the arena's name, the start time, and which spray name lands in an inventory (patch
+  notes: Checker Pattern; registration page and Help Center: Empty File). Page:
+  `/news/horde-experiment-live-test-december-8/`.
 
 ## PC and devices
 

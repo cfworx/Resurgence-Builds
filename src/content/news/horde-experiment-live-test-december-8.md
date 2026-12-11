@@ -18,7 +18,13 @@ faqs:
   - question: "Does Horde Experiment give loot or XP?"
     answer: "No loot: GGReborn's end screen after all 20 waves listed no rewards. Ubisoft's notes say no experience either, but in his run kills still popped Character XP +10 and the end screen added 5,520 to his Field Proficiency bar (his agent is level 40, where character XP turns into Field Proficiency); his Specialization XP didn't move. The real prize is the leaderboard, and the mode's intro says you climb it by finishing as fast as possible."
   - question: "Can you play Horde Experiment solo?"
-    answer: "Yes. GGReborn's first-day video is a solo run through all 20 waves in about 17 minutes, and Ubisoft's Help Center says the mode is designed for solo or squad play."
+    answer: "Yes. GGReborn's first-day video is a solo run through all 20 waves in about 17 minutes, and Ubisoft's Help Center says the mode is designed for solo or squad play. It can also go wrong: Afflicted Gamer's solo run ended in wave 6 with Objective Failed. AgentHuntzman played it as a duo and reached wave 20."
+  - question: "Are there bosses in the Horde Experiment?"
+    answer: "Yes. Ubisoft says bosses show up at regular intervals, and on December 8 Afflicted Gamer's solo run met Lena Kowalski, the napalm-throwing Cleaner boss from the Water is Life mission, in wave 3. She was level 42, with a skull and her name over her health bar, where regular enemies show only their level."
+  - question: "Can you change specialization or gear during a Horde Experiment run?"
+    answer: "Gear yes, specialization no. Afflicted Gamer swapped his LMG for an assault rifle from his inventory in the break after wave 3, but when he tried to switch to Tech Operator the game said: You can't change Specialization while in an Instance."
+  - question: "How does the Horde Experiment leaderboard work?"
+    answer: "The Horde Experiment tab in the Events Center has a Solo Leaderboard and a Team Leaderboard, each listing a player's Time Spent and the Wave reached. On the first day the top four solo entries had all cleared wave 20, in 4min 1s to 5min 23s, and the record fell from 4min 48s to 4min 1s within hours."
   - question: "Can I play Horde Experiment if I wasn't selected?"
     answer: "Yes, if a selected player invites you: Ubisoft's Help Center says selected players can bring others into their session even if those players weren't selected."
   - question: "Is the Horde Experiment under NDA?"
@@ -57,10 +63,10 @@ You and your squad hold a position against waves of enemies that get harder each
 
 - **Twenty waves.** The early gameplay footage counts them on screen: "Enemy wave 1/20", then "Enemy wave 2/20", with a timer running. In the French clip, the first wave asks you to eliminate 8 enemies. The live mode says it in its intro: "Horde Experiment is a SHD-mandated simulation program where Agents are tasked to overcome 20 successive waves of enemies."
 - **A breather between waves.** Survive one and you get a short break and a **supply drop**.
-- **Bosses** show up at regular intervals the further you push.
+- **Bosses** show up at regular intervals the further you push. One first-day solo run met its first as early as wave 3 (more below).
 - **An AI director, not a script.** In the showcase, Lead Online Programmer Alexandre Fugier explains that the system checks your squad at regular intervals (who's under pressure, who's out of ammo, whether you're holding together or spread across the map), then picks a move, such as a rush or a flank from behind, to keep you on the edge. Ubisoft's tagline is that no two runs play out the same way.
 - **Solo or squad.** The Help Center says the mode is "designed for solo or squad play", and the patch notes' known issues mention a **Solo Leaderboard**. Ubisoft's own footage was built around a squad, but the first live video, GGReborn's, is a solo clear (more below).
-- **Where to find it:** the patch notes place it in a **Horde tab in the Events Center** (which, for now, labels it "Horde Mode").
+- **Where to find it:** the **Horde Experiment** tab in the **Events Center** (the patch notes called it a Horde tab labeled "Horde Mode"). It shows a countdown, the two leaderboards and a **Challenge** button that starts a run.
 - **The map:** "an iconic Division map", the patch notes say. In GGReborn's run you start on a rooftop helipad with supply crates and a raised walkway, looking down on a street, and hold that roof the whole way.
 
 ![Horde Experiment early gameplay footage in The Division Resurgence: an agent with an assault rifle advances past sandbags toward a cloud of smoke where level 42 enemies charge, with the objective Enemy wave 2/20 and a 00:07 timer](/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight.webp "Wave 2 of 20 in Ubisoft's early footage. The enemies are level 42; the agent is level 40.")
@@ -82,6 +88,19 @@ GGReborn posted a full run on December 8, the test's first day: **solo, all 20 w
 - **XP after all?** The patch notes say no XP, but kills still popped "Character XP +10", and the end screen added **5,520** to his Field Proficiency bar (at level 40, character XP turns into Field Proficiency, which pays out [Field Proficiency Caches](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)). His Specialization XP didn't move. It's a test, so this may change.
 
 ![The Horde Experiment end screen in The Division Resurgence: Mission Completed, Experimental SHD simulation program, TEXT NOT FOUND twice in the corner with a time of -29945599:39, no reward tiles, Specialization Level 28 and a Field Proficiency bar at +5520](/images/news/division-resurgence-horde-experiment-mission-completed-placeholder.webp "The end screen after wave 20, placeholder text and all. Frame from GGReborn's video.")
+
+## The leaderboard, a boss, a loss and a duo
+
+Two more first-day videos fill in the rest. Both show the countdown on the Events Center tab with just over 14 days to go (14 days 17 hours on AgentHuntzman's, 14 days 11 hours on Afflicted Gamer's), which puts them on December 8.
+
+- **Two leaderboards.** The tab reads "Horde Experiment, Experimental SHD simulation program" and has a **Solo Leaderboard** and a **Team Leaderboard**, with columns for Rank, Player, **Time Spent** and **Wave**, and the top three shown as agents wearing their medals. On AgentHuntzman's capture the fastest solo clear of wave 20 stood at 4min 48s; six hours later, on Afflicted Gamer's, a new leader had it down to **4min 1s**, and the top four all had wave 20 in under 5min 24s.
+- **A boss in wave 3.** Afflicted Gamer's third wave sent in **Lena Kowalski**, the napalm-throwing Cleaner boss from [Water is Life](/guides/division-resurgence-endgame-tips/#water-is-life-legendary), at level 42, with a skull and her name over her health bar where the regular enemies show only their level. Her lines come up on screen as she fights ("You need to burn!", "Torch 'em!", "Napalm is the answer!"), and fire bursts around her. That wave took him 2:02.
+
+![Horde Experiment wave 3 in The Division Resurgence: a fireball bursts around the level 42 boss Lena Kowalski, marked with a skull, her name and a health bar, beside a dark military truck at a street crossing, with two more level 42 enemies marked to the left and the agent behind a green crate](/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3.webp "Lena Kowalski, level 42, in wave 3. Frame from Afflicted Gamer's video.")
+
+- **You can lose.** Afflicted Gamer went in solo. His waves took from 30 seconds (wave 1) to just over two minutes (waves 3 and 5), with a break of 10 to 20 seconds between them, and about a minute into **wave 6** he went down: "Objective Failed", then a screen offering "Go to Agent Progression Hub" (to learn how to raise your Power Score), **Leave** or **Retry**.
+- **Swap guns, not specializations.** In the break after wave 3 he opened his inventory and swapped his LMG for an assault rifle. When he tried to switch to Tech Operator during wave 5, the game refused: "You can't change Specialization while in an Instance." So pick your specialization before you hit Challenge.
+- **Squads get a damage table.** AgentHuntzman played it as a duo. A **Total Damage** panel ranks each agent's damage through the run (52 million for him by wave 20, about 20 million for his partner), the team list keeps an **Invite** slot open, and ISAC's "An agent needs assistance." came up as his partner went down in the last wave. Their run reached **wave 20** about 36 minutes into his video.
 
 ## What's different about a test run
 
@@ -109,6 +128,8 @@ Everything else from the update is in our [Winter Blossom roundup](/news/winter-
 ## Sources
 
 - [GGReborn: Horde Experiment Is HERE! New Horde Mode Gameplay (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=vREAvDC3gWc) (the intro text at 0:07, wave 1 at 0:12, the drop marker at 3:06, wave 20 at 17:10, the end screen at 17:22)
+- [Afflicted Gamer: NEW HORDE MODE EXPERIMENT (YouTube, recorded December 8, 2026)](https://www.youtube.com/watch?v=9RCwrW1yPsA) (the Events Center tab and Solo Leaderboard at 0:12 to 0:32, wave 1 at 0:51, Lena Kowalski from 3:47, the gun swap at 4:49, the specialization refusal at 6:29, wave 6 at 8:51, Objective Failed at 10:05, the Leave and Retry screen at 10:09)
+- [AgentHuntzman: I Got Into the NEW Horde Mode! First Gameplay (YouTube, recorded December 8, 2026)](https://www.youtube.com/watch?v=GdBjBArcUNo) (wave 1 at 0:15, the Total Damage panel from 1:40, wave 20 from 36:35, the leaderboard at 38:25)
 - [Ubisoft: Introducing the Horde Experiment (December 2, 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/4QbgH6PwdTgZsAZWx9uana/introducing-the-horde-experiment)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (the Horde rules and known issues)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)

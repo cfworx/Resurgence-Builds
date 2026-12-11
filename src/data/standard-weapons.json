@@ -116,7 +116,18 @@
     "name": "Enhanced ACR-E",
     "type": "Assault Rifle",
     "armoryTier": "T1",
-    "dmgType": "Shredding"
+    "dmgType": "Shredding",
+    "rpm": "650",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "a Level 50 copy",
+      "sources": [
+        {
+          "label": "Afflicted Gamer's",
+          "url": "https://www.youtube.com/watch?v=9RCwrW1yPsA&t=297s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-39",
