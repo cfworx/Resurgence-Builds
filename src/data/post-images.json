@@ -2565,6 +2565,30 @@
   "small": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp",
   "thumb": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-thumb.webp"
  },
+ "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1200.webp": {
+  "width": 1200,
+  "height": 719,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-thumb.webp"
+ },
  "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1200.webp": {
   "width": 1200,
   "height": 717,

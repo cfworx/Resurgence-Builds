@@ -112,7 +112,7 @@ loadout:
 
 Build by **PYM GameCat**. His video has no commentary: it opens the loadout and goes through every card, the OS Protocol, the Attributes screen and the three skills. So this page is what his screens show.
 
-Want to see a Tactical Pharma of his in a fight? He runs one solo through a [Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/) target, Fredrick "Gearhead" Montano in Wall Street Woes, on Normal in 2:25 ([video](https://www.youtube.com/watch?v=2x8dTe9CeMw)), and on December 10 he took one through Wall Street Woes on Heroic, solo, with all three of the day's [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) modifiers on: 07:15 on the Mission Completed screen, with two T2 body armors among fourteen level 40 drops ([video](https://www.youtube.com/watch?v=2HOWV2mhxQQ)).
+Want to see a Tactical Pharma of his in a fight? He runs one solo through a [Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/) target, Fredrick "Gearhead" Montano in Wall Street Woes, on Normal in 2:25 ([video](https://www.youtube.com/watch?v=2x8dTe9CeMw)), and in the week of December 6 he took that week's Trey (Normal) and the Main Target Teardown (Hard) solo, in 1:45 and 1:48 ([video](https://www.youtube.com/watch?v=3RXfI8D2F9I)). On December 10 he took one through Wall Street Woes on Heroic, solo, with all three of the day's [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) modifiers on: 07:15 on the Mission Completed screen, with two T2 body armors among fourteen level 40 drops ([video](https://www.youtube.com/watch?v=2HOWV2mhxQQ)).
 
 ## His Numbers
 

@@ -46,7 +46,7 @@ Not at 40 yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/)
 - **Tier 2 chances on dailies:** Weapon Kill quests reward weapons matching the quest's weapon type, and Main Mission quests reward random weapons and gear, both "with chances of T2 at level 40" (Season 2 Phase 2).
 - **No daily XP cap:** Phase 2 removed it "to support longer progression sessions."
 
-One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they could roll T2. Winter Blossom settled it: the [patch notes](/patch-notes/winter-blossom-update/) say a cache now gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. And they come quickly now that the daily XP cap is gone. In [GGReborn's December 8 run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s) the bar needed 187,156 Field Proficiency for a cache and one Legendary Water is Life paid 68,417 of it (his [December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) paid exactly the same), so that's a cache a little under every three Legendary missions. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) of the same mission on December 10 paid 68,457, and a solo Heroic run of the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) with three modifiers pays a little over 58,000 (58,719 and 58,389 in GGReborn's and PYM GameCat's December 10 runs).
+One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they could roll T2. Winter Blossom settled it: the [patch notes](/patch-notes/winter-blossom-update/) say a cache now gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. And they come quickly now that the daily XP cap is gone. In [GGReborn's December 8 run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s) the bar needed 187,156 Field Proficiency for a cache and one Legendary Water is Life paid 68,417 of it (his [December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) paid exactly the same), so that's a cache a little under every three Legendary missions. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) of the same mission on December 10 paid 68,457, and a solo Heroic run of the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) with three modifiers pays a little over 58,000 (58,719 and 58,389 in GGReborn's and PYM GameCat's December 10 runs, 58,619 in PYM GameCat's Water is Life run that week).
 
 ## Your daily routine
 
@@ -58,7 +58,7 @@ One more, in the game's own words. The Field Proficiency Caches item reads: "Aft
 | Hostile Nest | Weapon and Gear Mods | The mod farm ([our guide](/guides/how-to-farm-purple-gold-mods/)) |
 | World Event | Upgrade Materials | Fuel for upgrading keepers |
 
-What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP and 240 Pass XP** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty).
+What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP and 240 Pass XP** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty). PYM GameCat's four later that week paid the same for a Supply Run, an Arms Deal Disruption, a Hostage Rescue and a Hostile Nest, and each card had a reroll button marked 5,000 Basic Credits.
 
 Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
@@ -93,7 +93,7 @@ From Ubisoft's Season 1 Phase 2, Season 2 Phase 1 and Season 2 Phase 2 notes:
 
 ![The Target Instance card for a Weekly Bounty in The Division Resurgence: Wall Street Woes, Fredrick "Gearhead" Montano in a blue hard hat and goggles, Solo selected, Enemy Armor Weakness Type with two icons, Difficulty Normal and Target resets in 4 d 21 h](/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead.webp "A Weekly Bounty target's card. Frame from PYM GameCat's video.")
 
-PYM GameCat cleared Gearhead solo on Normal in 2:25. In his December runs, each kill paid 2,000 Basic Credits, 1,080 Specialization XP and 80 Pass XP on the spot, and the end screen added three level 40 items, a green OS Protocol, Algorithm Data and materials. The gold is at the end of the week: claiming the Main Target paid AbahKucingT a gold Surgical Engineering OS Protocol.
+PYM GameCat cleared Gearhead solo on Normal in 2:25. In his December runs, each regular kill paid 2,000 Basic Credits and 1,080 Specialization XP on the spot, and most of his end screens added three level 40 items, a green OS Protocol, Algorithm Data and materials. He took the Main Target solo on Hard too: Teardown, on Liberty Island, in 1:48, for 4,000 Basic Credits on the kill, with a gold Tavor TS12 and a blue Resentful OS Protocol right after. The gold is at the end of the week: claiming the Main Target paid AbahKucingT a gold Surgical Engineering OS Protocol.
 
 Creator layer: Oldfartsgaming buys the vendor's weekly upgrade materials every week, both purple items included, plus the maximum of everything else, even the green stuff. He says you'll need all of it. And the Weekly Bounty looks better than it did in April, when AgentHuntzman described a chance of gold: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol**, so that's one a week. He calls it a really good change, and AbahKucingT's Main Target claim in early December paid exactly that, a gold Surgical Engineering. Died Again Gaming's SHD Keys chase the same thing: back in July he recommended spending Exclusive SHD Keys only on the OS Protocol Sealed Cache, calling it one of the few routes to a gold outside the Weekly Bounty's Key Rewards.
 
@@ -250,10 +250,12 @@ The six steps:
 
 1. **Investigate the water distribution facility.**
 2. **Help Moss repair the water filters:** defend Engineer Moss while he turns the three valves, then secure the area.
-3. **Evict the Cleaners from the facility:** search for them and secure the area.
+3. **Evict the Cleaners from the facility:** search for them and secure the area. Partway through, the tracker asks you to **shoot the sprinkler to put out the fire**.
 4. **Shut down the Cleaners' napalm production:** destroy the napalm tanks.
-5. **Evict the Cleaners:** you fight Lena Kowalski twice. After the first round the tracker asks you to **shoot the sprinkler to put out the fire**, then to pursue her and finish her.
+5. **Evict the Cleaners:** you fight Lena Kowalski twice. After the first round you secure the area, pursue her and finish her.
 6. **Initiate the emergency purge protocol,** then leave the facility.
+
+The steps are the same on Heroic: PYM GameCat's solo run with all three of the day's [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) modifiers on took 08:04.
 
 | Run | Team | Time |
 |---|---|---|
@@ -298,6 +300,8 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 ## Sources
 
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1, Take down Juggernaut (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs) (the Target Instance card at 0:00, the kill rewards at 2:52, the end screen at 2:58)
+- [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the six steps on Heroic, the sprinkler at 4:43, the end screen at 8:14)
+- [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I) (the Daily Quests tab at 2:04, Teardown's card at 2:10, the Teardown kill at 3:59 and its end screen at 4:07)
 - [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the Main Target claim and its gold Surgical Engineering at 3:39 to 3:48)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Ubisoft News: The Division Resurgence out now on Android and iOS (March 31, 2026)](https://news.ubisoft.com/en-us/article/4eNUMUE7VfZPTfev7pbsuM) (Lone Wolf and Legendary Challenge descriptions)
@@ -324,7 +328,7 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [GGReborn: AEGIS The ULTIMATE TANK (YouTube, November 12, 2026)](https://www.youtube.com/watch?v=m6RW59IND00) (a four-player Legendary On The Radio: its steps from 0:22)
 - [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) (a four-player Legendary On The Radio, Mission Completed at 17:41)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM) (a duo's daily quests at 1:30:39, Precious Cargo from 10:48, On The Radio from 35:40, the Crafting II loading tip at 1:31:51)
-- [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
+- [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the sprinkler at 5:57, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52, the Heroic Chinatown Rescue end screen at 11:10)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (the Target Instance card at 0:00, the drops at 2:24 to 2:36 and the end screen at 2:42)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) (the Field Proficiency Caches item text)

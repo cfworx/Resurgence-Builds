@@ -14,16 +14,22 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
   target at "Unknown location" with two activities each; the level 40 boards of PYM GameCat, AbahKucingT and GGReborn
   already showed every location. Settles it: a level 40 board right after the Sunday reset.
 - **What a Replay pays,** for a regular target and for the Main Target. Settles it: a replay and its end screen.
-- **Can the Main Target be set to another difficulty than Hard?** The card has a Difficulty dropdown. Settles it: the
-  Main Target card with the dropdown open.
-- **The board for the week from December 6:** the third target ("Unknown" on PYM GameCat's board) and the Main Target.
-  In the stream `oQcXtZj08OM` the Unknown target read "Unlocks in 7 h 19 m" and the Main Target "Unlocks in 2 d 7 h".
-  Settles it: this week's board after those unlock. Add it to the "Who has been on the list" bullets and the weakness
-  table.
-- **Teardown's armor weakness** (Main Target, Liberty Island). The row was taken out of the weakness table. Settles it:
-  Teardown's Target Instance card.
+- **Does a regular target always drop gear?** PYM GameCat's Trey run (Normal, week of December 6, `3RXfI8D2F9I`) paid
+  2,000 Basic Credits and 1,080 Specialization XP with no Pass XP line, and its end screen held only two Worn Fabric,
+  where his Juggernaut and Frag Man runs that week paid 80 Pass XP and three level 40 items. Settles it: more
+  regular-target end screens, ideally the same target from two accounts.
+- **What the Main Target's claim pays when it isn't Ziegler,** and whether Teardown's claim also carries the gold OS
+  Protocol. PYM GameCat's Teardown video ends on the end screen. Settles it: a Teardown (or any Main Target) claim.
 - **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to Sunday, December 6.
   Settles it: a countdown with the time it was recorded, or Ubisoft.
+
+## Daily quests
+
+Page: `/guides/division-resurgence-endgame-tips/` (what each daily paid at level 40).
+
+- **The teal eagle reward on every daily card** (15 per daily, next to 20,381 XP, 3,640 SXP and 240 Pass XP, in the
+  stream `oQcXtZj08OM` and PYM GameCat's `3RXfI8D2F9I` at 2:04). The page leaves it out until it has a name. Settles it:
+  hovering the icon, or the currency in the inventory.
 
 ## Dark Zone currencies
 
@@ -48,8 +54,12 @@ they're placed.
   720 x 480). Settles it: a sharper map capture with the marker, to place the pin.
 - **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
   Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
-  Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. Settles it: opening one with the whole
-  banner, or the inventory before and after.
+  Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. PYM GameCat's Teardown kill
+  (`3RXfI8D2F9I`, 3:59 to 4:07) filled the bar mid-mission: the pickup lines after it named a gold Tavor TS12, a blue
+  Resentful OS Protocol, a purple M870, a gold Rail Vertical Grip, purple Hybrid FC Gloves and gold Dionysus Rounded
+  Padding, and the end screen added a gold T1 backpack, a gold laser attachment, a gold chip-shaped item and Algorithm
+  Data that no pickup line named, so the cache's share can't be told apart from the boss's (the Weekly Bounties guide
+  lists them together). Settles it: opening one with the whole banner, or the inventory before and after.
 
 ## World events
 

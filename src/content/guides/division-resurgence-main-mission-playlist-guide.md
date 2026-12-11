@@ -17,7 +17,7 @@ faqs:
   - question: "How do the Daily Modifiers work?"
     answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic on December 10, with body armor targeted, two modifiers listed T2, T1 and T0 body armor and three listed T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid 250 Pass XP, crafting materials and 7 to 14 level 40 items with one or two T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, and PYM GameCat's December 10 run two T2 body armors."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid crafting materials and 7 to 14 level 40 items with one or two T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, and PYM GameCat's Wall Street Woes and Water is Life runs two T2 body armors each."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
@@ -76,8 +76,11 @@ Three modifiers show up each day, and you tick the ones you want. Each is a trad
 | Nomad | Gain +50% Damage Reduction while moving. Enemies deal +20% Damage. | December 2 |
 | War Tech | Headshots grant x1.2 Weapon Damage on body shots for 5 seconds, up to 5 stacks. | December 10 |
 | Flashbang | Grenades apply Stun for 5 seconds and their Cooldown is reduced by 65%, but they deal -80% Damage. | December 10 |
+| Electronic Grenade | Enemies hit by a Grenade reduce your Signature Ability Cooldown by 10% and Grenade's Cooldown is reduced by 65%, but they deal -80% Damage. | December 3, week of December 6 |
+| Precious Thing | Enemies have -40% Max Health, but you take +25% Incoming Damage. | Week of December 6 |
+| Twister | Deal x1.5 Blast, Piercing or Shredding Damage. The affected damage type rotates every 10 seconds. | Week of December 6 |
 
-The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade and Last Stand were the other two on December 3, beside Headache. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
+The dates are the dates of the creator videos that show that modifier in the lobby; the last three were the day's set in PYM GameCat's Water is Life run. Last Stand was the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
 
 **On top of each modifier's own rule, every one you select makes enemies tougher.** The lobby spells it out:
 
@@ -92,6 +95,9 @@ A few things follow from the text itself:
 - **Headache is a headshot check.** Enemies take 25% less from everything, and only headshots get the +50%.
 - **War Tech pays headshots forward.** Each headshot makes your body shots hit x1.2 harder for 5 seconds, up to 5 stacks, so it suits guns that land a headshot and then spray.
 - **Flashbang turns grenades into crowd control.** A 5 second Stun on a cooldown 65% shorter, at -80% damage.
+- **Electronic Grenade trades grenade damage for your Signature Ability.** Grenades hit for -80% on a cooldown 65% shorter, and enemies they hit cut your Signature Ability's cooldown by 10%.
+- **Precious Thing is a glass cannon trade.** Enemies lose 40% of their Max Health and you take 25% more damage, so it pays most when you kill fast.
+- **Twister favors two damage types.** One of Blast, Piercing or Shredding deals x1.5 at a time, and the boosted type changes every 10 seconds, so a pair of guns with different damage types gets more of it.
 
 ### More modifiers, better Key Rewards
 
@@ -121,15 +127,16 @@ GGReborn's December 7 run is a clear example: **Chinatown Rescue, Heroic, all th
 - **Crafting materials:** fabric in three rarities and metal components
 - **+6,800 Specialization XP** and **+58,739 XP** (the card listed 57,369)
 
-Two more solo Heroic runs with all three modifiers went up on December 10, both with body armor targeted:
+Three more solo Heroic runs with all three modifiers, all with body armor targeted, went up that week:
 
 | Run | Mission | Time | Level 40 items |
 |---|---|---|---|
 | GGReborn, December 7 (Demolitionist) | Chinatown Rescue | 09:54 | 7: a T2 assault rifle, a T2 body armor and five T1 pieces |
 | GGReborn, December 10 ([Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/)) | Chinatown Rescue | 06:53 | 7: a T2 body armor, five T1 pieces (two body armors, an assault rifle, a mask, a backpack) and a T0 backpack |
 | PYM GameCat, December 10 (Tactical Pharma) | Wall Street Woes | 07:15 | 14: two T2 body armors (one with the Jackpot emblem), eleven T1 pieces (among them an LMG, an SMG, a shotgun, a holster, a mask, knee pads and a body armor) and a T0 rifle, plus a gold skill mod |
+| PYM GameCat, week of December 6 (Tactical Pharma) | Water is Life | 08:04 | 10: two T2 body armors (one with the Jackpot emblem), seven T1 pieces (three body armors, a shotgun, an assault rifle, knee pads and a backpack) and a T0 backpack, plus a gold skill mod and a gold weapon mod |
 
-All three paid 250 Pass XP, and at level 40 the December 10 runs added 58,719 and 58,389 toward a Field Proficiency Cache. Three runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
+At level 40 each of the four added 58,389 to 58,739 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. Four runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
 
 ## Daily rewards: two chests
 
@@ -162,6 +169,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc) (the Heroic lobby with three modifiers at 0:02, the end screen at 10:16)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
+- [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1 (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s) (the pickup line that names the shield icon as Pass XP, at 2:52)
