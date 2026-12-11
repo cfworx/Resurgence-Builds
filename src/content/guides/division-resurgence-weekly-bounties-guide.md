@@ -54,7 +54,7 @@ On a fresh board you may not know where anyone is. hossAIN's board for the week 
 - **Trey:** 2 Supply Runs and 2 Arms Deal Disruptions.
 - **The Main Target:** "Unidentified", 0/3, with its Reveal button greyed out.
 
-When Trey's second Supply Run was done, a **"Target Updated"** banner read "Obtained Supply Investigation Results", and Trey's card changed to **Chelsea** with a **Hunt** button.
+When Trey's second Supply Run was done, a **"Target Updated"** banner read "Obtained Supply Investigation Results", and Trey's card changed to **Chelsea** with a **Hunt** button. What each of those activities asks of you is in our [World Events guide](/guides/division-resurgence-world-events-guide/).
 
 On the level 40 boards in PYM GameCat's, AbahKucingT's and GGReborn's videos, every location was already showing.
 

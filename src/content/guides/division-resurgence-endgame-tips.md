@@ -77,7 +77,7 @@ How AgentHuntzman ran his in April, before Season 2 (check that the rewards stil
 - **Dailies first:** he checks them, rerolls the ones he doesn't want, and knocks out the quick kill and vendor quests.
 - **Then the map:** if a Heroic Hostile Nest is up, he runs it for gear and weapon mods (golds included) and the materials to upgrade them.
 - **Then the clan:** the daily donation at the clan counter, and clan nests if the clan still needs them, for clan currency.
-- **Then world events:** he says they reset daily and you can complete 10 a day for rewards. He does three each of Arms Deal Disruption, Hostage Rescue and Supply Run (nine, sometimes the full 10) for Electronics Alpha, Beta and Gamma Components, which he calls the most needed materials for upgrading a specialization.
+- **Then world events:** he says they reset daily and you can complete 10 a day for rewards. He does three each of Arms Deal Disruption, Hostage Rescue and Supply Run (nine, sometimes the full 10) for Electronics Alpha, Beta and Gamma Components, which he calls the most needed materials for upgrading a specialization. What each world event asks and pays is in our [World Events guide](/guides/division-resurgence-world-events-guide/).
 - **Weekly Bounties** reset on Sundays, and he farms them for OS Protocols: blue and purple, with a chance of gold.
 
 ## Your weekly checklist

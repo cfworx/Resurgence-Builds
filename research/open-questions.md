@@ -51,6 +51,17 @@ they're placed.
   Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. Settles it: opening one with the whole
   banner, or the inventory before and after.
 
+## World events
+
+Page: `/guides/division-resurgence-world-events-guide/`.
+
+- **Outpost Restoration's objectives** (the steps the HUD lists). Settles it: a recording of one from start to finish.
+- **What a world event pays at level 40,** and whether Arms Deal Disruption, Hostage Rescue and Outpost Restoration pay
+  the same as a Supply Run (4,936 XP, 2 Electronics Alpha Components and 800 Specialization XP at level 22). Settles it:
+  the end screen of each at level 40.
+- **The daily cap of 10** comes from AgentHuntzman (April) and Died Again Gaming (June), both before Season 2 Phase 2.
+  Settles it: the 11th world event of a day and its end screen.
+
 ## Interactive map
 
 Page: `/division-resurgence-interactive-map/`. The "partial" flags came off the filter list and the popups on December

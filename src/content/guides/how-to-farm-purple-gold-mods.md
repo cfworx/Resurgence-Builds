@@ -139,7 +139,7 @@ Regular nests run on a timer, and knowing it is most of the farm. This is from D
 
 - **15-minute rotation.** Each nest pays its Key Rewards once, then not again until it respawns about 15 minutes later. Watch for the exclamation mark that shows they've reset.
 - **20 a day.** He says nest Key Rewards cap at 20 clears a day (open world activities cap at 10).
-- **His loop:** clear both active nests, do a few open world activities while they cool down, then go back. Normal nests take him under two minutes each.
+- **His loop:** clear both active nests, do a few open world activities ([our World Events guide](/guides/division-resurgence-world-events-guide/)) while they cool down, then go back. Normal nests take him under two minutes each.
 - **Challenging and Heroic nests** turn up some days and stay for 24 hours. Their Key Rewards pay once, but the cache at the end can be looted every run, so keep repeating them. In June the Challenging cache topped out at purple; the Heroic cache, and the bags and crates inside the Heroic nest, could drop gold.
 - **Bring Blast to Challenging nests.** Their enemies were usually Blast-weak for him, which fits TikTokAndy's Blast advice for his Heroic nest above.
 

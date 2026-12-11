@@ -163,7 +163,7 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 
 ## A Weekly Farming Plan (Our Take)
 
-**Every day:** your dailies (the T2 chance lives there at level 40), a few Heroic Hostile Nest repeats for mods when one is up, and one run of whichever mission leans toward the slot you're missing.
+**Every day:** your dailies (the T2 chance lives there at level 40), a few Heroic Hostile Nest repeats for mods when one is up, a few [world events](/guides/division-resurgence-world-events-guide/) for upgrade materials, and one run of whichever mission leans toward the slot you're missing.
 
 **Every week:** the Elite mission and the Elite Mission Challenge chest, plus the rest of the weekly checklist in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
