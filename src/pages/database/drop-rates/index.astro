@@ -97,14 +97,14 @@ const sameOdds = new Set(caches.map((c: any) => JSON.stringify([c.tierRates, c.p
   heading="Official Drop Rates"
   subheading="Ubisoft's own sealed cache odds, all in one place. Read them before you open a cache, not after."
   jsonLd={datasetLd}
-  lastVerified={`Ubisoft's table, checked ${checkedLabel}`}
+  lastVerified={`Ubisoft's table, ${checkedLabel}`}
   {faqs}
   published="2026-10-24"
   modified={dropRates.checked}
 >
   <div class="prose dr-intro">
     <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases and Monetization). It covers <strong>{caches.length} caches and {totalItems} entries</strong>. We transcribed it, grouped it, and added a search box, because scrolling an 800-row table on a phone is nobody's idea of a good time.</p>
-    <p>Ubisoft's article showed "Last Updated: 45d" when we checked on {checkedLabel}, so the table dates from around early September 2026. It already includes the Season 2 Phase 2 Exotic Cache.</p>
+    <p>Ubisoft's article showed "Last Updated: {dropRates.sourceAgeShown}" when we checked on {checkedLabel}, so the table dates from around early September 2026. It already includes the Season 2 Phase 2 Exotic Cache, and the Winter Blossom update of December 1 didn't change it.</p>
   </div>
 
   <h2 id="summary" class="dr-h2">Every cache at a glance</h2>

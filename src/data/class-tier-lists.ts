@@ -5,7 +5,7 @@
 // (src/content/guides/which-specialization-to-pick.md) or the patch notes: no new opinion goes in here.
 import type { Tier } from '../utils/votes';
 
-export const CLASS_TIERS_CHECKED = '2026-11-15';
+export const CLASS_TIERS_CHECKED = '2026-12-11';
 export const CLASS_TIERS_PUBLISHED = '2026-11-15T12:00:00.000Z';
 
 export type ClassEntry = { id: string; name: string; role: string; ours?: boolean; read: string };
@@ -15,7 +15,7 @@ export const CLASSES: ClassEntry[] = [
   { id: 'vanguard', name: 'Vanguard', role: 'DPS / Team Utility', ours: true,
     read: 'Our pick. Scanning Pulse shows enemies through walls, its mobility skills are the best in the game, and both its damage and support builds were top-tier when we tested them, even after Season 2 Phase 1 cut the Commando talent Target Acquisition.' },
   { id: 'demolitionist', name: 'Demolitionist', role: 'AoE DPS / Explosive Specialist',
-    read: 'The class for explosions. Season 2 Phase 2 buffed a long list of its skill-tree nodes on September 16, 2026, after every list below was last updated.' },
+    read: 'The class for explosions. Season 2 Phase 2 buffed a long list of its skill-tree nodes on September 16, 2026, and Winter Blossom raised its skill damage on December 1 (the Seeker Mine\'s level 40 hit went from 2,281 to 6,845), both after every list below was last updated.' },
   { id: 'field-medic', name: 'Field Medic', role: 'Healer / Support',
     read: 'The healer and support class. Its Tactical Pharma focus swaps some of that for Corrosion, a debuff that makes enemies take more damage.' },
   { id: 'bulwark', name: 'Bulwark', role: 'Tank / Frontline',

@@ -172,6 +172,9 @@ card and its talent Source list) and a copy at another level.
 
 ## Events and news
 
+- **When does Arkhane Asylum's Division tabletop RPG ship to backers, and when does it reach shops?** The Kickstarter
+  (May 12 to June 3, 2026) is on the pages; no delivery date was public on December 11. Pages:
+  `/guides/the-division-books-in-order/`, `/guides/the-division-gift-guide/`.
 - **Was the Bighorn weekend's 300,000 headshot goal reached, and did the extra Tactical Augmentation go out?** Page:
   `/news/bighorn-headshot-weekend-event/`.
 - **Horde Experiment (live test, December 8 to 23):** which bosses come at which waves, and whether that changes from run
@@ -189,6 +192,11 @@ card and its talent Source list) and a copy at another level.
 
 - **Ultrawide monitor support on PC.** The Steam guide's ultrawide Q&A came out on December 9, 2026; no reliable source
   yet. Page: `/guides/division-resurgence-steam-pc-guide/`.
+- **Controller details Ubisoft hasn't stated:** whether the Aim Assist switch applies to a controller the way it does to
+  touch, whether controller buttons can be remapped on the Controller Mapping tab, whether the PC invert-Y option Ubisoft
+  promised on June 5 shipped, and whether the iOS gamepad issue from the May 20 notes is fixed. Settles it: a recording
+  of the Controller Mapping and Controller Sensitivity tabs with a pad connected, on a phone and on PC. Page:
+  `/guides/division-resurgence-controller-guide/`.
 - **A Steam Deck rating or test.** The pages point to Valve's compatibility badge on the Steam page. Pages: the Steam
   guide, device compatibility, the PC emulator comparison.
 

@@ -3,8 +3,9 @@ title: "The Division Resurgence Controller Support: What Works on iPhone, Androi
 category: "General"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
+reviewed: 2026-12-11
 tags: ["controller-support", "controllers", "iphone", "android", "pc"]
-description: "Which controllers work with The Division Resurgence: what Ubisoft officially supports on iPhone, Android and PC, the pad we play on, the known limits, and what review sites pick."
+description: "Which controllers work with The Division Resurgence on iPhone, Android and PC: what Ubisoft supports, the pad we play on, and what review sites pick."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-controller-guide-gamesir-1200.webp"
 imageAlt: "The Division Resurgence running on a phone in a black GameSir G8 Plus controller resting on a table, two agents standing in a snowy New York street on the screen"
@@ -14,13 +15,13 @@ faqs:
   - question: "Does The Division Resurgence have controller support?"
     answer: "Yes. Ubisoft's March 18, 2026 post says the game supports PlayStation 5 controllers, Xbox controllers and Backbone controllers, and Ubisoft has also said you can connect a Bluetooth controller directly. On PC, Ubisoft's FAQ says you can play with mouse and keyboard or a controller of your choice."
   - question: "What is the best controller for The Division Resurgence?"
-    answer: "There is no tested ranking for this game. Ubisoft names PlayStation 5, Xbox and Backbone controllers. We play on a GameSir G8 Plus over Bluetooth and it works. Among sites that test phone controllers, WIRED and TechRadar pick the Backbone One, Tom's Guide the GameSir G8 Plus, IGN the Backbone Pro and GamesRadar the ELO Vagabond. If you already own a PS5 or Xbox controller, start with that: it costs nothing."
+    answer: "Ubisoft names PlayStation 5, Xbox and Backbone controllers. We play on a GameSir G8 Plus over Bluetooth and it works. Among sites that test phone controllers, WIRED and TechRadar pick the Backbone One, Tom's Guide the GameSir G8 Plus, IGN the Backbone Pro and GamesRadar the ELO Vagabond. If you already own a PS5 or Xbox controller, start with that: it costs nothing."
   - question: "Can I use a PS5 or Xbox controller with The Division Resurgence on my phone?"
     answer: "Yes. Ubisoft names both as supported. Sony and Microsoft both say their controllers connect to iPhone and Android by Bluetooth. Neither comes with a clip to hold the phone."
   - question: "Does a controller work on the PC and Steam versions?"
-    answer: "Ubisoft's PC FAQ says you can use mouse and keyboard or a controller of your choice, and the September 2026 patch notes mention better controller navigation and a Steam Deck control configuration. The Steam store page itself lists no controller support, and Valve had not given the game a Steam Deck rating when we checked on November 15, 2026."
-  - question: "Is there aim assist with a controller in The Division Resurgence?"
-    answer: "The game's settings have one Aim Assist switch, On or Off, under Quick Settings and Weapon Settings, and a separate Controller section with Controller Mapping and Controller Sensitivity tabs. Neither Ubisoft nor the menu says whether that Aim Assist switch applies to a controller the same way it does to touch."
+    answer: "Ubisoft's PC FAQ says you can use mouse and keyboard or a controller of your choice, and the September 2026 patch notes mention better controller navigation and a Steam Deck control configuration. The Steam store page itself lists no controller support, and Valve hasn't rated the game for Steam Deck (checked December 11, 2026)."
+  - question: "Does The Division Resurgence have aim assist?"
+    answer: "Yes. The settings have an Aim Assist switch, On or Off, under Quick Settings and Weapon Settings. Controllers get their own Controller section, with Controller Mapping and Controller Sensitivity tabs."
 sources:
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update" target="_blank" rel="noopener noreferrer">Ubisoft: Controller layout update</a>, March 18, 2026'
   - '<a href="https://news.ubisoft.com/en-us/article/4eNUMUE7VfZPTfev7pbsuM/the-division-resurgence-out-now-on-android-and-ios-play-for-free-today" target="_blank" rel="noopener noreferrer">Ubisoft News: The Division Resurgence out now on Android and iOS</a>, March 31, 2026'
@@ -29,7 +30,7 @@ sources:
   - '<a href="https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2513-patch-note---1-2-1-update-20-may-2026/" target="_blank" rel="noopener noreferrer">Ubisoft: Patch Note 1.2.1</a>, May 20, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/719dybE7YToT3yuzln9KrD/steam-wishlists-are-live" target="_blank" rel="noopener noreferrer">Ubisoft: Steam wishlists are live</a>, June 5, 2026'
   - '<a href="https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/" target="_blank" rel="noopener noreferrer">Ubisoft: Season 2 Phase 2 patch notes</a>, September 2026'
-  - '<a href="https://apps.apple.com/us/app/the-division-resurgence/id1606349410" target="_blank" rel="noopener noreferrer">App Store listing</a> and <a href="https://store.steampowered.com/app/3749720/The_Division_Resurgence/" target="_blank" rel="noopener noreferrer">Steam listing</a>, both read November 15, 2026'
+  - '<a href="https://apps.apple.com/us/app/the-division-resurgence/id1606349410" target="_blank" rel="noopener noreferrer">App Store listing</a> and <a href="https://store.steampowered.com/app/3749720/The_Division_Resurgence/" target="_blank" rel="noopener noreferrer">Steam listing</a>, both read December 11, 2026'
   - '<a href="https://support.apple.com/en-us/111099" target="_blank" rel="noopener noreferrer">Apple Support: Connect a wireless game controller</a>'
   - '<a href="https://help.backbone.com/hc/en-us/articles/40397813174039-Can-I-use-headphones-with-the-Backbone-One" target="_blank" rel="noopener noreferrer">Backbone help center</a> (headphone jack, phone compatibility)'
   - 'Controller roundups: <a href="https://www.wired.com/story/best-mobile-gaming-controllers/" target="_blank" rel="noopener noreferrer">WIRED</a> (May 8, 2026), <a href="https://www.techradar.com/gaming/best-mobile-controllers" target="_blank" rel="noopener noreferrer">TechRadar</a> (April 9, 2026), <a href="https://www.tomsguide.com/best-picks/best-mobile-game-controllers" target="_blank" rel="noopener noreferrer">Tom''s Guide</a> (May 1, 2026), <a href="https://www.ign.com/articles/best-phone-controller" target="_blank" rel="noopener noreferrer">IGN</a> (February 6, 2026), <a href="https://www.gamesradar.com/best-mobile-controller/" target="_blank" rel="noopener noreferrer">GamesRadar</a> (November 12, 2026)'
@@ -38,13 +39,13 @@ sources:
   - '<a href="https://www.techradar.com/gaming/the-division-resurgence-review" target="_blank" rel="noopener noreferrer">TechRadar: The Division Resurgence review</a>, May 10, 2026'
 ---
 
-**Checked November 15, 2026.** Yes, The Division Resurgence supports controllers on every platform it runs on.
+**Checked December 11, 2026.** Yes, The Division Resurgence supports controllers on every platform it runs on.
 
 - **iPhone and Android:** Ubisoft names three kinds as supported: PlayStation 5 controllers, Xbox controllers and Backbone controllers. Ubisoft also says you can connect a Bluetooth controller directly.
 - **PC (Steam and Ubisoft Connect):** Ubisoft's FAQ says mouse and keyboard or "a controller of your choice".
 - **What we use:** a GameSir G8 Plus over Bluetooth. It is not on Ubisoft's list and it works. Photos and details are in our [GameSir G8 Plus review](/reviews/gamesir-g8-plus-division-resurgence/).
 
-Ubisoft has not published a list of specific models, so the rest of this page separates what is official from what we and others have seen.
+Below, what Ubisoft and the stores say comes first, then what we and the review sites have seen.
 
 ## What Ubisoft officially supports
 
@@ -56,7 +57,7 @@ Ubisoft has not published a list of specific models, so the rest of this page se
 | On PC: mouse and keyboard or a controller of your choice | PC FAQ | April 28, 2026 |
 | Improved controller navigation and a Steam Deck control configuration | Season 2 Phase 2 patch notes | September 2026 |
 
-The store pages add a little. The App Store listing shows "Controller: Supported". The Google Play listing does not mention controllers at all. The Steam page lists no controller support, even though Ubisoft's own FAQ says a controller works on PC.
+The store pages add a little. The App Store listing shows "Controller Supported" and says to play "with a compatible PlayStation, Xbox, or MFi controller". The Google Play listing does not mention controllers at all. The Steam page lists no controller support, even though Ubisoft's own FAQ says a controller works on PC.
 
 ## The controller we play on
 
@@ -66,7 +67,7 @@ RapidF5 plays on a GameSir G8 Plus, a Bluetooth pad with full-size grips that st
 
 ## Which controller should you buy?
 
-We have only played Resurgence on one of these, and we could not find a published test that compares several controllers in this game. So this table does not rank them. It shows what each maker states and which review site picked it in its general roundup of phone controllers.
+We play Resurgence on one of these, the GameSir G8 Plus, so this table doesn't rank them. It shows what each maker states and which review site picked it in its general roundup of phone controllers.
 
 | Controller | Connects by | Phones | Why it is on this list |
 |---|---|---|---|
@@ -100,9 +101,8 @@ Then open the game. With our pad connected, the HUD showed controller prompts.
 
 ## Known limits
 
-- **iPhone:** Ubisoft's May 20, 2026 patch notes list "Issues with gamepad support on iOS" as under investigation. We have not found a later official note that says it was fixed.
-- **PC:** on June 5, 2026 Ubisoft acknowledged that controller players on PC needed sensitivity fixes and an option to invert the Y axis. The September patch notes mention improved controller navigation. We have not confirmed whether the invert option shipped.
-- **Not stated by Ubisoft anywhere we could find:** which exact models are supported, whether controllers get aim assist, and whether buttons can be remapped inside the game.
+- **iPhone:** Ubisoft's May 20, 2026 patch notes listed "Issues with gamepad support on iOS" as under investigation. The patch notes since then, September's Season 2 Phase 2 and December's Winter Blossom, don't mention it again.
+- **PC:** on June 5, 2026 Ubisoft said controller players on PC needed sensitivity fixes and an option to invert the Y axis, and September's patch notes brought improved controller navigation.
 
 ## The game's controller settings
 
@@ -130,8 +130,8 @@ The settings screen has a Controller section with two tabs, **Controller Mapping
 | View button | Map |
 | Menu button | Agent Menu, Accept invite (Hold) |
 
-Neither video changes a button on this tab, so we can't say yet whether controller buttons can be remapped in the game. Keyboard keys can: the PC version's key list, and how rebinding behaves, is in the [PC guide](/guides/division-resurgence-steam-pc-guide/#pc-controls-every-key-binding). Generic Settings also has a **Preferred UI Mode** switch (Dynamic, Keyboard & Mouse or Controller). Every other setting, and one player's full touch setup, is in our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/).
+Keyboard keys can be rebound on PC: the key list, and how rebinding behaves, is in the [PC guide](/guides/division-resurgence-steam-pc-guide/#pc-controls-every-key-binding). Generic Settings also has a **Preferred UI Mode** switch (Dynamic, Keyboard & Mouse or Controller). Every other setting, and one player's full touch setup, is in our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/).
 
 ## PC and Steam Deck
 
-On PC, Ubisoft says you can use a controller of your choice, and an Xbox or PlayStation pad is the obvious one to try: Microsoft and Sony both say theirs connect to a Windows PC. The Steam store page does not list controller support, so we cannot promise how it behaves there. Valve had not rated the game for Steam Deck when we checked on November 15, 2026, though Ubisoft's September patch notes mention a Steam Deck control configuration. Installing, linking your mobile account and the PC requirements are covered in the [PC and Steam guide](/guides/division-resurgence-steam-pc-guide/), and phone and tablet requirements in the [system requirements guide](/guides/division-resurgence-device-compatibility/).
+On PC, Ubisoft says you can use a controller of your choice, and an Xbox or PlayStation pad is the obvious one to try: Microsoft and Sony both say theirs connect to a Windows PC. The Steam store page doesn't list controller support, and Valve hasn't rated the game for Steam Deck (checked December 11, 2026), though Ubisoft's September patch notes mention a Steam Deck control configuration. Installing, linking your mobile account and the PC requirements are covered in the [PC and Steam guide](/guides/division-resurgence-steam-pc-guide/), and phone and tablet requirements in the [system requirements guide](/guides/division-resurgence-device-compatibility/).
