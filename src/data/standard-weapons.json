@@ -190,7 +190,18 @@
     "name": "AUG A3 Para XS",
     "type": "SMG",
     "armoryTier": "T1",
-    "dmgType": "Blast"
+    "dmgType": "Blast",
+    "rpm": "725",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "a Level 50 copy",
+      "sources": [
+        {
+          "label": "ALMERDA's",
+          "url": "https://www.youtube.com/watch?v=HIwH5udNtkY&t=366s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-11",

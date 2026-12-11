@@ -179,3 +179,13 @@ gameplay frames in this video carry the team list and chat with other players' n
 | `on-the-radio-cutscene-explosion.webp` | `c0ni-iuItU8` 47:18 | An On The Radio cutscene: a fireball beside an enemy thrown back by the blast (720 x 450). | |
 | `on-the-radio-broken-roof-mast-from-above.webp` | `c0ni-iuItU8` 48:18 | From above: a broken radio mast lying across a snowy rooftop, an agent climbing along it (720 x 450). | |
 | `navarro-agent-cutscene-after-on-the-radio.webp` | `c0ni-iuItU8` 1:04:18 | Navarro, a woman in a fleece-collared coat and the agent in a cutscene back at base (720 x 345). | |
+
+## almerda-2026-12/
+
+From ALMERDA's Demolitionist video the owner sent on December 11, 2026: `HIwH5udNtkY` (1276 x 720, PC client in Brazilian
+Portuguese, week of December 6). His gameplay frames carry a team chat line with another player's name at the bottom left, so
+only the cutscene is saved.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `liberty-island-boat-manhattan-skyline.webp` | `HIwH5udNtkY` 0:18.0 | Agents crossing the harbor in an inflatable boat toward Liberty Island, the Manhattan skyline and One World Trade Center in a pink haze behind (Liberty and Justice for All's opening; Skip button cropped off, 1276 x 660). | |
