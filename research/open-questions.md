@@ -200,6 +200,12 @@ card and its talent Source list) and a copy at another level.
 - **A Steam Deck rating or test.** The pages point to Valve's compatibility badge on the Steam page. Pages: the Steam
   guide, device compatibility, the PC emulator comparison.
 
+## Asked the owner on December 11
+
+- **Whose channel posted `c0ni-iuItU8`** ("Tom Clancy's The Division Resurgence - Focusing on the main and side
+  missions")? The player's agent is BluSniper21; the pages cite the video by its title until the channel is known.
+  Pages: the endgame tips (On The Radio), the Dark Zone guide (Team Finder), the Run & Gun pass post (US store prices).
+
 ## Asked the owner on December 10
 
 - **Which channel posted `oQcXtZj08OM`** ("Tom Clancy's The Division Resurgence farming and a new mission", a duo's

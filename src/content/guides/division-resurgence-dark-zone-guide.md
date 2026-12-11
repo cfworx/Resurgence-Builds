@@ -59,7 +59,7 @@ Ubisoft calls the Dark Zone a "PvPvE extraction mode": you fight NPCs for loot, 
 
 ## Dark Zone PvE
 
-Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the same map, enemies, loot and extraction, with "no Rogue behavior at all", so nobody can hunt you or cut your rope. Its card in the Activities Playlist reads "PvE activity", matchmaking for 20 players, solo or team-based, and you can also pick it on the Dark Zone screen. The lobby in GGReborn's December 2 video read level range 40 to 40, with level 40 enemies and a Targeted Loot row. More in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/).
+Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the same map, enemies, loot and extraction, with "no Rogue behavior at all", so nobody can hunt you or cut your rope. Its card in the Activities Playlist reads "PvE activity", matchmaking for 20 players, solo or team-based, and you can also pick it on the Dark Zone screen. To find a group, open the Team Finder: teams headed in list their objective as "PVP>Dark Zone PvE", under the PVP filter. The lobby in GGReborn's December 2 video read level range 40 to 40, with level 40 enemies and a Targeted Loot row. More in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/).
 
 What carries over, going by the mode's own tutorial and AgentHuntzman's December 9 guide:
 
@@ -250,3 +250,4 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 - In-game, the Dark Zone PvE introduction (Winter Blossom): [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the mode's tutorial pages at 1:00 to 1:05: the 20 minutes, the 15-item bag, dropped loot and the Smuggling Ring Operative; the landmark list at 1:32)
 - In-game, a regular Dark Zone run: [hossAIN: Dark Zone Battle, Intense Combat & Loot Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=uws098Ws32k) (the lobby's level range at 0:05, the 0/15 counter and contamination from 13% at 0:58 to 97% at 7:20, ISAC's warning at 7:32)
 - In-game, a Dark Zone PvE solo run: [PYM GameCat: Dark Zone PvE Solo Run, Tactical Pharma Build (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=p3fvs2P1kso) (the bag counter out of 15 throughout, the helicopter at Extraction Zone H at 9:50 to 10:45, the Q Building clear and its reset timer at 16:40)
+- In-game, the Team Finder in December: [Tom Clancy's The Division Resurgence: Focusing on the main and side missions (YouTube, December 2026)](https://www.youtube.com/watch?v=c0ni-iuItU8&t=2538s) (a team listed with the objective "PVP>Dark Zone PvE", and the filter list, at 42:18)

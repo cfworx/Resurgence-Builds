@@ -143,7 +143,7 @@ Premium Credits are the store's real-money currency, a different thing from the 
 | 1,500 | +150 | 32.49 CAD |
 | 3,000 | +450 | 64.99 CAD |
 
-Prices differ by country and store, so check yours in game. The store adds that "All purchases are tied to the active Character and are not transferrable." Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) says a premium track you bought before stays unlocked on that pass, and the premium track of any pass can be unlocked at any time.
+On PC in US dollars, the Ubisoft Connect store listed the four smallest packs at **$0.99, $4.99, $9.99 and $24.99** in a December 2026 playthrough, so the premium track's 600 credits come from a $9.99 pack there. The same store sold the Agent Starter Pack for $19.99. Prices differ by country and store, so check yours in game. The store adds that "All purchases are tied to the active Character and are not transferrable." Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) says a premium track you bought before stays unlocked on that pass, and the premium track of any pass can be unlocked at any time.
 
 ## Afflicted Gamer's take
 
@@ -166,3 +166,4 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line at 0:26, Porcelain Dreams marked Cosmetic Draw at 1:21)
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (leveling Ops 4: Style and Substance at 1:31:06 to 1:31:18)
+- [Tom Clancy's The Division Resurgence: Focusing on the main and side missions (YouTube, December 2026)](https://www.youtube.com/watch?v=c0ni-iuItU8&t=840s) (the Ubisoft Connect overlay store at 14:00: the Agent Starter Pack and the Premium Credits packs in US dollars)

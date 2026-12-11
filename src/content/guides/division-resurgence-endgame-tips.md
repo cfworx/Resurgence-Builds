@@ -268,7 +268,7 @@ PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mas
 
 ### On The Radio
 
-Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the way. [GGReborn's four-player Legendary run](https://www.youtube.com/watch?v=m6RW59IND00) and a [duo's Challenging run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2140s) in the same December stream as above show the same three steps:
+Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the way. In the story it is the Main Mission at **Pennsylvania Plaza**: its card says Chloë, "a comms expert at the Base of Operations, has suggested securing a radio station to use as a communications base station", and the first steps run through the Base of Operations (talk to Navarro, then to Faye Lau) before you head out. [GGReborn's four-player Legendary run](https://www.youtube.com/watch?v=m6RW59IND00) and a [duo's Challenging run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2140s) in the same December stream as above show the same three steps:
 
 1. **Enter the radio station:** climb onto the rooftop and work across toward the station, securing the area on the way. On Legendary the game first waits for the other agents.
 2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstation before the upload finishes.
@@ -342,3 +342,4 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Died Again Gaming: T2 Gear, How To Get End Game Gear (YouTube, June 29, 2026)](https://www.youtube.com/watch?v=hUYSQNVTrDY) (Find, Field Proficiency Cache)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (SHD level-up and commendation screens)
+- [Tom Clancy's The Division Resurgence: Focusing on the main and side missions (YouTube, December 2026)](https://www.youtube.com/watch?v=c0ni-iuItU8&t=2118s) (the story version of On The Radio on the Missions tab at 35:18: Pennsylvania Plaza, the card's text and the first steps)

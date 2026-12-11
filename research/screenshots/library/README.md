@@ -165,3 +165,17 @@ panel, so no frame from it is saved here.
 | `helipad-intro-agent-orange-grid.webp` | `9RCwrW1yPsA` 0:41.0 | The Horde intro from above: the agent alone on the rooftop helipad's yellow H, orange simulation grid markers and supply crates around. | |
 | `intro-pan-police-booth-street.webp` | `9RCwrW1yPsA` 0:46.0 | The intro camera's pan: a POLICE booth, a forklift, a flatbed truck and concrete barriers on a dark street. | |
 | `lena-kowalski-fire-wall-fuel-truck.webp` | `9RCwrW1yPsA` 4:04.0 | Wave 3: a wall of napalm fire around Lena Kowalski beside a fuel truck, the agent in the foreground (HUD visible). The post uses a different frame of this fight (4:01). | |
+
+## main-side-missions-2026-12/
+
+From the video the owner sent on December 11, 2026: `c0ni-iuItU8` (Tom Clancy's The Division Resurgence - Focusing on the
+main and side missions; PC, December 2026, after Winter Blossom). The file is only 720 x 480, so these suit small in-post
+pictures, not a featured image. All four are story cutscenes, cropped to leave out the Skip button and the subtitles; the
+gameplay frames in this video carry the team list and chat with other players' names.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `jorge-navarro-cutscene-base-of-operations.webp` | `c0ni-iuItU8` 19:00 | Jorge Navarro in a beanie and scarf, in a cutscene at the Base of Operations (720 x 340). | |
+| `on-the-radio-cutscene-explosion.webp` | `c0ni-iuItU8` 47:18 | An On The Radio cutscene: a fireball beside an enemy thrown back by the blast (720 x 450). | |
+| `on-the-radio-broken-roof-mast-from-above.webp` | `c0ni-iuItU8` 48:18 | From above: a broken radio mast lying across a snowy rooftop, an agent climbing along it (720 x 450). | |
+| `navarro-agent-cutscene-after-on-the-radio.webp` | `c0ni-iuItU8` 1:04:18 | Navarro, a woman in a fleece-collared coat and the agent in a cutscene back at base (720 x 345). | |
