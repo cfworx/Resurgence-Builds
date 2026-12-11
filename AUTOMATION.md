@@ -251,9 +251,15 @@ counts as the due post.
   Guides: `publishDate` (first published, never changes) and `lastUpdated` (bump on material updates). A schema error breaks the build.
 - **Dates:** `publishDate`/`patchDate` = the day Ubisoft announced or released it (UTC date). Use `updatedDate` when you
   materially update an existing post (it shows "Updated" and feeds `dateModified` and the sitemap).
-- **Images:** in-game pictures only (CLAUDE.md), and no new image generation. You may reuse an existing in-game image from `public/images/` when it genuinely fits the
-  topic (for example `news/division-resurgence-server-hotfix-june-26-2026-hero.webp` for hotfix posts). Never reuse an
-  image whose text belongs to a different topic or that mocks Ubisoft. Otherwise omit `featuredImage`/`imageAlt`.
+- **Images:** in-game pictures only (CLAUDE.md), and no new image generation. **Every new post ships with a
+  `featuredImage`** (owner, December 11, 2026: a post without a picture looks broken in the Latest feed; any fitting
+  in-game picture will do). First choice: a frame in `research/screenshots/library/` that no post uses yet (its
+  README lists what each shows): copy it to `masters/<folder>/division-resurgence-<name>.webp`, run
+  `node scripts/build-post-images.mjs`, add the row to `research/screenshots/README.md` and fill in "Used on" in the
+  library index. Next: cut one from a recording in the session with `make_hero.py`. Last resort: reuse an existing
+  in-game image from `public/images/` that genuinely fits the topic (for example
+  `news/division-resurgence-server-hotfix-june-26-2026-hero.webp` for hotfix posts). Never reuse an image whose text
+  belongs to a different topic or that mocks Ubisoft.
 - **Quotes:** short verbatim quotes of official Ubisoft text are fine. Anything from press or creators: under 15 words.
 - **Callouts:** `> [!INFO] Title`, `> [!WARNING] Title`, `> [!DANGER] Title`.
 - **Internal links:** only to pages that exist (`ls src/content/*`, `src/pages`). Good targets: the latest patch notes,

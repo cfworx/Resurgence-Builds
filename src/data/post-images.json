@@ -2661,6 +2661,30 @@
   "small": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-480.webp",
   "thumb": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-thumb.webp"
  },
+ "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-world-events-daily-quests-tab-480.webp",
+  "thumb": "/images/guides/division-resurgence-world-events-daily-quests-tab-thumb.webp"
+ },
  "/images/guides/the-division-2-redeem-codes-billboard-plaza-1200.webp": {
   "width": 1200,
   "height": 630,

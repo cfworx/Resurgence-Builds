@@ -44,7 +44,10 @@ the game shows is the truth, so each one gets a full audit, every time, without 
 3. Add what we didn't know: new facts go into the research records (creator footage into `creator-readings.json` and
    `.csv`) and onto the pages that need them.
 4. Look for a better picture than the one we use now (sharper, newer, or an in-game shot where a post still has an AI
-   image) and swap it in. Keep good frames for post images (see below).
+   image) and swap it in. Save the best frames of every video to `research/screenshots/library/` as you go (owner,
+   December 11, 2026): scenery, fights, new places and screens a future post could lead with, cropped free of player
+   names and creator logos, and indexed in its README. Every post needs a picture, and the library is where it comes
+   from.
 5. Keep the spreadsheet and the assets current: when the records change, rebuild the workbook with
    `tools/make_workbook.py`, recalculate it and send the owner the new copy; keep database icons and post images in step
    with the game.

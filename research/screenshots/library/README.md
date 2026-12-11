@@ -133,3 +133,20 @@ frames from this video are in `masters/guides/` (see `README.md`).
 | `main-mission-2-starts-solo-or-team-dialog.webp` | 14:08 | The "Main Mission 2 Starts" dialog with Solo Start and Team Matchmaking (1040 x 540). Cursor on the text. | |
 | `agents-reporting-for-duty-8-day-login-event.webp` | 8:53 | The 8-Day Login Event: days 3 to 8 (ACOG Scope (4x), Regular SHD Key, Phoenix Credits x160, Navy parade). Days 1 and 2 are behind the avatar, so the crop starts at x 575 and cuts the agent art (1325 x 1040). | |
 | `pc-quick-settings-entering-cover-ads-view-aim-assist.webp` | 4:55 | PC Quick Settings: Entering Cover, ADS View, Aim Assist, the Unstuck button and the section icons (1490 x 924). Cursor near First Person. | |
+
+## pym-gamecat-2026-12/
+
+From PYM GameCat's two solo videos the owner sent on December 11, 2026: `3RXfI8D2F9I` (Weekly Bounties Week 3 Boss #3-4,
+Trey & Teardown) and `q-ja7rFZyVo` (Water is Life, Heroic, 3 modifiers). 1920 x 1080, PC client, no facecam or logo. Both
+are solo instances, so the only names on screen are in the world chat at the bottom left: every frame is cropped to y 0 to
+960, which leaves it out. The HUD (tracker, minimap, health bar, reticle) is still in them; cut a post picture again with
+`make_hero.py` from the video and second given here to clear it.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `liberty-island-promenade-statue-of-liberty.webp` | `3RXfI8D2F9I` 2:34.5 | Teardown's run at sunset: the agent on the Liberty Island waterfront promenade with a boat, containers and the Statue of Liberty ahead ("Clear the way to the Statue of Liberty"). | |
+| `liberty-island-statue-through-bare-trees.webp` | `3RXfI8D2F9I` 2:44.0 | The Statue of Liberty's pedestal between bare trees, the agent on the promenade past a wooden kiosk. | |
+| `teardown-fight-liberty-island-park.webp` | `3RXfI8D2F9I` 3:52.0 | A fight in the Liberty Island park in purple Tactical Pharma gas, a big yellow damage number, the statue behind. | |
+| `chelsea-rooftops-water-tower-night-snow.webp` | `3RXfI8D2F9I` 0:16.0 | Trey's run: snowy Chelsea rooftops at night with a water tower, patio furniture and an objective marker. | |
+| `water-is-life-lena-kowalski-napalm-fire.webp` | `q-ja7rFZyVo` 7:11.0 | Water is Life on Heroic: the fight with Lena Kowalski among napalm flames and damage numbers. | |
+| `water-is-life-napalm-fire-cover.webp` | `q-ja7rFZyVo` 7:25.0 | The agent in cover behind a crate while napalm burns across the room, Lena's health bar overhead. | |

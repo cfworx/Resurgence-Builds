@@ -1533,5 +1533,16 @@
   "align": "right",
   "titleY": 0.47,
   "bar": false
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-world-events-daily-quests-tab.webp",
+  "video": "Weekly_Bounties_Week_3_Boss__3-4_Trey___Teardown_Tactical_Layering_The_Division_Resurgence__3RXfI8D2F9I_.mp4",
+  "t": 124.85,
+  "crop": [
+   37,
+   112,
+   1844
+  ],
+  "bar": false
  }
 ]

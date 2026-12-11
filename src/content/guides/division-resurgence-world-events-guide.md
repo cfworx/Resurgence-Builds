@@ -6,6 +6,8 @@ lastUpdated: 2026-12-11T14:00:00Z
 tags: ["farming", "endgame", "world events", "daily quests", "Winter Blossom"]
 description: "Supply Run, Arms Deal Disruption, Hostage Rescue and Outpost Restoration in Division Resurgence: what each asks, what it pays, the daily cap."
 author: "RapidF5"
+featuredImage: "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp"
+imageAlt: "The Daily Quests tab in The Division Resurgence on a level 40 agent: Supply Run, Arms Deal Disruption, Hostile Nest and Hostage Rescue dailies, each worth 20,381 XP, 3,640 SXP and 240 Pass XP, with a 5,000-credit reroll button above each card and 22 hours 34 minutes left on the timer"
 shareTitle: "World events, explained"
 shareText: "Supply Runs, Arms Deals, Hostage Rescues and Outposts: what Division Resurgence's open world events ask of you, what they pay, and why your specialization wants them."
 faqs:
@@ -80,8 +82,9 @@ Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked dail
 
 - On hossAIN's level 22 agent (December 5): "Arms Deal Disruption", complete 1 event, for **7,620 XP, 1,820 SXP and 240 Pass XP** plus a rewards item.
 - On Afflicted Gamer's Daily Quests screen (December 1): an Arms Deal Disruption daily worth **20,381 XP, 3,640 SXP and 240 Pass XP**, the same as his other dailies that day.
+- On PYM GameCat's level 40 tab in the week of December 6: three world event dailies at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all four at the same 20,381 XP, 3,640 SXP and 240 Pass XP.
 
-Our [endgame tips](/guides/division-resurgence-endgame-tips/#your-daily-routine) put this quest in a full daily routine, and you can reroll a daily you don't want (5 free refreshes a day on both creators' screens).
+Our [endgame tips](/guides/division-resurgence-endgame-tips/#your-daily-routine) put this quest in a full daily routine, and you can reroll a daily you don't want: hossAIN's and Afflicted Gamer's screens showed 5 free refreshes a day, and on PYM GameCat's tab each reroll button read **5,000 Basic Credits**.
 
 ## World events reveal Weekly Bounty targets
 
@@ -108,6 +111,7 @@ Our take: world events are the filler between the things on a timer. Nest on coo
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (World Event quests reward Upgrade Materials); our [summary](/patch-notes/season-2-phase-2/)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/) (Electronics Components in the sealed caches); our [drop rates table](/database/drop-rates/)
 - [hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=xuGL_ecvZo0) (the Daily Quests tab at 6:03, the hidden board at 6:07, the Supply Run and its rewards at 16:36, Trey revealed at 18:55)
+- [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=124s) (the level 40 Daily Quests tab at 2:04; the picture is a frame from it)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=4744s) (Arms Deal Disruption and Hostage Rescue objectives, 1:19:04 to 1:26:04)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (the tracked Outpost Restoration at 5:38 to 11:45, the Daily Quests screen at 25:32)
 - [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the Team Finder objectives at 3:16)
