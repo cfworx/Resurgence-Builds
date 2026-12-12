@@ -6,8 +6,8 @@ lastUpdated: 2026-12-12T18:00:00Z
 tags: ["device-compatibility", "supported-devices", "android", "tablets"]
 description: "Does The Division Resurgence run on the Xiaomi Pad 8? Ubisoft's device list includes it, a test run plays a full mission on it, and reviewers call it the value pick."
 author: "RapidF5"
-featuredImage: "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-1200.webp"
-imageAlt: "The Division Resurgence on a Xiaomi Pad 8: an agent in cover behind a wooden crate on Liberty Island, the Statue of Liberty's pedestal behind a fence, with the touch controls and the health bar on screen"
+featuredImage: "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1200.webp"
+imageAlt: "The Division Resurgence on Liberty Island shown on a tablet screen, an agent in cover with the touch controls on screen and the Statue of Liberty behind, beside the title Xiaomi Pad 8 and a crop of Xiaomi's Game Turbo panel reading 60 FPS in Performance mode"
 shareTitle: "The Xiaomi Pad 8 runs Division Resurgence"
 shareText: "Ubisoft lists it, a test run plays a full mission on it, and reviewers call it the value Android tablet. What to know before you buy one for the game."
 faqs:
