@@ -218,6 +218,9 @@ December 12) settled the base numbers, both talent lists (nine each), the profic
   `/guides/division-resurgence-controller-guide/`.
 - **A Steam Deck rating or test.** The pages point to Valve's compatibility badge on the Steam page. Pages: the Steam
   guide, device compatibility, the PC emulator comparison.
+- **The Xiaomi Pad 8 over a long session:** frame rate in a fight, heat and battery drain. The test video's only frame
+  counter is Game Turbo's 60 FPS over the opening cutscene (`jEaExLmkw_M` 0:02). Page:
+  `/guides/division-resurgence-xiaomi-pad-8/`. Settles it: a recording with a frame counter on through a fight.
 
 ## Asked the owner on December 11
 

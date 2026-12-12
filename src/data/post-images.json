@@ -2717,6 +2717,70 @@
   "small": "/images/guides/division-resurgence-world-events-daily-quests-tab-480.webp",
   "thumb": "/images/guides/division-resurgence-world-events-daily-quests-tab-thumb.webp"
  },
+ "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-775.webp": {
+  "width": 775,
+  "height": 445,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-480.webp"
+   ],
+   [
+    775,
+    "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-775.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-thumb.webp"
+ },
+ "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1200.webp": {
+  "width": 1200,
+  "height": 801,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-thumb.webp"
+ },
+ "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-statue-of-liberty-touch-controls-thumb.webp"
+ },
  "/images/guides/the-division-2-redeem-codes-billboard-plaza-1200.webp": {
   "width": 1200,
   "height": 630,
