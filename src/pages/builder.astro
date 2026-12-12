@@ -113,7 +113,7 @@ const dataPayload = JSON.stringify({
   specs: plannerSpecs,
   gearSets: omit(gearSets, ['tiers', 'verifiedInGame']),
   weaponTalents: omit(weaponTalents, ['verifiedInGame']),
-  exoticWeapons: omit(exoticWeapons, ['image', 'acquisition', 'possibleTalents']),
+  exoticWeapons: omit(exoticWeapons, ['image', 'picture', 'statsSource', 'talentSlots', 'acquisition', 'possibleTalents']),
   standardWeapons: omit(standardWeapons, ['image', 'randomizedAttributes', 'talent1', 'armoryTier', 'dmgType']),
   bodyArmorTalents: omit(bodyArmorTalents, ['verifiedInGame']),
   backpackTalents: omit(backpackTalents, ['verifiedInGame']),

@@ -328,5 +328,114 @@
       "Slaughter Fortitude",
       "Thick Skin"
     ]
+  },
+  {
+    "name": "Deadlock",
+    "siteId": "ew-7",
+    "class": "SMG",
+    "shownAt": "Armory blueprint, T1 (Weapon Details tab)",
+    "damageType": "Piercing",
+    "damage": "242",
+    "rpm": "700",
+    "magazine": "60",
+    "talentName": "Incessant Chatter",
+    "talentText": "Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.",
+    "weaponAttributes": {
+      "accuracy": "50",
+      "reloadSpeed": "1.53s",
+      "optimalRange": "",
+      "movementSpeed": "",
+      "stability": "46"
+    },
+    "coreAttributesShown": "Randomized Attributes: Piercing Damage 242-242, Firepower 42-42, Toughness 42-42, Engineering 42-42",
+    "attributeBonuses": "",
+    "possibleTalentCount": 18,
+    "modSlots": 5,
+    "modSlotsShown": "not on the blueprint; the Run & Gun pass carries five Deadlock mods (Modified Optics, Magazine, Muzzle, Barrel, Grip)",
+    "tamSlots": "0/6",
+    "description": "",
+    "source": {
+      "recording": "Owner's screenshots of the Armory blueprint, December 12, 2026 (4917 to 4931)"
+    },
+    "evidence": "evidence/exotic-weapons/blueprints/deadlock-weapon-details.webp",
+    "checked": "2026-12-12",
+    "possibleTalents": [
+      "Enhancement Trade",
+      "In Sync",
+      "Proficient Reload",
+      "Torrential Downpour",
+      "Predatory Aura",
+      "Steady Suppression",
+      "Target Acquisition",
+      "Spec-Ops",
+      "Precise Crit",
+      "Tactical Reload",
+      "Rapid Charge",
+      "Damage Trade",
+      "Misdirection Insurance",
+      "Vibrant",
+      "Take a Breath",
+      "Fully Charged",
+      "Last Stand",
+      "Calm and Collected"
+    ],
+    "talentSlots": {
+      "first": [
+        "Enhancement Trade",
+        "In Sync",
+        "Proficient Reload",
+        "Torrential Downpour",
+        "Predatory Aura",
+        "Steady Suppression",
+        "Target Acquisition",
+        "Spec-Ops",
+        "Precise Crit"
+      ],
+      "second": [
+        "Tactical Reload",
+        "Rapid Charge",
+        "Damage Trade",
+        "Misdirection Insurance",
+        "Vibrant",
+        "Take a Breath",
+        "Fully Charged",
+        "Last Stand",
+        "Calm and Collected"
+      ]
+    },
+    "powerTierT2": {
+      "damage": "290-290",
+      "firepower": "50-50",
+      "toughness": "50-50",
+      "engineering": "50-50",
+      "requirement": "Reach max Proficiency Level of 6 Power Tier 2 Weapons (0/6), and 1 Exotic Weapon Enhancement Kit (0/1)"
+    },
+    "proficiencyQuests": [
+      {
+        "level": 1,
+        "task": "Upgrade any Deadlock 1 time(s)",
+        "goal": 1,
+        "reward": "Accuracy +5.00%"
+      },
+      {
+        "level": 2,
+        "task": "Using Deadlock, assist in neutralizing 30 enemies (Enemies can't be 5 levels lower than you)",
+        "goal": 30,
+        "reward": "Vertical Stability +10.00%"
+      },
+      {
+        "level": 3,
+        "task": "Using Deadlock, assist in neutralizing 30 enemies within a 15-meter range (Enemies can't be 5 levels lower than you)",
+        "goal": 30,
+        "reward": "Horizontal Stability +10.00%"
+      },
+      {
+        "level": 4,
+        "task": "Using Deadlock, assist in neutralizing 50 enemies while moving (Enemies can't be 5 levels lower than you)",
+        "goal": 50,
+        "reward": "Reload Speed Bonus +5.00%"
+      }
+    ],
+    "note": "Read from the blueprint before owning a copy ('Blueprint unlocks when acquiring a copy of this item.'). Talent names matched by icon against the site's talent icons, nine per slot; five confirmed by their tooltips on PapiKimchi's stream (rzU6-TczBZ0, 1:46:00 to 1:46:10). Each proficiency level also gives +1 Armory proficiency (label cut off on screen). Optimal Range and Movement Speed aren't on the blueprint: Afflicted Gamer's level 20 copy read 15m and 95 (2vph3yoXPsA 0:26)."
   }
 ]

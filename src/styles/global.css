@@ -2000,3 +2000,4 @@ html.ads-on .tv-toast { bottom: calc(max(20px, env(safe-area-inset-bottom, 0px))
    just reserves that space so the card titles in a row line up before the images load. */
 .exotic-thumb { aspect-ratio: 558 / 311; overflow: hidden; background: #0c0c0c; }
 .exotic-thumb img { display: block; width: 100%; height: auto; }
+.exotic-thumb--wide { display: flex; align-items: center; }

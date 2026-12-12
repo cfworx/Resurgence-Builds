@@ -218,7 +218,7 @@ Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-ev
 | Movement Speed | 95 |
 | Stability | 46 on the blueprint, 50 on the level 20 copy |
 
-The blueprint's Weapon Details tab, on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s), lists Piercing Damage 242, RPM 700, Magazine 60, Reload Speed 1.53s, Accuracy 50 and Stability 46. Optimal Range and Movement Speed aren't on that tab; they come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). Unlike the tables above, these numbers are read off the Armory and inventory cards, not the Build-Making Database.
+The blueprint's Weapon Details tab (on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s), and in our own game on December 12) lists Piercing Damage 242, RPM 700, Magazine 60, Reload Speed 1.53s, Accuracy 50 and Stability 46. Optimal Range and Movement Speed aren't on that tab; they come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). Unlike the tables above, these numbers are read off the Armory and inventory cards, not the Build-Making Database.
 
 **Its first Tactical Augmentation stage:** "Increases Magazine Size by 45% and Horizontal Stability by 40%" (one module, on the same stream).
 
@@ -231,9 +231,11 @@ The blueprint's Weapon Details tab, on [PapiKimchi's December 10 stream](https:/
 
 That's up to +20% fire rate for a whole magazine, and kills stretch it. The blueprint and a level 1 copy read the same numbers. Ubisoft's trailer counter ticked up to +24%.
 
-**Talents it can roll:** the blueprint lists nine for the first rolled slot: Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour, Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops and Precise Crit. The second slot's list includes Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance, Vibrant, Take a Breath, Fully Charged and Last Stand. Afflicted Gamer's copy rolled Steady Suppression II and Tactical Reload II; PapiKimchi's, Steady Suppression II and Misdirection Insurance II.
+**Talents it can roll:** the blueprint lists nine for each rolled slot. Talent 1: Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour, Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops and Precise Crit. Talent 2: Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance, Vibrant, Take a Breath, Fully Charged, Last Stand and Calm and Collected. Afflicted Gamer's copy rolled Steady Suppression II and Tactical Reload II; PapiKimchi's, Steady Suppression II and Misdirection Insurance II.
 
 **How to get it now:** level **25 of the free track** of the Run & Gun pass, or level **5 of the premium track**. The free track also gives its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules ([every level](/news/run-and-gun-pass-rewards/)). The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
+
+[Full Deadlock page](/database/exotic-weapons/deadlock/)
 
 **Before it came out:**
 

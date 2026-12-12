@@ -118,7 +118,7 @@ def main(out):
                         e['talentName'], e['talentText'], a['accuracy'], a['reloadSpeed'], a['optimalRange'],
                         a['movementSpeed'], a['stability'], e['modSlots'], e['tamSlots'], len(e['possibleTalents']),
                         '; '.join(e['possibleTalents']), e['description'], e['source']['recording'],
-                        f"{e['source']['seconds'][0]} to {e['source']['seconds'][1]} s"])
+                        (f"{e['source']['seconds'][0]} to {e['source']['seconds'][1]} s" if e['source'].get('seconds') else '')])
     sheet(wb, 'Exotic Weapons', ['Name', 'Class', 'Shown At', 'Damage Type', 'Damage', 'RPM', 'Magazine', 'Talent',
                                  'Talent Text', 'Accuracy', 'Reload Speed', 'Optimal Range', 'Movement Speed', 'Stability',
                                  'Mod Slots', 'TAM Slots', 'Possible Talents', 'Possible Talent Names', 'Description',
@@ -331,7 +331,7 @@ def main(out):
         r[c].font, r[c].fill = HEAD_FONT, HEAD_FILL
     tabs = [
         ('OS Protocols', 'All 66 OS Protocols (Engineering, Firepower and Toughness tabs) at level 1 with 0/5 talent upgrades.'),
-        ('Exotic Weapons', 'The 6 exotics at Level 1, T1, no mods, with the 18 talents each can roll ("Possible Talents").'),
+        ('Exotic Weapons', f'The {len(exotics)} exotics with the 18 talents each can roll: six at Level 1, T1, no mods, from the Build-Making Database, and Deadlock from its Armory blueprint (December 12, 2026).'),
         ('Skill Mod Combo Sets', 'All 90 sets, by specialization tab. The 2-piece bonus is a range; the 3-piece talent is shown at the lowest tier.'),
         ('Weapon Talents', 'All 73 weapon talents (67 that roll on standard weapons, 6 exotic talents) at rank I, with how many weapons can roll each.'),
         ('Weapon Talent Sources', 'Every weapon each talent can roll on, from the talents\' Source panels.'),
@@ -344,7 +344,7 @@ def main(out):
         ('Backpack Sources', 'Every backpack each backpack talent can roll on.'),
         ('Gear Pools', 'The same data by gear piece: the sets each piece carries and the 12 talents each body armor and backpack can roll.'),
         ('Bonus Attributes', 'The 24 Weapon/Gear Bonus Attributes with the card\'s description.'),
-        ('Armory Weapons', 'Every weapon in the Armory (86 standard, 6 exotic) with its tier page and damage type.'),
+        ('Armory Weapons', f'Every weapon in the Armory ({len(std)} standard, {len(arm_w) - len(std)} exotic) with its tier page and damage type.'),
         ('Armory Gear', 'Every gear piece in the Armory (72) with its tier page and the sets it carries.'),
         ('Weapon Cards', 'RPM and magazine (and, on fresh copies with no mods, Accuracy, Reload Speed, Optimal Range, Movement '
                          'Speed and Stability) read off a weapon\'s own card: four from the Build-Making Database, four from a new '

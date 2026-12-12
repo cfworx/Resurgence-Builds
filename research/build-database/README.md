@@ -106,6 +106,12 @@ formulas) is built by `tools/make_workbook.py OUT.xlsx`.
   number, level, pips and talent icons left out and the slot's red background carried to the edges. The loadout panels,
   the planner and the weapon's database page use it (`scripts/build-db-images.mjs` makes the `gun` variant). `scorpio.webp`
   is weapon slot 2 on Banjru's Equipment screen (the owner's screenshot, November 25, 2026), made the same way.
+- `evidence/exotic-weapons/blueprints/`: Deadlock's blueprint in the Armory, the owner's screenshots of December 12, 2026 (Weapon
+  Details with both Generic Talent lists, Tactical Augmentation, the module card, Proficiency, Power Tier Enhancement and the
+  Exotic Weapon Enhancement Kit card), the evidence for its record in `exotic-weapons.json`. Deadlock isn't in the
+  Build-Making Database recording, so it has no stitched card; `deadlock-gun-picture.webp` is the blueprint's gun, with the
+  "Blueprint unlocks" banner's edge filled from the background below it, used on its database page
+  (`public/images/exotic-weapons/deadlock-blueprint-division-resurgence-*.webp`). Not read by `build-db-images.mjs`.
 - `evidence/os-protocols/clean/`: every OS Protocol card rebuilt by `tools/clean_os_protocol_cards.py`. The stitched cards
   have the same seam problem under the title bar (an "OS Protocols" tag cut in half, a stray black band, half a line of text),
   and on some the top of the header is missing because the card was already scrolling. The tool takes the frame where the
