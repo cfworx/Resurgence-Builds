@@ -89,8 +89,8 @@ Page: `/guides/division-resurgence-main-mission-playlist-guide/`.
 - The Key Rewards row with no modifier and with one (December 10, Heroic, body armor targeted: two modifiers T2, T1
   and T0; three modifiers T2, T2 and T1). Settles it: the lobby with zero and one box ticked.
 - What "Owned" counts on the Targeted Loot card.
-- The text of Electronic Grenade and Last Stand (December 3, TikTokAndy), and how many modifiers are in the rotation.
-  The guide names them without their text.
+- How many modifiers are in the rotation (thirteen seen so far), and the date of PYM GameCat's Grand Finale run
+  (`0wAeaFHJepw`; Last Stand, Improvised Engineer and Grand Finale), which the guide gives as "December".
 
 ## Elite Mission Challenge
 

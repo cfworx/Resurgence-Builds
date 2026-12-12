@@ -150,6 +150,7 @@ are solo instances, so the only names on screen are in the world chat at the bot
 | `chelsea-rooftops-water-tower-night-snow.webp` | `3RXfI8D2F9I` 0:16.0 | Trey's run: snowy Chelsea rooftops at night with a water tower, patio furniture and an objective marker. | |
 | `water-is-life-lena-kowalski-napalm-fire.webp` | `q-ja7rFZyVo` 7:11.0 | Water is Life on Heroic: the fight with Lena Kowalski among napalm flames and damage numbers. | |
 | `water-is-life-napalm-fire-cover.webp` | `q-ja7rFZyVo` 7:25.0 | The agent in cover behind a crate while napalm burns across the room, Lena's health bar overhead. | |
+| `precious-cargo-freemen-ship-deck-rain.webp` | `0wAeaFHJepw` 9:48.4 | The Freemen ship's deck in the rain at night, from the Playlist run's Precious Cargo (owner sent December 12): stairs, red pipes, stacked crates, purple gas, flags and the bridge tower, an enemy on the walkway, the agent crouched at the bottom left. A loading transition, so no HUD; cropped to x 310 to 1920 to leave out the Loading label, and the mouse cursor in the middle is filled in from the container around it (1610 x 1080). | |
 
 ## horde-experiment-2026-12/
 

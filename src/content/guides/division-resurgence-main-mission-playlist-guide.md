@@ -65,7 +65,7 @@ Heroic was locked on GGReborn's screen on December 2, the day after the update, 
 
 ## Daily Modifiers
 
-Three modifiers show up each day, and you tick the ones you want. Each is a trade: something helps you, something hurts.
+Three modifiers show up each day, and you tick the ones you want. Most are a trade, something that helps you for something that hurts; a few only make the enemies nastier.
 
 | Modifier | What it does (the game's text) | Seen |
 |---|---|---|
@@ -79,8 +79,11 @@ Three modifiers show up each day, and you tick the ones you want. Each is a trad
 | Electronic Grenade | Enemies hit by a Grenade reduce your Signature Ability Cooldown by 10% and Grenade's Cooldown is reduced by 65%, but they deal -80% Damage. | December 3, week of December 6 |
 | Precious Thing | Enemies have -40% Max Health, but you take +25% Incoming Damage. | Week of December 6 |
 | Twister | Deal x1.5 Blast, Piercing or Shredding Damage. The affected damage type rotates every 10 seconds. | Week of December 6 |
+| Last Stand | Enemies throw a grenade to the Agent when dying. | December 3; [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
+| Improvised Engineer | Every 5 seconds, enemies have a 5% chance of deploying a Cleaner Turret. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
+| Grand Finale | When dying, enemies have a 10% chance of deploying a Cleaner Drone, a 10% chance of deploying a Cleaner Turret, and a 10% chance of deploying a Freemen RC Car. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
 
-The dates are the dates of the creator videos that show that modifier in the lobby; the last three were the day's set in PYM GameCat's Water is Life run. Last Stand was the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
+The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade, Precious Thing and Twister were the day's set in PYM GameCat's Water is Life run, and Last Stand, Improvised Engineer and Grand Finale in his Precious Cargo run. Last Stand was also the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
 
 **On top of each modifier's own rule, every one you select makes enemies tougher.** The lobby spells it out:
 
@@ -98,6 +101,7 @@ A few things follow from the text itself:
 - **Electronic Grenade trades grenade damage for your Signature Ability.** Grenades hit for -80% on a cooldown 65% shorter, and enemies they hit cut your Signature Ability's cooldown by 10%.
 - **Precious Thing is a glass cannon trade.** Enemies lose 40% of their Max Health and you take 25% more damage, so it pays most when you kill fast.
 - **Twister favors two damage types.** One of Blast, Piercing or Shredding deals x1.5 at a time, and the boosted type changes every 10 seconds, so a pair of guns with different damage types gets more of it.
+- **Last Stand, Improvised Engineer and Grand Finale only add trouble.** None of the three gives you anything back: dying enemies throw grenades at you, enemies can drop Cleaner Turrets every few seconds, and a kill can leave a Cleaner Drone, a Cleaner Turret or a Freemen RC Car behind. On a day with all three, each one you tick is +10% enemy damage and health plus more things shooting at you, so tick them only for the better Key Rewards.
 
 ### More modifiers, better Key Rewards
 
@@ -127,7 +131,7 @@ GGReborn's December 7 run is a clear example: **Chinatown Rescue, Heroic, all th
 - **Crafting materials:** fabric in three rarities and metal components
 - **+6,800 Specialization XP** and **+58,739 XP** (the card listed 57,369)
 
-Three more solo Heroic runs with all three modifiers, all with body armor targeted, went up that week:
+More solo Heroic runs with all three modifiers, all with body armor targeted:
 
 | Run | Mission | Time | Level 40 items |
 |---|---|---|---|
@@ -135,8 +139,9 @@ Three more solo Heroic runs with all three modifiers, all with body armor target
 | GGReborn, December 10 ([Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/)) | Chinatown Rescue | 06:53 | 7: a T2 body armor, five T1 pieces (two body armors, an assault rifle, a mask, a backpack) and a T0 backpack |
 | PYM GameCat, December 10 (Tactical Pharma) | Wall Street Woes | 07:15 | 14: two T2 body armors (one with the Jackpot emblem), eleven T1 pieces (among them an LMG, an SMG, a shotgun, a holster, a mask, knee pads and a body armor) and a T0 rifle, plus a gold skill mod |
 | PYM GameCat, week of December 6 (Tactical Pharma) | Water is Life | 08:04 | 10: two T2 body armors (one with the Jackpot emblem), seven T1 pieces (three body armors, a shotgun, an assault rifle, knee pads and a backpack) and a T0 backpack, plus a gold skill mod and a gold weapon mod |
+| [PYM GameCat, December](https://www.youtube.com/watch?v=0wAeaFHJepw&t=699s) (Tactical Pharma) | Precious Cargo | 11:24 | 11: a T2 body armor, eight T1 pieces (two body armors, gloves, knee pads with the Jackpot emblem and four guns) and two T0 pieces (a holster and a mask) |
 
-At level 40 each of the four added 58,389 to 58,739 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. Four runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
+At level 40 each of the five added 58,389 to 58,829 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. Five runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
 
 ## Daily rewards: two chests
 
@@ -170,6 +175,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
 - [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the lobby with Last Stand, Improvised Engineer and Grand Finale at 0:01, Precious Cargo's end screen at 11:37)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1 (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s) (the pickup line that names the shield icon as Pass XP, at 2:52)
