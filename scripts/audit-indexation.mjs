@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { checkPath } from '../lib/comments.mjs';
+import { KINDS, checkKind, checkItem } from '../lib/votes.mjs';
 
 const SITE = 'https://resurgencebuilds.com';
 const dist = path.resolve('dist');
@@ -264,15 +266,15 @@ console.log(`  Content pages checked: ${contentPages.length - EXEMPT_PATHS.size}
 
 /* ── 7. Ad placement ─────────────────────────────────────── */
 // Ads are Journey by Mediavine: one script in <head> (JOURNEY_TAG in src/data/site-config.ts) and Journey
-// places the ads. Ad networks don't allow ads on pages with little content of their own, on lists of links,
-// or on pages kept out of search, so BaseLayout leaves the script off noindexed pages and off templates that
-// pass noAds. This check catches a page that slips through (a new template, a database card that lost its
-// text). Fix by passing noAds from the page's template, or by giving the page real content.
-// The privacy page is the one page that loads the script with every ad switched off (adNotice): the script
-// adds Mediavine's privacy notice there. Journey is exclusive, so no AdSense code may be left anywhere.
+// places the ads. Since December 5, 2026 (owner's call) ads run on every page that is ours and has content,
+// including the Build Planner, database cards, creator pages and translations. Google's publisher policies
+// still rule out three kinds of page, and Mediavine serves Google ads: pages kept out of search (BaseLayout
+// leaves the script off noindexed pages, the 404 among them), lists of links (tag archives, the HTML sitemap,
+// the language hubs pass noAds) and near-empty pages. This check catches a page that slips through.
+// Journey is exclusive, so no AdSense code may be left anywhere.
 
 console.log('\n=== 7. Ad placement ===');
-const MIN_WORDS_FOR_ADS = 300;
+const MIN_WORDS_FOR_ADS = 120; // a floor for near-empty pages, not a quality bar
 const AD_SCRIPT = 'scripts.scriptwrapper.com/tags/';
 const ADS_OFF = 'id="ad-management-config-settings" data-blocklist-all="1"';
 const OTHER_AD_CODE = /adsbygoogle|googlesyndication\.com\/pagead|ca-pub-\d+/;
@@ -323,18 +325,18 @@ check('No ads on noindexed pages', adsOnNoindex.length === 0,
   `${adsOnNoindex.length} noindexed pages load the ad script`);
 adsOnNoindex.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
 check(`No ads on pages under ${MIN_WORDS_FOR_ADS} words`, adsOnThin.length === 0,
-  `${adsOnThin.length} short pages load the ad script (pass noAds from their template)`);
+  `${adsOnThin.length} near-empty pages load the ad script (give them content or pass noAds)`);
 adsOnThin.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
 check('No other ad network code (Journey is exclusive)', otherAdCode.length === 0,
   `${otherAdCode.length} pages still carry AdSense code`);
 otherAdCode.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
-check('The ad script is on the home page and the privacy page, once per page',
-  (pageHtmlMap.get('/') || '').includes(AD_SCRIPT) && (pageHtmlMap.get('/privacy/') || '').includes(AD_SCRIPT) && scriptTwice.length === 0,
-  scriptTwice.length ? `${scriptTwice.length} pages load it twice` : 'missing from / or /privacy/');
+check('The ad script is on the home page, the privacy page and the Build Planner, once per page',
+  ['/', '/privacy/', '/builder/'].every((u) => (pageHtmlMap.get(u) || '').includes(AD_SCRIPT)) && scriptTwice.length === 0,
+  scriptTwice.length ? `${scriptTwice.length} pages load it twice` : 'missing from /, /privacy/ or /builder/');
 check('Every article with in-article ads has the side column for sidebar ads', articleNoSideColumn.length === 0,
   `${articleNoSideColumn.length} article pages lack .build-main > .lom > .lom__card`);
 articleNoSideColumn.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
-console.log(`  Pages with ads: ${pagesWithAds} of ${allPages.length} (plus ${noticeOnly} with the script and no ads: the privacy page)`);
+console.log(`  Pages with ads: ${pagesWithAds} of ${allPages.length} (plus ${noticeOnly} with the script and every ad switched off)`);
 console.log(`  Articles with in-article ads and the side column: ${pagesWithArticleAds - articleNoSideColumn.length} of ${pagesWithArticleAds}`);
 
 /* ── 8. Affiliate links ──────────────────────────────────── */
@@ -381,6 +383,42 @@ check('Amazon affiliate links are marked rel="sponsored"', notSponsored.length =
   `${notSponsored.length} affiliate links without rel="sponsored"`);
 notSponsored.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Affiliate links: ${affiliateLinks} on ${affiliatePages.size} pages (ID ${AMAZON_TAG || 'not set'})`);
+
+/* ── 9. Comment and vote boxes ───────────────────────────── */
+// The comment box and the "rank this" box are drawn by the layouts, but the server decides which pages may use
+// them (lib/comments.mjs checkPath, lib/votes.mjs KINDS). When the two disagree the reader sees a form that
+// answers "Comments aren't open on this page" (the review pages did, from November 15 to December 8, 2026: they
+// use the Guide layout and /reviews/ was missing from the server's list). So every box in the built site is
+// checked against the server's own rules here.
+
+console.log('\n=== 9. Comment and vote boxes ===');
+const commentsRefused = [];
+const votesRefused = [];
+let commentBoxes = 0;
+let voteBoxes = 0;
+for (const p of allPages) {
+  const htmlPath = path.join(dist, p.slice(1), 'index.html');
+  const html = pageHtmlMap.get(p) || (fs.existsSync(htmlPath) ? fs.readFileSync(htmlPath, 'utf8') : '');
+  if (!html) continue;
+  if (/<section\b[^>]*\sdata-comments[\s>]/.test(html)) {
+    commentBoxes++;
+    if (checkPath(p) !== p) commentsRefused.push(p);
+  }
+  for (const m of html.matchAll(/<section\b[^>]*\sdata-tv\s[^>]*>/g)) {
+    voteBoxes++;
+    const kind = checkKind((m[0].match(/\sdata-kind="([^"]*)"/) || [])[1]);
+    const item = checkItem((m[0].match(/\sdata-id="([^"]*)"/) || [])[1]);
+    const target = kind && item ? KINDS[kind](item) : null;
+    if (!target || !allPages.includes(target)) votesRefused.push(`${p} (${m[0].slice(0, 120)})`);
+  }
+}
+check('Every page with a comment box is one the comment server accepts', commentsRefused.length === 0,
+  `${commentsRefused.length} pages show a comment box the server refuses (add the section to PATH_RE in lib/comments.mjs)`);
+commentsRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+check('Every vote box names an item the vote server accepts', votesRefused.length === 0,
+  `${votesRefused.length} vote boxes the server refuses (see KINDS in lib/votes.mjs)`);
+votesRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+console.log(`  Comment boxes: ${commentBoxes} (${commentsRefused.length} refused). Vote boxes: ${voteBoxes} (${votesRefused.length} refused)`);
 
 /* ── Summary ─────────────────────────────────────────────── */
 

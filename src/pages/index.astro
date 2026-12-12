@@ -102,32 +102,31 @@ const feed = posts.filter((p) => kept.has(p));
 const ICON: Record<string, string> = {
   trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
   rows: '<path d="M4 6h16M4 12h16M4 18h10"/>',
-  chip: '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>',
   grid: '<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',
   gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
   dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/>',
+  lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/>',
 };
+// Six gameplay tools, two to a row on phones and three from 560px (see .home-tools below). The pages people keep
+// open while they play (codes, safe codes) sit up here; the shopping guides are linked from the Gear and Book Reviews
+// row further down (owner, December 12, 2026).
 const tools = [
-  { href: '/tier-list/', label: 'Build Tier List', desc: 'Ranked by players', icon: 'trophy' },
-  { href: '/tier-list/classes/', label: 'Class Tier List', desc: 'From published lists', icon: 'rows' },
-  { href: '/database/os-protocols/', label: 'OS Protocols', desc: 'Every protocol', icon: 'chip' },
-  { href: '/database/', label: 'Database', desc: 'Talents and gear', icon: 'grid' },
-  { href: '/guides/division-resurgence-codes/', label: 'Redeem Codes', desc: 'Active codes', icon: 'gift' },
-  { href: '/database/drop-rates/', label: 'Drop Rates', desc: "Ubisoft's odds", icon: 'dice' },
+  { href: '/tier-list/', label: 'Build Tier List', icon: 'trophy' },
+  { href: '/tier-list/classes/', label: 'Class Tier List', icon: 'rows' },
+  { href: '/guides/division-resurgence-codes/', label: 'Redeem Codes', icon: 'gift' },
+  { href: '/guides/division-resurgence-safe-codes/', label: 'Safe Codes', icon: 'lock' },
+  { href: '/database/', label: 'Database', icon: 'grid' },
+  { href: '/database/drop-rates/', label: 'Drop Rates', icon: 'dice' },
 ];
 
 const faqs = [
   {
     question: "What is Resurgence Builds?",
-    answer: "Resurgence Builds is a fan site for The Division Resurgence. We publish community builds, tier lists, a game database, an interactive map, patch note breakdowns and guides, and we check our claims against Ubisoft's official patch notes."
+    answer: "Resurgence Builds is an independent fan site for The Division Resurgence: community builds, tier lists, a game database, an interactive map, patch note breakdowns and guides."
   },
   {
     question: "What is The Division Resurgence?",
     answer: "The Division Resurgence is Ubisoft's free-to-play open-world RPG shooter, set in post-crisis New York with its own storyline, separate from The Division and The Division 2. It launched on iOS and Android on March 31, 2026 and on PC through Steam and Ubisoft Connect on August 5, 2026. Expect five specializations, the Dark Zone, and a loot grind that will eat your free time like a black hole."
-  },
-  {
-    question: "How often are builds and guides updated?",
-    answer: "Patch notes get covered as soon as Ubisoft publishes them. Builds and guides get re-checked when a patch touches them, and every page shows its Last Updated date and the patch it was checked against, so you can tell at a glance whether it is current or ancient history."
   },
   {
     question: "Is Division Resurgence free to play?",
@@ -174,7 +173,7 @@ const itemListLd = {
   <section class="hero-banner">
     <picture>
       <source media="(max-width: 480px)" srcset="/images/hero-banner-phone.webp" width="640" height="596" />
-      <img src="/images/hero-banner.webp" alt="The Division Resurgence Hero Banner" class="hero-banner__img" width="1920" height="596" fetchpriority="high" loading="eager" />
+      <img src="/images/hero-banner.webp" alt="A snowed-in New York street with CERA banners, abandoned taxis and the Empire State Building in the distance" class="hero-banner__img" width="1920" height="596" fetchpriority="high" loading="eager" />
     </picture>
     <div class="hero-banner__overlay"></div>
     <div class="hero-banner__content container" style="display:flex; justify-content:center;">
@@ -205,11 +204,11 @@ const itemListLd = {
   </section>
 
   <!-- Tier lists, tools and the most looked-up pages -->
-  <nav class="home-tools container" aria-label="Tier lists, tools and codes">
+  <nav class="home-tools container" aria-label="Tier lists, codes, tools and guides">
     {tools.map((t) => (
       <a href={t.href} class="home-tools__link">
         <span class="home-tools__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" set:html={ICON[t.icon]}></svg></span>
-        <span class="home-tools__text"><strong>{t.label}</strong><small>{t.desc}</small></span>
+        <span class="home-tools__text"><strong>{t.label}</strong></span>
       </a>
     ))}
   </nav>
@@ -225,7 +224,7 @@ const itemListLd = {
           <h2 class="heading-accent" id="latest-posts">Latest Posts</h2>
 
           <!-- Tag Filter Bar -->
-          <div class="filter-bar filter-bar--grid" id="tag-filters" style="margin-bottom: 0;" role="group" aria-label="Filter posts">
+          <div class="filter-bar home-filters" id="tag-filters" role="group" aria-label="Filter posts">
             <button class="filter-btn is-active" data-tag="all" aria-pressed="true">All</button>
             {filterTags.map((tag) => (
               <button class="filter-btn" data-tag={tag.value} aria-pressed="false">{tag.label}</button>
@@ -234,11 +233,13 @@ const itemListLd = {
         </div>
       </div>
 
-      <!-- Posts Grid -->
+      <!-- Posts Grid: on phones the first card on each page is full size and the rest are thumbnail rows -->
       <div class="grid grid--3" id="posts-grid">
         {feed.map((post, i) => (
           <PostCard
-            startHidden={i >= 9}
+            startHidden={i >= 6}
+            lead={i === 0}
+            showTags={false}
             title={post.title}
             href={post.href}
             date={post.date}
@@ -251,8 +252,9 @@ const itemListLd = {
           />
         ))}
       </div>
-      <!-- Cards after the ninth start hidden (the script pages through them); without scripts, show them all -->
-      <noscript><style>#posts-grid > .post-card { display: flex !important; }</style></noscript>
+      <!-- Cards after the sixth start hidden (the script pages through them: 6 a page on phones, 9 wider); without
+           scripts, show them all -->
+      <noscript><style>#posts-grid > .post-card { display: flex !important; } @media (max-width: 44.99em) { #posts-grid > .post-card:not(.is-lead) { display: grid !important; } }</style></noscript>
 
 
       <!-- Pagination Controls -->
@@ -291,9 +293,10 @@ const itemListLd = {
           <a href="/guides/the-division-books-in-order/">The Division books in order</a>
           <a href="/reviews/">All reviews</a>
         </p>
-        <div class="grid grid--3">
+        <div class="grid grid--3" id="gear-grid">
           {gearReviews.map((r) => (
             <PostCard
+              showTags={false}
               title={r!.data.title}
               href={`/reviews/${r!.id}/`}
               date={r!.data.publishDate}
@@ -339,12 +342,14 @@ const itemListLd = {
   const nextBtn = document.getElementById('next-page');
   const pageInfo = document.getElementById('page-info');
 
-  const ITEMS_PER_PAGE = 9;
+  // Six cards a page on phones (one full card, then thumbnail rows), nine on wider screens (three rows of three)
+  const phone = window.matchMedia('(max-width: 44.99em)');
   let currentPage = 1;
   let currentTag = 'all';
 
   function filterPosts() {
     if (!grid) return;
+    const ITEMS_PER_PAGE = phone.matches ? 6 : 9;
 
     const cards = Array.from(grid.querySelectorAll<HTMLElement>('.post-card'));
     let matchedCards: HTMLElement[] = [];
@@ -356,6 +361,7 @@ const itemListLd = {
         matchedCards.push(card);
       } else {
         card.style.display = 'none';
+        card.classList.remove('is-lead');
       }
     });
 
@@ -369,11 +375,9 @@ const itemListLd = {
     const endIndex = startIndex + ITEMS_PER_PAGE;
 
     matchedCards.forEach((card, index) => {
-      if (index >= startIndex && index < endIndex) {
-        card.style.display = '';
-      } else {
-        card.style.display = 'none';
-      }
+      const shown = index >= startIndex && index < endIndex;
+      card.style.display = shown ? '' : 'none';
+      card.classList.toggle('is-lead', shown && index === startIndex);
     });
 
     // Update empty state
@@ -449,8 +453,9 @@ const itemListLd = {
     });
   }
 
-  // Initial render
+  // Initial render, and again when the screen crosses the phone width (rotating a tablet)
   filterPosts();
+  phone.addEventListener('change', () => filterPosts());
 </script>
 
 </BaseLayout>
@@ -466,25 +471,101 @@ const itemListLd = {
 
   .home-tools {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr));
-    gap: var(--sp-3);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--sp-2);
     padding-block: var(--sp-6);
   }
-  @media (max-width: 34.99em) { .home-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2); } }
+  @media (min-width: 35em) { .home-tools { gap: var(--sp-3); grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .home-tools__link {
-    display: flex; align-items: center; gap: var(--sp-3); min-height: 64px; padding: var(--sp-3);
+    display: flex; align-items: center; gap: var(--sp-3); min-height: 56px; padding: var(--sp-3);
     border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface);
     color: var(--ink); text-decoration: none; transition: border-color 0.2s, background 0.2s;
   }
   .home-tools__link:hover { border-color: var(--accent); background: rgba(242, 104, 34, 0.06); }
   .home-tools__icon { display: inline-flex; flex: none; color: var(--accent); }
-  .home-tools__text { display: flex; flex-direction: column; min-width: 0; line-height: var(--lh-snug); }
+  .home-tools__text { min-width: 0; line-height: var(--lh-snug); }
   .home-tools__text strong { font-size: var(--step--1); color: var(--ink-heading); }
-  .home-tools__text small { font-size: var(--step--2); color: var(--ink-muted); overflow-wrap: anywhere; }
 
   .feed-more { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-5); margin: var(--sp-6) 0 0; max-width: none; font-size: var(--step--1); color: var(--ink-muted); }
   .feed-more a { display: inline-flex; align-items: center; min-height: var(--control); color: var(--accent); font-weight: 700; text-decoration: none; }
   .feed-more a:hover { text-decoration: underline; }
+
+  /* Filters: one row. On phones it scrolls sideways, edge to edge, as compact pills (owner, December 12, 2026). The
+     pills are 36px to look at and 44px to tap (::before), and the row's padding keeps that area and the focus ring in. */
+  .home-filters { margin-bottom: 0; }
+  @media (max-width: 44.99em) {
+    .home-filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x proximity;
+      scroll-padding-inline: var(--sp-4);
+      scrollbar-width: none;
+      margin-inline: calc(-1 * var(--sp-4));
+      padding: 4px var(--sp-4);
+    }
+    .home-filters::-webkit-scrollbar { display: none; }
+    .home-filters .filter-btn {
+      position: relative;
+      flex: none;
+      min-height: 36px;
+      padding: 0 var(--sp-4);
+      border-radius: 999px;
+      scroll-snap-align: start;
+    }
+    .home-filters .filter-btn::before { content: ''; position: absolute; inset: -4px 0; }
+    .home-filters .filter-btn:focus-visible { outline-offset: -3px; }
+  }
+
+  /* Home cards: no tag chips, and two lines of description at most */
+  #posts-grid :global(.card__description),
+  #gear-grid :global(.card__description) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  /* Phones: after the first card of each page, and for the three reviews, a row with a thumbnail on the left and the
+     badge, date and title on the right. */
+  @media (max-width: 44.99em) {
+    #posts-grid, #gear-grid { gap: var(--sp-3); }
+    #posts-grid :global(.post-card:not(.is-lead)),
+    #gear-grid :global(.post-card) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      align-items: center;
+      column-gap: var(--sp-3);
+      height: auto;
+      padding: var(--sp-3);
+    }
+    #posts-grid :global(.post-card--has-image:not(.is-lead)),
+    #gear-grid :global(.post-card--has-image) { grid-template-columns: 7rem minmax(0, 1fr); }
+    #posts-grid :global(.post-card:not(.is-lead) .post-card__image),
+    #gear-grid :global(.post-card__image) { margin: 0; border-radius: var(--radius-xs); }
+    #posts-grid :global(.post-card:not(.is-lead) .post-card__image img),
+    #gear-grid :global(.post-card__image img) { object-fit: cover; }
+    #posts-grid :global(.post-card:not(.is-lead) .post-card__image-blur),
+    #gear-grid :global(.post-card__image-blur) { display: none; }
+    #posts-grid :global(.post-card:not(.is-lead) .post-card__body),
+    #gear-grid :global(.post-card__body) { padding-top: 0; }
+    #posts-grid :global(.post-card:not(.is-lead) .post-card__header),
+    #gear-grid :global(.post-card__header) { margin-bottom: var(--sp-1); gap: var(--sp-2); }
+    #posts-grid :global(.post-card:not(.is-lead) .card__title),
+    #gear-grid :global(.card__title) {
+      margin-bottom: 0;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
+    }
+    #posts-grid :global(.post-card:not(.is-lead) .card__description),
+    #posts-grid :global(.post-card:not(.is-lead) .card__meta),
+    #gear-grid :global(.card__description),
+    #gear-grid :global(.card__meta) { display: none; }
+  }
 
   .gear-links { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); margin: 0 0 var(--sp-6); max-width: none; font-size: var(--text-sm); }
   .gear-links a { display: inline-flex; align-items: center; min-height: var(--control); color: var(--accent); text-decoration: none; font-weight: 700; }

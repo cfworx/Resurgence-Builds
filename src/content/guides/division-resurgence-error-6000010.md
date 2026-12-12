@@ -39,7 +39,7 @@ faqs:
   - question: "Why does 6000010 happen?"
     answer: "Ubisoft hasn't published a breakdown, but player reports point to four buckets: local network instability, bad routing to Ubisoft's regional servers, cached connection state that survives a soft restart, and server-side outages or scheduled maintenance. Three of those are fixable from your couch. The fourth is fixable with a sandwich and patience."
   - question: "Is using a VPN to fix 6000010 safe for my Ubisoft account?"
-    answer: "We haven't seen any confirmed bans for using a VPN solely to fix a connection error, but Ubisoft hasn't officially blessed it either, so use it as a workaround, not a lifestyle. The game launched globally on March 31, 2026, so routing through the UK, France, Germany, the Netherlands, or the US isn't dodging a geo-lock."
+    answer: "Ubisoft hasn't officially blessed using a VPN, so use it as a workaround, not a lifestyle. The game launched globally on March 31, 2026, so routing through the UK, France, Germany, the Netherlands, or the US isn't dodging a geo-lock."
   - question: "How do I know if 6000010 is a Ubisoft server issue?"
     answer: "Check the official @TheDivMobile X account for posted maintenance windows, and Ubisoft's official bug reporter for known issues. If 6000010 is hitting every player in your region at the same time, it's a server issue and no client-side fix exists. Resetting your router for the fifth time is cardio, not troubleshooting."
   - question: "How much free storage do I need to avoid 6000010?"
@@ -53,7 +53,7 @@ faqs:
 **By RapidF5 ·** Written during Season 1, updated for Season 2 · Phase 2 (extended)
 
 > [!INFO] Update (October 2026)
-> Since this was written, the game launched on Steam (August 5, 2026) alongside Ubisoft Connect, so we added a short PC section below. Ubisoft also now runs an official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues), which its Help Center points PC players to. Nothing in the Season 2 patch notes changes the mobile fix flow.
+> Since this was written, the game launched on Steam (August 5, 2026) alongside Ubisoft Connect. Ubisoft also now runs an official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues), which its Help Center points PC players to. Nothing in the Season 2 patch notes changes the mobile fix flow.
 
 > Division Resurgence error **6000010** is the *"Network connection error. Please check your network connection and try again or exit the game."* popup. It is the single most reported error in the game, and it hits at every conceivable choke point: login, matchmaking, mission entry, randomly mid-fight. The good news is that the same five-step fix flow resolves it for the vast majority of players. The bad news is that sometimes it isn't you, it's Ubisoft, and the only fix is to wait.
 
@@ -132,7 +132,7 @@ Launch the game with the VPN active. Once you reach the main menu, you can usual
 
 Any reputable VPN works. Free tiers of ProtonVPN, Windscribe, and similar services all include servers in these regions.
 
-> **Is using a VPN safe for your account?** We haven't seen any confirmed bans for using a VPN solely to resolve a connection error, but Ubisoft hasn't officially blessed it either, so use it to get connected and turn it off once you're in. The game launched globally on March 31, 2026, so connecting through one of these regions isn't circumventing a geo-restriction.
+> **Is using a VPN safe for your account?** Ubisoft hasn't officially blessed using a VPN, so use it to get connected and turn it off once you're in. The game launched globally on March 31, 2026, so connecting through one of these regions isn't circumventing a geo-restriction.
 
 ### Fix 4: Fully close the game first, then relaunch
 
@@ -205,7 +205,7 @@ The most frustrating version. There's no preventive client-side fix beyond makin
 
 ### 6000010 on PC (Steam or Ubisoft Connect)
 
-The phone tricks (mobile data, airplane mode) obviously don't apply, and we haven't seen a PC-specific fix from Ubisoft for this code. What we'd do: fully quit the game and the Ubisoft Connect launcher (Steam runs a light version of it alongside the game), restart your router or move to a wired connection, then check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues), which is where Ubisoft's Help Center sends PC players first. Still broken? Contact Player Support through the in-game support icon. Full PC setup is in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
+The phone tricks (mobile data, airplane mode) obviously don't apply. What we'd do: fully quit the game and the Ubisoft Connect launcher (Steam runs a light version of it alongside the game), restart your router or move to a wired connection, then check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues), which is where Ubisoft's Help Center sends PC players first. Still broken? Contact Player Support through the in-game support icon. Full PC setup is in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
 
 ---
 

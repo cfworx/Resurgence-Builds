@@ -15,10 +15,37 @@ from the owner (Cory) and override anything older in those files.
   `research/build-database/` (the "spreadsheet": JSON and CSV per section). Builds, the Build Planner and the database
   pages must agree with it. `node scripts/check-rolls.mjs` (part of `npm run build`) checks every build sheet, "these
   roll it too" swap list and planner link against those lists. Lines like "the only X that rolls Y" or "Z can't roll it"
-  are checked by hand against the same data before they ship.
+  are checked by hand against the same data before they ship. A fixed copy seen in the game with a talent outside its
+  model's list (the tutorial's blue Military 416 comes with Target Acquisition) goes in `src/data/roll-exceptions.json`,
+  which the weapon's and the talent's pages both show; the lists themselves stay as the game's Source lists have them.
 - When a claim can't be checked yet, say less rather than guess.
+- Don't tell readers what we don't know (owner, December 9, 2026): it costs credibility, above all when the answer is
+  well known. No "What we don't know yet" sections and no "we haven't seen", "we can't tell you yet", "we haven't
+  tested it ourselves" or "we'll add it once we've found it" lines, and don't ask readers to send what we're missing. If
+  the answer is out there, find it and source it; if not, leave the point out and log the gap in
+  `research/open-questions.md`. Attributing and hedging a creator's claim ("he says", "in his run") stays; so does a
+  review saying what we haven't tested (see "Reviews, gear and gift pages").
 - Write for readers: use the game's names (no notes correcting what a creator called something) and leave out how we
   worked something out from a screenshot unless the reader needs it.
+
+## Copy: no filler (owner, December 12, 2026)
+
+- Never add helper captions, instructional subtext or explanatory intros under headings or UI controls unless the
+  interface is genuinely non-obvious. Let clean headings, clear labels and data speak for themselves. No subtitle that
+  restates the heading above it, no "tap a name", "use the filters", "one vote each" hints, no captions under tiles or
+  quick links.
+- No layout meta-commentary ("see the table below", "the rest of this page explains", "sources are at the bottom").
+- How we check things (process, methodology, QA counts) lives on `/editorial-policy/`, which only the footer, /about/
+  and /partners/ link to. Not on the home page, the hubs or the tool pages.
+- Badges and stamps are compact and factual: a type and a patch ("Creator build · Season 2 · Phase 2"), a count or a
+  date ("As of December 12, 2026"). No QA narration ("checked against the game", "verified against source videos").
+  The "Last verified for <patch>" stamp on database pages stays: it says which patch an entry was last read in game.
+- One affiliate disclosure per page, before the first affiliate link (as near the top as the links allow), plus the
+  site-wide footer line. Never one under every button or card.
+- These stay, always: H1 to H3 headings and their keywords, titles, meta descriptions, canonicals, JSON-LD, FAQs, data
+  tables, verdicts, internal links, breadcrumbs, source credits, and genuine caveats a reader couldn't guess (math
+  assumptions, compatibility warnings, the date a price or a list was read). When a hub line carries internal links,
+  keep the links in one short factual sentence instead of deleting them.
 
 ## Every screenshot and video is an audit
 
@@ -36,11 +63,16 @@ the game shows is the truth, so each one gets a full audit, every time, without 
 3. Add what we didn't know: new facts go into the research records (creator footage into `creator-readings.json` and
    `.csv`) and onto the pages that need them.
 4. Look for a better picture than the one we use now (sharper, newer, or an in-game shot where a post still has an AI
-   image) and swap it in. Keep good frames for post images (see below).
+   image) and swap it in. Save the best frames of every video to `research/screenshots/library/` as you go (owner,
+   December 11, 2026): scenery, fights, new places and screens a future post could lead with, cropped free of player
+   names and creator logos, and indexed in its README. Every post needs a picture, and the library is where it comes
+   from.
 5. Keep the spreadsheet and the assets current: when the records change, rebuild the workbook with
    `tools/make_workbook.py`, recalculate it and send the owner the new copy; keep database icons and post images in step
    with the game.
-6. Note anything it can't settle and ask the owner for a recording of it. When a build guide needs a screenshot from a
+6. Note anything it can't settle and ask the owner for a recording of it. Log it in `research/open-questions.md`, not in a
+   "What we don't know yet" section on the page (owner, December 9, 2026), and check that list on every audit: when something
+   settles an item, update the pages it names and delete it from the list. When a build guide needs a screenshot from a
    creator's YouTube video, give the owner the link and timestamp; he captures it (we can't download YouTube).
 
 ## Images: in-game only
@@ -72,8 +104,15 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
 - **Nothing invented.** A review says what the item is, what the owner's photos show, what its maker or publisher states
   and what named review sites concluded. It never claims an experience nobody had (reading it, timing a battery, how it
   feels in the hand) and never carries a score, a rating or star markup unless the owner gave that score himself, in his
-  words (`product.score` in the front matter). When he sends his own impressions, add them as his. No company sees or
-  pays for a review.
+  words (`product.score` in the front matter). When he sends his own impressions, add them as his.
+- **Paid and sponsored reviews are allowed** (owner's call, December 5, 2026): a company can pay for a review, send the
+  item free or lend it, and can check the facts before it goes up. Three things don't change, because the FTC's
+  endorsement rules and Google require them: the deal is disclosed at the top of the page in plain words
+  (`product.sponsor` in the front matter, which `ProductBox` shows first), the verdict and any score stay the
+  owner's own (no deal promises a positive review, and "Nothing invented" still holds), and links the company pays for
+  carry `rel="sponsored"` (`paid: true` on a `buy` link). Sponsored guides or news posts work the same way: we write
+  them, about something a Division player would use, labeled at the top; never an article the sponsor wrote to rank
+  on our name (Google's site reputation abuse policy).
 - **Sources.** Product facts come from the object itself (the ISBN, price and credits printed on our copy), the maker's or
   publisher's own page, or a named publication with its date. The research records are in `research/gear/`. Say plainly
   what we have not tested.

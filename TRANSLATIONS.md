@@ -28,8 +28,8 @@ Console for a month, and only then decide whether to do more.
 - **Dates.** A translation shows the English guide's "last updated" date as it was when the translation was made
   (`sourceUpdated`). When the English guide changes, the translated page shows a line saying it may be behind, and the
   build check lists it. Bring the translation up to date, then set `sourceUpdated` to the English guide's new date.
-- **No ads on translated pages for now** (`noAds` in the layout). Journey does not require English, but the trial is
-  about reach first; switch ads on per language once a language has real traffic.
+- **Ads run on translated guides** (owner's call, December 5, 2026). The language hub pages (`/de/` and the rest) are
+  lists of links and stay without ads.
 - **No comments** on translated pages (comments belong to the English page).
 - **Pick pages that hold still.** Requirements, crossplay, download, controller support. Not codes, news or builds.
 - **Written by someone who knows the language.** Natural phrasing, the informal address a gaming site would use, no

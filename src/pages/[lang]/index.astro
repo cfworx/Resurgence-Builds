@@ -46,12 +46,12 @@ const listLd = {
     <p class="lh-intro">{ui.hubIntro}</p>
 
     <ul class="lh-list">
-      {items.map((x) => {
+      {items.map((x, i) => {
         const img = postImage(x.guide.data.featuredImage);
         return (
           <li class="lh-item">
             {x.guide.data.featuredImage && (
-              <img src={img?.small || x.guide.data.featuredImage} alt="" width="160" height="84" loading="lazy" decoding="async" />
+              <img src={img?.small || x.guide.data.featuredImage} alt="" width="160" height="84" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
             )}
             <div>
               <a class="lh-item__title" href={translationPath(x.t)}>{x.t.data.title}</a>

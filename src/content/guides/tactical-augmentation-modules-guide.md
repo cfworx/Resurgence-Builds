@@ -44,7 +44,7 @@ There are three kinds, going by Ubisoft's patch notes:
 |---|---|---|
 | **Weapon** TAMs | A weapon model, for example a shotgun module from a Dark Zone mission | Season 1 Phase 2 notes; patch 1.1.2.2 (the "Ringleaders" shotgun reward fix) |
 | **Gear** TAMs | Gear | Season 1 Phase 2 notes (Clan Vendor stock) |
-| **Exotic** TAMs | One exotic: Lady Death, Warlord, Strawberry Milkshake, Scorpio, The Bighorn, The Diamondback, plus Deadlock, in the drop table but not out yet | Pass rewards, Dark Zone vendor, Exotic Sealed Caches |
+| **Exotic** TAMs | One exotic: Lady Death, Warlord, Strawberry Milkshake, Scorpio, The Bighorn, The Diamondback, and Deadlock since Winter Blossom (December 1, 2026) | Pass rewards, Dark Zone vendor, Exotic Sealed Caches |
 
 ## What they add: creator readings
 
@@ -88,9 +88,13 @@ TikTokAndy's back-of-the-envelope math, the day after his first trip into the le
 | P90 | First stage: +30% Reload Speed and +20% Accuracy; the fourth stage reads +60% Damage, in line with the other tracks | [Smakt's Armory screen](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=4291s), with 3 of 5 unlocked |
 | An SMG | First stage: Magazine Size +45 and vertical stability +40, as he read them, "and so on and so forth" from there | Died Again Gaming, May 28 |
 | Another weapon | First stage: +30% Signature Ability Charge Efficiency, then damage | Died Again Gaming, May 28 |
-| MP7 | +10% Skill Intensity from one module | TikTokAndy, October 10 |
+| MP7 | +10% Skill Intensity from one module; the second stage reads +20% Damage | TikTokAndy, October 10; [PapiKimchi, December 10](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6336s), on screen |
+| Lightweight M4 | Third stage: +40% Damage | [PapiKimchi, December 10](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6350s), on screen |
+| Deadlock (exotic) | First stage: +45% Magazine Size and +40% Horizontal Stability | [PapiKimchi, December 10](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s), on screen |
 
-Two patterns stand out. First, each model has its own track: on his Aegis healer, where the MP7 is his primary for its Enhancement Trade II and Adaptation II talents, TikTokAndy points out as a fun fact that one module on it adds +10% Skill Intensity. Second, the big damage stages don't always come first. On the Bighorn, his first module gave +20% damage and the screen showed +40% for the next stage, which he found out "you need two to activate." On the Double Barrel, the first module gave +12% Critical Hit Chance and the +40% damage arrived with his third. Same creator, two guns, two tracks, so read the Armory screen for your own weapon before you spend. On the three regular weapons whose whole track we've seen, the Double Barrel, the Military MK46 and the Copperhead, only the first stage differs, and the other four are +20%, +40%, +60% and +80% Damage. The P90's fourth stage, +60% Damage, fits the same pattern.
+Two patterns stand out. First, each model has its own track: on his Aegis healer, where the MP7 is his primary for its Enhancement Trade II and Adaptation II talents, TikTokAndy points out as a fun fact that one module on it adds +10% Skill Intensity. Second, the big damage stages don't always come first. On the Bighorn, his first module gave +20% damage and the screen showed +40% for the next stage, which he found out "you need two to activate." On the Double Barrel, the first module gave +12% Critical Hit Chance and the +40% damage arrived with his third. Same creator, two guns, two tracks, so read the Armory screen for your own weapon before you spend. On the three regular weapons whose whole track we've seen, the Double Barrel, the Military MK46 and the Copperhead, only the first stage differs, and the other four are +20%, +40%, +60% and +80% Damage. The P90's fourth stage, +60% Damage, fits the same pattern, and so do the MP7's +20% second stage and the Lightweight M4's +40% third on PapiKimchi's December 10 stream.
+
+The same screen shows what the next stage costs. On that stream Deadlock's first stage and the MP7's second each cost one module, and the Lightweight M4's third cost two, the same "you need two" TikTokAndy hit on the Bighorn's +40% stage.
 
 ## Where to get them
 
@@ -129,8 +133,6 @@ Since Season 1 Phase 2, Weapon, Gear and Exotic modules **dismantle into Encrypt
 ## Tactical augmentation manuals
 
 Creators talk about manuals as their own item. TikTokAndy, on September 19, after realizing he had never slotted his: one would have added **+10% Health**, "you could change these for free," and "those tactical augmentation manuals are the easiest stat gain you're ever gonna get." His lesson: every time you change a piece of gear, check that your manuals came along. He also lists them among the Dark Zone vendor's stock, and on October 27 he got one as a Lone Wolf Challenge floor reward.
-
-Ubisoft's notes don't describe manuals separately, so we can't tell you the full rules, only what creators show.
 
 ## What to augment first
 
@@ -179,3 +181,4 @@ Clan credits are the slowest but steadiest route, which is why GGReborn put "not
 - [GGReborn: Why Your Division Resurgence Gear Build Is Failing You (YouTube, September 29, 2026)](https://www.youtube.com/watch?v=wFqepeXdCTs)
 - [GGReborn: This Build With Meditation II, Solo Legendary Test (YouTube, October 28, 2026)](https://www.youtube.com/watch?v=AUfSHF6gYjg) (TAM stage counts on his mask and Lightweight M4)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=513s) (the module item cards and the Find list)
+- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6336s) (the MP7's second stage at 1:45:36, the Lightweight M4's third at 1:45:50, Deadlock's first at 1:46:24, each with its module cost)

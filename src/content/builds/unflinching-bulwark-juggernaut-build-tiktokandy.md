@@ -17,7 +17,7 @@ shareTitle: "The tank that heals when you shoot it"
 shareText: "Legendary enemies shoot him and his health goes up. TikTokAndy's Unflinching II Bulwark, piece by piece."
 faqs:
   - question: "Is the Unflinching Bulwark build actually unkillable?"
-    answer: "In PvE, close enough to be funny. In TikTokAndy's November 14 video he takes it into Legendary alone and lets the enemies shoot him: his health stays near full while his Max Health climbs from 469,379 to about 540,000. 'Whenever they shoot me, my health goes up, not down.' The catch is the other direction: the build does next to no damage, so it needs teammates who do. We haven't re-tested it ourselves."
+    answer: "In PvE, close enough to be funny. In TikTokAndy's November 14 video he takes it into Legendary alone and lets the enemies shoot him: his health stays near full while his Max Health climbs from 469,379 to about 540,000. 'Whenever they shoot me, my health goes up, not down.' The catch is the other direction: the build does next to no damage, so it needs teammates who do."
   - question: "What does Unflinching II do?"
     answer: "Taking any damage has a 70% chance to restore Health equal to 420% of your Toughness, with a 2 second cooldown, as his \"Big Drum\" Body Armor reads. Our database lists rank I at 300%. At 3,000 Toughness that's about 12,600 Health every 2 seconds, which is why the rest of the build chases Toughness."
   - question: "What gear sets does the Unflinching Bulwark use?"

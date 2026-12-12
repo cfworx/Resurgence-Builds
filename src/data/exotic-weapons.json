@@ -225,5 +225,87 @@
       "Slaughter Fortitude",
       "Thick Skin"
     ]
+  },
+  {
+    "id": "ew-7",
+    "name": "Deadlock",
+    "type": "SMG",
+    "image": "/images/exotic-weapons/deadlock-blueprint-division-resurgence-1200.webp",
+    "picture": {
+      "src": "/images/exotic-weapons/deadlock-blueprint-division-resurgence-1200.webp",
+      "width": 1200,
+      "height": 436,
+      "srcset": [
+        [
+          600,
+          "/images/exotic-weapons/deadlock-blueprint-division-resurgence-600.webp"
+        ],
+        [
+          1200,
+          "/images/exotic-weapons/deadlock-blueprint-division-resurgence-1200.webp"
+        ]
+      ],
+      "alt": "The Deadlock exotic SMG as a pale blue wireframe on its blueprint in The Division Resurgence's Armory, a red emblem behind it",
+      "caption": "Deadlock's blueprint in the Armory, from our own game on December 12, 2026."
+    },
+    "damage": "242 Piercing Damage",
+    "rpm": "700",
+    "mag": "60",
+    "talentName": "Incessant Chatter",
+    "talentDescription": "Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.",
+    "accuracy": "50",
+    "reloadSpeed": "1.53s",
+    "optimalRange": "15m",
+    "movementSpeed": "95",
+    "stability": "46",
+    "acquisition": "Run & Gun Classified Ops Pass since the Winter Blossom update (December 1, 2026): level 25 on the free track, level 5 on the premium track. It's also in the Exotic Sealed Cache pool since that update.",
+    "note": "Base numbers from Deadlock's blueprint in the Armory (December 12, 2026). The blueprint doesn't list Optimal Range or Movement Speed; 15m and 95 are from Afflicted Gamer's level 20 copy (December 1).",
+    "statsSource": "its blueprint in the Armory (our own screenshots, December 12, 2026)",
+    "caveat": true,
+    "verifiedInGame": "2026-12-12",
+    "possibleTalents": [
+      "Enhancement Trade",
+      "In Sync",
+      "Proficient Reload",
+      "Torrential Downpour",
+      "Predatory Aura",
+      "Steady Suppression",
+      "Target Acquisition",
+      "Spec-Ops",
+      "Precise Crit",
+      "Tactical Reload",
+      "Rapid Charge",
+      "Damage Trade",
+      "Misdirection Insurance",
+      "Vibrant",
+      "Take a Breath",
+      "Fully Charged",
+      "Last Stand",
+      "Calm and Collected"
+    ],
+    "talentSlots": {
+      "first": [
+        "Enhancement Trade",
+        "In Sync",
+        "Proficient Reload",
+        "Torrential Downpour",
+        "Predatory Aura",
+        "Steady Suppression",
+        "Target Acquisition",
+        "Spec-Ops",
+        "Precise Crit"
+      ],
+      "second": [
+        "Tactical Reload",
+        "Rapid Charge",
+        "Damage Trade",
+        "Misdirection Insurance",
+        "Vibrant",
+        "Take a Breath",
+        "Fully Charged",
+        "Last Stand",
+        "Calm and Collected"
+      ]
+    }
   }
 ]

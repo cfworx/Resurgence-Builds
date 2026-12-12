@@ -134,7 +134,13 @@
     "id": "wt-17",
     "name": "Enhancement Trade",
     "description": "Grants +6% Skill Intensity for each 20% of the Magazine Size emptied for 8 seconds, up to 4 stacks. Talent Cooldown: 1 seconds.",
-    "verifiedInGame": "2026-10-28"
+    "verifiedInGame": "2026-10-28",
+    "upgradedName": "Enhancement Trade II",
+    "upgradedDescription": "Grants +8.40% Skill Intensity for each 20% of the Magazine Size emptied for 8 seconds, up to 4 stacks. Talent Cooldown: 1 seconds.",
+    "upgradedSource": {
+      "label": "the talent list on the Deadlock blueprint in the Armory, on PapiKimchi's stream (YouTube, December 10, 2026, 1:46:00)",
+      "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6360s"
+    }
   },
   {
     "id": "wt-18",
@@ -245,7 +251,7 @@
     "id": "wt-32",
     "name": "Neverending",
     "description": "Kills have a 50% chance to refill 40% of the magazine and grant +12% Rate of Fire for 8 seconds. Talent Cooldown: 5 seconds.",
-    "note": "Winter Blossom (December 1, 2026): Ubisoft says the old tooltip (refill the magazine, +40% Rate of Fire for 12 seconds) never matched how the talent worked. The text above is the new tooltip from the patch notes, and the buff went from 5 to 8 seconds. We haven't re-recorded it in game yet."
+    "note": "Winter Blossom (December 1, 2026): Ubisoft says the old tooltip (refill the magazine, +40% Rate of Fire for 12 seconds) never matched how the talent worked. The text above is the new tooltip from the patch notes, and the buff went from 5 to 8 seconds."
   },
   {
     "id": "wt-33",

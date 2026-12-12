@@ -15,6 +15,7 @@ import weaponTalents from '../../../data/weapon-talents.json';
 import { getCollection } from 'astro:content';
 import { weaponPool, TALENT_ROLE, ROLE_ORDER, talentDescription, POOL_TALENT_COUNT, SOURCES_RECORDED, RECAL_FIX, recalFixed } from '../../../utils/rolls';
 import talentSlots from '../../../data/weapon-talent-slots.json';
+import rollExceptionData from '../../../data/roll-exceptions.json';
 
 export function getStaticPaths() {
   return standardWeapons.map((weapon: any) => ({
@@ -27,13 +28,19 @@ export function getStaticPaths() {
 
 const { weapon } = Astro.props;
 // Tier, damage type, icon and talent pool were all read off the game for Season 2 Phase 2 (Oct 28-29, 2026).
-// A few weapons still carry stat lines from the May data import; those were last checked on Patch 1.1.2.2.
-const hasOldStats = ['rpm', 'mag', 'accuracy', 'reloadSpeed', 'stability'].some((k) => weapon[k]);
+// Two weapons still carry stat lines from the May data import; those were last checked on Patch 1.1.2.2.
+// Stats read off a weapon card since then carry `statsRead` (where and when they were read) and keep the current label.
+const statsRead: any = weapon.statsRead || null;
+const hasOldStats = !statsRead && ['rpm', 'mag', 'accuracy', 'reloadSpeed', 'stability'].some((k) => weapon[k]);
 const lastVerified = hasOldStats ? verifiedPatch('Patch 1.1.2.2') : verifiedPatch();
+const longDay = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 // "an SMG", "an LMG", "an Assault Rifle", "a Shotgun"
 const typeArticle = /^(SMG|LMG|[AEIOU])/.test(weapon.type) ? 'an' : 'a';
 
 const slug = weapon.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+// A copy seen in the game with a talent outside this model's Source list (a fixed item, not a roll).
+const rollExceptions = ((rollExceptionData as any).exceptions as any[]).filter((e) => e.weapon === slug);
 // The Armory screen this weapon sits on (its class and tier), from the Oct 28 recordings.
 const armoryId = armoryScreenId(weapon.type, weapon.armoryTier);
 const armoryImage = armoryId ? dbImage(armoryId) : undefined;
@@ -79,7 +86,10 @@ const breadcrumbs = [
 ];
 
 // Weapon Attributes box only renders with 4+ populated stats (avoids near-empty stat boxes).
-const attributeStats = [weapon.rpm, weapon.mag, weapon.accuracy, weapon.reloadSpeed, weapon.stability];
+// Optimal Range and Movement Speed are shown for stats read off a card (statsRead), not for the May import.
+const cardRange = statsRead ? weapon.optimalRange : undefined;
+const cardMove = statsRead ? weapon.movementSpeed : undefined;
+const attributeStats = [weapon.rpm, weapon.mag, weapon.accuracy, weapon.reloadSpeed, weapon.stability, cardRange, cardMove];
 const populatedStatCount = attributeStats.filter((v: any) => v !== undefined && v !== null && v !== '').length;
 
 // dmgType and armoryTier come from the in-game Armory (our screen recording, October 28, 2026): the damage type
@@ -112,7 +122,7 @@ const itemLd = {
   '@type': 'CreativeWork',
   '@id': `${siteUrl}/database/weapons/${slug}/#item`,
   name: `${weapon.name}: ${weapon.type} in Division Resurgence`,
-  description: `${weapon.name} ${weapon.type} in Division Resurgence.${weapon.rpm && weapon.mag ? ` ${weapon.rpm} RPM, ${weapon.mag} magazine${knownDmgType ? `, ${knownDmgType} damage` : ''}.` : ''}`,
+  description: `${weapon.name} ${weapon.type} in Division Resurgence.${weapon.rpm && weapon.mag ? ` ${weapon.rpm} RPM, ${weapon.mag} magazine${knownDmgType ? `, ${knownDmgType} damage` : ''}.` : weapon.rpm ? ` ${weapon.rpm} RPM${knownDmgType ? `, ${knownDmgType} damage` : ''}.` : ''}`,
   genre: 'Video Game Item Database',
   isPartOf: {
     '@type': 'VideoGame',
@@ -152,16 +162,17 @@ const itemLd = {
       </div>
 
       {weapon.image && (
-        <div style="margin-bottom: var(--sp-8); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: rgba(0,0,0,0.3);">
-          <img src={weapon.image} alt={`${weapon.name} ${weapon.type} in Division Resurgence`} width={weaponImageSize?.width} height={weaponImageSize?.height} fetchpriority="high" style="width: 100%; height: auto; display: block;" />
-        </div>
+        <figure class="game-figure" style="margin-bottom: var(--sp-8);">
+          <img src={weapon.image} alt={weapon.imageAlt || `${weapon.name} ${weapon.type} in Division Resurgence`} width={weaponImageSize?.width} height={weaponImageSize?.height} fetchpriority="high" />
+          {weapon.imageCaption && <figcaption>{weapon.imageCaption}</figcaption>}
+        </figure>
       )}
 
       <!-- Overview -->
       <div style="margin-bottom: var(--sp-8);">
         <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">Overview</h2>
         <p style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
-          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with a <strong>{weapon.mag}-round</strong> magazine</>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
+          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with a <strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
         </p>
       </div>
 
@@ -177,6 +188,9 @@ const itemLd = {
           <h2 id="weapon-rolls-title" class="weapon-rolls__title">Weapon Talents the {weapon.name} Can Roll</h2>
           <p class="weapon-rolls__lead">{pool.length} of the {POOL_TALENT_COUNT} weapon talents, the same at every rarity. A talent that isn't listed never rolls on the {weapon.name} (the game's Source lists, recorded {sourcesRecorded}).</p>
           {recalNote && <p class="weapon-rolls__lead">{recalNote} <a href={RECAL_FIX.notes} style="color: var(--accent);">Patch notes</a>.</p>}
+          {rollExceptions.map((e: any) => (
+            <p class="weapon-rolls__lead">One copy we know of sits outside this list: {e.what} carries <a href={`/database/weapon-talents/${e.talent}/`} style="color: var(--accent);">{e.talentName}</a> ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). {e.note}</p>
+          ))}
           {slotSplit && (
             <p class="weapon-rolls__lead">
               The two talent lines don't share the whole list. On <a href={slotSplit.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{slotSplit.source.label}</a> ({slotSplit.seen}), the {weapon.name}'s second talent line can roll only these nine, {slotSplit.odds}:{' '}
@@ -218,8 +232,20 @@ const itemLd = {
           mag={weapon.mag}
           accuracy={weapon.accuracy}
           reloadSpeed={weapon.reloadSpeed}
+          optimalRange={cardRange}
+          movementSpeed={cardMove}
           stability={weapon.stability}
         />
+      )}
+
+      {statsRead?.from === 'footage' && (
+        <p class="item-note item-note--block">These numbers are from {statsRead.copy}, in <a href={statsRead.source.url} target="_blank" rel="noopener noreferrer">{statsRead.source.label}</a> (recorded {longDay(statsRead.date)}). On every weapon where we have read more than one copy, the card's RPM is the same on each. Weapon mods change the rest: extended magazines add Magazine Size (+24% and +30% on the ones we have read), and other mods add Accuracy, Optimal Range, Reload Speed or Stability, so a modded copy reads differently.</p>
+      )}
+      {statsRead?.from === 'loadouts' && (
+        <p class="item-note item-note--block">RPM is what the {weapon.name}'s card shows on {statsRead.copies} in creator footage ({statsRead.sources.map((x: any, i: number) => (<>{i > 0 && (i === statsRead.sources.length - 1 ? ' and ' : ', ')}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.label}</a></>))}). The magazine on a card depends on its mods: the SMG Extended Magazine adds +24% Magazine Size and the Assault Rifle Extended Magazine +30%.</p>
+      )}
+      {statsRead?.from === 'database' && (
+        <p class="item-note item-note--block">RPM and magazine are the values on the {weapon.name}'s card in the game's Build-Making Database (our recording, {longDay(statsRead.date)}). An extended magazine mod adds to the magazine (+24% and +30% Magazine Size on the ones we have read).</p>
       )}
 
       {weapon.randomizedAttributes && (

@@ -11,13 +11,13 @@ shareTitle: "Two weeks of agent chaos"
 shareText: "Phase 3 dropped, a hidden mission appeared, Outpost Annihilation finally works, and a healer won DPS gear from the weekly. Here are ten posts from the sub."
 faqs:
   - question: "What is Kelly's Betrayal in Division Resurgence?"
-    answer: "It's a mission name players spotted in matchmaking and the Team Finder right after the Phase 3 patch on June 24, 2026, even though it didn't show up in the regular mission list. u/AnthonyUK flagged it on Reddit. Ubisoft's Phase 3 notes and announcements don't mention it, and the next day another player asked whether it was new content or a bug, so treat it as unannounced. Whatever Kelly did, she's keeping it to herself."
+    answer: "It's a mission name players spotted in matchmaking and the Team Finder right after the Phase 3 patch on June 24, 2026, even though it didn't show up in the regular mission list. u/AnthonyUK flagged it on Reddit. Ubisoft's Phase 3 notes and announcements don't mention it, and the next day another player asked whether it was new content or a bug, so treat it as unannounced at the time. Update: in Winter Blossom's main mission, Ambushed (December 1, 2026), Agent Kelly turns on you, which fits the name. Our Ambushed walkthrough covers it, with the spoilers kept to the end."
   - question: "Is the Outpost Annihilation bug fixed in Division Resurgence?"
     answer: "Yes. Ubisoft's Season 1 Phase 3 notes (June 24, 2026) list the fix for Outpost Annihilation objectives not advancing. Ubisoft had flagged it as a known issue back in the May 20 patch 1.2.1 notes, and it sat in the In Progress column of the Trello known-issues board until then. Go finish it. You've earned the closure."
   - question: "What was the anti-cheat update on June 17 in Division Resurgence?"
     answer: "The dev team upgraded the game security protection on June 17, 2026, targeting speed hacks, mods, and other hacking tools. They warned that some legitimate players might be flagged and directed them to contact support."
   - question: "Where can I read previous Division Resurgence Reddit highlights?"
-    answer: "You scrolled past the Keep Reading section to get here, which means you are exactly the kind of thorough agent we respect. Previous editions cover the June 16 highlights, the May 28 highlights, and the May 18 highlights. Each edition pulls the best community posts from a multi-week window on r/thedivisionresurgence. Scroll back up. The links are right there. We believe in you."
+    answer: "The June 16, May 28 and May 18 editions, each linked under Keep Reading. Each edition pulls the best community posts from a multi-week window on r/thedivisionresurgence."
 noindex: true
 ---
 
@@ -69,7 +69,9 @@ Right after the Phase 3 patch dropped, this quiet little discovery showed up. Fu
 
 > "It isn't visible from the mission list but is if you go to matchmaking. Kelly's Betrayal."
 
-That is it. That is the post. A brand new story mission called Kelly's Betrayal, only findable through matchmaking, spotted by a player who happened to be poking around the menus. We do not know who Kelly is or what she did, but based on the mission name alone, Kelly did something unforgivable. Sometimes the community finds content before the community manager can even announce it.
+That is it. That is the post. A brand new story mission called Kelly's Betrayal, only findable through matchmaking, spotted by a player who happened to be poking around the menus. Based on the mission name alone, Kelly did something unforgivable. (Agent Kelly is the voice that talks you through missions like A New Enemy, and in December's [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/) she turns on you.) Sometimes the community finds content before the community manager can even announce it.
+
+**Update, December 2026:** we know now. In **Ambushed**, Winter Blossom's main mission, Agent Kelly turns on you. Our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/) has every step, with the story spoilers at the end.
 
 ---
 

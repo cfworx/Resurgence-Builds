@@ -12,7 +12,7 @@ shareTitle: "Division 2 codes, without the filler"
 shareText: "The Division 2 has a real code site and no public code list. Here is what is actually free right now."
 faqs:
   - question: "Are there any free The Division 2 redeem codes right now?"
-    answer: "None that we could confirm as of November 30, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Spearfall Season Pass free track, the Veteran Rewards login event, the Spearfall Twitch Drops (until December 3), friend referrals and the cross-game rewards with The Division Resurgence."
+    answer: "Not as a public list, as of December 7, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
   - question: "Where do I redeem a code for The Division 2?"
     answer: "On Ubisoft's official code site for the game, redeem.ubisoft.com/thedivision2. Log in with your Ubisoft account, type the code and submit it. Ubisoft says the content is available the next time you start the game. The site covers PC, PlayStation and Xbox."
   - question: "What does a The Division 2 code look like?"
@@ -36,7 +36,7 @@ sources:
 > [!INFO]
 > This page is about **The Division 2** on PC, PlayStation and Xbox. For the mobile and PC game this site covers, see [The Division Resurgence codes](/guides/division-resurgence-codes/).
 
-**Checked November 30, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it, and we could not confirm any public code that works this month. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the new Spearfall season (its free Season Pass track and a login reward), a Twitch Drops campaign that runs until December 3, referrals and the rewards for also playing The Division Resurgence.
+**Checked December 7, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the new Spearfall season (its free Season Pass track and a login reward), referrals and the rewards for also playing The Division Resurgence.
 
 ## Where codes are redeemed
 
@@ -51,7 +51,7 @@ Two addresses that other pages send people to do not exist: `redeem.ubisoft.com`
 
 | Code | What it is said to give | Where it comes from | Our read |
 |---|---|---|---|
-| `QXD2-CV0G-DRBA-15UB` | 2 Exotic Caches, a Standard Material Pack, a Specialized Material Pack | Reported for the Battle for Brooklyn launch by Sportskeeda (May 27, 2025) and others | Matches a real promotion: the Battle for Brooklyn Cache is in Ubisoft's reward list. We have not tested the code, and it may have expired |
+| `QXD2-CV0G-DRBA-15UB` | 2 Exotic Caches, a Standard Material Pack, a Specialized Material Pack | Reported for the Battle for Brooklyn launch by Sportskeeda (May 27, 2025) and others | Matches a real promotion: the Battle for Brooklyn Cache is in Ubisoft's reward list. The promotion was in May 2025, so the code may have expired |
 | `GCR-OCK-K2L-DNW` | A creator arm patch | A December 2025 blog post with no Ubisoft source | Not confirmed |
 | `FPS-SKN-PCP-SXB` | A weapon skin | A fan page dated June 2026 that gives no source and links a redeem address that does not exist | Not confirmed |
 
@@ -63,11 +63,10 @@ A page that promises "active codes" for The Division 2 every month is filling sp
 |---|---|---|---|
 | Spearfall Season Pass, free track | The Spearfall season, from November 26, 2026 | 3 Arm Patches, White Tusk Turret Skill VFX, Stymphalian Outfit, Forward Observer Exotic Mask, the August Exotic Weapon, Convergent Universal Weapon Skin, 2 Named Weapons, 4 Named Gear Items, 2 Exotic Caches, 18 Spearfall Caches, 3 Named Item Caches | Earned by leveling the season's pass; the premium track costs 1,000 Premium Credits |
 | Veteran Rewards | November 26, 2026 to January 6, 2027 | The Quartermaster Rifle, plus weapon skins that depend on when you first played | Log in while the event runs |
-| Spearfall Twitch Drops | November 26 to December 3, 2026 | Spearfall Arm Patch (30 minutes), a Named Cache (1 hour), Knight Arm Patch (2 hours), an Exotic Cache (3 hours), Spearfall Weapon Skin (4 hours) | Link Twitch and your platforms to Ubisoft Connect, watch drop-enabled Division 2 streams, claim each drop on Twitch |
 | Friend Referral | Ongoing | Cyclops Outfit for the first friend, Esprit de Corps Outfit for the second | Get your link on Ubisoft's [referral site](https://referral.ubisoft.com/the-division-2-referral/); each friend has to play at least 2 hours |
 | Cross-game rewards | Since March 31, 2026, "for a limited time" | Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost | See the next section |
 
-Watch time for the Spearfall drops stacks across channels. Before these, Ubisoft ran drops campaigns on October 15 to 22, November 3 to 10 and November 10 to 17, one with each recent event or release, so expect the next one with the next event. The Spearfall season also runs two boosts that are not rewards but help the grind: double Proficiency XP until December 1, then Redline Overdrive (critical hit and magazine bonuses) from December 1 to 8. The dates above are from Ubisoft's own posts, linked under Sources.
+The Spearfall Twitch Drops ran from November 26 to December 3 and have ended. Before them, Ubisoft ran drops campaigns on October 15 to 22, November 3 to 10 and November 10 to 17, one with each recent event or release, so expect the next one with the next event. The Spearfall season also runs two boosts that are not rewards but help the grind: double Proficiency XP until December 1, then Redline Overdrive (critical hit and magazine bonuses) from December 1 to 8. The dates above are from Ubisoft's own posts, linked under Sources.
 
 ## The rewards for playing both Division games
 

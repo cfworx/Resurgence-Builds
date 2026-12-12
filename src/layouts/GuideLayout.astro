@@ -14,6 +14,8 @@ export interface Props {
   category: string;
   lastUpdated: Date;
   publishDate?: Date;
+  /** The day the guide was last checked in full (content.config.ts); shown as "Checked" and used as the modified date. */
+  reviewed?: Date;
   tags: string[];
   author?: string;
   featuredImage?: string;
@@ -36,6 +38,8 @@ export interface Props {
   videoChannelUrl?: string;
   videoUploadDate?: string;
   videoDuration?: string;
+  /** The id of a heading in the article: the video is placed right before it instead of above the article. */
+  videoBefore?: string;
   wordCount?: number;
   /** Another section using this layout (reviews): its name and address for the breadcrumb, and the label above the title. */
   section?: { name: string; url: string; label: string };
@@ -52,6 +56,7 @@ const {
   category,
   lastUpdated,
   publishDate,
+  reviewed,
   tags,
   author = 'RapidF5',
   featuredImage,
@@ -68,6 +73,7 @@ const {
   videoChannelUrl,
   videoUploadDate,
   videoDuration,
+  videoBefore,
   wordCount,
   section = { name: 'Guides', url: '/guides/', label: 'Guide' },
   about,
@@ -81,11 +87,10 @@ const heroImg = postImage(featuredImage);
 const twitterShareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText || (isGuide ? `Check out this Division Resurgence guide: ${title}` : title))}&url=${encodeURIComponent(Astro.url.toString())}`;
 const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro.url.toString())}&title=${encodeURIComponent(title)}`;
 
-const formattedDate = lastUpdated.toLocaleDateString('en-US', { timeZone: 'UTC',
-  month: 'long',
-  day: 'numeric',
-  year: 'numeric',
-});
+const longDate = (d: Date) => d.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
+const formattedDate = longDate(lastUpdated);
+// A full re-check later than the last update: shown beside it, and it is the date search engines get as "modified".
+const checked = reviewed && reviewed.getTime() > lastUpdated.getTime() ? reviewed : null;
 
 const breadcrumbItems = [
   { name: section.name, url: section.url },
@@ -120,7 +125,7 @@ const howToLd = howTo ? {
   ogImage={featuredImage}
   article={{
     publishDate: (publishDate ?? lastUpdated).toISOString(),
-    modifiedDate: lastUpdated.toISOString(),
+    modifiedDate: (checked ?? lastUpdated).toISOString(),
     author,
     tags,
     ...(wordCount && { wordCount }),
@@ -141,6 +146,7 @@ const howToLd = howTo ? {
       <div class="meta-line-wrap"><div class="meta-line">
         <span>By <a href={getAuthorUrl(author)} style="color: var(--accent); text-decoration: none;">{author}</a></span>
         <time datetime={lastUpdated.toISOString()}><strong>Last updated:</strong> {formattedDate}</time>
+        {checked && <time datetime={checked.toISOString()}><strong>Checked:</strong> {longDate(checked)}</time>}
       </div></div>
     </div>
 
@@ -171,7 +177,7 @@ const howToLd = howTo ? {
       </div>
     )}
 
-    {videoId && (
+    {videoId && !videoBefore && (
       <div class="content-width">
         <YouTubeEmbed
           videoId={videoId}
@@ -208,13 +214,39 @@ const howToLd = howTo ? {
       <slot name="intro" />
       <slot />
 
+      {/* A guide whose answer should come first (a table of codes, say) names a heading with videoBefore. The
+          video is written here, hidden, and this script moves it to just before that heading while the page is
+          still loading. The spot is below the first screen, so nothing the reader is looking at moves. Without
+          the heading it stays here, at the end of the article. */}
+      {videoId && videoBefore && (
+        <>
+          <div class="post-video" data-video-before={videoBefore} hidden>
+            <YouTubeEmbed
+              videoId={videoId}
+              title={videoTitle || `${title}: Video Guide`}
+              description={description}
+              channelName={videoChannel}
+              channelUrl={videoChannelUrl}
+              uploadDate={videoUploadDate}
+              duration={videoDuration}
+            />
+          </div>
+          <script is:inline>
+            (function () {
+              var el = document.querySelector('[data-video-before]');
+              if (!el) return;
+              var target = document.getElementById(el.getAttribute('data-video-before'));
+              if (target && target.parentNode) target.parentNode.insertBefore(el, target);
+              el.hidden = false;
+            })();
+          </script>
+        </>
+      )}
+
 
       <!-- 1. Share -->
       <div class="share-box">
-        <div>
-          <h3 class="share-box__title">{shareTitle || (isGuide ? "Share this guide" : "Share this review")}</h3>
-          <p class="share-box__text">{shareText || (isGuide ? "Help other agents git gud." : "Know an agent who would want one?")}</p>
-        </div>
+        <h3 class="share-box__title">{shareTitle || (isGuide ? "Share this guide" : "Share this review")}</h3>
         <div class="share-box__actions">
           <a href={twitterShareUrl} target="_blank" rel="noopener noreferrer" class="btn btn--primary share-box__x">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
@@ -251,10 +283,10 @@ const howToLd = howTo ? {
       <nav class="explore-more" aria-label="Related Guides">
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Explore More</h2>
         <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-2);">
-          <li>Discover top-tier meta loadouts in our <a href="/builds/"><strong>Best Builds Tier List</strong></a></li>
-          <li>Browse every gear set bonus in the <a href="/database/gear-set-effects/"><strong>Gear Set Effects Database</strong></a></li>
-          <li>Stay updated with the latest <a href="/news/"><strong>Patch Notes and Breaking News</strong></a></li>
-          <li>Playing on a phone? See <a href="/guides/division-resurgence-controller-guide/"><strong>which controllers work with Resurgence</strong></a> and the <a href="/reviews/"><strong>gear and books we own</strong></a></li>
+          <li><a href="/builds/"><strong>Division Resurgence builds</strong></a> and the <a href="/tier-list/"><strong>build tier list</strong></a></li>
+          <li><a href="/database/gear-set-effects/"><strong>Gear Set Effects Database</strong></a></li>
+          <li><a href="/patch-notes/"><strong>Patch notes</strong></a> and <a href="/news/"><strong>news</strong></a></li>
+          <li><a href="/guides/division-resurgence-controller-guide/"><strong>Controllers that work with Resurgence</strong></a> and <a href="/reviews/"><strong>gear and book reviews</strong></a></li>
         </ul>
       </nav>
 

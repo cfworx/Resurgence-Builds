@@ -207,9 +207,42 @@ Event watch prompt (standalone, because each firing starts a fresh session):
 | New numbers from the `data` group (players, reviews, builds, Discord) | **Not post-worthy** on their own. Record them in `state.snapshots`; they can feed a monthly "state of the game" roundup. |
 | Streams, Shorts, a creator's take | **Not post-worthy** on their own. A creator transcript the owner shares is (see the last row). |
 | Owner-provided Reddit export | A **community roundup** in the "Reddit Highlights" series (see `src/content/news/reddit-weekly-highlights-october-24.md` for the format). Feature constructive, funny and useful posts; skip pure rants; link the threads. |
-| Owner-provided creator transcript with a build | A **build post** in `src/content/builds/` crediting the creator (see `misdirection-double-barrel-commando-build-tiktokandy.md`), names verified against `src/data/*.json`. Set `verified: false` (we haven't re-tested it), which shows a "Creator build" badge. |
+| Owner-provided creator transcript with a build | A **build post** in `src/content/builds/` crediting the creator (see `misdirection-double-barrel-commando-build-tiktokandy.md`), names verified against `src/data/*.json`. Set `verified: false` (a creator's build we documented, not one we ran), which shows a "Creator build" badge. Say where the numbers come from (his screens, his run) and don't add lines saying we haven't tested it (owner, December 9, 2026). |
 
 ---
+
+## 3b. Keep posting: a new post at least every 2 to 3 days (owner's call, December 6, 2026)
+
+Waiting for Ubisoft alone leaves the site quiet for days (December 2 to 5, 2026 had no new post while every run found
+"nothing new"). So every morning run also does this:
+
+1. **Is a post due?** Find the newest `publishDate` in `src/content/news/` and `src/content/guides/` (and the newest
+   `lastUpdated` of a new build in `src/content/builds/`). If it is **2 or more days old** (America/Los_Angeles), a post
+   is due today, even when the official sources had nothing.
+2. **Official news first.** If today's news is post-worthy (section 3), that is the post. When the news has its own
+   search value (an event with dates, a new mode, a new exotic, a test you register for), it gets **its own post**,
+   linked from the roundup, rather than only a paragraph added to an older post. Small facts still go into the post
+   that already covers them.
+3. **Otherwise, the backlog.** Take the first item in `automation/content-backlog.md` that is marked `ready` and write
+   it, following its notes. A backlog post uses only what the repo already holds: official sources already cited on
+   the site, `research/build-database/creator-readings.json` (credited and hedged the way the pages already do it),
+   `src/data/*.json`. Its pictures come from `research/screenshots/library/` or masters no other post uses (cut and
+   index them as CLAUDE.md says). If an item needs something we don't have yet, skip it and take the next one.
+4. **Each backlog post has to be worth its own page.** It answers a question players search for that no page answers
+   on its own yet, goes deeper than the paragraph that covers it today, and links both ways with the pages that touch
+   the topic. Never a rewrite of an existing page under a new title, never two pages for the same search. If you can't
+   meet that, skip the item and say why in the summary.
+5. **Mark it done.** Move the item to "Done" in the backlog with the date and the live link, in the same commit.
+6. **Keep the backlog full.** When a run, an interactive session or a new recording turns up a topic that fits, add it
+   as an item (marked `ready`, or `needs: <what>` when it waits on footage or a source). Fewer than 3 `ready` items left:
+   say so in the summary.
+7. **Ask for the footage that unlocks the rest.** For each `needs: footage` item, the summary lists what the owner
+   should look for in his daily YouTube lists (for example "a video titled with Hostile Nest or a nest's name"), or up to
+   three candidate videos with title, channel and link, from WebSearch results only (never open YouTube, never fetch a
+   transcript).
+
+The limit of 2 new posts per run (section 0) still holds: on a day with official news and a due post, the news post
+counts as the due post.
 
 ## 4. Writing the post
 
@@ -218,9 +251,15 @@ Event watch prompt (standalone, because each firing starts a fresh session):
   Guides: `publishDate` (first published, never changes) and `lastUpdated` (bump on material updates). A schema error breaks the build.
 - **Dates:** `publishDate`/`patchDate` = the day Ubisoft announced or released it (UTC date). Use `updatedDate` when you
   materially update an existing post (it shows "Updated" and feeds `dateModified` and the sitemap).
-- **Images:** in-game pictures only (CLAUDE.md), and no new image generation. You may reuse an existing in-game image from `public/images/` when it genuinely fits the
-  topic (for example `news/division-resurgence-server-hotfix-june-26-2026-hero.webp` for hotfix posts). Never reuse an
-  image whose text belongs to a different topic or that mocks Ubisoft. Otherwise omit `featuredImage`/`imageAlt`.
+- **Images:** in-game pictures only (CLAUDE.md), and no new image generation. **Every new post ships with a
+  `featuredImage`** (owner, December 11, 2026: a post without a picture looks broken in the Latest feed; any fitting
+  in-game picture will do). First choice: a frame in `research/screenshots/library/` that no post uses yet (its
+  README lists what each shows): copy it to `masters/<folder>/division-resurgence-<name>.webp`, run
+  `node scripts/build-post-images.mjs`, add the row to `research/screenshots/README.md` and fill in "Used on" in the
+  library index. Next: cut one from a recording in the session with `make_hero.py`. Last resort: reuse an existing
+  in-game image from `public/images/` that genuinely fits the topic (for example
+  `news/division-resurgence-server-hotfix-june-26-2026-hero.webp` for hotfix posts). Never reuse an image whose text
+  belongs to a different topic or that mocks Ubisoft.
 - **Quotes:** short verbatim quotes of official Ubisoft text are fine. Anything from press or creators: under 15 words.
 - **Callouts:** `> [!INFO] Title`, `> [!WARNING] Title`, `> [!DANGER] Title`.
 - **Internal links:** only to pages that exist (`ls src/content/*`, `src/pages`). Good targets: the latest patch notes,
@@ -329,6 +368,8 @@ End every run with a short summary for the owner (it goes to their phone, so kee
 2. **New since last run:** one line per source that had something new, and what you did with it.
 3. **Unverified leads:** claims seen only on non-official sites, and whether any official source confirms them yet.
 4. **Transcripts:** only when the owner shared transcripts or a list of new videos: what you did with them. Otherwise leave this line out.
+4b. **Cadence:** days since the last new post, whether one was due, and which backlog item you wrote (or why none).
+4c. **Videos to grab:** what the `needs: footage` backlog items are waiting for (section 3b, step 7).
 5. **Numbers:** today's Steam players, review summary and Discord members, with the change since the last snapshot.
 6. **Needs the owner:** sources that wouldn't load (and how many runs in a row), official Reddit posts to export,
    anything worth checking in game, and active sources that look like they've gone quiet or new ones worth adding.

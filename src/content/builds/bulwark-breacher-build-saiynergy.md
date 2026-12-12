@@ -38,7 +38,7 @@ faqs:
   - question: "What weapons does Saiynergy use on his Breacher?"
     answer: "Lightweight M4 (T2, Level 45) as the primary with Steady Hands and Medical Accuracy. First Wave Vector 45 ACP (T2, Level 44) as the secondary with Strained and Adaptation."
   - question: "Is Division Resurgence pay-to-win?"
-    answer: "Resurgence is free-to-play, and its premium currency, Phoenix Credits, buys Sealed Caches whose drop tables include gameplay items: the OS Protocol Cache can drop Death From Afar, and the Breacher and Juggernaut caches carry skill mod sets (Ubisoft publishes the odds; see our drop rates page). Everything in this build also drops from regular play. Spending can speed up the grind, but it cannot buy positioning, game sense, or the knowledge to stack the right talents. Your dad reflexes are still the bottleneck."
+    answer: "Resurgence is free-to-play, and Phoenix Credits buy Sealed Caches whose drop tables include gameplay items: the OS Protocol Cache can drop Death From Afar, and the Breacher and Juggernaut caches carry skill mod sets (Ubisoft publishes the odds; see our drop rates page). Everything in this build also drops from regular play. Spending can speed up the grind, but it cannot buy positioning, game sense, or the knowledge to stack the right talents. Your dad reflexes are still the bottleneck."
 loadout:
   statsFrom: "Saiynergy's sheet"
   stats:

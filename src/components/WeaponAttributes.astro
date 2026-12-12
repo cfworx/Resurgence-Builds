@@ -25,7 +25,8 @@ const attributes = [
   { label: 'RPM', value: rpm, hasBar: false },
   { label: 'Magazine', value: mag, hasBar: false },
   { label: 'Reload Speed', value: reloadSpeed, hasBar: false },
-  { label: 'Optimal Range', value: optimalRange, pct: getPct(parseNum(optimalRange), 100), hasBar: true },
+  // The game's own Optimal Range bar is full at 50 m (the M700's card) and just under half at 23 m.
+  { label: 'Optimal Range', value: optimalRange, pct: getPct(parseNum(optimalRange), 50), hasBar: true },
   { label: 'Movement Speed', value: movementSpeed, pct: getPct(parseNum(movementSpeed), 100), hasBar: true },
   { label: 'Accuracy', value: accuracy, pct: getPct(parseNum(accuracy), 100), hasBar: true },
   { label: 'Stability', value: stability, pct: getPct(parseNum(stability), 100), hasBar: true }

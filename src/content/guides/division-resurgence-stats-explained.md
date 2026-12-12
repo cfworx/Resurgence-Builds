@@ -57,6 +57,10 @@ AgentHuntzman calls the character Attributes screen "your best friend throughout
 ![SannoNYC's loadout stats in The Division Resurgence while he holds his Double Barrel shotgun: Power Score 26.32k, Firepower 2.68k, Toughness 498, Engineering 215, DPS 483.31k, Armor 11,614, Health 136,148](/images/guides/division-resurgence-stats-sheet-double-barrel-in-hand.webp "Double Barrel in hand: 11,614 Armor, 136,148 Health.")
 ![The same loadout while he holds his First Wave Vector 45 ACP: Power Score 26.32k, Firepower 2.80k, Toughness 521, Engineering 233, DPS 450.59k, Armor 13,194, Health 137,230](/images/guides/division-resurgence-stats-sheet-vector-in-hand.webp "Vector in hand: 13,194 Armor, 137,230 Health. Frames from his video.")
 
+A Signature Ability weapon counts as its own thing. In [GGReborn's Demolitionist run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=151s) his Health reads 150,976 with his Lightweight M4 out, 129,292 with his First Wave Vector 45 ACP out and 125,705 once the M32A1 Grenade Launcher is in his hands, lower than with either gun. More on that loadout in our [Demolitionist Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
+
+**Gear talents don't show on it.** [GGReborn's December 10 Attributes screen](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) adds up to the last decimal without them. Skill Radius reads 19.07%: Jackpot's 12% plus 7.07% from one of his skill mods, with no -10% from the Deep Focus on his body armor. Skill Duration reads 21.28%: Mechanical Expert's 9.6%, plus 4.73% and 3.75% from two skill mods and 3.2% from the receiver on the Vector in his hands, with no +28% from Deep Focus and no +20% from the Brainstorm on his backpack. So the sheet undersells a build that leans on body armor and backpack talents, and it hides their penalties too, like Deep Focus's -10% Skill Radius.
+
 By what they do, the stats fall into three groups:
 
 | Group | What's in it | Who should live here |
@@ -195,7 +199,7 @@ Weapons deal **Blast, Shredding or Piercing** damage, and enemies with colored a
 ## Gear tiers, item level and mods
 
 - **Tiers:** T0 (story gear), T1 (the main build tier) and T2 (endgame) are separate from rarity and level. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers where each drops.
-- **Item level:** your agent caps at 40, but gear can be upgraded up to 10 levels above you (AgentHuntzman), so item level 50 at 40. The last ten levels need purple Superior materials.
+- **Item level:** your agent caps at 40, but gear can be upgraded past you, to item level 50 at 40. Each item's upgrade screen shows the cap for your level ("Upgrade Cap"), and the Upgrade Station says it rises with Character Level. The last ten levels need purple Superior materials.
 - **Mods:** since Season 2 Phase 1, new weapon mods have their **main stat values increased by 100%** and **attribute bonus values reduced by 25%**, and their bonus pool includes Weapon Damage, Skill Intensity, Headshot Damage and Weapon and Skill Critical Damage. Gear mods gained Health, Armor, crit, multi-shot and skill rolls in the same patch. Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the details.
 - **Tactical Augmentation Modules** add the biggest late-game stat jumps, up to +100% Health and Armor on a gear piece by creator readings. See our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 
@@ -228,6 +232,8 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [SannoNYC: The Division Resurgence Vanguard Build (YouTube)](https://www.youtube.com/watch?v=RVgOTMB4B8o) (the sheet changing with the gun in hand; Performer II and Emergency Measures II; Close Quarters Menace at five of five)
 - [PYM GameCat: Tactical Pharma Build & Tactics (YouTube)](https://www.youtube.com/watch?v=-yH8RNiWBKQ) (Multitasking II at 0:22, Deep Focus II at 0:49)
 - [SannoNYC: The Division Resurgence Vanguard Build 2026 (YouTube)](https://www.youtube.com/watch?v=0c6ZAYPDsEE) (the same build later, with its full skill attributes at 0:25)
+- [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (Health with each gun and with the M32A1 launcher in hand, at 0:01, 2:31 and 2:41)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) (the Attributes screen at 3:38, with his gear, skill mod and weapon cards from 1:02 to 3:33)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)

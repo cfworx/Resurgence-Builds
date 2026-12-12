@@ -14,7 +14,7 @@ faqs:
   - question: "What should a beginner do first in Division Resurgence?"
     answer: "Pick one specialization and stick with it, learn which main stat it uses (Firepower, Toughness or Engineering), and stop upgrading every piece of gear that drops. AgentHuntzman says the game 'only truly starts at level 40,' so the early levels are for learning systems, not for spending every material you own. Your future self wants those purple materials. Listen to him."
   - question: "What is the max level in Division Resurgence?"
-    answer: "Level 40 for your agent. Gear goes higher: AgentHuntzman says you can upgrade items up to 10 levels above your own level, so at 40 your gear and weapons can reach item level 50. The last ten item levels need scarce purple Superior materials, which is why everyone tells you to save them."
+    answer: "Level 40 for your agent. Gear goes higher: at 40 your gear and weapons can be upgraded to item level 50. The Upgrade Station shows the cap for your level on every item and says it rises with Character Level; on a new account at level 2 it read 'Upgrade Cap: Level 3'. The last ten item levels need scarce purple Superior materials, which is why everyone tells you to save them."
   - question: "Can I change my specialization in Division Resurgence?"
     answer: "Yes. Ubisoft's August 5 PC launch release describes 'the flexibility to switch roles at any time,' and AgentHuntzman points out that the specialization screen has a reset button that refunds the credits and items you spent. What it can't give back is the upgrade materials and recalibrations you spent on gear for the old build, which is why creators warn against hopping every few days."
   - question: "Where can I see exact talent and gear set numbers in game?"
@@ -27,8 +27,8 @@ Welcome, agent. The Division Resurgence is Ubisoft's free-to-play Division game 
 
 This guide is the order of operations from level 1 to your first real build at level 40. It pulls together what creators who have played since launch wish they'd known, plus the official changes Ubisoft has made for new players since. Creator advice is labeled as theirs.
 
-> [!INFO] Update (October 2026)
-> Updated for Season 2 Phase 2: the easier opening missions, the end of the daily XP cap, Season 2's weapon roll changes and the new Tactical Augmentation Modules guide. Ubisoft extended Season 2 Phase 2 on October 21, so this is still the current phase.
+> [!INFO] Update (December 2026)
+> The first hour (the free rifle, the Upgrade Station, the solo or team choice), the new-player events, the six passes and the inventory counters now come from a new account recorded on December 6, after the [Winter Blossom update](/patch-notes/winter-blossom-update/). The rest of the page was last checked in October, for Season 2 Phase 2.
 
 ## The short version
 
@@ -41,13 +41,11 @@ This guide is the order of operations from level 1 to your first real build at l
 7. **Read the real numbers** in Agent Career, Build Database.
 8. **At 40, farm a Tier 1 set,** then Tier 2 and Tactical Augmentation Modules.
 
-The rest of this page explains each step and why.
-
 ## 1. Pick a specialization and commit
 
 There are five specializations: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each has two **Focuses**, talent trees that change how it plays: Field Medic can heal (Combat Medicine) or melt rooms with chemicals (Tactical Pharma), and Tech Operator can run attack drones (Offensive Operations) or healing and defensive drones (Aegis Operations). Ubisoft's 2023 preview said skill points you earn count toward both Focuses of a specialization, so trying the other Focus isn't a restart. Each specialization levels on its own, to 30, with 49 talent points to spend, going by the specialization screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a brand-new account, Portuguese client, our translation).
 
-The game gives you a hint of its own. The Change Specialization screen labels each one (Weapons Expert for the Vanguard, Explosives Expert for the Demolitionist, Drone Expert for the Tech Operator, Defense Expert for the Bulwark, Healing & Skills Expert for the Field Medic) and rates its difficulty out of five stars: 1 for the Tech Operator, 2 for the Demolitionist, 3 for the Vanguard and 3.5 for the Bulwark, on Porps's screen and [GGReborn's](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s). We haven't seen the Field Medic's stars.
+The game gives you a hint of its own. The Change Specialization screen labels each one (Weapons Expert for the Vanguard, Explosives Expert for the Demolitionist, Drone Expert for the Tech Operator, Defense Expert for the Bulwark, Healing & Skills Expert for the Field Medic) and rates its difficulty out of five stars: 1 for the Tech Operator, 2 for the Demolitionist, 3 for the Vanguard and 3.5 for the Bulwark, on Porps's screen and [GGReborn's](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s).
 
 Our [specialization guide](/guides/which-specialization-to-pick/) covers each one, and the [build tier list](/tier-list/) shows how players rank every build.
 
@@ -75,11 +73,25 @@ Gear drops constantly while you level, and almost all of it will be replaced. Ag
 - **Max it once,** up to your level cap for upgrades, then stop.
 - **Replace, don't polish.** Swap to new drops instead of feeding old ones.
 
-He also points out that you can upgrade gear and weapons **up to 10 levels above your own level**. At level 30, that means item level 40, which is a nice boost in the early stages if you do it once, on the set you're actually wearing.
+How far you can go is set by the game. Every item's upgrade screen shows an **Upgrade Cap**, and the Upgrade Station says it in one line: "The Equipment Level cap increases with Character Level." At level 40 the cap is item level 50, which is where AgentHuntzman's "10 levels above your own level" comes from. It starts much lower: a new account at character level 2 read "Upgrade Cap: Level 3" ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=684s)). Whatever your cap is, reaching it is a nice boost in the early stages if you do it once, on the set you're actually wearing.
 
-If you do over-upgrade, the damage is smaller than it looks: the upgrade screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) says dismantling a piece **returns 90% of the materials** spent upgrading it. You still lose a tenth, so the rule stands, but a piece you outgrow isn't a write-off.
+If you do over-upgrade, the damage is smaller than it looks. The upgrade screen says so itself: "Dismantling returns 90% of the materials used for equipment upgrades." You still lose a tenth, so the rule stands, but a piece you outgrow isn't a write-off.
 
 Credits are the other early bottleneck. In his April 12 build video he called running out of credits "the easiest thing to happen," and the habits from his April 19 credits video still hold: repeat missions, dismantle (don't sell) gear a build of yours could use, for the components, and sell the white junk. Our [endgame tips](/guides/division-resurgence-endgame-tips/) have his full list.
+
+### The first hour: a free rifle and your first upgrade
+
+After the opening mission, Chinatown Rescue, the tutorial walks you through both systems. On a new account in December 2026 ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=620s), a Demolitionist) it went like this:
+
+1. **Talk to the JTF Quartermaster** ("Acquire a higher quality Weapon"). He sells one blue Military 416 for 0 credits, a better copy of the rifle that agent started with, and it comes with a talent: **Target Acquisition**, +2.50% Incoming Damage for 5 seconds on an enemy you hit 5 times in a row, up to 3 stacks.
+2. **Upgrade it at the Equipment Improvement Station.** Level 1 to 2 cost 120 credits and one metal material.
+3. **Talk to Agent Kelly** for the briefing that starts Main Mission 2. The game then asks whether to launch it solo or matchmake a team ("Solo Start" or "Team Matchmaking"), and warns: "you cannot change this after starting the Mission."
+
+![The blue Military 416 from the tutorial on its Blueprint screen in The Division Resurgence: Level 2, T0, Power Score 385, Blast Damage 126, RPM 750, MAG 30 and the talent Target Acquisition](/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition.webp "The tutorial's blue Military 416 after one upgrade: Level 2, 750 RPM, a 30-round magazine and Target Acquisition.")
+
+Equipping the new rifle brings up the **Transfer Equipment Mods** prompt: "The mods on the old equipment can be transferred to the new equipment." Pick "Change equipment and transfer mods" and they move across, so you don't have to strip the old piece by hand. The same prompt shows up when you swap gear.
+
+That rifle is also an oddity. Target Acquisition isn't one of the 18 talents a [Military 416](/database/weapons/military-416/) can roll, so the tutorial copy is the only one we know of that has it.
 
 ## 4. Levels 30 to 40: save the purple materials
 
@@ -111,14 +123,19 @@ Every weapon model has a proficiency track in the **Armory**, with challenges li
 
 ## 9. Claim the new-player events
 
-Open **Events** from the main menu early. On [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c), a brand-new account (Portuguese client, our translation), the Event Center listed:
+Open **Events** from the agent menu early. On a new account in December 2026 ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=525s)), the Events Center listed four:
 
-- **An Agent's Journey:** steps through the prologue and the systems it unlocks.
-- **Rookie Agent Training:** 14 days of daily tasks, with reward chests at 20, 40, 60, 80 and 100 points.
-- **Agents Reporting In:** an 8-day login calendar (metal components, an emote, a weapon sight, a normal SHD Key and Phoenix Credits among the rewards), ending with an outfit on day 8 ("Desfile da Marinha," roughly Navy Parade).
-- **First Premium Credits purchase** and a **purchase bonus** event, which are the paid ones.
+- **An Agent's Journey.** In the game's words: "This Event tracks your progression towards unlocking the full NYC open world and other major game features, and rewards you at each step." The first steps are the three prologue missions (Chinatown Rescue, Wall Street Woes and one the card calls "Freedom and Liberty for all"), then **Open World Access** for leaving the Base of Operations.
+- **New Agent Training.** On [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a Portuguese client, our translation) it was 14 days of daily tasks (October 26 to November 9 on his account), with reward chests at 20, 40, 60, 80 and 100 points.
+- **Premium Credits First Purchase** and **Purchase Bonus Redeem**, which are the paid ones.
 
-His Rookie Agent Training ran October 26 to November 9, which fits events that start with a new account, though we haven't confirmed how Ubisoft schedules them, and the English names may differ from our translations. The **Agent Manual** in the same menu sets out early goals in seven phases, like unlocking the hideout and equipping level 12 gear.
+![The Events Center on a new account in The Division Resurgence: An Agent's Journey, with cards for Prologue Act 1 (Chinatown Rescue), Prologue Act 2 (Wall Street Woes), Prologue Act 3 and Open World Access, and the event list An Agent's Journey, Premium Credits First Purchase, New Agent Training and Purchase Bonus Redeem](/images/guides/division-resurgence-events-center-an-agents-journey.webp "The Events Center on a new account: An Agent's Journey and the three other events.")
+
+Logging in also opens **Agents Reporting for Duty**, an 8-day login event: metal components on day 1, an emote on day 2, an ACOG Scope (4x) on day 3, a Regular SHD Key on day 4, 160 Phoenix Credits on day 5 and the **Navy parade** outfit on day 8. It showed 20 days left on that account.
+
+The **Agent Manual** in the same menu sets out early goals in seven phases, like unlocking the hideout and equipping level 12 gear.
+
+While you're in the menus, open **Classified Ops Pass** too. Since Winter Blossom all six passes are open at once and none of them expires, and on that new account each one started at level 1 with **2,500 Basic Credits** waiting on the free track: 15,000 credits for six clicks, at a point when an upgrade costs 120. What the passes hold is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/) and [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 
 ## 10. Join a clan at level 10
 
@@ -126,11 +143,15 @@ Clans unlock at **level 10**, per Ubisoft's Help Center, and they're a progressi
 
 ## 11. Lock what you want to keep
 
-TikTokAndy had a scare in his September 16 Dark Zone video when he switched back from a healer test build and couldn't find his Fury Strike pieces, and his reminder is worth repeating: if you delete gear in this game, there's no getting it back. He locks everything he's using. Do the same for the pieces you're wearing and anything you might want later. Space runs out faster than you'd think: on a brand-new account the counters read **150** gear pieces, **400** mods and **300** OS Protocols ([Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c)), and some veteran accounts we've seen show 180 gear slots ([details](/news/inventory-expansion-planned/)). While you're in the inventory, empty your **stash** every session: TikTokAndy says stash items are deleted after 48 hours if you don't collect them. We haven't verified that timer (a player's report on Ubisoft's bug tracker does describe a stash package about to expire), but checking the stash costs nothing.
+TikTokAndy had a scare in his September 16 Dark Zone video when he switched back from a healer test build and couldn't find his Fury Strike pieces, and his reminder is worth repeating: if you delete gear in this game, there's no getting it back. He locks everything he's using. Do the same for the pieces you're wearing and anything you might want later. You have more room than you used to: since the Winter Blossom update on December 1, a new account's counters read **300** equipment and **700** mods (3/300 and 0/700 on [TeleKey's new account](https://www.youtube.com/watch?v=BwUHynx-D_k&t=640s)), up from 150 and 400, and the Warden Field Supplies pack adds 30 equipment slots ([details](/news/inventory-expansion-planned/)). It still fills up. While you're in the inventory, empty your **stash** every session: TikTokAndy says stash items are deleted after 48 hours if you don't collect them, and the game's Packages screen shows the clock: a "Dropped Items" package ten hours old read "Expiration Time: 2 day(s)" in [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s). Checking the stash costs nothing.
 
 ## 12. Recalibrate one slot per piece
 
-Recalibration rerolls one talent or attribute bonus on a piece of gear. The game's tutorial on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) lays out the rules (Portuguese client, our translation):
+Recalibration rerolls one talent or attribute bonus on a piece of gear, and it unlocks at **character level 20**. Until then the Upgrade Station shows it locked:
+
+![The Upgrade Station in The Division Resurgence's Base of Operations: a Recalibration card locked with the line 'Recalibration is available at Character Level 20' and the text 'Recalibration allows you to reroll a Bonus or Talent of a piece of Equipment', beside an Upgrade card that reads 'The Equipment Level cap increases with Character Level'](/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20.webp "The Upgrade Station on a level 2 account: recalibration is locked until character level 20.")
+
+The game's tutorial on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) lays out the rules (Portuguese client, our translation):
 
 - The piece has to meet a minimum quality ("advanced" or better, in that client's wording).
 - You pick one talent or attribute bonus, and **only one attribute per piece can be recalibrated**.
@@ -196,10 +217,12 @@ These come from AgentHuntzman's May video on endgame mistakes and GGReborn's Sep
 - [GGReborn: Why Your Division Resurgence Gear Build Is Failing You (YouTube, September 29, 2026)](https://www.youtube.com/watch?v=wFqepeXdCTs)
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw) (the Change Specialization screen at 1:10, the Core Attributes popup at 1:37)
-- [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (specialization levels, the dismantle refund, inventory counters, new-player events, the recalibration tutorial)
+- [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (specialization levels, New Agent Training, the recalibration tutorial)
+- [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: the Events Center at 8:45, the login event at 8:53, the JTF Quartermaster at 10:18, the Upgrade Station at 11:19, the six passes at 11:51, the dismantle refund at 13:04, the Main Mission 2 prompt at 14:08)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (Focuses, damage types, the Armory)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft Help Center: Clan section](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/540-clan/?p=all)
 - [Ubisoft press release via Game Developer: The Division Resurgence is now available on PC via Ubisoft Connect and Steam (August 5, 2026)](https://www.gamedeveloper.com/press-release/tom-clancy-s-the-division-resurgence-is-now-available-on-pc-via-ubisoft-connect-and-steam)
 - [Steam: The Division Resurgence news (official announcements)](https://store.steampowered.com/news/app/3749720)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s) (the Packages screen at 12:48)

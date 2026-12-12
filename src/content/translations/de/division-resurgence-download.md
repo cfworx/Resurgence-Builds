@@ -33,7 +33,7 @@ faqs:
   - question: >-
       In welchen Ländern ist The Division Resurgence nicht verfügbar?
     answer: >-
-      Laut Ubisofts Pressemitteilung zum Launch vom 30. März 2026 war das Spiel in Belarus, China, Kuba, Iran, Russland, Sudan und Vietnam nicht verfügbar. Dass Ubisoft seitdem eine Änderung dieser Liste angekündigt hätte, haben wir nicht gesehen.
+      Laut Ubisofts Pressemitteilung zum Launch vom 30. März 2026 war das Spiel in Belarus, China, Kuba, Iran, Russland, Sudan und Vietnam nicht verfügbar.
 sources:
   - >-
     <a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: Spielseite von The Division Resurgence</a> (die Store-Links), abgerufen am 16. November 2026
@@ -83,7 +83,7 @@ Die Suchergebnisse für „The Division Resurgence APK“ sind Seiten von Dritta
 
 ## Länder, in denen das Spiel nicht erschienen ist
 
-Ubisofts Pressemitteilung zum Launch (30. März 2026) nannte das Spiel weltweit verfügbar, mit einer Fußnote: "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam." (Nicht verfügbar in Belarus, China, Kuba, Iran, Russland, Sudan und Vietnam.) Dass Ubisoft eine Änderung dieser Liste angekündigt hätte, haben wir nicht gesehen.
+Ubisofts Pressemitteilung zum Launch (30. März 2026) nannte das Spiel weltweit verfügbar, mit einer Fußnote: "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam." (Nicht verfügbar in Belarus, China, Kuba, Iran, Russland, Sudan und Vietnam.)
 
 Überall sonst ist vor allem wichtig, dass die Server regional sind. Du kannst den Server wechseln, aber Charaktere und Käufe bleiben auf dem Server, auf dem sie entstanden sind. Wähle also denselben wie deine Freunde, bevor du loslegst. Unser [Guide zu Konten und Servern](/guides/division-resurgence-account-server-guide/) (auf Englisch) erklärt das.
 

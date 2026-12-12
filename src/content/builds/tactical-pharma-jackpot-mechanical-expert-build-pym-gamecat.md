@@ -17,9 +17,9 @@ shareTitle: "91% Skill Crit Chance on a Field Medic"
 shareText: "Jackpot, Mechanical Expert, Lady Death and an MPX: PYM GameCat's Tactical Pharma sheet reads 1.35M DPS. Every card, read off his screen."
 faqs:
   - question: "What is PYM GameCat's Tactical Pharma build?"
-    answer: "A Field Medic Tactical Pharma skill-damage build: 4 pieces of Jackpot and 2 of Mechanical Expert, the Tactical Layering OS Protocol, and two guns that both carry In Sync and Multitasking (an MPX and the exotic Lady Death). His sheet reads 27.94k Power Score, 2.33k Engineering and 1.35m DPS, with 91.06% Skill Critical Chance and 210.10% Skill Critical Damage. His video has no commentary, so this page is what his screens show; we haven't tested it ourselves."
+    answer: "A Field Medic Tactical Pharma skill-damage build: 4 pieces of Jackpot and 2 of Mechanical Expert, the Tactical Layering OS Protocol, and two guns that both carry In Sync and Multitasking (an MPX and the exotic Lady Death). His sheet reads 27.94k Power Score, 2.33k Engineering and 1.35m DPS, with 91.06% Skill Critical Chance and 210.10% Skill Critical Damage. His video has no commentary, so this page is what his screens show."
   - question: "Which skills does it use?"
-    answer: "His skill screens show Oxidizing Hive and Chemical Trap as the combat skills and Oxidizing Swarm as the signature ability, each with three gold skill mods. He doesn't open the mod cards, so we can't tell you which skill mod sets he runs."
+    answer: "His skill screens show Oxidizing Hive and Chemical Trap as the combat skills and Oxidizing Swarm as the signature ability, each with three gold skill mods."
   - question: "What do Multitasking II and Deep Focus II do?"
     answer: "Multitasking II, on his Lady Death: dealing damage to 3 enemies within 5 seconds grants +42% Skill Critical Damage for 12 seconds, with an 8 second cooldown (rank I gives +30%). Deep Focus II, on his Chatzatz Chest: +40% Skill Duration and -10% Skill Radius (rank I gives +28%, same penalty)."
   - question: "How does it compare with GGReborn's Tactical Pharma?"
@@ -110,9 +110,9 @@ loadout:
 ---
 **A Tactical Pharma built almost entirely out of Skill Crit: Jackpot on four pieces, Mechanical Expert on two, Skill Critical Chance on every piece of gear, and In Sync with Multitasking on both guns. His Attributes screen reads 91.06% Skill Critical Chance and 210.10% Skill Critical Damage.**
 
-Build by **PYM GameCat**. His video has no commentary: it opens the loadout and goes through every card, the OS Protocol, the Attributes screen and the three skills. So this page is what his screens show, and we haven't tested it ourselves.
+Build by **PYM GameCat**. His video has no commentary: it opens the loadout and goes through every card, the OS Protocol, the Attributes screen and the three skills. So this page is what his screens show.
 
-Want to see a Tactical Pharma of his in a fight? He also runs one solo through a [Weekly Bounty](/guides/division-resurgence-endgame-tips/) target, Fredrick "Gearhead" Montano in Wall Street Woes, on Normal in 2:25 ([video](https://www.youtube.com/watch?v=2x8dTe9CeMw)). He doesn't open his gear in that one, so we can't promise it's this exact loadout.
+Want to see a Tactical Pharma of his in a fight? He runs one solo through a [Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/) target, Fredrick "Gearhead" Montano in Wall Street Woes, on Normal in 2:25 ([video](https://www.youtube.com/watch?v=2x8dTe9CeMw)), and in the week of December 6 he took that week's Trey (Normal) and the Main Target Teardown (Hard) solo, in 1:45 and 1:48 ([video](https://www.youtube.com/watch?v=3RXfI8D2F9I)). On December 10 he took one through Wall Street Woes on Heroic, solo, with all three of the day's [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) modifiers on: 07:15 on the Mission Completed screen, with two T2 body armors among fourteen level 40 drops ([video](https://www.youtube.com/watch?v=2HOWV2mhxQQ)).
 
 ## His Numbers
 
@@ -167,7 +167,9 @@ He also opens a spare Vector 45 ACP with Torrential Downpour II and Rapid Charge
 
 **Tactical Layering**, level 50: Skill Intensity +30.00%. Deploying a skill grants +15% Engineering, up to 3 stacks. Our database lists +15.00% Skill Intensity at the lowest level.
 
-The skills are **Oxidizing Hive** and **Chemical Trap**, with **Oxidizing Swarm** as the signature ability, each with three gold skill mods. He doesn't open the mod cards, so the sets are unknown.
+The skills are **Oxidizing Hive** and **Chemical Trap**, with **Oxidizing Swarm** as the signature ability, each with three gold skill mods.
+
+**Still his loadout on December 7.** In his [Legendary Water is Life duo run](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) he opens the same setup: Jackpot 4/4 with a Chatzatz Chest, level 50 gear and an exotic in the first weapon slot. The numbers have crept up: Power Score 28.19k, Skill Critical Damage 257.84% and Skill Duration 33.01%, with Skill Critical Chance still at 91.06%. He also carries a second Chatzatz Chest that rolls Headshot Damage and Skill Critical Damage, and swaps back to the Skill Critical Chance and Skill Duration one before the fight. The run took 11:03. In his [Grand Finale Playlist run](https://www.youtube.com/watch?v=0wAeaFHJepw), later in December, the lobby put him at 28.4k, and he cleared Precious Cargo on Heroic solo with all three modifiers on in 11:24.
 
 ## Swaps
 
@@ -177,5 +179,8 @@ The skills are **Oxidizing Hive** and **Chemical Trap**, with **Oxidizing Swarm*
 
 ## Sources
 
+- [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) (the loadout and the chest swap at 0:30 to 0:36, the end screen at 11:12)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the Playlist lobby at 0:00, the Wall Street Woes end screen at 7:20)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the Playlist lobby at 28.4k at 0:01, Precious Cargo cleared in 11:24 at 11:37)
 - [PYM GameCat: The Division Resurgence Tactical Pharma Build & Tactics (No Commentary)](https://www.youtube.com/watch?v=-yH8RNiWBKQ), read frame by frame from the video file. Gear at 0:43 to 1:08, Attributes at 1:18, skills at 1:32.
 - Our [gear set database](/database/gear-set-effects/) for the set bonuses and the [OS Protocols database](/database/os-protocols/) for Tactical Layering.

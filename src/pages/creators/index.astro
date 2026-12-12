@@ -40,16 +40,12 @@ const itemListLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} breadcrumbs={breadcrumbItems} jsonLd={itemListLd} noAds>
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbItems} jsonLd={itemListLd}>
   <div class="container section">
     <Breadcrumbs items={breadcrumbItems} />
     <SectionTag label="Creators" />
     <h1 class="heading-accent">The Creators Behind the Builds</h1>
-    <p class="cr-lede">
-      {credited} of the {builds.length} builds on this site came from {rows.length} creators and players. Each one is
-      named on the build page, with a link to the video it came from. Their performance numbers are theirs; we check
-      every piece of the loadout against the game's own roll lists before it goes up.
-    </p>
+    <p class="cr-lede">{credited} of the {builds.length} builds on this site came from {rows.length} creators and players.</p>
 
     <div class="cr-grid">
       {rows.map((c) => (

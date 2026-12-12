@@ -1480,5 +1480,69 @@
    1569
   ],
   "bar": false
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-ambushed-mission-engineer-moss-workshop.webp",
+  "video": "The_Division_Resurgence_-__NEW_MISSION__AMBUSHED___I_DIDN_T_EXPECT_THIS____2vph3yoXPsA___1_.mp4",
+  "t": 178,
+  "crop": [
+   180,
+   0,
+   1580
+  ],
+  "bar": false,
+  "clear": [
+   [
+    928,
+    504,
+    996,
+    572
+   ],
+   [
+    1690,
+    20,
+    1766,
+    112
+   ]
+  ],
+  "title": "Ambushed",
+  "subtitle": "Winter Blossom main mission",
+  "align": "left",
+  "titleY": 0.56
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-weekly-bounties-frag-man-burning-street.webp",
+  "video": "Weekly_Bounties_Week_2_Boss__2_Take_down_Frag_Man_Tactical_Layering_The_Division_Resurgence__1btCgxIIlrY_.mp4",
+  "t": 174.6,
+  "crop": [
+   410,
+   100,
+   1136
+  ],
+  "hud": [
+   [
+    912,
+    500,
+    1030,
+    580,
+    "white"
+   ]
+  ],
+  "title": "Weekly Bounties",
+  "subtitle": "Targets, weaknesses and loot",
+  "align": "right",
+  "titleY": 0.47,
+  "bar": false
+ },
+ {
+  "out": "research/screenshots/masters/guides/division-resurgence-world-events-daily-quests-tab.webp",
+  "video": "Weekly_Bounties_Week_3_Boss__3-4_Trey___Teardown_Tactical_Layering_The_Division_Resurgence__3RXfI8D2F9I_.mp4",
+  "t": 124.85,
+  "crop": [
+   37,
+   112,
+   1844
+  ],
+  "bar": false
  }
 ]

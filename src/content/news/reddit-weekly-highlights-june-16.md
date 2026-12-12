@@ -11,7 +11,7 @@ shareTitle: "Share the chaos"
 shareText: "The 10 best Reddit posts from the last 19 days of Division Resurgence. Fly Boi alone is worth the click."
 faqs:
   - question: "How do I open locked crates in Division Resurgence?"
-    answer: "Honest answer: we haven't found an official explanation for world crates that refuse to open, and the Reddit thread split between 'needs a key', 'tied to a side mission you haven't done' and 'bugged' without anyone confirming which. If a crate never shows an interact prompt, report it on Ubisoft's official bug reporter with a screenshot and the location. Then walk away with your dignity, which is more than the crate has."
+    answer: "Two kinds of crate can lock you out. Encrypted crates need a four-digit code from a clue, and every one is in our safe codes guide. SHD crates only need reaching, but one in a Chelsea courtyard sits behind blue barriers that players have reported block the climb since April (crate 12 in our SHD crate guide). If a crate never shows an interact prompt, report it on Ubisoft's official bug reporter with a screenshot and the location. Then walk away with your dignity, which is more than the crate has."
   - question: "What are the red pillars of light in the Dark Zone?"
     answer: "Going by the community replies, they flag landmark activity: a red beam means enemies or other agents are fighting at that Dark Zone landmark right now. Ubisoft hasn't documented it, so treat that as the community's best read. Useful when you want to find action. Even more useful when you want to avoid it."
   - question: "How do I get titles like SHD Recruiter in Division Resurgence?"

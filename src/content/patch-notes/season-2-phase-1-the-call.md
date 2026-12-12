@@ -70,7 +70,7 @@ Launch day also brought free SHD Keys for everyone, a wishlist-goal reward, Twit
 
 ### Other additions
 
-- **Weekly Bounty refresh:** new Weekly Bounty mission sets, with rewards and progression adjusted for the new season.
+- **Weekly Bounty refresh:** new Weekly Bounty mission sets, with rewards and progression adjusted for the new season. How they work now is in our [Weekly Bounties guide](/guides/division-resurgence-weekly-bounties-guide/).
 - **SHD Keys in weekly rewards:** both SHD Keys and Exclusive SHD Keys were added to Weekly Rewards.
 - **More pass XP:** Weekly Rewards now give more Classified Ops Pass XP.
 - **Dark Zone vendor:** added The Bighorn Tactical Augmentation Module, the **Scorpio** exotic weapon, and one more Exotic Weapon Enhancement Kit.

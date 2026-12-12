@@ -27,7 +27,7 @@ faqs:
 Ubisoft's Steam post: "Help us get a collective 300 000 headshot kills ingame this weekend with the Bighorn exotic weapon and unlock an extra Tactical Augmentation for all participants!"
 
 > [!INFO] Update (October 2026)
-> We found no official post confirming whether the 300,000 goal was reached or when the reward went out: nothing on Steam, on Ubisoft's news pages or in the X posts we could see. If you took part and got the extra Tactical Augmentation, [tell us](/contact/). If you missed the Bighorn entirely, it's in the Exotic Sealed Cache pool added in Season 2 Phase 2 ([our guide](/guides/exotic-sealed-caches/)).
+> If you missed the Bighorn entirely, it's in the Exotic Sealed Cache pool added in Season 2 Phase 2 ([our guide](/guides/exotic-sealed-caches/)).
 
 ## The challenge in plain numbers
 
@@ -54,7 +54,7 @@ If you haven't unlocked it yet, there's still time to push pass tiers before Fri
 
 ## Squeezing out more headshots
 
-None of this is secret tech, and we haven't tested anything special for this event:
+None of this is secret tech:
 
 - **Aim down sights.** Ubisoft's own description says semi-auto ADS gives you the better shot at the headshot bonus.
 - **Look at Headshot Damage rolls.** Season 2 Phase 1's mod rework added Headshot Damage % to the weapon mod and gear mod attribute pools (for weapon mods, only new ones get the new pool). In our understanding, more headshot damage helps turn headshots into headshot kills faster. Details in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).

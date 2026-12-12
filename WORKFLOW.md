@@ -195,10 +195,12 @@ Before publishing ANY post (build, guide, or news), every item below must be che
 
 - [ ] **`title`** - Under 45 characters (site appends " · Resurgence Builds" automatically)
 - [ ] **`description`** - Under 150 characters, keyword-rich
+- [ ] **`reviewed`** (guides, optional) - The day the whole guide was re-checked and brought up to date, when that is later than `lastUpdated`. Editing never changes `lastUpdated` (CLAUDE.md), so this is how a re-checked guide says so: the page shows "Checked: <date>" and search engines get it as the modified date. It changes no list order. Only set it after a real, full check.
+- [ ] **`videoBefore`** (guides, optional) - The id of a heading. The video then sits right before that heading instead of above the article, for guides whose answer (a table of codes, say) should be the first thing on the page.
 - [ ] **`featuredImage`** - Path to image in `/public/images/`, filename uses keyword-dashes (e.g., `division-resurgence-vanguard-scout-build.png`)
 - [ ] **`imageAlt`** - Descriptive alt text with keywords (for AI parsers and image search)
 - [ ] **`shareTitle`** - Short, punchy title for X/Reddit share cards
-- [ ] **`shareText`** - One sentence that makes people click (shows under the card title on X)
+- [ ] **`shareText`** - Guides: the text of the post the "Share on X" button writes. It is not shown on the page.
 - [ ] **`faqs`** - At minimum 3 FAQ entries, maximum 6. Every FAQ must:
   - Hit a primary search keyword in the question
   - Be genuinely funny (our audience is middle-aged male gamers with edgy humor)
@@ -211,7 +213,7 @@ Before publishing ANY post (build, guide, or news), every item below must be che
 - [ ] **`plannerHash`** - URL parameter string for the "Open in Build Planner" button. It must match `loadout` (same weapons, same set in every slot): `npm run build` stops if it doesn't, or if any roll isn't one the game allows.
 - [ ] **Tier list** - Nothing to do: every build page gets the "How would you rank this build?" vote, and the build shows up as Unranked on the tier list until readers vote (VOTES.md).
 - [ ] **`videoUploadDate`** - The video's upload time as YouTube's page lists it, with its time zone (`2026-10-16T04:00:15-07:00`). When only the day is known, use noon UTC on it (`2026-10-31T12:00:00Z`). A bare date makes Search Console flag the video markup ("missing a timezone", "invalid datetime value"), so `npm run build` stops on one.
-- [ ] **`verified: false`** - Set this on a creator's build we documented from their videos but haven't re-tested ourselves. It swaps the green "Verified" badge for a "Creator build" badge and labels it as a creator build on database pages.
+- [ ] **`verified: false`** - Set this on a creator's build we documented from their videos rather than ran ourselves. On the page, say where the numbers come from and leave out "we haven't tested it" lines (owner, December 9, 2026). It swaps the green "Verified" badge for a "Creator build" badge and labels it as a creator build on database pages.
 - [ ] **`original: true`** (with `verified: false`) - Our own design, put together from the Build-Making Database instead of documented from a creator. It shows an "Original build" badge instead of "Creator build". Every gun, chest and backpack in it must pass the planner's roll checks. Keep it visual (the `loadout` panel, synergy cards, stat tiles, swap cards; see `super-spreader-scorpio-field-grenadier-build.md`), and keep any caveat short and inline, in an FAQ answer or a hedged line: Cory had the closing list of things to check in game taken off Super Spreader. Cory doesn't want these titled or labeled "theorycraft". When RapidF5 has played it, add his results and drop `verified: false`. Players rank it on the tier list like every other build.
 - [ ] **`specialization`** - Must match one of: Demolitionist, Tech Operator, Bulwark, Vanguard, Field Medic
 - [ ] **`playstyle`** - Must match one of: DPS, Tank, Support, Hybrid, Solo

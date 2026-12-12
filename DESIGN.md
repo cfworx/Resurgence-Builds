@@ -104,7 +104,7 @@ screenshots in phone emulation are misleading).
   for labels. Inter is gone. The Build Planner keeps Rajdhani for its game-style numbers.
 - One filter look everywhere, defined once in `global.css` (`.filter-btn`, `.ab-filter__btn`, `.tfilter`,
   `.ti-sort__btn`, `.ti-filter__btn`): square mono buttons, 44px tall. Set `--filter-color` on a button to
-  tint its selected state. Don't restyle these in page styles.
+  tint its selected state. Don't restyle these in page styles (the home feed's phone row is the one exception, below).
 - Builds page: one wrapped filter row. No separate "Class hubs" row; picking a class shows that class's
   guide link under the filters. Since November 26, 2026 the chips work in two groups (mode, class: one pick each, tap
   again to clear, All clears everything), and under them sit three selects (Role, Patch, Sort: newest or top rated by
@@ -120,10 +120,15 @@ screenshots in phone emulation are misleading).
 - General answers (how to get a weapon, which attributes to roll, where OS Protocols come from) live once, in the
   FAQ of that section's index page. Index FAQs have the anchor `#faq`; entry pages link to it.
 - An empty section isn't shown: no "no builds mention it yet" lines.
-- Ads only run on pages with enough of our own content: not on noindexed pages, not on tag archives (lists of
-  links), not on OS Protocol or weapon talent cards. Templates pass `noAds` to `BaseLayout`. Check 7 in
+- Ads run on every page of ours that has content (owner's call, December 5, 2026): build posts, guides, news,
+  database cards, the Build Planner, creator pages, translations and the info pages. They stay off only where
+  Google's publisher policies rule ads out, since Mediavine serves Google ads: pages kept out of search (the
+  404 among them), lists of links (tag archives, the HTML sitemap, the language hubs, which pass `noAds` to
+  `BaseLayout`) and near-empty pages. Ads don't hurt Google rankings on their own; what Google punishes is ads
+  that crowd out content or cover the screen, which Journey's own settings keep in check. Check 7 in
   `scripts/audit-indexation.mjs` (part of `npm run build`) fails the build when a noindexed page or a page under
-  300 words loads the ad script.
+  120 words loads the ad script.
+- The Build Planner's pinned score bar and toast sit on `--ad-bottom`, above the ad banner.
 
 ## Ads: Journey by Mediavine, November 15, 2026
 
@@ -164,9 +169,15 @@ screenshots in phone emulation are misleading).
 - Journey's rules (its help center): in-content ads are for posts with long-form content, and there is no
   manual placement. We follow that: the class goes on articles, not on the home page, list pages or the
   database index. Those pages still get the bottom banner and the video player.
-- No ad script at all, on purpose: pages kept out of search, tag archives, the short database cards (OS
-  Protocols, weapon talents) and the Build Planner. The planner's score bar, pickers and payout card all live
-  at the bottom of the screen where the banner goes; giving it ads means reworking those first.
+- No ad script at all, on purpose: pages kept out of search, tag archives, the HTML sitemap and the language
+  hubs (Google's rules, see above). Since December 5, 2026 the Build Planner and the short database cards carry
+  ads too; the planner's score bar, toast and phone status bar sit on `--ad-bottom`, above the banner.
+- Journey's live settings (read from `scripts.scriptwrapper.com/tags/<site id>.json`, December 5, 2026):
+  `content_selector` `.build-article`, `sidebar_btf_selector` `.build-main > .lom > .lom__card`, in-content
+  density 20% of the article on desktop and 28% on phones, interstitials off on both. No leaderboard, sidebar_atf,
+  comments or feed selector is set, so list pages (home, /builds/, /guides/, /news/, /database/) get only the
+  banner and the video player. Feed ads on those pages would be a setting on Journey's side (their card grids are
+  `.grid.grid--3` and `.db-index-grid`); ask Journey support before changing any markup for it.
 - One ad unit can be switched off on one page with `data-blocklist-<unit>="1"` on the settings element below
   (units: `adhesion-mobile`, `adhesion-desktop`, `content-mobile`, `content-desktop`, `sidebar-btf`,
   `universal-player-mobile`, `universal-player-desktop`).
@@ -203,9 +214,17 @@ screenshots in phone emulation are misleading).
   made room for "Interactive Map" in full, the same name as in the phone menu. Guides is a dropdown (All Guides, Redeem
   Codes, Safe Codes and the most-read guides) and Database starts with Database Home. The gap is 20px and labels
   cannot wrap: measure at 1152px wide before adding or lengthening an item.
-- The home page, top to bottom: hero (Browse Builds, Build Planner, Interactive Map), the Live now strip, one row of
-  tool links (tier lists, OS Protocols, database, codes, drop rates), then the Latest feed. The feed carries the newest
-  36 posts plus the newest 9 of each filter, with links to every section for older posts (it used to carry all of
-  them: 113 cards and 305 KB of HTML).
-- The home page keeps reviews out of the Latest feed and shows three of them in their own row below it, with links to
-  the controller guide, the gift guide and the books-in-order guide.
+- The home page, top to bottom: hero (Browse Builds, Build Planner, Interactive Map), the Live now strip, six tool
+  links (Build Tier List, Class Tier List, Redeem Codes, Safe Codes, Database, Drop Rates: two to a row on phones, three
+  from 560px), the Latest feed, the Gear and Book Reviews row, the FAQ and the footer. The Quick Links block above the
+  footer (`RelatedHub`) is left off the home page, since the tool grid already carries those links. That layout is the
+  owner's, December 12, 2026: it took the phone page from 12 screens to about 5. The feed carries the newest 36 posts
+  plus the newest 9 of each filter, with links to every section for older posts (it used to carry all of them: 113
+  cards and 305 KB of HTML).
+- Home cards have no tag chips (tags stay on the posts) and at most two lines of description. On phones the feed shows
+  6 posts a page: the first is a full card and the other five are rows with a thumbnail on the left and the badge, date
+  and title on the right (`is-lead`, moved by the page script as filters and pages change); wider screens keep the
+  3-column grid, 9 a page. On phones the filter row is one sideways-scrolling row of pills, the one exception to the
+  filter rule above: 36px to look at, 44px to tap.
+- The home page keeps reviews out of the Latest feed and shows three of them in their own row below it (thumbnail rows
+  on phones), with links to the controller guide, the gift guide and the books-in-order guide.

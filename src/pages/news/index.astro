@@ -34,12 +34,9 @@ const itemListLd = {
     <Breadcrumbs items={breadcrumbItems} />
     <SectionTag label="News" />
     <h1 class="heading-accent">Division Resurgence News</h1>
-
-    <div style="max-width: 800px; margin-bottom: var(--sp-8);">
-      <p style="color:var(--ink-muted); font-size: 1.1rem; line-height: 1.6;">
-        <strong>The Division Resurgence news</strong>: events, season launches, maintenance, developer streams and community highlights, newest first. For the latest update and its patch notes, see <a href="/patch-notes/">The Division Resurgence updates and patch notes</a>.
-      </p>
-    </div>
+    <p style="color:var(--ink-muted);margin-bottom:var(--sp-6);">
+      The latest update and its patch notes are on <a href="/patch-notes/" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px;">The Division Resurgence updates and patch notes</a>.
+    </p>
 
     <div class="grid grid--3">
       {sorted.map((post, i) => (

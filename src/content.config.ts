@@ -118,6 +118,11 @@ const guides = defineCollection({
     // first published (used for datePublished and the homepage feed); lastUpdated = last material update
     publishDate: z.coerce.date().optional(),
     lastUpdated: z.coerce.date(),
+    // The day the whole guide was last checked against the game and its sources and brought up to date. Editing a
+    // post never changes lastUpdated (CLAUDE.md: it orders the guides list), so a guide that was really re-checked
+    // says so here instead: the page shows "Checked: <date>" beside "Last updated", and search engines get this
+    // date as the page's modified date. It orders nothing.
+    reviewed: z.coerce.date().optional(),
     tags: z.array(z.string()),
     description: z.string(),
     author: z.string().optional(),
@@ -148,6 +153,9 @@ const guides = defineCollection({
     // upload date, so a video without one is embedded with no markup.
     videoUploadDate: uploadDate,
     videoDuration: z.string().optional(),
+    // Where the video goes when the answer should come first: the id of a heading in the guide. The video is then
+    // placed right before that heading instead of above the article (GuideLayout). Leave it out for the usual spot.
+    videoBefore: z.string().optional(),
     sources: z.array(z.string()).optional(),
   }),
 });
@@ -219,8 +227,16 @@ const reviews = defineCollection({
       goodFor: z.array(z.string()).optional(),   // "Buy it if"
       notFor: z.array(z.string()).optional(),    // "Skip it if"
       // Where to buy. An Amazon link carries our tag (https://www.amazon.com/dp/<ASIN>?tag=...) and no price, ever.
-      buy: z.array(z.object({ label: z.string(), href: z.string().url(), note: z.string().optional() })).optional(),
+      // `paid: true` marks a link from another affiliate program (Razer, GameSir...): rel="sponsored" and a note.
+      buy: z.array(z.object({ label: z.string(), href: z.string().url(), note: z.string().optional(), paid: z.boolean().optional() })).optional(),
       buyNote: z.string().optional(),            // one line under the buttons: out of print, which edition, and so on
+      // A company paid for the review, sent the item free or lent it. Shown first in the box, before anything else
+      // (FTC endorsement rules: the connection is disclosed up front, in plain words). Required whenever it is true.
+      sponsor: z.object({
+        deal: z.enum(['paid', 'free', 'loan']),
+        by: z.string(),                          // the company, as it names itself
+        note: z.string().optional(),             // one more line if needed, e.g. what the payment covered
+      }).optional(),
       // The owner's own score out of 10, in his words. Never filled in for him.
       score: z.object({ value: z.number().min(0).max(10), by: z.string(), note: z.string().optional() }).optional(),
       // What the page is about, for search engines: a book (with the ISBN printed on our copy) or a thing

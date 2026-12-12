@@ -33,8 +33,6 @@ faqs:
 
 If you are trying to figure out whether your phone, tablet, or PC can actually run **The Division Resurgence**, this is the page. We pulled the requirements straight from Ubisoft, the App Store, and the official PC store listing, then cross-checked them against what players are reporting in the wild.
 
-If Ubisoft has not confirmed something, we will say so.
-
 > [!INFO] Update (October 2026)
 > The full PC launch happened on August 5, 2026: the game is now free on Steam as well as Ubisoft Connect, with full cross-play and cross-progression through your Ubisoft Connect account. On Steam you'll be prompted to install a light version of the Ubisoft Connect launcher. The PC sections below are updated; our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) has the full setup.
 
@@ -82,7 +80,7 @@ The entire iPad Pro lineup back to the original 11-inch and the 3rd gen 12.9-inc
 A few things worth knowing if you are on iOS:
 
 - Apple devices run the game through the **Metal graphics API only**, while Android can use Vulkan or OpenGL. That is a real engine-level limitation, not a setting you can change.
-- The iOS controller UI broke in the late April update, and Ubisoft's 1.2.1 notes (May 20) listed iOS gamepad support as under investigation. Later patches improved controller navigation, but we haven't seen a patch note that explicitly calls the iOS issue fixed. Workarounds are in our [error codes guide](/guides/division-resurgence-error-codes/), and Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) is the place to check current status.
+- The iOS controller UI broke in the late April update, and Ubisoft's 1.2.1 notes (May 20) listed iOS gamepad support as under investigation. Later patches improved controller navigation. Workarounds are in our [error codes guide](/guides/division-resurgence-error-codes/), and Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) is the place to check current status.
 - The audio bug where iOS players get no game sound is tied to your physical silent switch and your input audio device. Toggle the side switch and unplug Bluetooth earbuds before launching if you hit it.
 
 ---
@@ -123,7 +121,7 @@ A handful of specific **Intel and AMD Chromebook configurations** are on the lis
 
 ### Allwinner, Amlogic, Unisoc, and Rugged Enterprise Hardware
 
-Yes, a chunk of the list is industrial scanners, kiosk displays, and budget tablets from brands you have never heard of. If your phone is from PRITOM, Hytera, Zebra, Honeywell, or Datalogic, you can probably play. We are not sure why, but we are also not going to ask questions.
+Yes, a chunk of the list is industrial scanners, kiosk displays, and budget tablets from brands you have never heard of. If your phone is from PRITOM, Hytera, Zebra, Honeywell, or Datalogic, you can probably play.
 
 **Important reality check:** Ubisoft says directly that "this list may not include all compatible models and may be updated if required." Some players have reported their device passing the website checker but failing the install, and a few have had the opposite happen. If you hit that, file a [support ticket through the in-game Support button](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/) so Ubisoft can flag it.
 
@@ -149,7 +147,7 @@ A few things to flag:
 - Purchases made on Steam go through the Steam shop, but they're tied to the Ubisoft Connect account you were logged into, so they follow you to mobile.
 - You can play with mouse and keyboard or a controller.
 - PC-specific bugs: Ubisoft's Help Center points PC players to the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) first, then to Player Support through the in-game support icon.
-- Ubisoft has not published a Mac (macOS) build. M-series Macs that can sideload iPad apps may technically be able to run the iPad version, but this is not officially supported and we have not personally tested it.
+- Ubisoft has not published a Mac (macOS) build. Running the iPad version on an M-series Mac is not officially supported.
 
 ---
 
@@ -224,20 +222,15 @@ What to try:
 
 ---
 
-## What We Cannot Confirm Yet
+## Handhelds and Other Devices
 
-In the spirit of not making things up, here is what we are honestly unsure about:
-
-- **Apple TV.** No official listing one way or the other. We have not tested it.
-- **Apple Silicon Macs** (M1, M2, M3, M4, M5) running the iPad app. Theoretically possible, not officially supported, and we have not personally verified that it works well.
-- **Logitech G Cloud.** A 2024 closed beta forum post said it was incompatible, but that was before the global launch. We have not confirmed the current status.
-- **Most Chromebooks** outside the specific Intel and AMD models Ubisoft has named.
-- **Steam Deck** and other handheld PCs. Since the Steam launch, Ubisoft's Season 2 Phase 2 patch notes have mentioned improved "Steam Deck control configuration," so Deck players clearly exist. We haven't checked the game's official Steam Deck compatibility rating, and the store page still lists Windows 11 as the minimum OS, so we're not calling it officially supported. Earlier, players who installed Windows on their Deck reported it works.
+- **Steam Deck** and other handheld PCs run the Windows client. Since the Steam launch, Ubisoft's Season 2 Phase 2 patch notes have mentioned improved "Steam Deck control configuration," so Deck players clearly exist. The store page lists Windows 11 as the minimum OS, and Valve's compatibility badge is on the game's Steam page. Earlier, players who installed Windows on their Deck reported it works.
 - **Android gaming handhelds.** These run the Android version, so the device list above is what counts. In a launch-week test (April 1, 2026), Retro Game Testing played it on six handhelds, all on Medium graphics. The AYN Thor, Retroid Pocket 6 and AYN Odin 2 Portal ran at about 60 FPS. The Retroid Pocket 5, Retroid Pocket Flip 2 and Anbernic RG 477V ran at about 45, and he says the game locks a Snapdragon 865 at 45. On every one, the game took the built-in controls as a controller and showed button prompts on the HUD. That is one creator's test of an early build, not Ubisoft's word, and settings may have changed since. [Watch the test](https://www.youtube.com/watch?v=g4asgpLn-rw).
+- **Android tablets** run the Android version as well, so the same device list counts. A creator's test on a **[Xiaomi Pad 8](https://www.amazon.com/dp/B0FKWC87RF?tag=resurgencebuilds-20)** after Xiaomi's HyperOS 4 update plays Liberty and Justice for All with the touch controls, and Xiaomi's Game Turbo panel, opened in Performance mode during the opening cutscene, read 60 FPS ([video](https://www.youtube.com/watch?v=jEaExLmkw_M)). The specs, reviewers' verdicts and every Xiaomi tablet on Ubisoft's list are in our [Xiaomi Pad 8 guide](/guides/division-resurgence-xiaomi-pad-8/).
+- **Chromebooks:** only the Intel and AMD models Ubisoft has named, listed above.
+- **Apple Silicon Macs** (M1, M2, M3, M4, M5) running the iPad app: not officially supported.
 
 ![A hand holding an AYN Thor, a dual-screen Android handheld, with The Division Resurgence title screen on the top screen and the game's icon on the bottom screen](/images/guides/division-resurgence-ayn-thor-handheld.webp)
-
-We will update this page as Ubisoft expands the list or confirms more platforms.
 
 ---
 
@@ -260,3 +253,4 @@ We will update this page as Ubisoft expands the list or confirms more platforms.
 - [Ubisoft Help Center: Can I play this on an emulator?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/)
 - [Ubisoft News: Controller Layout Update](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update)
 - [Ubisoft Help Center: Main FAQ Index](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)
+- [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)

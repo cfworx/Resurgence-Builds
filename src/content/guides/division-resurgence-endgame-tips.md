@@ -23,7 +23,7 @@ faqs:
   - question: "Is there still a daily XP cap in Division Resurgence?"
     answer: "No. Season 2 Phase 2 (September 16, 2026) removed it 'to support longer progression sessions.' Your 2 a.m. self is thrilled. Your 7 a.m. self has notes."
   - question: "What is SHD level in Division Resurgence?"
-    answer: "A progression level that, according to Oldfartsgaming, you raise through commendations (clearing missions on every difficulty, crafting high-end items, playing every mode, collecting things) and that gives bonuses like armor, max health and signature ability charge efficiency. GGReborn lists not understanding it early as one of his seven mistakes. We haven't found a published table of SHD level bonuses, so check yours in game."
+    answer: "A progression level that, according to Oldfartsgaming, you raise through commendations (clearing missions on every difficulty, crafting high-end items, playing every mode, collecting things) and that gives bonuses like armor, max health and signature ability charge efficiency. GGReborn lists not understanding it early as one of his seven mistakes. On Porps's October 28 stream, one SHD level-up added +0.50% Max Health and +40 Health."
   - question: "How long does crafting take in Division Resurgence?"
     answer: "15 hours base since Season 2 Phase 1 (it used to be 24), and the clan reduction tops out at 50%, so a fully boosted craft takes 7.5 hours. Start one before bed and let the bench take the night shift."
   - question: "Are clan credits worth farming in Division Resurgence?"
@@ -46,7 +46,7 @@ Not at 40 yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/)
 - **Tier 2 chances on dailies:** Weapon Kill quests reward weapons matching the quest's weapon type, and Main Mission quests reward random weapons and gear, both "with chances of T2 at level 40" (Season 2 Phase 2).
 - **No daily XP cap:** Phase 2 removed it "to support longer progression sessions."
 
-One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they can roll T2. With the daily XP cap gone you'll open more of them, so let us know if one ever does.
+One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting. Died Again Gaming opened his in June: two items and some resources each, T0 at the time, and he didn't know whether they could roll T2. Winter Blossom settled it: the [patch notes](/patch-notes/winter-blossom-update/) say a cache now gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. And they come quickly now that the daily XP cap is gone. In [GGReborn's December 8 run](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s) the bar needed 187,156 Field Proficiency for a cache and one Legendary Water is Life paid 68,417 of it (his [December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) paid exactly the same), so that's a cache a little under every three Legendary missions. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) of the same mission on December 10 paid 68,457, and a solo Heroic run of the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) with three modifiers pays a little over 58,000 (58,719 and 58,389 in GGReborn's and PYM GameCat's December 10 runs, 58,619 in PYM GameCat's Water is Life run that week).
 
 ## Your daily routine
 
@@ -57,6 +57,10 @@ One more, in the game's own words. The Field Proficiency Caches item reads: "Aft
 | Dark Zone | Skill Mods | Skill builds, plus dismantle fodder for DZ Credits ([our Dark Zone guide](/guides/division-resurgence-dark-zone-guide/)) |
 | Hostile Nest | Weapon and Gear Mods | The mod farm ([our guide](/guides/how-to-farm-purple-gold-mods/)) |
 | World Event | Upgrade Materials | Fuel for upgrading keepers |
+
+What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP and 240 Pass XP** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty). PYM GameCat's four later that week paid the same for a Supply Run, an Arms Deal Disruption, a Hostage Rescue and a Hostile Nest, and each card had a reroll button marked 5,000 Basic Credits.
+
+Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
 Phase 2 also increased weapon and gear rewards from replaying Main Missions, which makes the Main Mission daily a little sweeter.
 
@@ -73,7 +77,7 @@ How AgentHuntzman ran his in April, before Season 2 (check that the rewards stil
 - **Dailies first:** he checks them, rerolls the ones he doesn't want, and knocks out the quick kill and vendor quests.
 - **Then the map:** if a Heroic Hostile Nest is up, he runs it for gear and weapon mods (golds included) and the materials to upgrade them.
 - **Then the clan:** the daily donation at the clan counter, and clan nests if the clan still needs them, for clan currency.
-- **Then world events:** he says they reset daily and you can complete 10 a day for rewards. He does three each of Arms Deal Disruption, Hostage Rescue and Supply Run (nine, sometimes the full 10) for Electronics Alpha, Beta and Gamma Components, which he calls the most needed materials for upgrading a specialization.
+- **Then world events:** he says they reset daily and you can complete 10 a day for rewards. He does three each of Arms Deal Disruption, Hostage Rescue and Supply Run (nine, sometimes the full 10) for Electronics Alpha, Beta and Gamma Components, which he calls the most needed materials for upgrading a specialization. What each world event asks and pays is in our [World Events guide](/guides/division-resurgence-world-events-guide/).
 - **Weekly Bounties** reset on Sundays, and he farms them for OS Protocols: blue and purple, with a chance of gold.
 
 ## Your weekly checklist
@@ -82,16 +86,16 @@ From Ubisoft's Season 1 Phase 2, Season 2 Phase 1 and Season 2 Phase 2 notes:
 
 - **Weekly Rewards** include SHD Keys and Exclusive SHD Keys, and give more Classified Ops Pass XP than they used to.
 - **Weekly Quest** and **Elite Mission Challenge chest:** one random exotic mod each.
-- **Dark Zone vendor:** a random exotic mod crate for each exotic weapon every week (2,500 DZ Credits each), exotic weapons at 15,000 DZ Credits (down from 17,500), the Scorpio (added in Season 2 Phase 1) and a weekly Random Tactical Augmentation Module Crate (added in Season 1 Phase 2).
-- **Weekly Bounties:** new mission sets arrived with Season 2 Phase 1. The tab sits next to Map and Missions and lists three targets, each with its location and Possible Rewards, then a Main Target that opens at 3/3. On [GGReborn's screen](https://www.youtube.com/watch?v=i85WYzmiTuw&t=459s) every target showed a random OS Protocol (a blue tile on the three targets, a purple one on the Main Target), a T0 High-End gear piece and XP, and each had a Replay button once it was marked Eliminated.
+- **Dark Zone vendor:** a random exotic mod crate for each exotic weapon every week (2,500 DZ Credits each), a Random Exotic Mod Cache for 500 DZ Credits up to 5 times a week (since Winter Blossom), exotic weapons at 15,000 DZ Credits (down from 17,500), the Scorpio (added in Season 2 Phase 1) and a weekly Random Tactical Augmentation Module Crate (added in Season 1 Phase 2).
+- **Weekly Bounties:** new mission sets arrived with Season 2 Phase 1. The tab sits next to Map and Missions and lists three targets, each in a mission area, then a Main Target that opens at 3/3. How the whole loop works (finding targets, each one's armor weakness, what a kill pays, the weekly rotation) is in our [Weekly Bounties guide](/guides/division-resurgence-weekly-bounties-guide/).
 
-**What one target run looks like.** PYM GameCat's solo run against a Weekly Bounty target shows the loop from start to finish. Picking a target opens its Target Instance card: the mission it's in (here **Wall Street Woes**), the target (**Fredrick "Gearhead" Montano**), a dropdown set to Solo, the target's Enemy Armor Weakness Type, a Difficulty setting and a countdown to the weekly reset.
+**What one target run looks like.** Picking a target opens its Target Instance card: the mission area (here **Wall Street Woes**), the target (**Fredrick "Gearhead" Montano**), a Solo or Co-op dropdown, the target's Enemy Armor Weakness Type, a Difficulty setting and a countdown to the weekly reset.
 
 ![The Target Instance card for a Weekly Bounty in The Division Resurgence: Wall Street Woes, Fredrick "Gearhead" Montano in a blue hard hat and goggles, Solo selected, Enemy Armor Weakness Type with two icons, Difficulty Normal and Target resets in 4 d 21 h](/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead.webp "A Weekly Bounty target's card. Frame from PYM GameCat's video.")
 
-His objectives then take him to the New York Stock Exchange and on to Trinity Church's Cemetery, where Gearhead is. He finished on Normal in 2:25. Along the way he picked up Basic Credits, Specialization XP, Algorithm Data and a **green Seasoned Veteran OS Protocol**, so the random protocol isn't always blue. The end screen added three level 40 items (a gold T0 shotgun, a purple T0 Jackpot gear piece and a purple T1 rifle), more Algorithm Data and fabric.
+PYM GameCat cleared Gearhead solo on Normal in 2:25. In his December runs, each regular kill paid 2,000 Basic Credits and 1,080 Specialization XP on the spot, and most of his end screens added three level 40 items, a green OS Protocol, Algorithm Data and materials. He took the Main Target solo on Hard too: Teardown, on Liberty Island, in 1:48, for 4,000 Basic Credits on the kill, with a gold Tavor TS12 and a blue Resentful OS Protocol right after. The gold is at the end of the week: claiming the Main Target paid AbahKucingT a gold Surgical Engineering OS Protocol.
 
-Creator layer: Oldfartsgaming buys the vendor's weekly upgrade materials every week, both purple items included, plus the maximum of everything else, even the green stuff. He says you'll need all of it. And the Weekly Bounty looks better than it did in April, when AgentHuntzman described a chance of gold: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol**, so that's one a week. He calls it a really good change, and if it holds, we're not going to argue. His SHD Keys chase the same thing: back in July he recommended spending Exclusive SHD Keys only on the OS Protocol Sealed Cache, calling it one of the few routes to a gold outside the Weekly Bounty's Key Rewards.
+Creator layer: Oldfartsgaming buys the vendor's weekly upgrade materials every week, both purple items included, plus the maximum of everything else, even the green stuff. He says you'll need all of it. And the Weekly Bounty looks better than it did in April, when AgentHuntzman described a chance of gold: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol**, so that's one a week. He calls it a really good change, and AbahKucingT's Main Target claim in early December paid exactly that, a gold Surgical Engineering. Died Again Gaming's SHD Keys chase the same thing: back in July he recommended spending Exclusive SHD Keys only on the OS Protocol Sealed Cache, calling it one of the few routes to a gold outside the Weekly Bounty's Key Rewards.
 
 ## Rule 1: stop upgrading everything
 
@@ -125,7 +129,7 @@ Oldfartsgaming says upgrading a decent OS Protocol that fits his build as far as
 - **Oldfartsgaming:** your SHD level gives bonuses (on his account at the time, 11% armor, 10.5% max health, a flat health bonus and signature ability charge efficiency), and its level rewards add more. He raises it through commendations: clearing missions on every difficulty, crafting high-end items, playing every mode and collecting things.
 - **GGReborn:** not understanding SHD level early is one of the seven mistakes on his list.
 - **What the screens show:** on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (Portuguese client, our translation), one SHD level-up added +0.50% Max Health and +40 Health. The SHD Commendations menu splits into general and specialization commendations, sorted into categories (his Main Missions category held 64 and Character Progress 51), and each one pays 10, 15 or 20 SHD points. The Character Progress ones he scrolled past included reaching level 20, upgrading any gear to level 30, traveling 10,000 meters and owning five of each weapon type.
-- **Official:** Ubisoft's Season 1 Phase 3 notes say achievements sync based on SHD commendations. We haven't found a published table of SHD level bonuses, so check yours in game.
+- **Official:** Ubisoft's Season 1 Phase 3 notes say achievements sync based on SHD commendations.
 
 ### Weapon proficiency
 
@@ -162,6 +166,8 @@ GGReborn's list includes treating his clan as a purely social thing and ignoring
 - Crafting levels now come faster early and slower later, with fewer crafts needed overall to reach max level, and rarities per level went up slightly, so purple items show up earlier (Season 2 Phase 1).
 - Oldfartsgaming points out that crafting high-end items also earns commendations toward your SHD level. Died Again Gaming's May checklist for those: take at least one item in every weapon class and gear slot to crafting rank 10, which a clan bench makes much quicker. The pure-luck one is crafting three high-end items in a row. Season 2 Phase 1 says fewer crafts are now needed to reach max crafting level, so it may go faster than it did for him.
 
+Crafting levels also change what you can make. The game's own loading tip, "Crafting II": "Upgrading your Crafting Expertise increases the Attribute values and quality of your crafted equipment items. When crafting an equipment item with a high Crafting Expertise Level, you can also directly customize its Attributes - this is called Focused Crafting."
+
 Our tip: start a craft before bed and let the bench take the night shift.
 
 ## Rule 6: spend Phoenix Credits with a plan
@@ -190,7 +196,7 @@ GGReborn's other gear mistakes deserve a line each: judging gear by level and ra
 
 ## Rule 8: learn the missions you'll farm
 
-Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn and Demø2x add a run each, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
+Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame and a duo's December stream add runs of their own, Sergey Savchenko a challenge card, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
 
 ### Chinatown Rescue (Heroic)
 
@@ -201,6 +207,8 @@ TikTokAndy calls Chinatown Rescue the main mission you'll want to be able to sol
 - **Leave the truck alone during the final boss.** He says you get more Tactical Link headshots without blowing it up.
 
 He calls about 6,300 Armor and 100,000 Health the bare minimum to solo it. His build for it: [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
+
+It's also a mission the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) hands out. GGReborn's Demolitionist soloed it from there on Heroic with all three of the day's modifiers on: 09:54 on December 7, and 06:53 on December 10 with the loadout on our [Demolitionist Jackpot build](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) page.
 
 ### Precious Cargo (Legendary)
 
@@ -213,9 +221,9 @@ TikTokAndy calls Precious Cargo the final mission in the game and, from his expe
 
 For the finale his two videos disagree: solo with a shotgun he fights from a nook by the shipping container, and as a team healer he prefers the bridge you start on. His builds for those runs: the [Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and the [Aegis Team Healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/).
 
-The mission card in the Elite Mission Challenge list says what you're walking into: **Recommended Power Score 19.2k**, three damage type icons (Blast, Piercing and Shredding) and two instance features. **No Respawn** means you can't respawn during the instance, and only allies can revive you when you're downed. **Multi-Armored Enemy** means every battle has enemies with 3 different armor types, so bring more than one damage type. The team check on the same screen flags a missing Piercing damage dealer, tank or healer, and a team of fewer than 4 (that's from [Smakt's two-player run](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s), at 28.9k).
+The mission card in the Elite Mission Challenge list says what you're walking into: **Recommended Power Score 19.2k**, three damage type icons (Blast, Piercing and Shredding) and two instance features. **No Respawn** means you can't respawn during the instance, and only allies can revive you when you're downed. **Multi-Armored Enemy** means every battle has enemies with 3 different armor types, so bring more than one damage type. The team check on the same screen flags a missing Piercing damage dealer, tank or healer, and a team of fewer than 4 (that's from [Smakt's two-player run](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s), at 28.9k). A solo player also gets a warning that the team has only one DPS specialization.
 
-[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (12:41 on the clock, nobody downed) shows the steps by name. The mission has ten (the video picks up at the second), most of them headed "Rescue Gabrielle Liu": clear the Freemen reinforcements, open the hostages' cells, activate an ECHO, reach the bridge, survive a Freemen ambush ("Defend Kevin"), take the elevator, then **(9/10) Hold the Freemen off** against four named bosses. When the last one drops the game calls "Mission Completed" right away, while step 10, extracting Sean O'Neill's blood samples, still says to leave the Freemen Headquarters. TikTokAndy's tip holds.
+[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (12:41 on the clock, nobody downed) shows the steps by name, and a [duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=648s) that starts from the door adds the first. The mission has ten. It opens with **(1/10) Find an access to the Freemen ship**, where you meet up with Kevin, and most of the rest are headed "Rescue Gabrielle Liu": clear the Freemen reinforcements, open the hostages' cells, activate an ECHO, reach the bridge, survive a Freemen ambush ("Defend Kevin"), take the elevator, then **(9/10) Hold the Freemen off** against four named bosses. When the last one drops the game calls "Mission Completed" right away, while step 10, extracting Sean O'Neill's blood samples, still says to leave the Freemen Headquarters. TikTokAndy's tip holds. The duo cleared it on Challenging in 16:07 for 210 Pass XP.
 
 ![The objective tracker in The Division Resurgence's Precious Cargo mission on Legendary: (9/10) Hold the Freemen off, with four bosses and their bars, Arthur "Exit Guy" King, Bert "RC" Lindstrom with a red bar, Kyrone "Sawbones" Small and Keith "Flashbulb" Donner](/images/guides/division-resurgence-precious-cargo-four-bosses.webp "The finale's four bosses on the tracker. Frame from GGReborn's video.")
 
@@ -232,12 +240,70 @@ The bar colors give away their weaknesses: Bert "RC" Lindstrom's is red, Blast b
 
 The result screen is worth a look if you play support. Next to Damage Dealt and Damage Taken it has an **Assists** tab with Healing, Defense Buff and Rescues. Demø2x's Aegis Operations build logged 30.84M of Defense Buff against 123.08K of healing, while nobody else on the team reached 1M. His loadout from that run is on our [Triple Threat Aegis Hybrid](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/) page.
 
+### Liberty and Justice for All (Legendary)
+
+In Winter Blossom's first week the Elite Mission Challenge was **Liberty and Justice for All**, before Water is Life took over (below). [Sergey Savchenko's card](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s) asks for the same as the others: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, the No Respawn and Multi-Armored Enemy features, and two weekly chests. He was alone with a Piercing loadout, so the team check flagged missing Blast and Shredding damage, no tank, no healer, only one DPS specialization and fewer than 4 players.
+
+The three steps, from [a duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=6492s) and GGReborn's solo run:
+
+1. **Locate the hostages:** secure the area, then enter the plaza.
+2. **Rescue the hostages:** reach the Statue of Liberty, secure the area and reach the hostages.
+3. **Take down Jax:** reach the ferry (in a team the tracker first waits for the other agents), secure the area, neutralize Jax and leave the mission area.
+
+| Run | Team | Time |
+|---|---|---|
+| [GGReborn, December 3](https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s) | Four players, his Vanguard among them | 06:45 |
+| [GGReborn](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) | Solo, his [Tactical Pharma build](/builds/tactical-pharma-season-2-build-ggreborn/) | 12:02 |
+
+His solo clear paid five level 40 T2 pieces: knee pads, two body armors, an assault rifle and an LMG.
+
+### Water is Life (Legendary)
+
+On December 10 the Elite Mission Challenge was **Water is Life**, and [PerfectGame's four-player Legendary run](https://www.youtube.com/watch?v=O3MztrCs52c) shows the whole mission. The card asks for the same as Precious Cargo's: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, and the No Respawn and Multi-Armored Enemy features. It lists 66,427 XP, 7,880 SXP, 300 Pass XP and 10,000 credits, a T2 item and materials, and two weekly chests. His team passed the check on damage types, numbers and power, and it still flagged the missing tank and healer. In the Activities Playlist the challenge's own card reads "Ultimate Difficulty Challenge", "Highest-value rewards" and "Co-op with 1-4 players" ([PapiKimchi's stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s), the same day).
+
+![The Elite Mission Challenge card in The Division Resurgence for Water is Life: Blast, Piercing and Shredding damage types, the No Respawn and Multi-Armored Enemy instance features, Recommended Power Score 19.2k, two weekly reward chests, and possible rewards of 66427 XP, 7880 SXP, 300 Pass XP, 10000 credits, a T2 item and materials](/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card.webp "Water is Life on the Elite Mission Challenge card, December 10. Frame from PerfectGame's video.")
+
+The six steps:
+
+1. **Investigate the water distribution facility.**
+2. **Help Moss repair the water filters:** defend Engineer Moss while he turns the three valves, then secure the area.
+3. **Evict the Cleaners from the facility:** search for them and secure the area. Partway through, the tracker asks you to **shoot the sprinkler to put out the fire**.
+4. **Shut down the Cleaners' napalm production:** destroy the napalm tanks.
+5. **Evict the Cleaners:** you fight Lena Kowalski twice. After the first round you secure the area, pursue her and finish her.
+6. **Initiate the emergency purge protocol,** then leave the facility.
+
+The steps are the same on Heroic: PYM GameCat's solo run with all three of the day's [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) modifiers on took 08:04.
+
+| Run | Team | Time |
+|---|---|---|
+| [GGReborn, December](https://www.youtube.com/watch?v=E7yXPrurVh0&t=482s) | Three Demolitionists, by his video's title | 09:04 |
+| PerfectGame, December 10 | Four players | 09:57 |
+| [えむわいけいてぃ, December](https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=645s) | Solo, a Demolitionist at 29.5k Power Score | 10:34 |
+| GGReborn, December 8 | Two [Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) | 10:58 |
+| PYM GameCat, December 7 | Two players, his [Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) | 11:03 |
+| GGReborn, December 9 | Two Demolitionists | 12:02 |
+
+Solo works. えむわいけいてぃ (MYKT in game) took the challenge alone with Piercing and Shredding weapons, so the card's team check flagged no Blast damage, no tank, no healer, only one DPS specialization and fewer than 4 players, and he finished it anyway, with nobody there to revive him on a No Respawn mission. His end screen paid 300 Pass XP and at least eleven gold level 40 T2 items. In GGReborn's three-player run nobody went down (Rescues 0, Deceases 0).
+
+PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two purple (gloves and an assault rifle), plus materials. Nobody died (Deceases 0 across the scoreboard), but the Assists tab counts three Rescues: on a No Respawn mission a teammate's revive is the only way back up. He dealt 150.71M of the team's 323.85M. What the duo runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+
+### On The Radio
+
+Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the way. In the story it is the Main Mission at **Pennsylvania Plaza**: its card says Chloë, "a comms expert at the Base of Operations, has suggested securing a radio station to use as a communications base station", and the first steps run through the Base of Operations (talk to Navarro, then to Faye Lau) before you head out. [GGReborn's four-player Legendary run](https://www.youtube.com/watch?v=m6RW59IND00) and a [duo's Challenging run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2140s) in the same December stream as above show the same three steps:
+
+1. **Enter the radio station:** climb onto the rooftop and work across toward the station, securing the area on the way. On Legendary the game first waits for the other agents.
+2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstation before the upload finishes.
+3. **Give Chloe access to the mainframe:** reach the broadcast mainframe. After a short cutscene "Mission Completed" comes up, with "Exit the building" still on the tracker.
+
+TikTokAndy's four-player Legendary run took 17:23, and the duo's Challenging run 11:57 for 210 Pass XP. What the Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+
 ### Lone Wolf Challenge
 
 - **The format:** Ubisoft's launch article calls it "a series of training stages that increase in difficulty" (and describes its sibling, the Legendary Challenge, as "a random main mission set to Ultimate difficulty level"). TikTokAndy counts 20 floors with up to six stars each, 120 stars in all. Officially, it refreshes every three weeks (the Season 1 Phase 2 notes fixed it to refresh on that schedule, and [patch 1.2.1](/patch-notes/patch-1-2-1/) fixed the reset schedule again), and since a [June 26 hotfix](/news/server-hotfix-june-26-2026/) the timer starts as soon as an enemy takes damage, even if the doors are still closed.
 - **There's a leaderboard:** TikTokAndy says his floor 20 run (his video calls it "Lone Star Stage 20") placed third in NA, and he didn't know the leaderboard existed until someone told him.
 - **His floor 20 tip:** the boss sometimes parks at one spot (about one run in ten, he estimates). When it does, crouch on the boxes beside it, go for headshots, and save Tactical Link for the wave that follows.
 - **Claim on the spec you want:** Died Again Gaming says the rewards include two gold skill mods, and that they come for whichever specialization you have equipped when you claim them. So clear the floors on whatever you play best, then switch to the spec whose skill mods you need before you collect.
+- **The card:** on December 10 the Lone Wolf Challenge card in the Activities Playlist read PvE activity, Solo, Current Stage: 13 and Lone Wolf Buff time left: 18d 22hr, on GGReborn's account.
 - **A good test bench:** GGReborn uses Lone Wolf runs to compare builds, which is how he tested stat setups and OS Protocols on our [Tactical Pharma Season 2](/builds/tactical-pharma-season-2-build-ggreborn/) page.
 
 ### Heroic Hostile Nests and the Dark Zone
@@ -248,12 +314,16 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 
 **Every day:** all your dailies (reroll for a Hostile Nest one), start a craft, empty your stash, and put proficiency tasks on a weapon you don't usually use.
 
-**Every week:** Weekly Quest, Elite Mission Challenge chest, Weekly Bounties, Weekly Rewards (SHD Keys), and the DZ vendor (exotic mod crates and weekly materials).
+**Every week:** Weekly Quest, Elite Mission Challenge chest, [Weekly Bounties](/guides/division-resurgence-weekly-bounties-guide/), Weekly Rewards (SHD Keys), and the DZ vendor (exotic mod crates and weekly materials).
 
 **Always:** upgrade only keepers, and if you have time left over, run a few dailies on a second specialization.
 
 ## Sources
 
+- [PYM GameCat: Weekly Bounties Week 1 Boss #1, Take down Juggernaut (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs) (the Target Instance card at 0:00, the kill rewards at 2:52, the end screen at 2:58)
+- [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the six steps on Heroic, the sprinkler at 4:43, the end screen at 8:14)
+- [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I) (the Daily Quests tab at 2:04, Teardown's card at 2:10, the Teardown kill at 3:59 and its end screen at 4:07)
+- [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the Main Target claim and its gold Surgical Engineering at 3:39 to 3:48)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Ubisoft News: The Division Resurgence out now on Android and iOS (March 31, 2026)](https://news.ubisoft.com/en-us/article/4eNUMUE7VfZPTfev7pbsuM) (Lone Wolf and Legendary Challenge descriptions)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
@@ -276,8 +346,19 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s) (the Precious Cargo mission card at 1:26:17)
 - [GGReborn: Aegis + Vanguard, The BEST Duo Combo for Legendary (YouTube)](https://www.youtube.com/watch?v=niOtrLdkPrI) (a two-player Legendary Precious Cargo: its steps, the four bosses, the scoreboard; the tracker picture is a frame from it)
 - [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (a four-player Legendary Take The Castle: its steps, Ken Ito's bar, the Assists tab)
+- [GGReborn: AEGIS The ULTIMATE TANK (YouTube, November 12, 2026)](https://www.youtube.com/watch?v=m6RW59IND00) (a four-player Legendary On The Radio: its steps from 0:22)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) (a four-player Legendary On The Radio, Mission Completed at 17:41)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM) (a duo's daily quests at 1:30:39, Precious Cargo from 10:48, On The Radio from 35:40, Liberty and Justice for All from 1:48:12, the Crafting II loading tip at 1:31:51)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s) (the Liberty and Justice for All challenge card at 5:38)
+- [GGReborn: Liberty and Justice for All, four players on Legendary (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s) (the end screen at 7:10)
+- [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) (the steps, the end screen at 12:14)
+- [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the sprinkler at 5:57, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
+- [GGReborn: What Happens When 3 Demolitionists Join Legendary (YouTube, December 2026)](https://www.youtube.com/watch?v=E7yXPrurVh0) (Water is Life on Legendary, the steps from 0:00, the scoreboard at 8:02)
+- [えむわいけいてぃ: Elite Mission Challenge Water is Life, solo with a Demolitionist (YouTube, December 2026)](https://www.youtube.com/watch?v=Nfg-CZ_26Qo) (the challenge card at 0:02, the end screen at 10:45; Japanese client)
+- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s) (the Activities Playlist with the Elite Mission Challenge card at 2:15:04)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52, the Heroic Chinatown Rescue end screen at 11:10)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (the Target Instance card at 0:00, the drops at 2:24 to 2:36 and the end screen at 2:42)
-- [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) (the Field Proficiency Caches item text; the Weekly Bounties tab at 7:39)
+- [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) (the Field Proficiency Caches item text)
 - [TikTokAndy: Most Overpowered Team Healer Build, Striker + Aegis (YouTube, October 10, 2026)](https://www.youtube.com/watch?v=VHKfmW4BtEk)
 - [GGReborn: How Stats REALLY Work, Testing 3 Builds (YouTube, October 22, 2026)](https://www.youtube.com/watch?v=f1q44KbdS6g)
 - [GGReborn: Which OS Protocol Is BEST? Testing 4 Protocols (YouTube, October 23, 2026)](https://www.youtube.com/watch?v=Kz9YlTUl_1s)
@@ -288,3 +369,4 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Died Again Gaming: T2 Gear, How To Get End Game Gear (YouTube, June 29, 2026)](https://www.youtube.com/watch?v=hUYSQNVTrDY) (Find, Field Proficiency Cache)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (SHD level-up and commendation screens)
+- [Tom Clancy's The Division Resurgence: Focusing on the main and side missions (YouTube, December 2026)](https://www.youtube.com/watch?v=c0ni-iuItU8&t=2118s) (the story version of On The Radio on the Missions tab at 35:18: Pennsylvania Plaza, the card's text and the first steps)

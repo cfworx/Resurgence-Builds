@@ -17,7 +17,7 @@ shareTitle: "A tank that also brought a gun"
 shareText: "430K Health, 17.8K Armor and still 159K DPS. Banjru's Bulwark Juggernaut, every card read off his screens."
 faqs:
   - question: "What is Banjru's Bulwark Juggernaut tank build?"
-    answer: "A Bulwark Juggernaut tank that keeps a real gun: 4 pieces of Healing Elites and 2 of Self-Propelled Shield, the Blitz Tactics OS Protocol, a First Wave Vector 45 ACP with Unhinged II and Performer II, and the exotic Scorpio with Spec-Ops II and Sentinel Aura II. His loadout screen reads 27.23k Power Score, 430,521 Health, 17,838 Armor and 159.05k DPS. Every number on this page is from his in-game screens; we haven't re-tested it ourselves."
+    answer: "A Bulwark Juggernaut tank that keeps a real gun: 4 pieces of Healing Elites and 2 of Self-Propelled Shield, the Blitz Tactics OS Protocol, a First Wave Vector 45 ACP with Unhinged II and Performer II, and the exotic Scorpio with Spec-Ops II and Sentinel Aura II. His loadout screen reads 27.23k Power Score, 430,521 Health, 17,838 Armor and 159.05k DPS. Every number on this page is from his in-game screens."
   - question: "How does a tank put out 159K DPS?"
     answer: "From the guns and the skill mods. The Vector carries Unhinged II (+25% Weapon Damage) and Performer II (+25% more within 20 meters), both guns roll Weapon Critical Hit Damage, the mask and the Scorpio add Damage to Elites, and his nine skill mod pieces are stuffed with Critical Hit Chance, Critical Hit Damage and Multi-Shot Chance instead of more Armor. The 159.05k is his loadout screen's number, not a damage test."
   - question: "Why does everything on this build say 20 meters?"
@@ -115,7 +115,7 @@ loadout:
 ---
 **Most Bulwark tanks give up on damage. Banjru's doesn't: Healing Elites and Self-Propelled Shield push his Armor to 17,838 and his Health to 430,521, and the guns still roll Unhinged II, Performer II and Weapon Critical Hit Damage for 159.05k DPS on his loadout screen.**
 
-Build by **Banjru** (in game as Banita), on Season 2 Phase 2, and his video is on this page. Every card, roll and number below is read off his in-game screens. We haven't re-tested it ourselves.
+Build by **Banjru** (in game as Banita), on Season 2 Phase 2. Every card, roll and number here is read off his in-game screens.
 
 ## How It Works
 

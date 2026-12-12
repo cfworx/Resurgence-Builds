@@ -5,7 +5,7 @@ patchDate: 2026-12-01
 author: "RapidF5"
 summary: "Winter Blossom patch notes: Horde Experiment Dec 8 to 23, pass progress reset, triple Seeker Mine damage, a shotgun Misdirection nerf and 30 fixes."
 featuredImage: "/images/patch-notes/division-resurgence-winter-blossom-patch-notes-deadlock-times-square-1200.webp"
-imageAlt: "An agent in a silver hooded jacket and blue armor aiming the Deadlock exotic rifle in Times Square at night, red light and striped barricades behind, from Ubisoft's Run & Gun trailer"
+imageAlt: "An agent in a silver hooded jacket and blue armor aiming the Deadlock exotic SMG in Times Square at night, red light and striped barricades behind, from Ubisoft's Run & Gun trailer"
 shareTitle: "Seeker Mine does 3x damage now"
 shareText: "Winter Blossom's full notes: Demolitionist skill damage way up, shotgun Misdirection Insurance nerfed, pass progress reset, and Horde Experiment on December 8."
 faqs:
@@ -51,7 +51,7 @@ The Winter Blossom update went live on **December 1, 2026**, after a maintenance
 - **HE Munitions, Cluster Grenades:** tighter spread so the explosions can overlap, and damage up from **15% to 40%** of base grenade damage.
 - Fixed the **Demolitionist and Bulwark Signature Abilities** not using the stats of your equipped weapon.
 
-Season 2 Phase 2 cut Demolitionist cooldowns ([those notes](/patch-notes/season-2-phase-2/)); this patch raises the damage. The Seeker Mine is the big winner: its level 40 hit went from 2,281 to 6,845. Our builds that lean on these skills are the [Demolitionist Glass Cannon](/builds/demolitionist-glass-cannon-build-pveenjoyer/) (Seeker Mine and Artillery Turret), [Noise Complaint](/builds/noise-complaint-skill-radius-demolitionist-build/) and [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/) (the turret is its switch). Their DPS numbers were measured before this patch, so the new ones come from the game.
+Season 2 Phase 2 cut Demolitionist cooldowns ([those notes](/patch-notes/season-2-phase-2/)); this patch raises the damage. The Seeker Mine is the big winner: its level 40 hit went from 2,281 to 6,845. Our builds that lean on these skills are the [Demolitionist Glass Cannon](/builds/demolitionist-glass-cannon-build-pveenjoyer/) (Seeker Mine and Artillery Turret), [Noise Complaint](/builds/noise-complaint-skill-radius-demolitionist-build/) and [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/) (the turret is its switch). Their DPS numbers were measured before this patch, so the new ones come from the game. The first loadout recorded after it is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), from December 8; on December 10 he opened every card of it, and his skill cards read the new Base Damage: 3,546 on the launcher, 1,048 on the turret and 6,845 on the mine.
 
 ### Weapon talents
 
@@ -92,21 +92,25 @@ Our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) covers the m
 
 ### Main Mission Playlist
 
-A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of your choice. More modifiers, more difficulty, more rewards.
+A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of your choice. More modifiers, more difficulty, more rewards. The lobby, every modifier we've seen and what a Heroic run pays are in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
 - **Targeted Loot:** pick a weapon or gear type and get bonus loot of that type at the end. Ubisoft calls it "our first introduction of targeted loot for equipment," and quality and quantity go up with difficulty and the number of modifiers.
 - **Daily caches:** twice a day, a cache after a Playlist run. It can hold Weapon Enhancement Kits, Weapon, Gear and Exotic Weapon Tactical Augmentation Modules, and Weapon, Gear and Exotic Recalibration Booklets and Manuals.
+- **In game:** the lobby's "About Daily Rewards" panel says "Completing 1 Main Mission Playlist session grants the following rewards", and lists **25 Encrypted Data**, **12,000 credits**, an **Optimization Cache** (a Supply Crate), a mystery cache (×3) and crafting materials. In TikTokAndy's December 3 video both daily chests showed Claimed after two runs. Two a day at 25 each is 350 Encrypted Data a week, which is his math, not a number the game shows.
+- **Where Encrypted Data goes:** the Encrypted Store's Tactical Augmentation Module tab listed an **Exotic Weapon TAM Selection Cache** for 1,200, a **Weapon Tactical Augmentation Mod** for 900 and a **Gear Tactical Augmentation Module** for 1,200, plus crafting materials at 100 to 120 with monthly limits.
 
 ### Classified Ops Pass rework
 
 Every pass so far is back in the **Season Hub** with no end date. You earn Pass XP as before, store it, and spend it on the pass you choose. You can switch passes whenever you like and keep the progress you made on each one. Premium and Elite Passes are bought with **Premium Credits**.
 
-Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
+Every reward on the new pass, free and premium, is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/): Deadlock is level 25 on the free track and level 5 on the premium track. Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
 
 - **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
 - **You can store up to 25,000 Pass XP.** Spend it before you hit the cap.
 - A **premium track** you bought stays unlocked on that pass. **Elite Passes** you bought are not applied to the revised passes.
 - You spend Pass XP on one pass at a time.
+
+In game, the Level Up button on a pass shows the cost. On Ops 4: Style and Substance in a duo's December stream, each level cost 1,000 Pass XP (three levels took a stored 3,200 down to 200), with a + button to buy several levels at once.
 
 ### Horde Experiment (December 8 to 23)
 
@@ -117,11 +121,11 @@ Survive escalating waves on "an iconic Division map." Per Ubisoft's [Horde expla
 - **No loot and no XP**, just a leaderboard. No XP Boost, and backup, friend and revive requests are refused during a run.
 - **No NDA:** you can share footage and screenshots.
 
-Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. We'll see which one shows up.
+Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. We'll see which one shows up. More in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/).
 
 ### Hostile Nests and Elite Patrols
 
-Three new Hostile Nests: **Condemned Subway Station** (Heroic), **Deserted Nightclub** (Heroic) and **Ravaged Lounge** (Challenging). Elite Patrols now respawn every **15 minutes** instead of every 4 hours, and Ubisoft removed a proximity check that could stop them from spawning. We'll add the nests to the [interactive map](/division-resurgence-interactive-map/) once we've found them.
+Three new Hostile Nests: **Condemned Subway Station** (Heroic), **Deserted Nightclub** (Heroic) and **Ravaged Lounge** (Challenging). Elite Patrols now respawn every **15 minutes** instead of every 4 hours, and Ubisoft removed a proximity check that could stop them from spawning. PYM GameCat's solo run through the Condemned Subway Station, card and loot included, is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#winter-blossoms-new-heroic-nest-condemned-subway-station).
 
 ### Inventory
 
@@ -139,7 +143,7 @@ Plus sorting for weapons, gear and mods, filters for weapons and gear, and rewor
 - **Deadlock**, its mods and its Tactical Augmentation Module are in the [Exotic Sealed Cache](/guides/exotic-sealed-caches/) pool.
 - An **Exotic Weapon Cache** with a guaranteed exotic weapon in the Encrypted Data store, for **1,200 Encrypted Data**.
 - A new **Exotic Sealed Cache Deal** with Exotic SHD Keys, reworked offers, and Christmas items in the Ubisoft Secondary Store.
-- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE.
+- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track with rewards at 20, 40, 60, 100 and 120 points. GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
 - The Clan Base is decorated for the holidays, and its time of day is no longer stuck on daytime.
 
 Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) has every other route.
@@ -163,12 +167,15 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 - **Double Barrel players:** Misdirection Insurance just got a lot worse at shotgun range. Reload-triggered talents like Steady Reload look better now.
 - **Pass hunters:** spend your Pass XP before it reaches 25,000, and pick a pass with an exotic you don't have yet. Deadlock is free on Run & Gun.
 - **Farmers:** the Main Mission Playlist's targeted loot and twice-daily caches are the new routine, and Elite Patrols every 15 minutes make the open world worth a lap.
+- **Story players:** the new main mission starts with Engineer Moss in Spring Blossom Settlement and ends in **Ambushed**, a level 40 mission instance inside Madison Square Garden. Our [Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/) has every step.
 
 ## Sources
 
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
+- [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M) (the Daily Rewards panel at 1:30 to 2:10, the Encrypted Store at 18:40)
 - [Ubisoft Help Center: Winter Blossom update, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2589-winter-blossom-update-all-you-need-to-know/)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft Help Center: Horde Experiment, all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/)
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: Run & Gun trailer frame, from the Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (the Level Up cost on Ops 4: Style and Substance at 1:31:06 to 1:31:18)

@@ -164,14 +164,9 @@ The headline here is just how light the minimum spec is. The minimum graphics re
 
 For our [PC emulator comparison readers](/guides/division-resurgence-pc-emulator-comparison/) who have been running BlueStacks or Google Play Games Beta to play on PC: a native Steam client should make all of that unnecessary. No more emulator quirks, no more app store sign-ins, just a Steam library entry.
 
-## What the Steam Page Does Not Confirm
+## The Steam Launch
 
-Being honest about what we do **not** know is part of the job. The Steam store page itself does not currently state any of the following for the Steam version specifically:
-
-- Specific release date (only "Coming soon" and "later this year" from the X post)
-- Steam-specific controller support implementation (Steam Input, Steam Deck verification, etc.)
-
-If and when the team posts more on any of these, we will update this article.
+The game launched on Steam on August 5, 2026, together with Season 2 Phase 1. Our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) covers installing it, controllers and the Steam Deck.
 
 ## Why This Is a Big Deal
 
@@ -245,7 +240,7 @@ Wishlists actually matter for Steam launches. They drive the algorithm, drive th
 
 Good news: crossplay and cross-progression are already live between Ubisoft Connect PC and mobile, per Ubisoft's official PC info page. Using the same Ubisoft Connect account, your progression carries between devices. Your [Tactical Pharma build](/builds/tactical-pharma-800k-dps-rank-1-global-build/), your [Milkshake Machine LMG build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/), and your hard-farmed exotics travel with you. The [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) and the [build database](/database/) remain the source of truth for what works in the current patch on either platform.
 
-Whether the Steam version inherits the same Ubisoft Connect account linking and crossplay setup has not been formally stated for the Steam release specifically. Given that Ubisoft Connect cross-progression already exists for the current PC version, and Steam Ubisoft titles typically integrate with Ubisoft Connect accounts, the most likely outcome is yes. We will update this article when it is officially confirmed for the Steam release.
+The Steam version works the same way: Ubisoft's Help Center says the game is fully cross-play on PC and mobile, and your progression lives on your Ubisoft Connect account whichever store you launch from.
 
 Confirmed since: the Steam version uses your Ubisoft Connect account, so progression and crossplay carry across Steam, Ubisoft Connect and mobile.
 

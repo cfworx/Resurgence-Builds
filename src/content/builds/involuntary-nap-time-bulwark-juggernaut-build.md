@@ -140,7 +140,7 @@ Base values from the in-game Build-Making Database. Their ranked-up copies read 
 ## Before You Copy It
 
 - **The stun has a cooldown now.** The June 26 hotfix, after Nadie sent this in, gave Pummeling Shield's stun a 10 s cooldown and cut it from 2 s to 1.5 s. One nap per 10 s, however fast you spray: the old "several stuns per magazine" loop is gone.
-- **Bulwark changed since.** Season 1 Phase 3 fixed Juggernaut "passively dealing more damage than expected", Season 2 Phase 1 cut Shockwave Spike's stun from 3.5 s to 2 s (cooldown 12 s to 14 s), and Season 2 Phase 2 fixed Spike not working correctly with the Juggernaut focus. We haven't retested the build since.
+- **Bulwark changed since.** Season 1 Phase 3 fixed Juggernaut "passively dealing more damage than expected", Season 2 Phase 1 cut Shockwave Spike's stun from 3.5 s to 2 s (cooldown 12 s to 14 s), and Season 2 Phase 2 fixed Spike not working correctly with the Juggernaut focus.
 
 ## Swaps
 

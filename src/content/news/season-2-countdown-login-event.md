@@ -46,7 +46,7 @@ As of July 27, here's the official record:
 - **Steam:** the Steam page went live on June 5 with wishlists open. Ubisoft's Steam post said the game is "now available to wishlist on Steam, with plans to launch later this year" and called it "fully cross-platform and cross-play." Our [June write-up](/news/division-resurgence-coming-to-steam-pc-2026/) has the details.
 - **After that:** Season 3 is planned for "this winter" with a major story expansion, per the same roadmap ([our roadmap breakdown](/news/season-1-2-3-roadmap/)).
 
-Not announced yet, as far as we've seen: an exact Season 2 date, a Steam release date, or what's on the next Classified Ops Pass. We'll cover each one as soon as Ubisoft posts it.
+Not announced yet: an exact Season 2 date, a Steam release date, or what's on the next Classified Ops Pass.
 
 ## Doing the math (ours, not Ubisoft's)
 

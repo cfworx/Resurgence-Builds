@@ -64,7 +64,6 @@ const dzSafeHouses = pois.filter((p) => p.category === 'safe_house' && /dark zon
 const crates = pois.filter((p) => p.category === 'encrypted_crate');
 const randomCrates = crates.filter((p) => /random/i.test(p.code || '')).map((p) => p.crateNumber!).sort((a, b) => a - b);
 const disputedCrates = crates.filter((p) => !p.code).map((p) => p.crateNumber!).sort((a, b) => a - b);
-const verifiedCount = pois.filter((p) => p.verified).length;
 const total = pois.length;
 
 const groups: Record<string, Cat[]> = {};
@@ -94,7 +93,7 @@ const faqs = [
   },
   {
     question: 'Where are the encrypted crates, and what are the codes?',
-    answer: `${crates.length} encrypted crates are pinned on the map, and each popup shows the code where sources agree. Crates ${listJoin(randomCrates)} are randomized per player, so the popup tells you which Code Clue to read instead. Crates ${listJoin(disputedCrates)} are left blank on purpose because community sources disagree on them. The full table is in our Safe Codes Master List.`
+    answer: `${crates.length} encrypted crates are pinned on the map, and each popup shows the code where sources agree. Crates ${listJoin(randomCrates)} are randomized per player, so the popup tells you which Code Clue to read instead. For crates ${listJoin(disputedCrates)} guides give two different codes, so the popup lists both. The full table is in our Safe Codes Master List.`
   },
   {
     question: 'How do I track which collectibles I have found?',
@@ -138,7 +137,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
   <header class="map-head">
     <div class="map-head__title">
       <h1>Division Resurgence Interactive Map</h1>
-      <p>{total} locations in Midtown Manhattan and the Dark Zone. Checked against the game on {reviewedLabel} ({MAP_REVIEWED_PATCH}).</p>
+      <p>{total} locations in Midtown Manhattan and the Dark Zone, as of {reviewedLabel} ({MAP_REVIEWED_PATCH}).</p>
     </div>
     <div class="map-search">
       <label class="sr-only" for="map-search">Search the map</label>
@@ -180,7 +179,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
               <label class="filter-item">
                 <input type="checkbox" class="filter-checkbox" data-category={cat.id} checked={cat.defaultOn} />
                 <span class="filter-chip" style={`--c:${cat.color}`} data-icon={cat.icon}></span>
-                <span class="filter-label">{cat.label}{cat.wip && <span class="filter-flag" title="Partial layer: still being mapped">partial</span>}{cat.approx && <span class="filter-flag" title="Approximate positions">≈</span>}</span>
+                <span class="filter-label">{cat.label}{cat.approx && <span class="filter-flag" title="Approximate positions">≈</span>}</span>
                 <span class="filter-count" data-count-for={cat.id}>{cat.trackable ? `0/${totalOf(cat.id) || cat.count}` : cat.count}</span>
               </label>
             ))}
@@ -192,7 +191,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
       </div>
 
       <div class="map-pane" id="pane-check" role="tabpanel" aria-labelledby="tab-check" hidden>
-        <p class="check-intro">Tick what you have found. Tap a name to fly to it. Items inside missions have no pin: they open the mission instead.</p>
+        <p class="check-intro">Items inside missions have no pin: they open the mission instead.</p>
         {checklist.map((c) => (
           <details class="check-cat" open={c.cat === 'echo'} data-check-cat={c.cat}>
             <summary style={`--c:${c.color}`}>
@@ -272,7 +271,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
     <p>Guides: <a href="/guides/division-resurgence-echo-locations/">all 24 ECHO locations</a>, <a href="/guides/division-resurgence-shd-crate-locations/">all 13 SHD crates</a>, <a href="/guides/division-resurgence-collectibles-guide/">artifacts, audio logs and comms</a> and the <a href="/guides/division-resurgence-safe-codes/">safe codes</a>.</p>
 
     <h2>How this map was made</h2>
-    <p>Pin positions start from The Division Wiki's community maps of <a href={poisData.attribution.sources[0]} target="_blank" rel="noopener noreferrer">New York City</a> and <a href={poisData.attribution.sources[1]} target="_blank" rel="noopener noreferrer">the Dark Zone</a> (Fandom, <a href={poisData.attribution.license} target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>). On {reviewedLabel} we lined screenshots of the in-game map up with ours and moved the pins that were off: {verifiedCount} markers are now checked against the game, including every open-world safe house, landmark, mission instance and SHD crate. The ECHO and comm names, districts and descriptions come from the game's own Collectibles screen. Dark Zone markers are still approximate.</p>
+    <p>Pin positions start from The Division Wiki's community maps of <a href={poisData.attribution.sources[0]} target="_blank" rel="noopener noreferrer">New York City</a> and <a href={poisData.attribution.sources[1]} target="_blank" rel="noopener noreferrer">the Dark Zone</a> (Fandom, <a href={poisData.attribution.license} target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>), lined up with the in-game map on {reviewedLabel}. ECHO and comm names, districts and descriptions come from the game's own Collectibles screen. Dark Zone markers are approximate.</p>
     <p>Spotted a wrong pin? <a href="/contact/">Tell us</a> (Shift+Click on desktop copies the coordinates).</p>
   </section>
 
@@ -302,7 +301,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
 (function(f){if(typeof define==="function"&&define.amd){define(["leaflet"],f)}else{f(L)}})(function(L){L.RasterCoords=function(map,imgSize,tileSize){this.map=map;this.width=imgSize[0];this.height=imgSize[1];this.tileSize=tileSize||256;this.zoom=this.zoomLevel()};L.RasterCoords.prototype={zoomLevel:function(){return Math.ceil(Math.log(Math.max(this.width,this.height)/this.tileSize)/Math.log(2))},unproject:function(coords){return this.map.unproject(coords,this.zoom)},project:function(coords){return this.map.project(coords,this.zoom)},getMaxBounds:function(){var southWest=this.unproject([0,this.height]);var northEast=this.unproject([this.width,0]);return new L.LatLngBounds(southWest,northEast)},setMaxBounds:function(){var bounds=this.getMaxBounds();this.map.setMaxBounds(bounds)}}});
 </script>
 <script type="application/json" id="map-data" is:inline set:html={dataPayload}></script>
-<script is:inline src="/js/map-engine.js?v=30"></script>
+<script is:inline src="/js/map-engine.js?v=31"></script>
 
 </BaseLayout>
 
@@ -604,6 +603,8 @@ html.map-full-lock, html.map-full-lock body { overflow: hidden }
     transition: opacity 0.2s ease, visibility 0.2s;
   }
   .map-dock.is-hidden { opacity: 0; pointer-events: none; visibility: hidden }
+  /* The credit line clears the dock (and the ad banner under it) instead of sitting behind them. */
+  .leaflet-bottom.leaflet-right { bottom: calc(max(16px, env(safe-area-inset-bottom) + 10px) + var(--ad-bottom, 0px) + var(--ad-video, 0px) + 50px) }
   .map-dock__btn {
     display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 10px 16px; border-radius: 999px; cursor: pointer;
     background: rgba(23,23,26,0.96); border: 1px solid var(--accent); color: var(--ink-heading); font: 700 0.875rem/1 var(--font-body);

@@ -65,7 +65,7 @@ const protocolLd = {
 const ogImage = cardImage?.src || (protocol.image ? `${siteUrl}${protocol.image}` : undefined);
 ---
 
-<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} jsonLd={protocolLd} ogImage={ogImage} noAds>
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} jsonLd={protocolLd} ogImage={ogImage}>
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="OS Protocol" />

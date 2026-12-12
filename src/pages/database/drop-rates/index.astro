@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     question: 'What is the Deadlock in the Exotic Cache?',
-    answer: 'A seventh exotic listed in Ubisoft\'s Exotic Cache table, with its own cache, Tactical Augmentation Module, mod selection and recalibration items. Ubisoft\'s Season 2 launch trailer listed it as the free exotic of Classified Ops Pass 2.3, which hasn\'t come out because Season 2 Phase 2 was extended. Its weapon type and talent are unknown.'
+    answer: 'The seventh exotic in Ubisoft\'s Exotic Cache table, with its own cache, Tactical Augmentation Module, mod selection and recalibration items. It sat in the table for months and came out with the Winter Blossom update on December 1, 2026: an SMG with Piercing Damage and the Incessant Chatter talent, free at level 25 of the Run & Gun pass (level 5 on the premium track). The patch notes put it in the Sealed Cache pool at the same odds as the other exotics.'
   },
 ];
 
@@ -95,16 +95,15 @@ const sameOdds = new Set(caches.map((c: any) => JSON.stringify([c.tierRates, c.p
   {description}
   {breadcrumbs}
   heading="Official Drop Rates"
-  subheading="Ubisoft's own sealed cache odds, all in one place. Read them before you open a cache, not after."
   jsonLd={datasetLd}
-  lastVerified={`Ubisoft's table, checked ${checkedLabel}`}
+  lastVerified={`Ubisoft's table, ${checkedLabel}`}
   {faqs}
   published="2026-10-24"
   modified={dropRates.checked}
 >
   <div class="prose dr-intro">
-    <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases and Monetization). It covers <strong>{caches.length} caches and {totalItems} entries</strong>. We transcribed it, grouped it, and added a search box, because scrolling an 800-row table on a phone is nobody's idea of a good time.</p>
-    <p>Ubisoft's article showed "Last Updated: 45d" when we checked on {checkedLabel}, so the table dates from around early September 2026. It already includes the Season 2 Phase 2 Exotic Cache.</p>
+    <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases and Monetization). It covers <strong>{caches.length} caches and {totalItems} entries</strong>.</p>
+    <p>Ubisoft's article showed "Last Updated: {dropRates.sourceAgeShown}" on {checkedLabel}, so the table dates from around early September 2026. It already includes the Season 2 Phase 2 Exotic Cache, and the Winter Blossom update of December 1 didn't change it.</p>
   </div>
 
   <h2 id="summary" class="dr-h2">Every cache at a glance</h2>
@@ -131,7 +130,7 @@ const sameOdds = new Set(caches.map((c: any) => JSON.stringify([c.tierRates, c.p
       <strong>Pity guarantees a tier, not an item.</strong> Hitting the 50-cache pity gives you <em>a</em> Tier S item. Which one is still random. Our <a href="/guides/exotic-sealed-caches/">Exotic Sealed Caches guide</a> does the math for one specific exotic (about 220 caches on average).
     </div>
     <div class="dr-callout">
-      <strong>The mystery seventh exotic.</strong> The Exotic Cache lists <strong>Deadlock</strong> next to the six live exotics. Ubisoft's Season 2 launch trailer showed it as the free exotic of Classified Ops Pass 2.3, which hasn't come out: Season 2 Phase 2 was extended instead.
+      <strong>The seventh exotic.</strong> The Exotic Cache lists <strong>Deadlock</strong> next to the six older exotics. It came out with the Winter Blossom update on December 1, 2026, free at level 25 of the Run &amp; Gun pass; <a href="/news/deadlock-exotic-what-we-know/">our Deadlock page</a> has its talent and numbers.
     </div>
   </div>
 

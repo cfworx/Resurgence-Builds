@@ -22,7 +22,7 @@ faqs:
   - question: "How do I get the Diamondback in Division Resurgence?"
     answer: "Through the Season 2 Phase 2 Classified Ops Pass, where Ubisoft lists it on the free track as well as the premium one, so no wallet required. Its Tactical Augmentation Module was an event reward that phase, the patch notes added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, and it's already in the Exotic Sealed Cache pool. Ubisoft extended Season 2 Phase 2 on October 21, so the phase runs until the next big update."
   - question: "What is the best build for the Diamondback in Division Resurgence?"
-    answer: "It's live now, but we haven't published a tested Diamondback build yet, and we're not going to borrow one from The Division 2. When we do, it will be built from the in-game tooltip. Until then, our exotic weapons list covers how to get it, which is the part you can actually do today."
+    answer: "Build around its talent, Agonizing Bite: after you hit the enemy it marks, every shot is a critical hit for 5 seconds and you gain +10% Skill Critical Hit Chance. Its full card and how to get it are in our exotic weapons list."
 ---
 
 > [!INFO] Update (October 2026)
@@ -48,7 +48,7 @@ The official Ubisoft roadmap reveal on April 28, 2026, listed Phase 3 of Season 
 
 That makes the Scorpio the headline free exotic of the Phase 3 Classified Ops Pass, slotted into the same delivery channel as the Strawberry Milkshake LMG from Phase 2 and the Warlord Assault Rifle from Phase 1. Community trackers have been pointing at **June 23, 2026** as the Phase 3 start date based on the roughly six-week phase cadence the season has been holding to (Phase 1 ran from launch until Phase 2 kicked off on May 12). That matches up with the [resurgencebuilds.com roadmap page](https://resurgencebuilds.com/news/season-1-2-3-roadmap/) and the [X post from RovenOP](https://x.com/RovenOP/status/2049816677769154752) that called out the date back on April 30. June 23 is not an official Ubisoft confirmation, just the cleanest date the leak community has converged on.
 
-### Diamondback is not confirmed, but the leak is real
+### The Diamondback leak
 
 The Diamondback is the rumor side of this story. It is not in any of Ubisoft's published Phase 3 marketing. What we do have is a screenshot circulating on r/thedivisionresurgence with the title "So Diamondback and Scorpio are obtainable too" that shows a Weekly Bounty mission UI with two new weapons sitting in the Key Rewards row. The mission tagged in the screenshot is "difficulty first," set in **Clinton** with an enemy level of 40 and a Recommended Power Score of 19.2k. The mission flavor text references the SHD and JTF planning a joint attack on a **Riker Compound in Clinton**, with **Agent Draper** and an external advisor named in the briefing.
 
@@ -87,13 +87,13 @@ We will publish a full build guide the day the actual tooltip lands.
 
 The Diamondback is the rumor side of this, full stop. Ubisoft has not published anything about a weapon called Diamondback for Resurgence. The only evidence on the record is the Reddit screenshot showing two new weapon icons in a Weekly Bounty Key Reward slot, with the leak community reading the second icon as the Diamondback based on its silhouette.
 
-Weapon class, talent, stat profile, drop rate: all of it is unconfirmed. We are not going to guess at numbers because there is nothing to guess from. What we can say:
+What the leak suggested:
 
 - A second exotic appearing alongside the Scorpio in Phase 3 would line up with how Phase 2 expanded the loot pool beyond just the pass exotic (Phase 2 added Dark Zone vendor exotics and Warlord rotated in alongside the new Strawberry Milkshake)
 - A Weekly Bounty Key Reward slot is a separate delivery channel from the pass, which would make the Diamondback available to anyone who can clear the bounty regardless of pass ownership
 - The Clinton/Riker mission in the screenshot is not currently in the live bounty rotation, which is consistent with a Phase 3 bounty being staged for the next content drop
 
-Worth saying plainly that this is reading tea leaves off a low-resolution mobile UI shot. Until Ubisoft drops a Phase 3 trailer or patch notes, the Diamondback stays in rumor territory.
+It turned out to be an exotic rifle with the Agonizing Bite talent, released with Season 2 Phase 2 on September 16; its full card is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ---
 

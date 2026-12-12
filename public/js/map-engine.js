@@ -353,7 +353,6 @@
     if (poi.district) tags.push('<span class="popup-district">' + esc(poi.district) + '</span>');
     if (poi.verified) tags.push('<span class="popup-verified" title="Compared with the game itself in November 2026">Checked in game</span>');
     if (poi.approx) tags.push('<span class="popup-flag" title="Dark Zone positions are converted from a schematic map and may be off by up to half a block.">≈ approximate</span>');
-    else if (cat.wip && !poi.verified) tags.push('<span class="popup-flag" title="This layer is still being mapped.">partial layer</span>');
     if (tags.length) h += '<div class="popup-tags">' + tags.join('') + '</div>';
     if (poi.gameText) h += '<p class="popup-quote">' + esc(poi.gameText) + '</p>';
     if (poi.code) {

@@ -3,8 +3,9 @@ title: "The Division Gift Guide 2026: What to Buy a Division Resurgence Player"
 category: "General"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
+reviewed: 2026-12-11
 tags: ["gift-guide", "controllers", "the-division-books"]
-description: "Gift ideas for someone who plays The Division Resurgence or loves The Division: controllers that work with the game, the books and comics worth giving, official merch, and what to skip. Checked November 23, 2026."
+description: "Gift ideas for a Division Resurgence player or a Division fan: controllers that work with the game, the books and comics worth giving, and official SHD merch."
 author: "RapidF5"
 featuredImage: "/images/guides/the-division-gift-guide-books-and-controller-1200.webp"
 imageAlt: "The Division Resurgence being played on a phone in a GameSir controller, beside four Division books: New York Collapse, The Art of Tom Clancy's The Division, Extremis Malis and Broken Dawn"
@@ -14,22 +15,23 @@ faqs:
   - question: "What is a good gift for someone who plays The Division Resurgence?"
     answer: "A phone controller is the gift they will use most: Ubisoft says the game supports PlayStation 5, Xbox and Backbone controllers, and we play on a GameSir G8 Plus over Bluetooth. For a fan of the world, The World of Tom Clancy's The Division is the lore book that explains the series. For a reader, the novel Broken Dawn is inexpensive and still sold new."
   - question: "Is there official Division Resurgence merchandise?"
-    answer: "We found none specific to Resurgence when we checked on November 23, 2026. The official Ubisoft Gear Shop sells a The Division range with the SHD phoenix crest: a mug, a mouse pad, a beanie, hats, T-shirts, a sweatshirt, hoodies and a hockey jersey. The shop's footer says Snow Commerce sells the merchandise under license from Ubisoft."
+    answer: "Not for Resurgence alone, as of December 11, 2026. The official Ubisoft Gear Shop sells a The Division range with the SHD phoenix crest: a mug, a mouse pad, a beanie, hats, T-shirts, a sweatshirt, hoodies and a hockey jersey. The shop's footer names Snow Commerce as the seller of all its merchandise."
   - question: "Which controller should I buy as a gift if I do not know their phone?"
     answer: "Pick a Bluetooth one, because it does not depend on the phone's charging port. The GameSir G8 Plus is Bluetooth and its maker lists both iPhone and Android. A PS5 or Xbox controller also connects to both by Bluetooth. Plug-in pads such as the Backbone One come in USB-C and Lightning versions, so you need to know the phone."
   - question: "Which Division book makes the best gift?"
     answer: "For most people, The World of Tom Clancy's The Division: a large illustrated hardcover that needs no knowledge of the games. For someone who loves the look of the series, The Art of Tom Clancy's The Division. For a collector, New York Collapse, which appears to be out of print and sells at collector prices."
 sources:
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update" target="_blank" rel="noopener noreferrer">Ubisoft: Controller layout update</a>, March 18, 2026'
-  - '<a href="https://ubisoftgearshop.com/collections/the-division" target="_blank" rel="noopener noreferrer">Ubisoft Gear Shop: The Division collection</a>, seen November 23, 2026'
+  - '<a href="https://ubisoftgearshop.com/collections/the-division" target="_blank" rel="noopener noreferrer">Ubisoft Gear Shop: The Division collection</a>, seen December 11, 2026'
   - '<a href="https://store.ubisoft.com/us/the-division?lang=en_US" target="_blank" rel="noopener noreferrer">Ubisoft Store: The Division</a>, seen November 15, 2026'
   - '<a href="https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2476-will-the-game-be-cross-play-or-have-cross-progression-with-the-hd-titles/" target="_blank" rel="noopener noreferrer">Ubisoft help center: no cross-progression with the other Division games</a>'
   - '<a href="https://www.geeknative.com/236462/tom-clancys-the-division-activating-the-official-ttrpg/" target="_blank" rel="noopener noreferrer">Geek Native: The Division tabletop RPG</a>'
+  - '<a href="https://www.pledgebox.com/projects/the-divison-rpg" target="_blank" rel="noopener noreferrer">PledgeBox: the tabletop RPG''s Kickstarter</a> (May 12 to June 3, 2026; 2,701 backers), seen December 11, 2026'
   - '<a href="https://www.mcvuk.com/business-news/ubisoft-unleashes-two-new-ubicollectibles-for-the-division-and-ghost-recon-wildlands/" target="_blank" rel="noopener noreferrer">MCV: the Ubicollectibles SHD Agent figurine</a> (2017)'
   - 'Publisher pages for each book are linked from <a href="/guides/the-division-books-in-order/">The Division books in order</a>'
 ---
 
-**Checked November 23, 2026.** Buying a Christmas or birthday present for someone who plays The Division Resurgence, or who has loved The Division since the first game? Here is the short list.
+**Checked December 11, 2026.** Buying a Christmas or birthday present for someone who plays The Division Resurgence, or who has loved The Division since the first game? Here is the short list.
 
 - **They play on a phone:** a controller. It is the one gift on this page that changes how the game feels.
 - **They are new to the series:** [The World of Tom Clancy's The Division](/reviews/world-of-tom-clancys-the-division-book/), the lore book.
@@ -37,11 +39,11 @@ sources:
 - **They collect:** [New York Collapse](/reviews/new-york-collapse-division-book/), if you can find one.
 - **They want something to wear:** the official SHD range at the Ubisoft Gear Shop.
 
-Everything with a review link is something we own, and the photos are ours. We do not print Amazon prices because they change, especially in the last week of November.
+Everything with a review link is something we own, and the photos are ours. We don't print Amazon prices because they change from day to day.
 
 ## By budget
 
-The book prices here are the publishers' cover prices, printed on our own copies. The merch prices are what the Ubisoft Gear Shop showed on November 23, 2026. Shops charge more or less than that from day to day, so check before you buy.
+The book prices here are the publishers' cover prices, printed on our own copies. The merch prices are what the Ubisoft Gear Shop showed on December 11, 2026. Shops charge more or less than that from day to day, so check before you buy.
 
 | Budget | Ideas |
 |---|---|
@@ -57,7 +59,7 @@ Resurgence is a full cover shooter on a touchscreen, and a controller is the obv
 
 **First, find out what phone they have.** Controllers that plug into the phone need the right port: USB-C for Android phones and iPhone 15 or newer, Lightning for older iPhones. If you cannot find out, buy a Bluetooth controller, which does not care.
 
-The product names in the tables on this page link to Amazon. They are paid links: we earn a commission if you buy, and you pay the same.
+*Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
 
 | Gift | Works with | Why this one |
 |---|---|---|
@@ -87,14 +89,14 @@ If they have read all of those, the three newer novels (Recruited, Compromised, 
 
 ## Official merch, to wear or put on a desk
 
-Ubisoft's own store now lists only digital items for The Division. The physical merchandise is at the official [Ubisoft Gear Shop](https://ubisoftgearshop.com/collections/the-division), whose footer says Snow Commerce sells the merchandise under license from Ubisoft. On November 23, 2026 its Division collection had 11 items, all with the SHD name or the phoenix crest:
+Ubisoft's own store now lists only digital items for The Division. The physical merchandise is at the official [Ubisoft Gear Shop](https://ubisoftgearshop.com/collections/the-division), whose footer names Snow Commerce as the seller of all its merchandise. On December 11, 2026 its Division collection had 11 items, all with the SHD name or the phoenix crest:
 
 - a black mug and a gaming mouse pad
 - a beanie and two snapback hats
 - two T-shirts and a sweatshirt
 - a hoodie, a zip-up hoodie and a hockey jersey
 
-Prices that day ran from about $16 for the mug to about $80 for the zip-up hoodie, unchanged since our first look on November 15. We do not earn anything from that shop. We have not bought from it either, so we cannot tell you how the clothes fit.
+Prices that day ran from $15.95 for the mug to $79.95 for the zip-up hoodie, unchanged since our first look on November 15. We do not earn anything from that shop. We have not bought from it either, so we cannot tell you how the clothes fit.
 
 There was nothing specific to Resurgence. The SHD crest is the same emblem either way.
 
@@ -114,10 +116,6 @@ One thing to tell them: it is a separate game. Ubisoft's help center says Resurg
 
 ## What to skip
 
-- **The collectibles from 2016 to 2019.** The Ubicollectibles SHD Agent figurine from 2017 is no longer sold by Ubisoft. As far as we could find, the agent watch replica only came inside the first game's Sleeper Agent Collector's Edition. You will only find these on the resale market.
-- **The tabletop RPG, for this Christmas.** It was crowdfunded in May and June 2026, and we could not confirm that shops have it yet.
+- **The collectibles from 2016 to 2019.** The Ubicollectibles SHD Agent figurine from 2017 is no longer sold by Ubisoft. The agent watch replica came with the first game's Sleeper Agent Collector's Edition. You will only find these on the resale market.
+- **The tabletop RPG, for this Christmas.** Arkhane Asylum funded it on Kickstarter from May 12 to June 3, 2026, and copies go to its 2,701 backers first.
 - **A plug-in controller for a phone you have not checked.** The wrong port means a return.
-
-The Amazon links on this page are paid links: we earn a commission if you buy, and you pay the same.
-
-*As an Amazon Associate I earn from qualifying purchases.*

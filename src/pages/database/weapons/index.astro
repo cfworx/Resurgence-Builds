@@ -16,7 +16,9 @@ const exoticWeapons = allExoticWeapons.filter((w: any) => w.statsVerified !== fa
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage } from '../../../utils/db-images';
 import { publicImageSize } from '../../../utils/image-dims.mjs';
-const exoticHero = (w: any) => dbImage(`exotic-weapons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`, 'hero');
+const exoticHero = (w: any) => dbImage(`exotic-weapons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`, 'hero') ?? w.picture;
+const COUNT_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const exoticCount = COUNT_WORDS[exoticWeapons.length] ?? String(exoticWeapons.length);
 // Each standard weapon's own in-game icon (its High-End tile in the talent Source lists).
 const weaponIcon = (w: any) => dbImage(`weapon-icons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`);
 const imgSize = (src: string) => publicImageSize(src) ?? { width: 1200, height: 571 };
@@ -27,7 +29,7 @@ const breadcrumbs = [
 ];
 
 const title = "All Weapons: Division Resurgence Database";
-const description = `All ${allStandardWeapons.length} standard Division Resurgence weapons by class, Armory tier and damage type, checked in the in-game Armory, plus the six exotics.`;
+const description = `All ${allStandardWeapons.length} standard Division Resurgence weapons by class, Armory tier and damage type, checked in the in-game Armory, plus the ${exoticCount} exotics.`;
 
 // Group by type
 const TYPE_ORDER = ['Assault Rifle', 'SMG', 'LMG', 'Marksman Rifle', 'Rifle', 'Shotgun'];
@@ -48,7 +50,6 @@ const faqs = [
   {description}
   {breadcrumbs}
   heading="All Weapons"
-  subheading={`All ${allStandardWeapons.length} standard weapons and the six exotics, with the class, tier and damage type the in-game Armory shows for each (checked October 28, 2026). Stats where we have them.`}
   {faqs}
 >
   <div class="db-filters">
@@ -72,10 +73,10 @@ const faqs = [
             <article class="db-card exotic-card">
               <a href={`/database/exotic-weapons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}/`} class="db-card-full-link" aria-label={`View ${w.name} exotic weapon details`}></a>
               {exoticHero(w) && (
-                <div class="db-card__image-banner exotic-thumb">
+                <div class={`db-card__image-banner exotic-thumb${exoticHero(w) === w.picture ? ' exotic-thumb--wide' : ''}`}>
                   <GameImage
                     image={exoticHero(w)!}
-                    alt={`${w.name}, exotic ${w.type} in The Division Resurgence, on its in-game card`}
+                    alt={w.picture && !dbImage(`exotic-weapons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`, 'hero') ? w.picture.alt : `${w.name}, exotic ${w.type} in The Division Resurgence, on its in-game card`}
                     sizes="(max-width: 640px) calc(100vw - 64px), 360px"
                     eager={i < 3}
                   />
@@ -154,6 +155,8 @@ const faqs = [
                       mag={w.mag}
                       accuracy={w.accuracy}
                       reloadSpeed={w.reloadSpeed}
+                      optimalRange={w.statsRead ? w.optimalRange : undefined}
+                      movementSpeed={w.statsRead ? w.movementSpeed : undefined}
                       stability={w.stability}
                       isCard={true}
                     />

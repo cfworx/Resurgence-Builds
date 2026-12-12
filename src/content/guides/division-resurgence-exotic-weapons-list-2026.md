@@ -12,9 +12,9 @@ shareTitle: "Every exotic, one page"
 shareText: "Six live exotics, Deadlock on December 1, every pass back with no timers, and the cheapest way to get each one."
 faqs:
   - question: "How many exotic weapons are in Division Resurgence?"
-    answer: "Six are live as of October 24, 2026: Lady Death (SMG), Warlord (assault rifle), Strawberry Milkshake (LMG), Scorpio (shotgun), The Bighorn (assault rifle, Season 2 Phase 1) and the Diamondback (rifle, Season 2 Phase 2). A seventh, Deadlock, arrives with the Winter Blossom update on December 1, 2026, on the free and premium track of the new Run & Gun pass."
+    answer: "Seven since December 1, 2026: Lady Death (SMG), Warlord (assault rifle), Strawberry Milkshake (LMG), Scorpio (shotgun), The Bighorn (assault rifle, Season 2 Phase 1), the Diamondback (rifle, Season 2 Phase 2) and Deadlock (SMG, Winter Blossom), which is free at level 25 of the Run & Gun pass."
   - question: "When is the next exotic weapon coming to Division Resurgence?"
-    answer: "December 1, 2026. Deadlock comes with the Winter Blossom update, on both the free and the premium track of the new Classified Ops Pass, Run & Gun. Ubisoft's pass video describes its talent in one line: 'Reloading within enemy radius increases rate of fire.' Its class and stats come from the game once it's live."
+    answer: "Ubisoft hasn't announced the next one. The newest is Deadlock, an SMG that arrived with the Winter Blossom update on December 1, 2026: level 25 on the free track of the Run & Gun pass, level 5 on the premium track. Its talent is Incessant Chatter: reloading grants Rate of Fire for each enemy within 20 meters, up to 5 stacks, until the magazine is empty."
   - question: "Can I get the Warlord if I missed it?"
     answer: "Yes. The Dark Zone vendor has sold the Warlord since Season 1 Phase 2, at 15,000 DZ Credits since Season 2 Phase 2 (down from 17,500). It's also in the Exotic Sealed Cache pool. Fair warning: 15,000 DZ Credits is a lot of Dark Zone time."
   - question: "Is the Scorpio in Division Resurgence the same as the Scorpio in Division 2?"
@@ -25,7 +25,7 @@ faqs:
     answer: "Partially, as far as we can tell. The unique exotic talent is fixed; the other two talents roll from that exotic's own pool of 18, which each exotic's database page lists. Exotic Weapon Recalibration Booklets and Manuals are the materials for recalibrating the rest of the gun. Season 2 Phase 1 fixed them so they can be looted in the Dark Zone as intended, and they're also in the bottom tier of Exotic Sealed Caches."
 ---
 
-Six exotic weapons are live in Division Resurgence as of **October 24, 2026 (Season 2 Phase 2)**: **Lady Death** (SMG), **Warlord** (assault rifle), **Strawberry Milkshake** (LMG), **Scorpio** (shotgun), **The Bighorn** (assault rifle) and **Diamondback** (rifle). A seventh, **Deadlock**, arrives on **December 1** with the Winter Blossom update, free on the new Run & Gun pass. This page is our single source of truth for every exotic: what it does, how to get it today, and what's still unconfirmed.
+Seven exotic weapons are live in Division Resurgence: **Lady Death** (SMG), **Warlord** (assault rifle), **Strawberry Milkshake** (LMG), **Scorpio** (shotgun), **The Bighorn** (assault rifle), **Diamondback** (rifle) and, since the Winter Blossom update on **December 1, 2026**, **Deadlock** (SMG), free at level 25 of the new Run & Gun pass. This page is our single source of truth for every exotic: what it does and how to get it today.
 
 > [!INFO] Update (December 1, 2026)
 > Winter Blossom changes how you get almost every exotic. Ubisoft says "every Pass we have ever released is back in the game" with no timers, and its showcase lists six passes by key reward: Ops 1: First Blood (Warlord), Ops 2: Ignition (Strawberry Milkshake), Ops 3: Prime Assembly (Scorpio), Ops 4: Style and Substance (The Bighorn), Ops 5: Might and Blight (Diamondback) and the new Run & Gun (Deadlock). Lady Death isn't one of them. We'll confirm which track each exotic sits on, and what upgrading an old pass costs, in game. Details in [everything Ubisoft announced](/news/winter-blossom-update-everything-announced/).
@@ -202,15 +202,46 @@ The Division 2 has a lever-action rifle with the same name, and we're not going 
 
 The Diamondback pass doesn't go away now: from December 1 passes have no timers, and Ubisoft's showcase lists it as **Ops 5: Might and Blight** next to Deadlock's Run & Gun.
 
-## Shown but not out yet: Deadlock
+## Deadlock · Exotic SMG
 
-**Update, December 1:** Deadlock is live with Winter Blossom. The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
+Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/) on December 1, 2026. Its blueprint in the Armory gives the base numbers:
 
-**November 30:** Ubisoft confirmed Deadlock for **December 1** in the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), on both the free and premium track of the Run & Gun pass. Ubisoft's pass video gives the talent in one line: **"Reloading within enemy radius increases rate of fire,"** with a trailer counter that ticks up to +24%. We'll fill in its class, the talent's name and its stats from the game.
+| Stat | Value |
+|------|-------|
+| Class | SMG |
+| Damage | Piercing (242 on the blueprint and at level 1, 413 on a level 20 copy) |
+| RPM | 700 |
+| Magazine | 60 |
+| Accuracy | 50 |
+| Reload Speed | 1.53s |
+| Optimal Range | 15m |
+| Movement Speed | 95 |
+| Stability | 46 on the blueprint, 50 on the level 20 copy |
+
+The blueprint's Weapon Details tab (on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s), and in our own game on December 12) lists Piercing Damage 242, RPM 700, Magazine 60, Reload Speed 1.53s, Accuracy 50 and Stability 46. Optimal Range and Movement Speed aren't on that tab; they come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). Unlike the tables above, these numbers are read off the Armory and inventory cards, not the Build-Making Database.
+
+**Its first Tactical Augmentation stage:** "Increases Magazine Size by 45% and Horizontal Stability by 40%" (one module, on the same stream).
+
+**Its mods:** the Deadlock Grip "Increases Weapon Handling by 12.0%", and Modified Optics "Increases Critical Hit Chance by 7.2%" (level 1 cards in AimersX Remanzo's video).
+
+![The lower half of Deadlock's inventory card in The Division Resurgence, Level 20, T1: rolled talents Steady Suppression II and Tactical Reload II, then Weapon Attributes Accuracy 50, Reload Speed 1.53s, Optimal Range 15m, Movement Speed 95 and Stability 50](/images/guides/division-resurgence-deadlock-level-20-weapon-attributes.webp "Deadlock's weapon attributes on Afflicted Gamer's level 20 copy, no attachments.")
+
+**Talent · Incessant Chatter**
+"Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine." (level 20 copy)
+
+That's up to +20% fire rate for a whole magazine, and kills stretch it. The blueprint and a level 1 copy read the same numbers. Ubisoft's trailer counter ticked up to +24%.
+
+**Talents it can roll:** the blueprint lists nine for each rolled slot. Talent 1: Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour, Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops and Precise Crit. Talent 2: Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance, Vibrant, Take a Breath, Fully Charged, Last Stand and Calm and Collected. Afflicted Gamer's copy rolled Steady Suppression II and Tactical Reload II; PapiKimchi's, Steady Suppression II and Misdirection Insurance II.
+
+**How to get it now:** level **25 of the free track** of the Run & Gun pass, or level **5 of the premium track**. The free track also gives its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules ([every level](/news/run-and-gun-pass-rewards/)). The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
+
+[Full Deadlock page](/database/exotic-weapons/deadlock/)
+
+**Before it came out:**
 
 Ubisoft's official Exotic Cache drop table includes a **Deadlock Cache**, a **Deadlock Tactical Augmentation Module** and a **Weapon Mod Selection: Deadlock**, right next to the six live exotics. And [Ubisoft's Season 2 "The Call" launch trailer](https://www.youtube.com/watch?v=LsL2vqPnIac&t=148s) ends on a card with three Classified Ops Passes: **Pass 2.1** (the Vintage Elegance apparel set, The Bighorn and the Antique Weaponry skin), **Pass 2.2** (Football League, the Diamondback and Milky Way) and **Pass 2.3**: the Jogging Enthusiast apparel set, the Stickers Galore weapon skin and **Deadlock, "Free Exotic Weapon"**.
 
-Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phase 2, the Diamondback's pass, "until we are ready to release a much bigger update later this year", and Deadlock now arrives with that update as Run & Gun. The in-game Build-Making Database didn't list Deadlock before the update: its Exotic Weapon section showed only the six live exotics when we recorded it on October 28. Its weapon class and stats are still unknown. Everything we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/). Details in our [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
+Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phase 2, the Diamondback's pass, "until we are ready to release a much bigger update later this year", and Deadlock arrived with that update as Run & Gun. The in-game Build-Making Database didn't list Deadlock before the update: its Exotic Weapon section showed only the six live exotics when we recorded it on October 28. Everything we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/). Details in our [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
 
 ## Quick comparison
 
@@ -222,7 +253,7 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 | Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3 pass from Dec 1 |
 | The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4 pass from Dec 1, caches |
 | Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Its pass (Ops 5, free and premium track) |
-| Deadlock | Unknown | Unknown | Unknown | Unknown | Reloading near enemies raises rate of fire (Ubisoft's video) | Run & Gun pass (free and premium track), caches |
+| Deadlock | SMG | 242 Piercing (level 1) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
 
 ## How to get exotic weapons in Season 2
 
@@ -233,7 +264,7 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 5. **Exotic mods** are their own hunt now: the pass, weekly quests, the Elite Mission Challenge chest, and weekly exotic mod crates at the Dark Zone vendor (2,500 DZ Credits each). Since Winter Blossom they also drop in the Dark Zone (2% to 10% from bosses and landmarks), and the vendor sells a Random Exotic Mod Cache for 500 DZ Credits, 5 a week.
 6. **Duplicates aren't worthless:** since Season 2 Phase 2, dismantling an exotic grants 420 Encrypted Data on top of the usual materials.
 
-Pass XP tip from our Season 1 testing: Weekly Bounties were among the best pass XP sources. Weekly Rewards are a separate thing, and Season 2 Phase 1 increased the pass XP they give, so check both every week.
+Pass XP tip from our Season 1 testing: [Weekly Bounties](/guides/division-resurgence-weekly-bounties-guide/) were among the best pass XP sources. Weekly Rewards are a separate thing, and Season 2 Phase 1 increased the pass XP they give, so check both every week.
 
 ## Can you recalibrate exotic weapons?
 
@@ -265,7 +296,9 @@ We update this page every phase. If a new exotic ships, shows up in a drop table
 
 ## Sources
 
-- In-game Build-Making Database, Exotic Weapon section (our screen recording, October 28, 2026): every stat table and talent quote on this page
+- In-game Build-Making Database, Exotic Weapon section (our screen recording, October 28, 2026): every stat table and talent quote on this page except Deadlock's, which come from Afflicted Gamer's videos below
+- [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's inventory card at 0:46, the Run & Gun track from 1:32)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24 and weapon attributes at 0:26, on his level 20 copy)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (the Operations screen with every pass and its key reward, at 7:00 and 7:06)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line, at 0:26)

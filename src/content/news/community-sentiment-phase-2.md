@@ -28,7 +28,7 @@ Resurgence shadow-dropped on Ubisoft Connect on April 28 as "PC Early Access," w
 
 Reaction has been more positive than the rocky mobile launch suggested it would be. Saiynergy's early walkthrough showed the client running well on mid-range hardware with mouse-and-keyboard and controller both working out of the box, plus an option to uncap the framerate in graphics settings ([Saiynergy: PC FPS uncap walkthrough](https://www.youtube.com/watch?v=80zYx7ig3DQ), May 9, 2026). RogueGold's PC drop coverage echoed the same: it is the same content as mobile, with cross-progression and cross-play across both platforms ([RogueGold: PC shadow drop](https://www.youtube.com/watch?v=lvrE_xJeKfM), April 28, 2026).
 
-What you will not find anywhere yet is a Steam listing. The only official distribution channel is Ubisoft Connect, and no creator or Ubisoft post I can verify mentions a Steam release before the August Season 2 launch. Treat any "coming to Steam" claim as unconfirmed.
+At the time the only official distribution channel was Ubisoft Connect. Ubisoft announced the Steam version in June, and it launched there on August 5 with Season 2 ([our Steam PC guide](/guides/division-resurgence-steam-pc-guide/)).
 
 ## 2. Higher frame rates are real, but they are device-dependent
 

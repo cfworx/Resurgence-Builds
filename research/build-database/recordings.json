@@ -339,5 +339,14 @@
   "section": "Gear Set Effect (Source panels): gear cards opened from the Captain Cow and Fearless Warrior lists",
   "entries": 14,
   "note": "Names the two extra Superior T0 tiles in both lists and confirms the six family D T0 pieces by name. Readings in gear-cards.json."
+ },
+ {
+  "file": "Owner's screenshots 4917 to 4931 (8 images)",
+  "recorded": "2026-12-12",
+  "durationSeconds": 0,
+  "resolution": "2340x1080",
+  "section": "Armory blueprint of the Deadlock exotic (not owned): Weapon Details (attributes, exotic talent, both Generic Talent lists), Tactical Augmentation (Tactical Level 1 and the module card), Proficiency (bonuses and levels 1 to 4) and Power Tier Enhancement (T1 to T2 and the Exotic Weapon Enhancement Kit card)",
+  "entries": 1,
+  "note": "Images in evidence/exotic-weapons/blueprints/. The record is the Deadlock entry in exotic-weapons.json."
  }
 ]

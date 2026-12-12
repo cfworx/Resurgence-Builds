@@ -131,7 +131,7 @@ Warlord is not bad. It's mismatched in a big chunk of the missions you'll run it
 
 ## Which Damage Type Should You Bring to Each Mission?
 
-Broad-stroke field guidance. Specific rosters vary, and nobody has published an enemy-by-enemy chart, so treat this as a starting point and trust the bar on your screen over the table:
+Broad-stroke field guidance. Specific rosters vary, so treat this as a starting point and trust the bar on your screen over the table:
 
 | Content | Dominant Bar Color | Bring | Skip |
 |---|---|---|---|

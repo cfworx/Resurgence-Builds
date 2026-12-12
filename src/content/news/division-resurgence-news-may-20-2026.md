@@ -136,7 +136,7 @@ These are not in 1.2.1; these came in Phase 2 itself and are still in effect:
 
 - **Dark Zone Credits on skill mod dismantle buffed:** Blue/Purple/Yellow went from 10/50/450 → **15/75/750**. A long-requested QoL change that the community actually liked. A genuine win.
 - **Tactical Augmentation Modules** (weapon, gear, exotic) now give **Encrypted Data instead of Clan Credits** on dismantle. Better long-term economy.
-- **Warlord added to the Dark Zone Vendor**: finally a reliable path to one of the strongest exotics in the game. **Tip:** switch to **Vanguard or your intended Firepower spec BEFORE buying**. In our experience the rolls follow your active specialization's primary stat (Firepower vs. Engineering). Ubisoft hasn't documented that, but switching first costs nothing.
+- **Warlord added to the Dark Zone Vendor**: finally a reliable path to one of the strongest exotics in the game. **Tip:** switch to **Vanguard or your intended Firepower spec BEFORE buying**. In our experience the rolls follow your active specialization's primary stat (Firepower vs. Engineering), and switching first costs nothing.
 - **Strawberry Milkshake Tactical Augmentation Module** added to the Dark Zone Vendor.
 - **+1 Exotic Weapon Enhancement Kit** added to Dark Zone Vendor stock.
 - **Weekly Random Tactical Augmentation Module Crate** added to the Dark Zone Vendor.
@@ -157,14 +157,14 @@ The Phase 2 free exotic LMG is the dominant conversation in the community right 
 - Tactical Augmentation Module sold at the Dark Zone Vendor.
 - Ubisoft is "looking into" the underwhelming perks. That part is in writing, in the official patch notes. The word "buff" is not.
 
-### What's Unconfirmed (Community Reports)
+### What Players Report
 
 - One bullet reportedly does ~7,900 damage. The Anarchy DoT reportedly does ~38 per tick. If you're doing that math right now, yes, it's as underwhelming as it sounds. (From u/N43n1r4's "About the Strawberry Milkshake" post on r/thedivisionresurgence, mid-May.)
 - The DoT allegedly spreads across multiple enemies on hit; the community comparison to Division 2's Pestilence is everywhere right now.
 
 ### The Verdict
 
-**Do not burn your recalibration materials on Strawberry Milkshake until Ubisoft actually changes it.** Farm the Weekly Mission Exotic Manual drops to stockpile recalibration materials now, so you're ready to move if updated numbers ever hit. Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) is where we'll track any changes.
+**Do not burn your recalibration materials on Strawberry Milkshake until Ubisoft actually changes it.** Farm the Weekly Mission Exotic Manual drops to stockpile recalibration materials now, so you're ready to move if updated numbers ever hit. Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) has the current numbers.
 
 ---
 
@@ -224,7 +224,7 @@ Expect new time-limited events, a refreshed Classified Ops Pass, and almost cert
 
 ### Season 3: Winter 2026
 
-A major story expansion is coming. No mission details, no new exotics announced, no new specializations confirmed yet. We'll cover it the moment Ubisoft says anything. Set your expectations to "intrigued but cautious," which is exactly where they should be for a live service in its first year. (As of October 24 there's still no Season 3 date; Ubisoft extended Season 2 Phase 2 on October 21 until a "much bigger update later this year.")
+A major story expansion is coming. No mission details, no new exotics announced, no new specializations confirmed yet. Set your expectations to "intrigued but cautious," which is exactly where they should be for a live service in its first year. (As of October 24 there's still no Season 3 date; Ubisoft extended Season 2 Phase 2 on October 21 until a "much bigger update later this year.")
 
 ---
 
@@ -249,7 +249,7 @@ The Strawberry Milkshake acknowledgment is the most important signal in this pat
 
 Phase 3 in June is the next real milestone. If you've been on the fence about grinding the current Pass, 1.2.1 should make the vendor flow functional again. The Encrypted Data conversion on Tactical Aug dismantles is a quiet but meaningful long-term economy upgrade that rewards consistent grinders.
 
-We'll update our Milkshake build the moment Ubisoft changes the numbers. Full Phase 3 preview drops in June. Until then: keep your inventory screenshotted, keep your recalibrations planned, and give Outpost Annihilation a rest until it's fixed.
+Full Phase 3 preview drops in June. Until then: keep your inventory screenshotted, keep your recalibrations planned, and give Outpost Annihilation a rest until it's fixed.
 
 ---
 

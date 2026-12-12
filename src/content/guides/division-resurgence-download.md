@@ -22,7 +22,7 @@ faqs:
   - question: "Can I play The Division Resurgence on Mac?"
     answer: "There is no Mac version. Steam lists Windows only, and the App Store listing gives requirements for iPhone and iPad only."
   - question: "Which countries is The Division Resurgence not available in?"
-    answer: "Ubisoft's launch press release of March 30, 2026 said the game was not available in Belarus, China, Cuba, Iran, Russia, Sudan and Vietnam. We have not seen Ubisoft announce a change to that list since."
+    answer: "Ubisoft's launch press release of March 30, 2026 said the game was not available in Belarus, China, Cuba, Iran, Russia, Sudan and Vietnam."
 sources:
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: The Division Resurgence game page</a> (the store links), read November 16, 2026'
   - '<a href="https://apps.apple.com/us/app/the-division-resurgence/id1606349410" target="_blank" rel="noopener noreferrer">App Store listing</a>, read November 16, 2026'
@@ -64,7 +64,7 @@ Search results for "The Division Resurgence APK" are third-party sites, some of 
 
 ## Countries where it was not released
 
-Ubisoft's launch press release (March 30, 2026) called the game available worldwide, with a footnote: "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam." We have not seen Ubisoft announce a change to that list.
+Ubisoft's launch press release (March 30, 2026) called the game available worldwide, with a footnote: "Not available in Belarus, China, Cuba, Iran, Russia, Sudan, and Vietnam."
 
 Everywhere else, the thing to know is that servers are regional. You can switch servers, but characters and purchases stay on the server they were made on, so pick the same one as your friends before you start. Our [accounts and servers guide](/guides/division-resurgence-account-server-guide/) covers it.
 

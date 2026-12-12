@@ -83,7 +83,7 @@ Our advice: say which platform you're on, what you were doing and what happened 
 
 ## Were there patch notes?
 
-Not that we could find. Ubisoft's Help Center patch notes section has nothing newer than the Season 2 Phase 2 notes posted on September 15, and the game's Steam news feed has no separate hotfix post. Smaller fixes have sometimes been announced on the official subreddit instead (that's where October's hotfix notes appeared), so if notes for this batch turn up, we'll add them. Until then, the tracker statuses are the official record. They landed six days after Season 2 Phase 2 went live, and if any of these bugs are still in your game, the issue page is where Ubisoft asks to hear about it.
+No separate ones. Ubisoft's Help Center patch notes section had nothing newer than the Season 2 Phase 2 notes posted on September 15, and the game's Steam news feed had no separate hotfix post, so the tracker statuses are the official record. They landed six days after Season 2 Phase 2 went live, and if any of these bugs are still in your game, the issue page is where Ubisoft asks to hear about it.
 
 ## Sources
 

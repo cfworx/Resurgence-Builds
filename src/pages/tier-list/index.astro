@@ -101,7 +101,6 @@ const faqs = [
       <a href="/tier-list/classes/">Classes</a>
       <a href="/tier-list/os-protocols/">OS Protocols</a>
     </nav>
-    <p class="tl-lede">Builds, ranked by players. You rank them, we count: every build starts unranked, and the list moves live as votes come in.</p>
 
     <p class="tlive tl-live" data-tv-live data-kind="build">
       <span class="tlive__on"><span class="tlive__dot" aria-hidden="true"></span><span data-tv-state>Live</span></span>
@@ -120,23 +119,7 @@ const faqs = [
       {classUnranked.length > 0 && <span class="tl-classes__tier tl-classes__tier--none">{joinNames(classUnranked)}: not ranked yet</span>}
     </p>
 
-    <ol class="thow">
-      <li><b>1</b><span>Find a build</span></li>
-      <li><b>2</b><span>Tap Rank <span class="tier-chips" aria-hidden="true">{TIERS.map((t) => <span class={`tier-chip tier-chip--${t.toLowerCase()}`}>{t}</span>)}</span></span></li>
-      <li><b>3</b><span>The average sets its tier</span></li>
-    </ol>
-
     <TierBoard kind="build" items={items} quick label="builds" />
-
-    <details class="tl-fine">
-      <summary>How the ranking works</summary>
-      <ul>
-        <li>Each vote is worth points: S 5, A 4, B 3, C 2, D 1. A build's average decides its tier: 4.5 and up is S, 3.5 A, 2.5 B, 1.5 C, anything lower D.</li>
-        <li>Inside a tier, the higher average goes first. Ties go to the build with more votes.</li>
-        <li>One vote per reader per build, changeable anytime, no account needed.</li>
-        <li>The builds are creators' setups and our own designs. The tiers are the players' call, not ours.</li>
-      </ul>
-    </details>
 
 
     <section class="faq-section tl-faq" aria-labelledby="tl-faq">
@@ -151,13 +134,12 @@ const faqs = [
       </div>
     </section>
 
-    <p class="tl-related">Next up: the <a href="/tier-list/classes/">class tier list</a>, the <a href="/tier-list/os-protocols/">OS Protocol tier list</a>, also ranked by players, and the <a href="/builder/">Build Planner</a> to put your own build together.</p>
+    <p class="tl-related">Put your own build together in the <a href="/builder/">Build Planner</a>.</p>
 
   </div>
 </BaseLayout>
 
 <style>
-  .tl-lede { margin: 0 0 var(--sp-3); font-size: var(--step-1); line-height: var(--lh-snug); color: var(--ink); max-width: var(--measure); }
   .tl-live { margin: 0 0 var(--sp-2); }
   .tl-classes { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-4); margin: var(--sp-4) 0; padding: var(--sp-3) var(--sp-4); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); font-size: var(--step--1); line-height: var(--lh-small); color: var(--ink); max-width: none; }
   .tl-classes a { color: var(--accent); text-decoration: none; }
@@ -165,28 +147,6 @@ const faqs = [
   .tl-classes__tier { display: inline-flex; align-items: center; gap: var(--sp-2); }
   .tl-classes__tier .tier-chip { width: 1.6rem; height: 1.6rem; font-size: var(--step--2); border-radius: 4px; flex: none; }
   .tl-classes__tier--none { color: var(--ink-muted); }
-  .tl-fine {
-    margin: var(--sp-5) 0 var(--sp-8);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: rgba(0, 0, 0, 0.15);
-  }
-  .tl-fine > summary {
-    display: flex;
-    align-items: center;
-    min-height: var(--control);
-    padding: 0 var(--inset);
-    font-family: var(--font-mono);
-    font-size: var(--step--2);
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-    cursor: pointer;
-  }
-  .tl-fine > summary:hover { color: var(--accent); }
-  .tl-fine ul { margin: 0; padding: 0 var(--inset) var(--sp-4) calc(var(--inset) * 2); color: var(--ink); font-size: var(--step--1); line-height: var(--lh-small); }
-  .tl-fine li { margin: 0 0 var(--sp-2); }
   .tl-faq { margin-top: var(--sp-8); }
   .tl-faq h2 { font-size: var(--step-3); margin: 0 0 var(--sp-4); }
   .tl-faq .faq-list { display: flex; flex-direction: column; gap: var(--sp-2); }

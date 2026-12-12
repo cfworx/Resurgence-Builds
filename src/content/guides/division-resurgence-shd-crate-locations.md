@@ -16,9 +16,7 @@ faqs:
   - question: "What do SHD crates give?"
     answer: "In the footage we checked, every crate gave a purple chipset part for the agent's specialization, 40 Phoenix Credits and 5,000 credits, plus a few basic materials such as Standard Fabric. Opening them also counts toward the exploration commendations."
   - question: "Why can't I reach SHD crate 12?"
-    answer: "Players have reported since April that the blue barriers in that Chelsea courtyard block the climb. If a patch has fixed it, tell us and we'll update the guide."
-  - question: "Do SHD crates respawn?"
-    answer: "We haven't seen one refill after opening, so treat them as one-time pickups."
+    answer: "Players have reported since April that the blue barriers in that Chelsea courtyard block the climb."
 ---
 
 SHD crates are orange agent caches with the SHD logo, hidden around Midtown, usually on a roof, a gantry or a stack of containers. There are **13**. None of them is a parkour puzzle: look for the ladder, the van, the forklift or the crate you can climb next to it.
@@ -88,7 +86,7 @@ Near the eastern edge of the open world, at the outpost with military trucks and
 
 ### SHD Crate 12: Chelsea, the courtyard through the columns
 
-Walk through the columns into the courtyard near crate 13. Players have reported since April that the blue barriers block the climb, so this crate could not be reached. Tell us if you get it open. [Show on the map](/division-resurgence-interactive-map/#poi=shd_crate-shd-crate-12)
+Walk through the columns into the courtyard near crate 13. Players have reported since April that the blue barriers block the climb, so this crate could not be reached. [Show on the map](/division-resurgence-interactive-map/#poi=shd_crate-shd-crate-12)
 
 ### SHD Crate 13: Chelsea, behind the liquor store near the fountain park
 

@@ -149,6 +149,190 @@
   "small": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-418.webp",
   "thumb": "/images/builds/division-resurgence-demo2x-hazardous-area-combat-enhancer-teamfight-sets-thumb.webp"
  },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-1030.webp": {
+  "width": 1030,
+  "height": 734,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-800.webp"
+   ],
+   [
+    1030,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-1030.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-body-armor-deep-focus-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1200.webp": {
+  "width": 1200,
+  "height": 655,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1200.webp"
+   ],
+   [
+    1540,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-1540.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-ggreborn-loadout-screen-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1200.webp": {
+  "width": 1200,
+  "height": 509,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1200.webp"
+   ],
+   [
+    1580,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-1580.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-heroic-chinatown-rescue-0653-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1200.webp": {
+  "width": 1200,
+  "height": 468,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-legendary-water-is-life-rewards-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-mechanical-expert-loadout-screen-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1200.webp": {
+  "width": 1200,
+  "height": 525,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1200.webp"
+   ],
+   [
+    1600,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-1600.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2-thumb.webp"
+ },
+ "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-1200.webp": {
+  "width": 1200,
+  "height": 613,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-1200.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-480.webp",
+  "thumb": "/images/builds/division-resurgence-demolitionist-jackpot-build-two-million-hit-kowalski-thumb.webp"
+ },
  "/images/builds/division-resurgence-four-shell-double-barrel-vanguard-build-ggreborn-loadout-1200.webp": {
   "width": 1200,
   "height": 542,
@@ -733,6 +917,198 @@
   "thumb": "/images/guides/division-resurgence-account-server-guide-hero-thumb.webp",
   "legacy": true
  },
+ "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-1200.webp": {
+  "width": 1200,
+  "height": 759,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-agent-kelly-mantis-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-chimera-emp-fight-1200.webp": {
+  "width": 1200,
+  "height": 572,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-chimera-emp-fight-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-chimera-emp-fight-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-chimera-emp-fight-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-chimera-emp-fight-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-chimera-emp-fight-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-chimera-emp-fight-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-investigations-mission-log-1200.webp": {
+  "width": 1200,
+  "height": 512,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-investigations-mission-log-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-investigations-mission-log-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-investigations-mission-log-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-investigations-mission-log-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-investigations-mission-log-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-investigations-mission-log-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1200.webp": {
+  "width": 1200,
+  "height": 608,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-mission-lobby-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-mission-lobby-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-mission-lobby-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-mission-lobby-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-mission-lobby-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-mission-lobby-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-mission-lobby-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-1200.webp": {
+  "width": 1200,
+  "height": 572,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-spring-blossom-supply-crates-thumb.webp"
+ },
+ "/images/guides/division-resurgence-ambushed-trust-draper-choice-1200.webp": {
+  "width": 1200,
+  "height": 689,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-trust-draper-choice-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-trust-draper-choice-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-trust-draper-choice-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-trust-draper-choice-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-trust-draper-choice-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-trust-draper-choice-thumb.webp"
+ },
  "/images/guides/division-resurgence-ayn-thor-handheld-667.webp": {
   "width": 667,
   "height": 720,
@@ -772,6 +1148,30 @@
   ],
   "small": "/images/guides/division-resurgence-beginner-guide-new-york-street-480.webp",
   "thumb": "/images/guides/division-resurgence-beginner-guide-new-york-street-thumb.webp"
+ },
+ "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1200.webp": {
+  "width": 1200,
+  "height": 609,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1200.webp"
+   ],
+   [
+    1538,
+    "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-1538.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-480.webp",
+  "thumb": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-thumb.webp"
  },
  "/images/guides/division-resurgence-best-pve-dps-builds-damage-numbers-1200.webp": {
   "width": 1200,
@@ -887,6 +1287,54 @@
   "small": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-480.webp",
   "thumb": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-thumb.webp"
  },
+ "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-condemned-subway-station-nest-cleared-rewards-thumb.webp"
+ },
  "/images/guides/division-resurgence-controller-guide-gamesir-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -910,6 +1358,30 @@
   ],
   "small": "/images/guides/division-resurgence-controller-guide-gamesir-480.webp",
   "thumb": "/images/guides/division-resurgence-controller-guide-gamesir-thumb.webp"
+ },
+ "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1200.webp": {
+  "width": 1200,
+  "height": 744,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1200.webp"
+   ],
+   [
+    1490,
+    "/images/guides/division-resurgence-controller-mapping-tab-full-layout-1490.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-480.webp",
+  "thumb": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-thumb.webp"
  },
  "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-1200.webp": {
   "width": 1200,
@@ -935,6 +1407,26 @@
   "small": "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-480.webp",
   "thumb": "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-thumb.webp"
  },
+ "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-860.webp": {
+  "width": 860,
+  "height": 824,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-800.webp"
+   ],
+   [
+    860,
+    "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-860.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-extraction-zone-map-card-thumb.webp"
+ },
  "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -958,6 +1450,78 @@
   ],
   "small": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-480.webp",
   "thumb": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-thumb.webp"
+ },
+ "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-720.webp": {
+  "width": 720,
+  "height": 790,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-480.webp"
+   ],
+   [
+    720,
+    "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-720.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-565.webp": {
+  "width": 565,
+  "height": 780,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-480.webp"
+   ],
+   [
+    565,
+    "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-565.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-480.webp",
+  "thumb": "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-thumb.webp"
+ },
+ "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-853.webp": {
+  "width": 853,
+  "height": 480,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-800.webp"
+   ],
+   [
+    853,
+    "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-853.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-480.webp",
+  "thumb": "/images/guides/division-resurgence-deserted-nightclub-heroic-nest-map-thumb.webp"
+ },
+ "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-853.webp": {
+  "width": 853,
+  "height": 480,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-800.webp"
+   ],
+   [
+    853,
+    "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-853.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-thumb.webp"
  },
  "/images/guides/division-resurgence-device-compatibility-guide-hero.jpg": {
   "width": 1200,
@@ -1145,6 +1709,30 @@
   "thumb": "/images/guides/division-resurgence-error-codes-fix-guide-hero-thumb.webp",
   "legacy": true
  },
+ "/images/guides/division-resurgence-events-center-an-agents-journey-1200.webp": {
+  "width": 1200,
+  "height": 476,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-events-center-an-agents-journey-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-events-center-an-agents-journey-480.webp",
+  "thumb": "/images/guides/division-resurgence-events-center-an-agents-journey-thumb.webp"
+ },
  "/images/guides/division-resurgence-exotic-sealed-caches-armory-exotics-1200.webp": {
   "width": 1200,
   "height": 630,
@@ -1214,6 +1802,226 @@
   "small": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-480.webp",
   "thumb": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-thumb.webp"
  },
+ "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp": {
+  "width": 1200,
+  "height": 521,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp"
+   ],
+   [
+    1590,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1590.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1200.webp": {
+  "width": 1200,
+  "height": 677,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1200.webp"
+   ],
+   [
+    1312,
+    "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-1312.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-heroic-three-modifiers-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1200.webp": {
+  "width": 1200,
+  "height": 488,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-targeted-loot-picker-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1200.webp": {
+  "width": 1200,
+  "height": 735,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1200.webp"
+   ],
+   [
+    1282,
+    "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-1282.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards-thumb.webp"
+ },
+ "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1200.webp": {
+  "width": 1200,
+  "height": 599,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1200.webp"
+   ],
+   [
+    1282,
+    "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-1282.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-480.webp",
+  "thumb": "/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-auto-ads-custom-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-control-mode-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-control-mode-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-control-mode-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-control-mode-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-graphics-fov-75-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-quick-settings-1200.webp": {
+  "width": 1200,
+  "height": 620,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-mobile-settings-quick-settings-1200.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-quick-settings-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-quick-settings-thumb.webp"
+ },
+ "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-880.webp": {
+  "width": 880,
+  "height": 455,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-800.webp"
+   ],
+   [
+    880,
+    "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-880.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-480.webp",
+  "thumb": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-thumb.webp"
+ },
  "/images/guides/division-resurgence-pc-emulator-comparison-hero.jpg": {
   "width": 1200,
   "height": 630,
@@ -1234,6 +2042,30 @@
   "small": "/images/guides/division-resurgence-pc-emulator-comparison-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-pc-emulator-comparison-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1200.webp": {
+  "width": 1200,
+  "height": 744,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1200.webp"
+   ],
+   [
+    1490,
+    "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-1490.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-480.webp",
+  "thumb": "/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys-thumb.webp"
  },
  "/images/guides/division-resurgence-phoenix-credits-gift-store-1200.webp": {
   "width": 1200,
@@ -1303,6 +2135,54 @@
   "small": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-480.webp",
   "thumb": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-thumb.webp"
  },
+ "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1200.webp": {
+  "width": 1200,
+  "height": 650,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1200.webp": {
+  "width": 1200,
+  "height": 830,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-crate-map-numbered-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-crate-map-numbered-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-crate-map-numbered-thumb.webp"
+ },
  "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero.jpg": {
   "width": 1200,
   "height": 630,
@@ -1323,6 +2203,102 @@
   "small": "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-safe-codes-encrypted-crates-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1200.webp": {
+  "width": 1200,
+  "height": 751,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-base-of-operations-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-base-of-operations-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-base-of-operations-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1200.webp": {
+  "width": 1200,
+  "height": 749,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-clinton-autumns-hope-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1200.webp": {
+  "width": 1200,
+  "height": 750,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-dantes-run-kerman-spring-blossom-thumb.webp"
+ },
+ "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1200.webp": {
+  "width": 1200,
+  "height": 750,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-480.webp",
+  "thumb": "/images/guides/division-resurgence-safe-codes-map-times-square-the-cavern-thumb.webp"
  },
  "/images/guides/division-resurgence-server-status-no-entry-checkpoint-1200.webp": {
   "width": 1200,
@@ -1481,6 +2457,218 @@
   "small": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-480.webp",
   "thumb": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-thumb.webp"
  },
+ "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1200.webp": {
+  "width": 1200,
+  "height": 827,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1200.webp"
+   ],
+   [
+    1480,
+    "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1480.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp",
+  "thumb": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-thumb.webp"
+ },
+ "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-1075.webp": {
+  "width": 1075,
+  "height": 820,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-800.webp"
+   ],
+   [
+    1075,
+    "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-1075.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-burning-street-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1200.webp": {
+  "width": 1200,
+  "height": 719,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-frag-man-target-instance-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1200.webp": {
+  "width": 1200,
+  "height": 634,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1200.webp": {
+  "width": 1200,
+  "height": 719,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1200.webp": {
+  "width": 1200,
+  "height": 717,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1200.webp"
+   ],
+   [
+    1338,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-1338.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-hard-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1200.webp": {
+  "width": 1200,
+  "height": 426,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-ziegler-main-target-rewards-obtained-thumb.webp"
+ },
  "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-1200.webp": {
   "width": 1200,
   "height": 688,
@@ -1504,6 +2692,94 @@
   ],
   "small": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-480.webp",
   "thumb": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-thumb.webp"
+ },
+ "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-world-events-daily-quests-tab-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-world-events-daily-quests-tab-480.webp",
+  "thumb": "/images/guides/division-resurgence-world-events-daily-quests-tab-thumb.webp"
+ },
+ "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-775.webp": {
+  "width": 775,
+  "height": 445,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-480.webp"
+   ],
+   [
+    775,
+    "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-775.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-game-turbo-60-fps-thumb.webp"
+ },
+ "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1200.webp": {
+  "width": 1200,
+  "height": 801,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-liberty-island-touch-controls-thumb.webp"
+ },
+ "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-480.webp",
+  "thumb": "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-thumb.webp"
  },
  "/images/guides/the-division-2-redeem-codes-billboard-plaza-1200.webp": {
   "width": 1200,
@@ -1886,6 +3162,22 @@
   "small": "/images/news/division-resurgence-community-feedback-base-cafe-480.webp",
   "thumb": "/images/news/division-resurgence-community-feedback-base-cafe-thumb.webp"
  },
+ "/images/news/division-resurgence-deadlock-incessant-chatter-talents-565.webp": {
+  "width": 565,
+  "height": 780,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-deadlock-incessant-chatter-talents-480.webp"
+   ],
+   [
+    565,
+    "/images/news/division-resurgence-deadlock-incessant-chatter-talents-565.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-deadlock-incessant-chatter-talents-480.webp",
+  "thumb": "/images/news/division-resurgence-deadlock-incessant-chatter-talents-thumb.webp"
+ },
  "/images/news/division-resurgence-deadlock-rate-of-fire-24-percent-1200.webp": {
   "width": 1200,
   "height": 675,
@@ -1977,6 +3269,126 @@
   ],
   "small": "/images/news/division-resurgence-double-xp-weekend-street-fight-480.webp",
   "thumb": "/images/news/division-resurgence-double-xp-weekend-street-fight-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-december-8-sandbag-line-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1200.webp"
+   ],
+   [
+    1360,
+    "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-1360.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1200.webp": {
+  "width": 1200,
+  "height": 591,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-mission-completed-placeholder-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1200.webp": {
+  "width": 1200,
+  "height": 591,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-rooftop-wave-5-supply-drop-thumb.webp"
+ },
+ "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-480.webp",
+  "thumb": "/images/news/division-resurgence-horde-experiment-wave-2-smoke-fight-thumb.webp"
  },
  "/images/news/division-resurgence-inventory-bug-fixed-may-2026-hero.webp": {
   "width": 1200,
@@ -2277,6 +3689,74 @@
   ],
   "small": "/images/news/division-resurgence-revive-bug-fixed-medical-bay-480.webp",
   "thumb": "/images/news/division-resurgence-revive-bug-fixed-medical-bay-thumb.webp"
+ },
+ "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-1160.webp": {
+  "width": 1160,
+  "height": 920,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-800.webp"
+   ],
+   [
+    1160,
+    "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-1160.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-deadlock-smg-card-thumb.webp"
+ },
+ "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-thumb.webp"
+ },
+ "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-480.webp"
+   ],
+   [
+    800,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-800.webp"
+   ],
+   [
+    1200,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1200.webp"
+   ],
+   [
+    1600,
+    "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-1600.webp"
+   ]
+  ],
+  "small": "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-480.webp",
+  "thumb": "/images/news/division-resurgence-run-and-gun-upgrade-pass-600-1200-thumb.webp"
  },
  "/images/news/division-resurgence-scorpio-diamondback-phase-3-leak.webp": {
   "width": 1080,
