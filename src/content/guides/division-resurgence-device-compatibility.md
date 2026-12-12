@@ -226,6 +226,7 @@ What to try:
 
 - **Steam Deck** and other handheld PCs run the Windows client. Since the Steam launch, Ubisoft's Season 2 Phase 2 patch notes have mentioned improved "Steam Deck control configuration," so Deck players clearly exist. The store page lists Windows 11 as the minimum OS, and Valve's compatibility badge is on the game's Steam page. Earlier, players who installed Windows on their Deck reported it works.
 - **Android gaming handhelds.** These run the Android version, so the device list above is what counts. In a launch-week test (April 1, 2026), Retro Game Testing played it on six handhelds, all on Medium graphics. The AYN Thor, Retroid Pocket 6 and AYN Odin 2 Portal ran at about 60 FPS. The Retroid Pocket 5, Retroid Pocket Flip 2 and Anbernic RG 477V ran at about 45, and he says the game locks a Snapdragon 865 at 45. On every one, the game took the built-in controls as a controller and showed button prompts on the HUD. That is one creator's test of an early build, not Ubisoft's word, and settings may have changed since. [Watch the test](https://www.youtube.com/watch?v=g4asgpLn-rw).
+- **Android tablets** run the Android version as well, so the same device list counts. A creator's test on a **[Xiaomi Pad 8](https://www.amazon.com/dp/B0FKWC87RF?tag=resurgencebuilds-20)** after Xiaomi's HyperOS 4 update plays Liberty and Justice for All with the touch controls, and Xiaomi's Game Turbo panel, opened in Performance mode during the opening cutscene, read 60 FPS ([video](https://www.youtube.com/watch?v=jEaExLmkw_M)).
 - **Chromebooks:** only the Intel and AMD models Ubisoft has named, listed above.
 - **Apple Silicon Macs** (M1, M2, M3, M4, M5) running the iPad app: not officially supported.
 
@@ -252,3 +253,4 @@ What to try:
 - [Ubisoft Help Center: Can I play this on an emulator?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/)
 - [Ubisoft News: Controller Layout Update](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update)
 - [Ubisoft Help Center: Main FAQ Index](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)
+- [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)

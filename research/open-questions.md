@@ -39,6 +39,9 @@ Zone guide (Q Building's card: "two Dark Zone currencies (150 and 120)").
 - **Which currency is the purple biohazard hexagon, and which is the purple circle "R"?** One is DZ Credits, the other
   DZ Intel. PYM GameCat's Q Building clear paid +180 DZ Intel and +150 DZ Credits against a card listing 150 ("R") and
   120 (biohazard), which doesn't settle it. Settles it: hovering either icon on the Dark Zone map or at the vendor.
+- **What caps the two currencies?** The Dark Zone lobby shows the biohazard one at 6565/20000 and the "R" at
+  7700/10000 (Sergey Savchenko, `tsdeat1Q3Zc` 5:30). Weekly earning caps or wallet caps isn't on screen. Settles it:
+  the info buttons beside them, opened.
 
 ## Winter Blossom's Hostile Nests
 
@@ -86,20 +89,26 @@ Page: `/guides/division-resurgence-main-mission-playlist-guide/`.
 
 - What unlocks Heroic (locked on GGReborn's screen on December 2, open by December 7).
 - The numbers on the Normal and Hard cards.
-- The Key Rewards row with no modifier and with one (December 10, Heroic, body armor targeted: two modifiers T2, T1
-  and T0; three modifiers T2, T2 and T1). Settles it: the lobby with zero and one box ticked.
-- What "Owned" counts on the Targeted Loot card.
-- How many modifiers are in the rotation (thirteen seen so far), and the date of PYM GameCat's Grand Finale run
+- The Key Rewards row with no modifier, if the game lets you start without one (Heroic, body armor targeted: one
+  modifier T1, T1 and T0 in Sergey Savchenko's `tsdeat1Q3Zc`; two T2, T1 and T0; three T2, T2 and T1). Settles it:
+  the lobby with no box ticked.
+- What "Owned" counts on the Targeted Loot card. Not the pieces in the bag: Sergey Savchenko's body armor card read
+  Owned: 0 with 29 body armors in his inventory (`tsdeat1Q3Zc` 3:54 and 9:40).
+- Does the crate at the end of a Playlist mission hold the Targeted Loot? Sergey Savchenko says so (`tsdeat1Q3Zc`
+  1:02:20); the guide gives it as his claim. Settles it: a Playlist run that opens the end crate on screen.
+- How many modifiers are in the rotation (fifteen seen so far), and the date of PYM GameCat's Grand Finale run
   (`0wAeaFHJepw`; Last Stand, Improvised Engineer and Grand Finale), which the guide gives as "December".
 
 ## Elite Mission Challenge
 
-Pages: endgame tips (Precious Cargo and Water is Life sections), the gear farming guide.
+Pages: endgame tips (Precious Cargo, Liberty and Justice for All and Water is Life sections), the gear farming guide.
 
 - **The full Multi-Armored Enemy text.** Every capture so far cuts it off after "In every battle, you'll face enemies
   with 3 different"; the pages say armor types, after the feature's name. Settles it: the tooltip opened in full.
 - **What the Lone Wolf Buff is.** The Lone Wolf Challenge card read "Lone Wolf Buff time left: 18d 22hr" on December 10
-  (GGReborn). Page: endgame tips (Lone Wolf section, which quotes the card only).
+  (GGReborn). In Sergey Savchenko's video (week of December 6) it read "1d 14hr", the same 1 day 14 hours as
+  his Ambushed replay's "Armor Weaknesses refresh in", so the timer restarted between the two. Page: endgame tips
+  (Lone Wolf section, which quotes the card only).
 
 ## Deadlock
 
@@ -136,8 +145,19 @@ December 12) settled the base numbers, both talent lists (nine each), the profic
   screen.
 - **How Ubisoft schedules New Agent Training** (does it start with a new account?). Porps's ran October 26 to November
   9. Same page.
-- **The 48-hour stash timer** (TikTokAndy's claim; TDR-600 shows packages can expire). Pages: the beginner guide, the
-  mod farming guide, `/news/inventory-expansion-planned/`. Settles it: a stash package's expiry text, or Ubisoft.
+- **The exact stash timer.** Packages expire: a ten-hour-old "Dropped Items" package read "Expiration Time: 2 day(s)"
+  in Sergey Savchenko's video (`tsdeat1Q3Zc` 12:48), which fits TikTokAndy's 48 hours if the game rounds up. Pages:
+  the beginner guide, the mod farming guide, `/news/inventory-expansion-planned/`. Settles it: a package's expiry read
+  right after it arrives, or Ubisoft.
+- **The M32A1's shots per volley.** The specialization guide says five; Sergey Savchenko's commentary seems to say six
+  (`tsdeat1Q3Zc` 27:28, hard to make out). Page: `/guides/which-specialization-to-pick/`. Settles it: the launcher's
+  ammo count on screen, or its skill card.
+- **Three Artillery Turrets at once?** Sergey Savchenko says enough Skill Intensity and Skill Cooldown on gear and mods
+  lets a Demolitionist place three (he has two; `tsdeat1Q3Zc` 57:53). No page says it yet. Settles it: the skill card
+  or three turrets down on screen.
+- **Do drops lean toward what you wear and carry?** Sergey Savchenko says gear sets you wear and weapon classes you
+  carry drop "more likely, not always" (`tsdeat1Q3Zc` 4:48). Winter Blossom's notes only mention removing a mission
+  loot bias. No page says it. Settles it: Ubisoft saying so, or a long drop log.
 - **A table of SHD level bonuses.** Porps's stream shows one level-up adding +0.50% Max Health and +40 Health. Page:
   `/guides/division-resurgence-endgame-tips/`. Settles it: the SHD level screen.
 - **Did Season 2 Phase 2's "enemy takes increased damage" fixes include Corrosion?** Page:

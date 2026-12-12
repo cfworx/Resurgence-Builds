@@ -989,6 +989,30 @@
   "small": "/images/guides/division-resurgence-ambushed-investigations-mission-log-480.webp",
   "thumb": "/images/guides/division-resurgence-ambushed-investigations-mission-log-thumb.webp"
  },
+ "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1200.webp": {
+  "width": 1200,
+  "height": 608,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-480.webp",
+  "thumb": "/images/guides/division-resurgence-ambushed-kelly-liberty-island-interrogation-thumb.webp"
+ },
  "/images/guides/division-resurgence-ambushed-mission-engineer-moss-workshop-1200.webp": {
   "width": 1200,
   "height": 630,

@@ -91,7 +91,7 @@ He says this nest appears randomly and only for a limited time. When he recorded
 - **Don't solo it.** He doesn't recommend going alone unless your build is really good, and argues a team is better anyway: everyone gets rewards, and you can help players who couldn't clear it alone.
 - **Don't panic about deaths.** He says you can respawn in this nest, so dying doesn't end the run.
 - **Kill the boss.** He describes the named boss as a sniper with very little health.
-- **Watch your backpack.** With his backpack full, his loot went to the stash, and he says stash items are deleted after 48 hours if you don't collect them, so empty the stash every session.
+- **Watch your backpack.** With his backpack full, his loot went to the stash, and he says stash items are deleted after 48 hours if you don't collect them, so empty the stash every session. The game's Packages screen shows the clock: a "Dropped Items" package ten hours old read "Expiration Time: 2 day(s)" in [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s).
 
 His loadout in the video is a Lightweight M4 with Vanguard's Tactical Link doing a lot of the work. He doesn't walk through the full build in this one; he points viewers to his previous day's video for the setup.
 
@@ -211,3 +211,4 @@ Our suggestion, built from the official sources above plus the creator tips:
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [The Division Wiki: New York City community map](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (source of our map's nest markers, CC BY-SA 3.0)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=358s) (the dismantle screen at 5:58 and the Mod Upgrade screen at 6:40)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s) (the Packages screen at 12:48)

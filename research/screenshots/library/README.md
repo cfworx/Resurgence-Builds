@@ -215,3 +215,35 @@ in the HUD on every gameplay frame, so nothing from it is saved here.
 |---|---|---|---|
 | `lena-kowalski-cutscene-control-room.webp` | `E7yXPrurVh0` 6:16.0 | Lena Kowalski in her yellow Cleaners suit, gas mask, helmet and fuel tanks, gesturing in front of a control panel, in Water is Life's mid-fight cutscene (1400 x 800). | |
 
+## sergey-savchenko-2026-12/
+
+From Sergey Savchenko's video the owner sent on December 12, 2026: `tsdeat1Q3Zc` (Новый Сезон и его улучшения и баги -
+Division Resurgence; PC client in English, Russian commentary, week of December 6). 720 x 480 stored anamorphic, so the
+frames are cut from a 853 x 480 scale. His in-game name sits in every lobby's team list and in the chat box on gameplay
+frames, so lobbies are cropped to the left two columns and gameplay frames lose the bottom strip. Menu screens with no
+name on them are kept whole.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `main-mission-playlist-lobby-heroic-one-modifier.webp` | `tsdeat1Q3Zc` 3:19 | The Main Mission Playlist lobby on Heroic with one modifier ticked: Grand Finale, Restorative Shot and Patience, "1 Modifier selected" (+10%), Key Rewards T1, T1 and T0 body armor, Possible Rewards (team column cropped off, 585 x 480). | |
+| `dark-zone-shd-special-operation-landmarks-tab.webp` | `tsdeat1Q3Zc` 7:40 | The Events Center's Dark Zone SHD Special Operation on the Landmarks tab: Hard, Challenging and Heroic landmark tasks, 37 days left, the points track up to the Santa hat at 120 (853 x 480). | |
+| `clan-fob-card-central-park-police-station.webp` | `tsdeat1Q3Zc` 10:25.5 | The Clan FOB landmark card on the map: "a Forward Operating Base in the JTF supply hub at the old Central Park police station", with Open Clan Base Map and Go to Clan Base (853 x 480). | |
+| `clan-base-facility-construction-map.webp` | `tsdeat1Q3Zc` 11:00 | Facility Construction: the Clan Base from above, the Main Power Generator (Clan Level 6, 48600kwh/day), the Weapon Crafting Station (Level 1, 12000kwh/day) and the Leader's Fundraising Suggestion (853 x 480). | |
+| `clan-donation-prioritization-facilities.webp` | `tsdeat1Q3Zc` 12:05 | Donation prioritization: five facilities with their levels and kWh a day, the Dismantling Machine marked Current (853 x 480). | |
+| `agent-kelly-cutscene-madison-square-garden.webp` | `tsdeat1Q3Zc` 19:10 | Agent Kelly in a cap, scarf and green jacket in the Ambushed cutscene, a flashlight beam behind her (subtitles and Skip cropped off, 853 x 370). | |
+| `ambushed-field-hospital-critical-treatment-banner.webp` | `tsdeat1Q3Zc` 34:40 | Inside Madison Square Garden in Ambushed: a CRITICAL TREATMENT banner over stacked supply pallets and a red medical crate, the agent aiming (HUD top and bottom cropped, 853 x 378). | |
+| `supply-run-snowy-street-fire.webp` | `tsdeat1Q3Zc` 1:04:35 | A Supply Run in a snowy Manhattan street: wrecked cars, a red pickup and the agent in cover (HUD top and bottom cropped, 853 x 368). | |
+
+## xiaomi-pad-8-test-2026-12/
+
+From the Xiaomi Pad 8 test video the owner sent on December 12, 2026: `jEaExLmkw_M` (Xiaomi Pad 8 Gaming Test After
+HyperOS 4 Ft The Division Resurgence; 1618 x 1080, mobile client, no date on screen). A level 10 run of Liberty and
+Justice for All. The player's name shows only in the subtitles when his agent speaks, so these are cutscene frames with
+the subtitle line and the Skip button cropped off.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `liberty-island-boat-crossing-kelly-shd-patch.webp` | `jEaExLmkw_M` 0:12 | Agent Kelly at the wheel of a boat crossing to Liberty Island, the SHD watch on her shoulder strap, a second boat and the hazy Manhattan skyline behind (1618 x 1000). | |
+| `liberty-island-kelly-interrogates-pete-reilly.webp` | `jEaExLmkw_M` 3:12 | Kelly in her DEA POLICE vest standing over Pete Reilly, a hooded man in a leather jacket, pistol in hand, a mast and bare trees against a pink sky (1618 x 900). | |
+| `liberty-island-agent-kelly-pistol-dea-vest.webp` | `jEaExLmkw_M` 3:25 | Kelly pointing her pistol down at someone off screen, "I'll ask again: Where are the hostages?" (subtitle cropped, 1618 x 900). The same frame, cut tighter, is the master `division-resurgence-ambushed-kelly-liberty-island-interrogation.webp`. | Ambushed walkthrough (story section) |
+| `liberty-island-doc-oneill-kelly-lab.webp` | `jEaExLmkw_M` 6:26 | Doc Sean O'Neill in a white coat and argyle sweater between Kelly and the agent in a lab on Liberty Island (1618 x 900). | |

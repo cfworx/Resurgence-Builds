@@ -69,6 +69,10 @@ What carries over, going by the mode's own tutorial and AgentHuntzman's December
 
 His farming advice for the mode: go in with one goal (gear, skill mods, DZ Credits or exotic mods), stick to landmarks you can clear consistently, and learn where the landmarks, bosses, Safe Rooms and extraction zones are. It's one map, and not a big one.
 
+### The SHD Special Operation event
+
+Winter Blossom also brought back the Dark Zone Ops event, and it counts in both Dark Zones. It sits in the Events Center as **Dark Zone, SHD Special Operation**: five task tabs (Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent) feed a points track with rewards at 20, 40, 60, 100 and 120 points, the last one a Santa hat. In [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=450s) (week of December 6) the Daily Target tab paid 1 point for logging in, and 2 points plus 2,500 credits each for getting a piece of equipment out by helicopter and for clearing a landmark. The Landmarks tab paid 5 points for three Hard landmarks, 6 for three Challenging ones (50 of a Dark Zone currency with each) and 8 points plus a gold LMG for two Heroic ones. Its timer read 37 days, so the event runs to about January 12.
+
 ---
 
 ## Contamination
@@ -227,6 +231,7 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 
 ## Sources
 
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=450s) (the SHD Special Operation's Daily Target and Landmarks tabs at 7:30 to 7:40)
 - [AgentHuntzman: The Dark Zone Explained, The Ultimate PvE Guide (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=ULxlEkIjGog) (Dark Zone PvE at 1:37, the landmark list and Q Building's card at 1:12 to 1:17, exotic mod odds and the vendor cache at 8:03 to 8:48, the extraction zone text at 8:45, the Q Building clear at 8:34)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=1664s) (the Dark Zone run from 27:44: the landmark labels and waves, the Enemy Leader at 30:06 to 30:36 and its cache timer, the 47th Street extraction at 34:04)
 - In-game, the Dark Zone Currency loading tip: [PYM GameCat: Water is Life Legendary Duo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4) (at 0:00)

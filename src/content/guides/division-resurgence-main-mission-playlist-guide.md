@@ -15,7 +15,7 @@ faqs:
   - question: "What is the Main Mission Playlist in Division Resurgence?"
     answer: "A PvE activity added in the Winter Blossom update (December 1, 2026). The game picks a random Main Mission for you to replay, solo or with up to four players, with up to three Daily Modifiers you switch on yourself and a Targeted Loot slot that raises your odds on one weapon class or gear piece."
   - question: "How do the Daily Modifiers work?"
-    answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic on December 10, with body armor targeted, two modifiers listed T2, T1 and T0 body armor and three listed T2, T2 and T1."
+    answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic with body armor targeted, one modifier lists T1, T1 and T0 body armor, two list T2, T1 and T0, and three list T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
     answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid crafting materials and 7 to 14 level 40 items with one or two T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, and PYM GameCat's Wall Street Woes and Water is Life runs two T2 body armors each."
   - question: "How many daily rewards does the Main Mission Playlist give?"
@@ -59,7 +59,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Her
 | Challenging | 12.3k | 48,311 | 5,720 | 210 | 6,000 |
 | Heroic | 15.7k | 57,369 | 6,800 | 250 | 8,000 |
 
-Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. What they change is the gear, which is the next section.
+Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear, which is the next section.
 
 Heroic was locked on GGReborn's screen on December 2, the day after the update, and open by his December 7 video.
 
@@ -81,9 +81,11 @@ Three modifiers show up each day, and you tick the ones you want. Most are a tra
 | Twister | Deal x1.5 Blast, Piercing or Shredding Damage. The affected damage type rotates every 10 seconds. | Week of December 6 |
 | Last Stand | Enemies throw a grenade to the Agent when dying. | December 3; [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
 | Improvised Engineer | Every 5 seconds, enemies have a 5% chance of deploying a Cleaner Turret. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
-| Grand Finale | When dying, enemies have a 10% chance of deploying a Cleaner Drone, a 10% chance of deploying a Cleaner Turret, and a 10% chance of deploying a Freemen RC Car. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
+| Grand Finale | When dying, enemies have a 10% chance of deploying a Cleaner Drone, a 10% chance of deploying a Cleaner Turret, and a 10% chance of deploying a Freemen RC Car. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December; [Sergey Savchenko's lobby](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=198s), week of December 6 |
+| Restorative Shot | Critical Hits heal 2% Max Health and restore bullets equal to 5% of the Magazine Size. | [Sergey Savchenko's lobby](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=198s), week of December 6 |
+| Patience | Every 1 second(s), your next hit deals x3 Weapon Damage. | [Sergey Savchenko's lobby](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=198s), week of December 6 |
 
-The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade, Precious Thing and Twister were the day's set in PYM GameCat's Water is Life run, and Last Stand, Improvised Engineer and Grand Finale in his Precious Cargo run. Last Stand was also the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
+The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade, Precious Thing and Twister were the day's set in PYM GameCat's Water is Life run, Last Stand, Improvised Engineer and Grand Finale in his Precious Cargo run, and Grand Finale, Restorative Shot and Patience in Sergey Savchenko's lobby. Last Stand was also the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
 
 **On top of each modifier's own rule, every one you select makes enemies tougher.** The lobby spells it out:
 
@@ -101,16 +103,18 @@ A few things follow from the text itself:
 - **Electronic Grenade trades grenade damage for your Signature Ability.** Grenades hit for -80% on a cooldown 65% shorter, and enemies they hit cut your Signature Ability's cooldown by 10%.
 - **Precious Thing is a glass cannon trade.** Enemies lose 40% of their Max Health and you take 25% more damage, so it pays most when you kill fast.
 - **Twister favors two damage types.** One of Blast, Piercing or Shredding deals x1.5 at a time, and the boosted type changes every 10 seconds, so a pair of guns with different damage types gets more of it.
+- **Restorative Shot pays crit builds.** Every Critical Hit heals 2% of your Max Health and puts back bullets equal to 5% of your magazine, so the more often you crit, the more it gives back.
+- **Patience favors slow, heavy shots.** Once a second, your next hit deals x3 Weapon Damage, so the slower a gun fires, the bigger the share of its shots that get it: every shot at 60 RPM, about one in twelve at 700 RPM.
 - **Last Stand, Improvised Engineer and Grand Finale only add trouble.** None of the three gives you anything back: dying enemies throw grenades at you, enemies can drop Cleaner Turrets every few seconds, and a kill can leave a Cleaner Drone, a Cleaner Turret or a Freemen RC Car behind. On a day with all three, each one you tick is +10% enemy damage and health plus more things shooting at you, so tick them only for the better Key Rewards.
 
 ### More modifiers, better Key Rewards
 
-The lobby shows what each extra modifier buys before you start. On December 10 GGReborn and PYM GameCat had the same three modifiers on Heroic, both with body armor as Targeted Loot. GGReborn's lobby with two of them ticked listed **T2, T1 and T0** body armor as Key Rewards; PYM GameCat's with all three listed **T2, T2 and T1**.
+The lobby shows what each extra modifier buys before you start. In [Sergey Savchenko's lobby](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=198s) in the week of December 6, on Heroic with body armor as Targeted Loot, the Key Rewards row read **T1, T1 and T0** body armor with one modifier ticked, **T2, T1 and T0** with two and **T2, T2 and T1** with all three. On December 10, with a different day's modifiers, GGReborn's lobby with two ticked and PYM GameCat's with three showed the same rows:
 
 ![The Main Mission Playlist lobby in The Division Resurgence on Heroic with War Tech and Flashbang ticked: 2 Modifiers selected, enemies deal +20% damage and have +20% max health, and Key Rewards of T2, T1 and T0 body armor](/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang.webp "Two modifiers: Key Rewards T2, T1 and T0. Frame from GGReborn's December 10 video.")
 ![The same day's Main Mission Playlist lobby on Heroic with War Tech, Flashbang and Headache all ticked: 3 Modifiers selected, enemies deal +30% damage and have +30% max health, and Key Rewards of T2, T2 and T1 body armor](/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards.webp "Three modifiers: Key Rewards T2, T2 and T1. Frame from PYM GameCat's December 10 video.")
 
-The third modifier cost another +10% enemy damage and health, and in the Key Rewards row it turned a T1 into a T2 and the T0 into a T1.
+So each modifier you add costs another +10% enemy damage and health and buys a better Key Rewards row: the second turned a T1 into a T2, and the third turned the other T1 into a T2 and the T0 into a T1.
 
 ## Targeted Loot
 
@@ -164,6 +168,7 @@ Encrypted Data is the part worth planning around. The game calls it a "special c
 3. **Read the day's modifiers before ticking all three.** Each one is +10% enemy damage and health whatever its own rule says, so only take the ones your build can use. A headshot build wants Headache; a skill build may not want Calculated.
 4. **Pick the highest difficulty you clear comfortably.** The lobby shows the Recommended Power Score next to yours.
 5. **Weekly quests count.** A Playlist run ticked up the "Complete Mission Replay on any difficulty" weekly quest in GGReborn's video.
+6. **Open the crate on the way out.** Sergey Savchenko says that in a Playlist run the crate at the end of the mission holds the gear you targeted, body armor if you picked body armor. In his plain Heroic replay of Ambushed the same crate, past the elevator, held 100 Basic Credits and two crafting materials.
 
 For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/); for where else T1 and T2 gear comes from, the [gear farming guide](/guides/division-resurgence-gear-farming-guide/); and for the rest of the level 40 routine, our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
@@ -176,6 +181,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
 - [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the lobby with Last Stand, Improvised Engineer and Grand Finale at 0:01, Precious Cargo's end screen at 11:37)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=192s) (the Activities Playlist at 3:12, the Heroic lobby with Grand Finale, Restorative Shot and Patience and one, two and three modifiers ticked at 3:18 to 3:28, Targeted Loot at 3:54, Ambushed's Heroic replay card at 15:30, the crate at 1:02:20)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1 (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s) (the pickup line that names the shield icon as Pass XP, at 2:52)

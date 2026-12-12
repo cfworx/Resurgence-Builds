@@ -196,7 +196,7 @@ GGReborn's other gear mistakes deserve a line each: judging gear by level and ra
 
 ## Rule 8: learn the missions you'll farm
 
-Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame and a duo's December stream add runs of their own, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
+Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame and a duo's December stream add runs of their own, Sergey Savchenko a challenge card, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
 
 ### Chinatown Rescue (Heroic)
 
@@ -239,6 +239,23 @@ The bar colors give away their weaknesses: Bert "RC" Lindstrom's is red, Blast b
 - **It ends like Precious Cargo.** Once the room is clear after Ken Ito, step 8, "Exit the Rikers' compound," comes up with "Mission Completed" already on screen.
 
 The result screen is worth a look if you play support. Next to Damage Dealt and Damage Taken it has an **Assists** tab with Healing, Defense Buff and Rescues. Demø2x's Aegis Operations build logged 30.84M of Defense Buff against 123.08K of healing, while nobody else on the team reached 1M. His loadout from that run is on our [Triple Threat Aegis Hybrid](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/) page.
+
+### Liberty and Justice for All (Legendary)
+
+In Winter Blossom's first week the Elite Mission Challenge was **Liberty and Justice for All**, before Water is Life took over (below). [Sergey Savchenko's card](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s) asks for the same as the others: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, the No Respawn and Multi-Armored Enemy features, and two weekly chests. He was alone with a Piercing loadout, so the team check flagged missing Blast and Shredding damage, no tank, no healer, only one DPS specialization and fewer than 4 players.
+
+The three steps, from [a duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=6492s) and GGReborn's solo run:
+
+1. **Locate the hostages:** secure the area, then enter the plaza.
+2. **Rescue the hostages:** reach the Statue of Liberty, secure the area and reach the hostages.
+3. **Take down Jax:** reach the ferry (in a team the tracker first waits for the other agents), secure the area, neutralize Jax and leave the mission area.
+
+| Run | Team | Time |
+|---|---|---|
+| [GGReborn, December 3](https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s) | Four players, his Vanguard among them | 06:45 |
+| [GGReborn](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) | Solo, his [Tactical Pharma build](/builds/tactical-pharma-season-2-build-ggreborn/) | 12:02 |
+
+His solo clear paid five level 40 T2 pieces: knee pads, two body armors, an assault rifle and an LMG.
 
 ### Water is Life (Legendary)
 
@@ -331,7 +348,10 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (a four-player Legendary Take The Castle: its steps, Ken Ito's bar, the Assists tab)
 - [GGReborn: AEGIS The ULTIMATE TANK (YouTube, November 12, 2026)](https://www.youtube.com/watch?v=m6RW59IND00) (a four-player Legendary On The Radio: its steps from 0:22)
 - [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) (a four-player Legendary On The Radio, Mission Completed at 17:41)
-- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM) (a duo's daily quests at 1:30:39, Precious Cargo from 10:48, On The Radio from 35:40, the Crafting II loading tip at 1:31:51)
+- [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM) (a duo's daily quests at 1:30:39, Precious Cargo from 10:48, On The Radio from 35:40, Liberty and Justice for All from 1:48:12, the Crafting II loading tip at 1:31:51)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s) (the Liberty and Justice for All challenge card at 5:38)
+- [GGReborn: Liberty and Justice for All, four players on Legendary (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=j3Z7ic-mPDQ&t=430s) (the end screen at 7:10)
+- [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) (the steps, the end screen at 12:14)
 - [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the sprinkler at 5:57, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
 - [GGReborn: What Happens When 3 Demolitionists Join Legendary (YouTube, December 2026)](https://www.youtube.com/watch?v=E7yXPrurVh0) (Water is Life on Legendary, the steps from 0:00, the scoreboard at 8:02)
 - [えむわいけいてぃ: Elite Mission Challenge Water is Life, solo with a Demolitionist (YouTube, December 2026)](https://www.youtube.com/watch?v=Nfg-CZ_26Qo) (the challenge card at 0:02, the end screen at 10:45; Japanese client)

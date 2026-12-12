@@ -153,7 +153,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 
 ## Make the most of it
 
-1. **Spend Pass XP on purpose.** Since Winter Blossom you store Pass XP (up to 25,000) and choose which pass gets it. On an older pass, Ops 4: Style and Substance, each level cost **1,000 Pass XP** in a December stream: three levels took a stored 3,200 down to 200, and the Level Up screen has a + button to buy several at once. The details are in the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
+1. **Spend Pass XP on purpose.** Since Winter Blossom you store Pass XP (up to 25,000) and choose which pass gets it. On an older pass, Ops 4: Style and Substance, each level cost **1,000 Pass XP** in a December stream: three levels took a stored 3,200 down to 200, and the Level Up screen has a + button to buy several at once. Run & Gun prices its levels the same way: at level 27 its bar reads 27,000 / 50,000 on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) in the week of December 6, so all 50 levels take 50,000 Pass XP. The details are in the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 2. **Free players: aim for 25 and 42.** Level 25 is the gun, and the Grip at 42 finishes its free parts. Your SHD Keys pile up along the way.
 3. **Check the old passes too.** Every Classified Ops Pass is back with no timers, so an exotic you missed may be one pass away. Our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/) lists each pass's key reward.
 
@@ -161,6 +161,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the track from 1:32 to 6:31, the Upgrade Pass screen at 6:36, the Premium Credits packs at 7:20)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) (Run & Gun at level 27 with 27,000 / 50,000 at 6:40)
 - [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s) (Deadlock's first Tactical Augmentation stage at 1:46:24)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)

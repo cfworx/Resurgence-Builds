@@ -50,6 +50,22 @@ The three that matter most for your build, in our experience of reading too many
 - **The crafting bonus.** Season 2 Phase 1 cut base crafting time from 24 hours to **15 hours** and set the maximum clan duration reduction at **50%**. A fully boosted craft takes **7.5 hours**. That's two crafts a day instead of one, which is the difference between "eventually" and "this week" on a gold roll. Died Again Gaming added in May that a fully upgraded clan crafting station runs two crafts at once (the Base of Operations bench can't), which would double that again. Full details are in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).
 - **The dismantling machine.** In Died Again Gaming's June video, his clan's maxed dismantling machine raised the chance of extra items when dismantling by 60%, which is why he breaks spare mods down instead of feeding them straight into upgrades.
 
+### The Clan Base and its facilities
+
+Your map marks the base as the **Clan FOB**, a landmark with its own card: "Your Clan has established a Forward Operating Base in the JTF supply hub at the old Central Park police station. Travel to your Clan Base to access its Facilities or to start Clan activities." The card has buttons to open the Clan Base map or go straight there ([Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=625s), week of December 6).
+
+Inside, the **Clan Base Coordinator** ("The prosperity of the Clan depends on the joint efforts of all Agents.") opens **Facility Construction**, a map of the base that labels each facility with its level and a daily power figure. His clan had five:
+
+| Facility | Level | Power |
+|---|---|---|
+| Main Power Generator | 6 | 48,600 kWh/day |
+| Gear Crafting Station | 2 | 14,000 kWh/day |
+| Weapon Crafting Station | 1 | 12,000 kWh/day |
+| Dismantling Machine | 1 | 11,000 kWh/day |
+| Clan Vendor | 2 | 7,500 kWh/day |
+
+The leader steers the donations: **Donation prioritization** says "Select the facilities that you want Clan members to prioritize their donations for. A marker will be displayed on the Donation screen," and the pick shows on the map as the **Leader's Fundraising Suggestion** (his was the Dismantling Machine). A crafting station's own screen shows its level, queue capacity and Crafting Efficiency Enhancement (6% on his Level 2 Gear Crafting Station), and reads "Crafting Station queues are expanded at Level 6".
+
 ## How to join a clan
 
 Per Ubisoft's [How do I join a clan?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2499-how-do-i-join-a-clan/?p=all):
@@ -141,5 +157,6 @@ Ubisoft is blunt about it: the action is permanent, and all remaining supplies, 
 - [Ubisoft Help Center: Clan section](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/540-clan/?p=all) (What are clans, advantages, joining, creating, managing, removing members, clan size, leaving, disbanding, disbanding steps, clan points)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Died Again Gaming: Join a Clan Now, Farm Easy TAMs, Faster Crafting Times (YouTube, May 28, 2026)](https://www.youtube.com/watch?v=R7MWFt4rSVM)
+- [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=625s) (the Clan FOB card at 10:25, the Clan Base Coordinator at 10:56, Facility Construction from 10:58, Donation prioritization at 12:05, the Gear Crafting Station at 12:34)
 - [Died Again Gaming: Gear and Weapon Mods, New Agent Guide (YouTube, June 7, 2026)](https://www.youtube.com/watch?v=uUt10JSnr7Q) (the dismantling machine)
 - [Ubisoft: Phase 2 starts now, what's new](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/3ygDDXxg6dv6aQD5MJvbKv/phase-2-starts-now-whats-new)
