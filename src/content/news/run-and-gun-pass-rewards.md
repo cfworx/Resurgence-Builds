@@ -38,7 +38,7 @@ faqs:
 | Modified Optics | Level 47 | Level 5, with Deadlock |
 | Deadlock Tactical Augmentation Module | Levels 40 and 50 | Levels 35 and 50 |
 
-The free track gets you the gun at 25 and its Magazine, Muzzle, Barrel and Grip by 42. The premium track hands it over at level 5 with the Magazine and Grip in the next two levels, which matters if you'd rather play with it than grind toward it. What a Tactical Augmentation Module does once you have it is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
+The free track gets you the gun at 25 and its Magazine, Muzzle, Barrel and Grip by 42. The premium track hands it over at level 5 with the Magazine and Grip in the next two levels, which matters if you'd rather play with it than grind toward it. Deadlock's first module stage "Increases Magazine Size by 45% and Horizontal Stability by 40%" (its Armory screen on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s)); how the stages work is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 
 ## Deadlock is an SMG
 
@@ -161,6 +161,7 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the track from 1:32 to 6:31, the Upgrade Pass screen at 6:36, the Premium Credits packs at 7:20)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
+- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s) (Deadlock's first Tactical Augmentation stage at 1:46:24)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24)
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent line at 0:26, Porcelain Dreams marked Cosmetic Draw at 1:21)

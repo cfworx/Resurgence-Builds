@@ -14,19 +14,21 @@ faqs:
   - question: "When is Deadlock coming out?"
     answer: "It's out. Deadlock arrived with the Winter Blossom update on December 1, 2026, in the new Classified Ops Pass, Run & Gun: level 25 on the free track, level 5 on the premium track."
   - question: "What type of weapon is Deadlock?"
-    answer: "An SMG with Piercing Damage and 700 RPM. Afflicted Gamer's level 20 copy read 413 Piercing Damage and a 60-round magazine on December 1; AimersX Remanzo's level 1 copy, with no mods fitted, reads 242 Piercing Damage and a 70-round magazine in his December 5 video."
+    answer: "An SMG with Piercing Damage, 700 RPM and a 60-round magazine. Its blueprint in the Armory lists 242 Piercing Damage, Reload Speed 1.53s, Accuracy 50 and Stability 46 (PapiKimchi's December 10 stream). Afflicted Gamer's level 20 copy read 413 Piercing Damage on December 1."
   - question: "What does Deadlock's talent do?"
-    answer: "It's called Incessant Chatter. On Afflicted Gamer's level 20 copy it reads: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' So five enemies in range when you reload means +20% fire rate for the whole magazine. Ubisoft's trailer counter showed +24%."
+    answer: "It's called Incessant Chatter: 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' So five enemies in range when you reload means +20% fire rate for the whole magazine. The blueprint, a level 1 copy and a level 20 copy all read the same numbers. Ubisoft's trailer counter showed +24%."
+  - question: "Which talents can Deadlock roll?"
+    answer: "Besides Incessant Chatter it has two rolled talent slots, and its blueprint in the Armory lists what each can get. Talent 1: Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour, Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops and Precise Crit. Talent 2's list includes Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance, Vibrant, Take a Breath, Fully Charged and Last Stand. Recalibrating can change a rolled talent or an attribute bonus, never Incessant Chatter."
   - question: "Can you get Deadlock from Exotic Sealed Caches right now?"
     answer: "Yes, since December 1: the Winter Blossom patch notes add Deadlock, its mods and its Tactical Augmentation Module to the Sealed Cache reward pool, at the same 0.29% per exotic cache as the others. The free track of Run & Gun is the far cheaper route: level 25, no luck required."
   - question: "Will Deadlock be free?"
     answer: "Yes. It's the level 25 reward on the free track of the Run & Gun pass (premium track players get it at level 5). Its Porcelain Dreams exotic skin is a different story: Ubisoft's pass video marks it Cosmetic Draw."
 ---
 
-**Deadlock is Division Resurgence's seventh exotic, and it's out.** It sat in Ubisoft's official drop table for months, and Ubisoft's own Season 2 launch trailer listed it as the **free exotic weapon of Classified Ops Pass 2.3**. That pass never started, because Season 2 Phase 2 was extended, and Deadlock finally arrived with the Winter Blossom update on December 1. Here's everything that's confirmed about it, and what still isn't.
+**Deadlock is Division Resurgence's seventh exotic, and it's out.** It sat in Ubisoft's official drop table for months, and Ubisoft's own Season 2 launch trailer listed it as the **free exotic weapon of Classified Ops Pass 2.3**. That pass never started, because Season 2 Phase 2 was extended, and Deadlock finally arrived with the Winter Blossom update on December 1. Here's everything that's confirmed about it.
 
 > [!INFO] Out now: an SMG, free at level 25
-> In the live game Deadlock is an **SMG** with Piercing Damage. It fires at **700 RPM**; its magazine read **60** rounds on Afflicted Gamer's level 20 copy on December 1 and **70** on AimersX Remanzo's level 1 copy on December 5, both with no mods fitted. Its talent is **Incessant Chatter** (below). It unlocks at **level 25 of the free track** of Run & Gun, or **level 5 of the premium track**, and the free track also carries its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules. Every level is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/).
+> In the live game Deadlock is an **SMG** with Piercing Damage, **700 RPM** and a **60-round magazine**, the numbers on its blueprint in the Armory. Its talent is **Incessant Chatter** (below). It unlocks at **level 25 of the free track** of Run & Gun, or **level 5 of the premium track**, and the free track also carries its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules. Every level is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/).
 
 > [!INFO] Confirmed November 30
 > Deadlock arrives **December 1** with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/), in a new pass called **Classified Ops: Run & Gun**, on **both the free and the premium track**. Ubisoft says it will "remind players of the exciting and deadly run-and-gun playstyle of The Chatterbox from The Division 2," and its pass video gives the talent: **"Reloading within enemy radius increases rate of fire."** The live game added the rest: it's an SMG, and the talent is called Incessant Chatter (see above).
@@ -41,11 +43,26 @@ The game names it on the weapon card. On Afflicted Gamer's **level 20** copy, in
 
 In practice:
 
-- **Count the enemies, then reload.** Each enemy within 20 meters when you reload is a stack, up to five, so +20% fire rate on his copy.
-- **The bonus lasts the whole magazine.** It ends when the magazine is empty, not on a timer, and with 60 or 70 rounds that's a long burst.
+- **Count the enemies, then reload.** Each enemy within 20 meters when you reload is a stack, up to five, so +20% fire rate.
+- **The bonus lasts the whole magazine.** It ends when the magazine is empty, not on a timer, and with 60 rounds that's a long burst.
 - **Kills keep it going.** Each kill puts 10% of the current magazine back, which stretches the buffed magazine further.
 
-Below it sit the two rolled talent slots, which on his copy hold **Steady Suppression II** (+25% Damage Reduction while firing) and **Tactical Reload II** (reloading grants +3.50% Skill Cooldown Recovery for 10 seconds, up to 5 stacks). Those are his rolls, not fixed parts of the gun.
+The numbers are the same at level 1 as at level 20: Deadlock's blueprint in the Armory and PapiKimchi's level 1 copy, on his December 10 stream, read exactly the same text as the level 20 card. The blueprint also explains why every copy has it: "Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon."
+
+### The two rolled talents
+
+Below Incessant Chatter sit two rolled talent slots. Afflicted Gamer's copy holds **Steady Suppression II** (+25% Damage Reduction while firing) and **Tactical Reload II** (reloading grants +3.50% Skill Cooldown Recovery for 10 seconds, up to 5 stacks). PapiKimchi's has the same first talent and **Misdirection Insurance II** in the second: "Missing a shot has a 42% chance of returning the bullet to the magazine."
+
+The blueprint's Weapon Details tab lists what each slot can roll:
+
+| Slot | Talents |
+|---|---|
+| Talent 1 | [Enhancement Trade](/database/weapon-talents/enhancement-trade/), [In Sync](/database/weapon-talents/in-sync/), [Proficient Reload](/database/weapon-talents/proficient-reload/), [Torrential Downpour](/database/weapon-talents/torrential-downpour/), [Predatory Aura](/database/weapon-talents/predatory-aura/), [Steady Suppression](/database/weapon-talents/steady-suppression/), [Target Acquisition](/database/weapon-talents/target-acquisition/), [Spec-Ops](/database/weapon-talents/spec-ops/), [Precise Crit](/database/weapon-talents/precise-crit/) |
+| Talent 2 | Including [Tactical Reload](/database/weapon-talents/tactical-reload/), [Rapid Charge](/database/weapon-talents/rapid-charge/), [Damage Trade](/database/weapon-talents/damage-trade/), [Misdirection Insurance](/database/weapon-talents/misdirection-insurance/), [Vibrant](/database/weapon-talents/vibrant/), [Take a Breath](/database/weapon-talents/take-a-breath/), [Fully Charged](/database/weapon-talents/fully-charged/), [Last Stand](/database/weapon-talents/last-stand/) |
+
+Five of them had their rank II text open on the stream: Enhancement Trade II (+8.40% Skill Intensity for each 20% of the magazine emptied, up to 4 stacks), In Sync II (+12.60%), Torrential Downpour II (+31.50% Engineering), Rapid Charge II (70 Signature Ability Charge) and Damage Trade II (+8.40% Weapon Damage for each 20% of the magazine emptied).
+
+A bad roll can be fixed. On PapiKimchi's copy the game's Recalibrate list offers the two attribute bonuses and the two rolled talents, never Incessant Chatter, and warns: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed." His screen put the cost at 5,000 credits plus two kinds of materials.
 
 ### What Ubisoft's trailer showed
 
@@ -79,13 +96,15 @@ That update is Winter Blossom, and on November 30 Ubisoft confirmed Deadlock com
 
 ![The Deadlock exotic's inventory card in The Division Resurgence: Deadlock, Level 20, SMG, Power Score 1750, Piercing Damage 413, RPM 700, MAG 60, attribute bonuses Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%](/images/news/division-resurgence-run-and-gun-deadlock-smg-card.webp "Deadlock's card in Afflicted Gamer's December 1 review.")
 
-- **Its class: SMG**, with Piercing Damage. On Afflicted Gamer's level 20 copy (December 1) the card reads Power Score 1750, 413 Piercing Damage, 700 RPM and a 60-round magazine, with no attachments fitted.
-- **At level 1:** AimersX Remanzo's copy, in his December 5 video, reads Power Score 1601, 242 Piercing Damage, 700 RPM and a **70-round** magazine, every mod slot empty.
-- **Its two attribute bonuses are rolled.** Afflicted Gamer's copy has Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%; AimersX Remanzo's has Weapon Damage +9.26% and Damage to Elites +6.56%.
+- **Its class: SMG**, with Piercing Damage.
+- **Its blueprint** (the Armory's Weapon Details tab, on PapiKimchi's December 10 stream): 242 Piercing Damage, 700 RPM, a 60-round magazine, Reload Speed 1.53s, Accuracy 50 and Stability 46.
+- **At level 20:** Afflicted Gamer's copy (December 1) reads Power Score 1750, 413 Piercing Damage, 700 RPM and a 60-round magazine with no attachments fitted, plus Reload Speed 1.53s, Optimal Range 15m, Accuracy 50, Stability 50 and Movement Speed 95.
+- **At level 1:** 242 Piercing Damage, on PapiKimchi's copy (Power Score 1532, 60-round magazine) and AimersX Remanzo's (Power Score 1601, December 5).
+- **Its two attribute bonuses are rolled.** Afflicted Gamer's copy has Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%; AimersX Remanzo's has Weapon Damage +9.26% and Damage to Elites +6.56%; PapiKimchi's has Weapon Multi-Shot Chance +5.49% and Weapon Damage +5.86%.
 - **Where it unlocks:** level 25 of Run & Gun's free track, level 5 of its premium track. The free track also gives its Magazine (27), Muzzle (32), Barrel (37), Grip (42) and Tactical Augmentation Modules (40 and 50).
 - **Its talent:** Incessant Chatter, +4% Rate of Fire per enemy within 20 meters on reload, up to 5 stacks, until the magazine is empty. Kills refill 10% of the current magazine.
+- **Its first Tactical Augmentation stage:** "Increases Magazine Size by 45% and Horizontal Stability by 40%" (Deadlock - Tactical Level 1 in the Armory, one module). More in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 - **Its mods' effects** (level 1 cards in AimersX Remanzo's video): the **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%". Fitting the Optics raised his Weapon Critical Hit Chance by exactly +7.2%. Each mod also carries two small attribute bonuses (+1.98% and +0.99% on his).
-- **Its handling, on Afflicted Gamer's copy:** Reload Speed 1.53s, Optimal Range 15m, Accuracy 50, Stability 50, Movement Speed 95.
 
 ## How to get it
 
@@ -98,6 +117,7 @@ That update is Winter Blossom, and on November 30 Ubisoft confirmed Deadlock com
 ## Sources
 
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24, its weapon attributes at 0:26)
+- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s) (the blueprint's Weapon Details and talent lists at 1:45:56 to 1:46:22, its Tactical Augmentation at 1:46:24, his level 1 copy and the Recalibrate list at 1:46:42 to 1:47:12)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the pass track from 1:32)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)

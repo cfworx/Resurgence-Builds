@@ -169,16 +169,16 @@ panel, so no frame from it is saved here.
 ## main-side-missions-2026-12/
 
 From the video the owner sent on December 11, 2026: `c0ni-iuItU8` (Tom Clancy's The Division Resurgence - Focusing on the
-main and side missions; PC, December 2026, after Winter Blossom). The file is only 720 x 480, so these suit small in-post
-pictures, not a featured image. All four are story cutscenes, cropped to leave out the Skip button and the subtitles; the
+main and side missions; PC, December 2026, after Winter Blossom). The file is only 720 x 480, stored anamorphic (it plays
+at 16:9), so the frames are stretched to 853 wide (fixed December 12); they suit small in-post pictures, not a featured image. All four are story cutscenes, cropped to leave out the Skip button and the subtitles; the
 gameplay frames in this video carry the team list and chat with other players' names.
 
 | File | Time | What it shows | Used on |
 |---|---|---|---|
-| `jorge-navarro-cutscene-base-of-operations.webp` | `c0ni-iuItU8` 19:00 | Jorge Navarro in a beanie and scarf, in a cutscene at the Base of Operations (720 x 340). | |
-| `on-the-radio-cutscene-explosion.webp` | `c0ni-iuItU8` 47:18 | An On The Radio cutscene: a fireball beside an enemy thrown back by the blast (720 x 450). | |
-| `on-the-radio-broken-roof-mast-from-above.webp` | `c0ni-iuItU8` 48:18 | From above: a broken radio mast lying across a snowy rooftop, an agent climbing along it (720 x 450). | |
-| `navarro-agent-cutscene-after-on-the-radio.webp` | `c0ni-iuItU8` 1:04:18 | Navarro, a woman in a fleece-collared coat and the agent in a cutscene back at base (720 x 345). | |
+| `jorge-navarro-cutscene-base-of-operations.webp` | `c0ni-iuItU8` 19:00 | Jorge Navarro in a beanie and scarf, in a cutscene at the Base of Operations (853 x 340). | |
+| `on-the-radio-cutscene-explosion.webp` | `c0ni-iuItU8` 47:18 | An On The Radio cutscene: a fireball beside an enemy thrown back by the blast (853 x 450). | |
+| `on-the-radio-broken-roof-mast-from-above.webp` | `c0ni-iuItU8` 48:18 | From above: a broken radio mast lying across a snowy rooftop, an agent climbing along it (853 x 450). | |
+| `navarro-agent-cutscene-after-on-the-radio.webp` | `c0ni-iuItU8` 1:04:18 | Navarro, a woman in a fleece-collared coat and the agent in a cutscene back at base (853 x 345). | |
 
 ## almerda-2026-12/
 
@@ -189,3 +189,28 @@ only the cutscene is saved.
 | File | Time | What it shows | Used on |
 |---|---|---|---|
 | `liberty-island-boat-manhattan-skyline.webp` | `HIwH5udNtkY` 0:18.0 | Agents crossing the harbor in an inflatable boat toward Liberty Island, the Manhattan skyline and One World Trade Center in a pink haze behind (Liberty and Justice for All's opening; Skip button cropped off, 1276 x 660). | |
+
+## papikimchi-dz-pve-2026-12/
+
+From PapiKimchi's stream the owner sent on December 12, 2026: `rzU6-TczBZ0` (FARM THIS BEFORE IT'S GONE! Time-Limited Dark
+Zone PvE | Deadlock Grind | LIVE, December 10). 720 x 480 stored anamorphic, so the frames are cut from a 853 x 480 scale.
+The stream adds coloured boxes, chat lines and a subscriber count over the bottom and top of the picture, and the team list
+and teammates' nameplates carry player names, so only two frames are clean enough. Both keep some game HUD.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `clan-base-holiday-candy-cane-coordinator-desk.webp` | `rzU6-TczBZ0` 1:16:02.5 | The Clan Base dressed for the holidays: a candy cane and holly on the wall, string lights around the notice board, a wrapped present on the desk, the agent at the Clan Base Coordinator (HUD marker over him; 718 x 268). | |
+| `ambushed-martial-law-sign-go-home-night.webp` | `rzU6-TczBZ0` 2:35:02 | Outside the stadium in Ambushed at night: an LED ticker reading MARTIAL LAW IS IN EFFECT - GO HOME and STAY CALM, the agent in the foreground, the mission tracker (Mission Replay, Heroic) in the middle (673 x 260). | |
+
+## ggreborn-water-is-life-2026-12/
+
+From GGReborn's video the owner sent on December 12, 2026: `E7yXPrurVh0` (What Happens When 3 Demolitionists Join
+Legendary?!; 1920 x 1080, mobile client, December). His gameplay frames carry the team list with his teammates' names and
+his logo sits at the bottom left, so only the cutscene is saved, cropped clear of the logo and the Skip button. The
+other video sent the same day, `Nfg-CZ_26Qo` (えむわいけいてぃ's solo Water is Life, Japanese client), has his in-game name
+in the HUD on every gameplay frame, so nothing from it is saved here.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `lena-kowalski-cutscene-control-room.webp` | `E7yXPrurVh0` 6:16.0 | Lena Kowalski in her yellow Cleaners suit, gas mask, helmet and fuel tanks, gesturing in front of a control panel, in Water is Life's mid-fight cutscene (1400 x 800). | |
+

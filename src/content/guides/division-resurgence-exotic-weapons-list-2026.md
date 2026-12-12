@@ -204,21 +204,23 @@ The Diamondback pass doesn't go away now: from December 1 passes have no timers,
 
 ## Deadlock · Exotic SMG
 
-Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/) on December 1, 2026. Its inventory card in Afflicted Gamer's December 1 review settles the class:
+Deadlock arrived with the [Winter Blossom update](/news/winter-blossom-update-everything-announced/) on December 1, 2026. Its blueprint in the Armory gives the base numbers:
 
 | Stat | Value |
 |------|-------|
 | Class | SMG |
-| Damage | Piercing (242 on a level 1 copy, 413 on a level 20 copy) |
+| Damage | Piercing (242 on the blueprint and at level 1, 413 on a level 20 copy) |
 | RPM | 700 |
-| Magazine | 60 on the level 20 copy (December 1), 70 on the level 1 copy (December 5) |
+| Magazine | 60 |
 | Accuracy | 50 |
 | Reload Speed | 1.53s |
 | Optimal Range | 15m |
 | Movement Speed | 95 |
-| Stability | 50 |
+| Stability | 46 on the blueprint, 50 on the level 20 copy |
 
-The handling numbers come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). AimersX Remanzo's level 1 copy, in a video from December 5, reads 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty. Unlike the tables above, these numbers are read off inventory cards, not the Build-Making Database.
+The blueprint's Weapon Details tab, on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s), lists Piercing Damage 242, RPM 700, Magazine 60, Reload Speed 1.53s, Accuracy 50 and Stability 46. Optimal Range and Movement Speed aren't on that tab; they come from Afflicted Gamer's level 20 copy with no attachments (the card in his mission video on December 1). Unlike the tables above, these numbers are read off the Armory and inventory cards, not the Build-Making Database.
+
+**Its first Tactical Augmentation stage:** "Increases Magazine Size by 45% and Horizontal Stability by 40%" (one module, on the same stream).
 
 **Its mods:** the Deadlock Grip "Increases Weapon Handling by 12.0%", and Modified Optics "Increases Critical Hit Chance by 7.2%" (level 1 cards in AimersX Remanzo's video).
 
@@ -227,7 +229,9 @@ The handling numbers come from Afflicted Gamer's level 20 copy with no attachmen
 **Talent · Incessant Chatter**
 "Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine." (level 20 copy)
 
-That's up to +20% fire rate for a whole magazine, and kills stretch it. Ubisoft's trailer counter ticked up to +24%. His copy rolled Steady Suppression II and Tactical Reload II in its two other talent slots.
+That's up to +20% fire rate for a whole magazine, and kills stretch it. The blueprint and a level 1 copy read the same numbers. Ubisoft's trailer counter ticked up to +24%.
+
+**Talents it can roll:** the blueprint lists nine for the first rolled slot: Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour, Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops and Precise Crit. The second slot's list includes Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance, Vibrant, Take a Breath, Fully Charged and Last Stand. Afflicted Gamer's copy rolled Steady Suppression II and Tactical Reload II; PapiKimchi's, Steady Suppression II and Misdirection Insurance II.
 
 **How to get it now:** level **25 of the free track** of the Run & Gun pass, or level **5 of the premium track**. The free track also gives its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules ([every level](/news/run-and-gun-pass-rewards/)). The [patch notes](/patch-notes/winter-blossom-update/) also add Deadlock, its mods and its Tactical Augmentation Module to the Exotic Sealed Cache reward pool.
 
@@ -247,7 +251,7 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 | Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3 pass from Dec 1 |
 | The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4 pass from Dec 1, caches |
 | Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Its pass (Ops 5, free and premium track) |
-| Deadlock | SMG | 242 Piercing (a level 1 copy's card) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
+| Deadlock | SMG | 242 Piercing (level 1) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
 
 ## How to get exotic weapons in Season 2
 

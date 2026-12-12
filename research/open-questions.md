@@ -103,17 +103,20 @@ Pages: endgame tips (Precious Cargo and Water is Life sections), the gear farmin
 
 ## Deadlock
 
-Pages: `/news/deadlock-exotic-what-we-know/`, `/guides/division-resurgence-exotic-weapons-list-2026/`, the Winter
-Blossom roundup, `/news/run-and-gun-pass-rewards/`. Settles most of it: Deadlock in the Build-Making Database (level 1
-card and its talent Source list) and a copy at another level.
+Pages: `/news/deadlock-exotic-what-we-know/`, `/guides/division-resurgence-exotic-weapons-list-2026/`. The Armory
+blueprint on PapiKimchi's December 10 stream (`rzU6-TczBZ0` 1:45:56 to 1:46:28) settled the base numbers (Magazine 60,
+Stability 46), the Talent 1 list and that Incessant Chatter reads the same at level 1 and 20. Settles the rest: Deadlock
+in the Build-Making Database, or the blueprint's Weapon Details tab scrolled to the bottom.
 
-- **Why the magazine differs:** 60 on Afflicted Gamer's level 20 copy, 70 on AimersX Remanzo's level 1 copy, both with
-  no mods fitted.
-- **Whether Incessant Chatter's numbers grow with level.** +4% per enemy (up to +20%) on the level 20 copy; Ubisoft's
-  trailer counter showed +24%.
-- **Which talents its two rolled slots can get.**
-- **Its level 1 Build-Making Database numbers,** for the exotic list's tables (the quick comparison uses the level 1
-  copy's 242 Piercing for now).
+- **The rest of the Talent 2 list.** The blueprint's panel showed eight (Tactical Reload, Rapid Charge, Damage Trade,
+  Misdirection Insurance, Vibrant, Take a Breath, Fully Charged, Last Stand) and was cut off at the bottom of the screen;
+  every other exotic lists 18 talents, nine per slot. The pages say "includes". With the full list, Deadlock can get a
+  database page (`src/data/exotic-weapons.json`) and the pages can drop "includes".
+- **AimersX Remanzo's 70-round magazine.** His level 1 copy read MAG 70 on December 5 (`l8JTi1XOkFg` 0:15) with no mods;
+  the blueprint and PapiKimchi's level 1 copy read 60. Possibly a magazine bonus elsewhere in his build. The pages give 60.
+- **Where the trailer's +24% comes from.** Level 1, level 20 and the blueprint all read +4% per enemy, up to 5 stacks.
+- **Optimal Range and Movement Speed at level 1.** The blueprint doesn't list them; the pages use the level 20 copy's
+  15m and 95.
 
 ## Story and collectibles
 

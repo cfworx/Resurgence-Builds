@@ -5215,6 +5215,160 @@
    "timestamp": "6:00-6:36",
    "url": "https://www.youtube.com/watch?v=HIwH5udNtkY&t=360s",
    "note": "Read from the video file the owner sent on December 11, 2026 (1276 x 720, 6:56, PC client in Brazilian Portuguese; names below are the game's English names where the site already has them). The lobby's Daily Modifiers (Electronic Grenade, Precious Thing, Twister) are the same day's set as PYM GameCat's Water is Life run, so it dates to the week of December 6. No other players are on screen."
+  },
+  {
+   "topic": "Exotic weapons",
+   "item": "Deadlock blueprint, Armory Weapon Details tab (T1, Proficiency 0/10)",
+   "reading": "Blueprint T1 Deadlock, Proficiency 0/10, tabs Power Tier Enhancement, Proficiency, Tactical Augmentation, Weapon Details. Randomized Attributes: Piercing Damage 242-242, Firepower 42-42, Toughness 42-42, Engineering 42-42. Weapon Attributes: RPM 700, Magazine 60, Reload Speed 1.53s, Accuracy 50, Stability 46. Exotic Talent: Incessant Chatter, 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.' About Exotic Talents tooltip (1:46:12): 'Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon.'",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:45:56-1:46:22",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. The blueprint lists no Optimal Range or Movement Speed. Afflicted Gamer's level 20 copy read Stability 50 (2vph3yoXPsA 0:26); AimersX Remanzo's level 1 copy read MAG 70 (l8JTi1XOkFg 0:15)."
+  },
+  {
+   "topic": "Exotic weapons",
+   "item": "Deadlock blueprint, Generic Talent lists (Talent 1 and Talent 2)",
+   "reading": "Generic Talent, Talent 1 (nine icons, 4 + 4 + 1): Enhancement Trade, In Sync, Proficient Reload, Torrential Downpour; Predatory Aura, Steady Suppression, Target Acquisition, Spec-Ops; Precise Crit. Talent 2 (two rows of four on screen; the panel ends at the bottom of the screen): Tactical Reload, Rapid Charge, Damage Trade, Misdirection Insurance; Vibrant, Take a Breath, Fully Charged, Last Stand. Names matched by icon against the site's talent icons; tooltips opened on screen: Enhancement Trade II (1:46:00) 'Grants +8.40% Skill Intensity for each 20% of the Magazine Size emptied for 8 seconds, up to 4 stacks. Talent Cooldown: 1 seconds.'; In Sync II (1:46:02) +12.60% / +12.60%, doubled when both are active; Torrential Downpour II (1:46:06) 'Hitting enemies 10 times within 5 seconds grants +31.50% Engineering for 12 seconds.'; Rapid Charge II (1:46:08) 'Hitting an enemy 5 times in 3 seconds grants 70 Signature Ability Charge.'; Damage Trade II (1:46:10) 'Grants +8.40% Weapon Damage for each 20% of the Magazine Size emptied, up to 4 stacks. Reloading removes all stacks.'",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:46:00-1:46:10",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6360s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. Steady Suppression II rolled in slot 1 and Misdirection Insurance II in slot 2 on his copy; Tactical Reload II in slot 2 on Afflicted Gamer's. Every other exotic lists 18 talents; a ninth Talent 2 entry would sit below the visible panel."
+  },
+  {
+   "topic": "Tactical Augmentation Module track",
+   "item": "Deadlock, Tactical Level 1",
+   "reading": "'Deadlock - Tactical Level 1': 'Increases Magazine Size by 45% and Horizontal Stability by 40%'. Cost: one module (0/1) with an Extract button; the extract panel reads 'You can extract Exotic Tactical Augmentation Module(s) from these items.' (Total x0, Cancel, Confirm) and the toast 'Insufficient Tactical Augmentation Modules'. Six module slots, all locked.",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:46:24-1:46:28",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set."
+  },
+  {
+   "topic": "Tactical Augmentation Module track",
+   "item": "MP7 Tactical Level 2 and Lightweight M4 Tactical Level 3",
+   "reading": "MP7 (T2 blueprint, Proficiency 1/10): 'MP7 - Tactical Level 2', 'Grants +20% Damage', cost one module (0/1), stage 1 already active; extract panel 'You can extract SMG Tactical Augmentation Module(s) from these items.' Lightweight M4: 'Lightweight M4 - Tactical Level 3', 'Grants +40% Damage', cost two modules (0/2), stages 1 and 2 active, toast 'Insufficient Tactical Augmentation Modules.'",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:45:36-1:45:50",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6336s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set."
+  },
+  {
+   "topic": "Exotic weapons",
+   "item": "PapiKimchi's Deadlock, Level 1, T1 (inventory card and recalibration)",
+   "reading": "Deadlock Level 1 T1, SMG, Power Score 1532, Piercing Damage 242, core attributes +5 Firepower, +15 Toughness, +20 Engineering, RPM 700, MAG 60. Attribute Bonuses: Weapon Multi-Shot Chance +5.49%, Weapon Damage +5.86%. Talents: Incessant Chatter (same text as the blueprint); 1 Steady Suppression II 'Grants +25% Damage Reduction while firing.'; 2 Misdirection Insurance II 'Missing a shot has a 42% chance of returning the bullet to the magazine.' Mods row empty. Recalibrate: 'Choose a Mod to recalibrate.' lists the two attribute bonuses and the two rolled talents (not Incessant Chatter); Recalibration cost 5,000 credits (he had 35,249) plus two items at 1/5 and 0/4; dialog 'Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed. Continue?'",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:46:42-1:47:12",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6402s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. Multi-Shot Chance tooltip opened at 1:46:44 to 1:46:50."
+  },
+  {
+   "topic": "Activities",
+   "item": "Activities Playlist (December 10)",
+   "reading": "Cards: Main Mission Playlist (Daily Modifiers with three icons; PvE, 1-4 players, Highest Difficulty Tier: Heroic); Dark Zone (Available; PVPVE activity, Matchmaking - 20 players, Solo or team-based, Normalized PVP Attributes); Dark Zone PvE (Available; PvE activity, Matchmaking - 20 players, Solo or team-based); Elite Mission Challenge (Available; Ultimate Difficulty Challenge, Highest-value rewards, Co-op with 1-4 players); Lone Wolf Challenge, cut off at the right edge (Available; PvE activity, Solo, Current Stage..., Lone Wolf Bu...).",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "2:15:04",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. The cards fade in from left to right; at 2:14:02 the right-hand cards are still dark."
+  },
+  {
+   "topic": "Main Mission Playlist",
+   "item": "Playlist lobby, Heroic, three modifiers (December 10)",
+   "reading": "Daily Modifiers War Tech, Flashbang and Headache, all three selected ('Enemies deal +30% Damage and have +30% Max Health'). Heroic, Enemy level 40, Recommended Power Score 15.7k (his 21.6k). Daily Rewards: two chests, 1 time(s) and 2 time(s). Key Rewards T2, T2, T1. Targeted Loot: SMG. Possible Rewards: 57369 XP, 6800 SXP, 250 Pass XP, 8000 credits.",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:49:02",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6542s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. The same three modifiers as GGReborn's and PYM GameCat's December 10 lobbies."
+  },
+  {
+   "topic": "Dark Zone PvE",
+   "item": "Dark Zone PvE end screen",
+   "reading": "Dark Zone feats: Survivalist, Salvage Master, Enemy Leader Killer and a fourth cut off ('Rea...'). Two currency counters: 48685 (+150) and 16095 (+210). Rewards Overview: a grid of gold gear and weapons. Toast: Weekly Quests 2/2, 'Evacuate from the Dark Zone PvE via helicopter 2 time(s)'.",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:12:02",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=4322s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. Which counter is DZ Credits and which DZ Intel isn't labeled in the frame."
+  },
+  {
+   "topic": "Base of Operations",
+   "item": "Clan base with holiday decorations",
+   "reading": "NPC label 'Clan Base Coordinator' at a desk; candy cane and holly on the wall, string lights around a notice board. He then uses the Clan Dismantling Machine (1:19 to 1:42).",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "1:16:02",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=4562s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set."
+  },
+  {
+   "topic": "Inventory",
+   "item": "In-game mail dated 2026/12/10",
+   "reading": "System mail to PapiKimchi, Time/Date 2026/12/10, items +1 Sundown Knee Guards and +1 MP40, toast 'Failed to claim item.'",
+   "creator": "PapiKimchi",
+   "videoId": "rzU6-TczBZ0",
+   "videoDate": "2026-12-10",
+   "timestamp": "32:02",
+   "url": "https://www.youtube.com/watch?v=rzU6-TczBZ0&t=1922s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set. Used to date the stream."
+  },
+  {
+   "topic": "Missions",
+   "item": "Water is Life, Legendary, three players (GGReborn)",
+   "reading": "Objective tracker from (2/6) Help Moss repair the water filters (Reach the flush valves; Defend Moss while he finishes turning the valve 1/3 to 3/3; Secure the area), (3/6) Evict the Cleaners from the water distribution facility (Search for Cleaners in the facility; Secure the area), (4/6) Shut down the Cleaners' napalm production (Destroy the napalm tanks), (5/6) Neutralize Lena Kowalski, Secure the area, Pursue Lena Kowalski, Neutralize Lena Kowalski, (6/6) Initiate the emergency purge protocol, Exit the water distribution facility. 'WARNING! No Respawn Zone' at 6:09. Cutscene at 6:16, Lena Kowalski: 'Where the hell are you?! I need you here, NOW!'",
+   "creator": "GGReborn",
+   "videoId": "E7yXPrurVh0",
+   "videoDate": "2026-12",
+   "timestamp": "0:00-7:52",
+   "url": "https://www.youtube.com/watch?v=E7yXPrurVh0&t=0s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (GGReborn: What Happens When 3 Demolitionists Join Legendary?!; 1920 x 1080, mobile client). The video starts at step 2/6; no date on screen."
+  },
+  {
+   "topic": "Mission result",
+   "item": "Water is Life, Legendary, 09:04 (GGReborn's team of three)",
+   "reading": "Mission Completed, Legendary, 09:04. Overview: three team members, all level 40: damage dealt 134.52M, 88.99M (GGReborn) and 75.21M; damage taken 583.20K, 182.23K and 214.95K; healing 343.76K, 102.49K and 170.15K; Rescues 0 and Deceases 0 for all three. SHD level 30 Max, +68417 XP.",
+   "creator": "GGReborn",
+   "videoId": "E7yXPrurVh0",
+   "videoDate": "2026-12",
+   "timestamp": "8:02",
+   "url": "https://www.youtube.com/watch?v=E7yXPrurVh0&t=482s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (GGReborn: What Happens When 3 Demolitionists Join Legendary?!; 1920 x 1080, mobile client). The video starts at step 2/6; no date on screen. His video's title says all three are Demolitionists."
+  },
+  {
+   "topic": "Elite Mission Challenge",
+   "item": "Water is Life card (Japanese client)",
+   "reading": "エリートミッションチャレンジ / 命の水: damage types Blast, Piercing, Shredding; instance features No Respawn (リスポーン不可: 'You can't respawn while the instance is in progress. When you're downed, only allies can help you.') and Multi-Armored Enemy (マルチアーマーの敵). Recommended Power Score 19.2k (his 29.5k). Weekly rewards: two chests, 1 time and 2 times. Team info: all allies meet the recommended power (check); warnings: no Blast damage, no tank specialization, no healer specialization, only one DPS specialization (DPS専門職が1つしかない), fewer than 4 allies in the team. Team member: level 40 MYKT with Piercing and Shredding icons. Button: Start instance.",
+   "creator": "えむわいけいてぃ (MYKT)",
+   "videoId": "Nfg-CZ_26Qo",
+   "videoDate": "2026-12",
+   "timestamp": "0:02",
+   "url": "https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=2s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (えむわいけいてぃ: Elite Mission Challenge Water is Life, solo, yellow Demolitionist; 1920 x 1080, PC client in Japanese, our translation). In-game name MYKT. No date on screen; Water is Life was the Elite Mission Challenge on December 10."
+  },
+  {
+   "topic": "Mission result",
+   "item": "Water is Life, Legendary, solo, 10:34 (えむわいけいてぃ)",
+   "reading": "ミッション完了 (Mission Completed), 命の水, Legendary, 10:34. Rewards: 300 Pass XP; eleven gold level 40 T2 items in the first two rows (knee pads, backpacks, a mask and rifles among them); a third row starts with two purple level 40 T2 items, then purple, green and white tiles. SHD level 30 Max, +68417 XP. Solo throughout.",
+   "creator": "えむわいけいてぃ (MYKT)",
+   "videoId": "Nfg-CZ_26Qo",
+   "videoDate": "2026-12",
+   "timestamp": "10:45",
+   "url": "https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=645s",
+   "note": "Read from the video file the owner sent on December 12, 2026 (えむわいけいてぃ: Elite Mission Challenge Water is Life, solo, yellow Demolitionist; 1920 x 1080, PC client in Japanese, our translation). In-game name MYKT. No date on screen; Water is Life was the Elite Mission Challenge on December 10."
   }
  ]
 }
