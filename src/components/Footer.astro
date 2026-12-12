@@ -14,8 +14,9 @@ const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '/index.html
 const langs = activeLangs(await allTranslations());
 ---
 
-<RelatedHub current={Astro.url.pathname} />
-<footer class="site-footer">
+{/* The home page leads with the same links in its tool grid, so it skips this block (owner, December 12, 2026) */}
+{!isHome && <RelatedHub current={Astro.url.pathname} />}
+<footer class={`site-footer${isHome ? ' site-footer--flush' : ''}`}>
   <div class="footer-inner">
     <div class="footer-left meta-line-wrap"><div class="meta-line">
       <span><a href="/" class="footer-logo">Resurgence<span>Builds</span></a></span>
@@ -65,6 +66,8 @@ const langs = activeLangs(await allTranslations());
     margin-top: var(--sp-16);
     padding: var(--sp-4) 0 var(--sp-6);
   }
+  /* With no Quick Links block in between, the home page's last section padding is the gap to the footer */
+  .site-footer--flush { margin-top: 0; }
   .footer-inner {
     max-width: var(--max-width);
     margin: 0 auto;

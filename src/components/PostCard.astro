@@ -16,11 +16,15 @@ export interface Props {
   tagLinks?: boolean;
   /** true for the first cards on a listing, which are on the first screen and shouldn't wait to load */
   eager?: boolean;
-  /** true = render with display:none (the home page's pagination script shows the first nine and hides the rest anyway) */
+  /** true = render with display:none (the home page's pagination script shows the first page and hides the rest anyway) */
   startHidden?: boolean;
+  /** false = no tag chips (the home page keeps tags on the posts themselves) */
+  showTags?: boolean;
+  /** true = the home feed's featured card on phones (the script moves the class as filters and pages change) */
+  lead?: boolean;
 }
 
-const { title, href, date, author, description, type, tags = [], featuredImage, imageAlt, tagLinks = true, eager = false, startHidden = false } = Astro.props;
+const { title, href, date, author, description, type, tags = [], featuredImage, imageAlt, tagLinks = true, eager = false, startHidden = false, showTags = true, lead = false } = Astro.props;
 const img = postImage(featuredImage);
 // Older images without a master (`legacy`) stay cropped to 16:9, as they were before they had copies.
 const wide = img && !img.legacy ? img.width / img.height > 1.95 : false;
@@ -45,7 +49,7 @@ const typeLabel = typeLabels[type] || type;
 const creator = (author.match(/via\s+([^)]+)\)?\s*$/) || [])[1]?.trim();
 ---
 
-<article class={`card post-card ${featuredImage ? 'post-card--has-image' : ''}`} data-type={type} data-tags={JSON.stringify(tags)} style={startHidden ? 'position: relative; display: none;' : 'position: relative;'}>
+<article class={`card post-card${featuredImage ? ' post-card--has-image' : ''}${lead ? ' is-lead' : ''}`} data-type={type} data-tags={JSON.stringify(tags)} style={startHidden ? 'position: relative; display: none;' : 'position: relative;'}>
     {featuredImage && (
       <div class={`post-card__image${wide ? ' post-card__image--wide' : ''}`} data-bg={wide ? img?.small : undefined}>
         {wide && <div class="post-card__image-blur"></div>}
@@ -69,7 +73,7 @@ const creator = (author.match(/via\s+([^)]+)\)?\s*$/) || [])[1]?.trim();
       <p class="card__title"><a href={href} class="card__link">{title}</a></p>
       {creator && <p class="card__meta">Build by {creator}</p>}
       <p class="card__description">{description}</p>
-      {tags.length > 0 && (
+      {showTags && tags.length > 0 && (
         <div class="post-card__tags">
           {tags.slice(0, 4).map(tag => tagLinks
             ? <a href={tagHref(tag)} class="tag" style="text-decoration:none;">{tagLabel(tag)}</a>
