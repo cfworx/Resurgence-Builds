@@ -8,7 +8,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 const breadcrumbItems = [{ name: 'Editorial Policy', url: '/editorial-policy/' }];
 const title = 'Editorial Policy: How Resurgence Builds Checks Its Facts';
 const description = 'Where every fact on Resurgence Builds comes from: the game itself, official Ubisoft sources or a named creator. How builds, tier lists, news and reviews are checked, how corrections work, and how ads and affiliate links are kept apart from what we write.';
-const UPDATED = '2026-12-05';
+const UPDATED = '2026-12-12';
 const updatedLong = new Date(`${UPDATED}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 
 const faqs = [
@@ -23,6 +23,14 @@ const faqs = [
   {
     question: 'Are the tier lists on Resurgence Builds an opinion?',
     answer: 'The build and OS Protocol tier lists are ranked by readers: one vote per reader per item, averaged into a tier. The class tier list is the average of published class tier lists, each one named and dated, with our own pick marked as ours.',
+  },
+  {
+    question: 'How often are builds and guides updated?',
+    answer: 'Patch notes are covered as soon as Ubisoft publishes them. Builds and guides are re-checked when a patch touches them, and every page shows its last updated date and the patch it was checked against.',
+  },
+  {
+    question: 'How is the Resurgence Builds database checked?',
+    answer: 'Each entry carries a Last verified stamp with the patch it was last read in the game. Most entries were read off the game\'s Build-Making Database and Armory in Season 2 Phase 2 (October 28 and 29, 2026), and the drop rates come from Ubisoft\'s own table. When Ubisoft\'s patch notes change a number after that, the entry is updated from the notes and the change is flagged on it.',
   },
 ];
 
@@ -68,6 +76,15 @@ const pageLd = {
         does not allow. The <a href="/builder/">build planner</a> offers only combinations from the same records.
       </p>
 
+      <h2 id="database">Database</h2>
+      <p>
+        Every <a href="/database/">database</a> entry carries a "Last verified" stamp: the patch it was last read in
+        the game. Most entries were read off the game's Build-Making Database and Armory in Season 2 Phase 2 (October 28
+        and 29, 2026), and the <a href="/database/drop-rates/">drop rates</a> come from Ubisoft's own table. The rest
+        show the older patch they were checked on. When Ubisoft's patch notes change a number after that, the entry is
+        updated from the notes and the change is flagged on it.
+      </p>
+
       <h2 id="builds">Builds</h2>
       <ul>
         <li><strong>Verified</strong> means RapidF5 has played the build in the game.</li>
@@ -80,9 +97,12 @@ const pageLd = {
       <p>
         The <a href="/tier-list/">build</a> and <a href="/tier-list/os-protocols/">OS Protocol</a> tier lists are
         ranked by readers, not by us. Anyone can vote, one vote per reader per item, and a vote can be changed. Votes
-        are averaged into a tier (S counts 5, A 4, B 3, C 2, D 1), and the lists show how many votes stand behind each
-        placement. The <a href="/tier-list/classes/">class tier list</a> is different: it averages the published class
-        tier lists, each one named, linked and dated, and marks our own pick as ours.
+        are averaged into a tier (S counts 5, A 4, B 3, C 2, D 1): 4.5 and up is S, 3.5 A, 2.5 B, 1.5 C, anything lower
+        D. Inside a tier the higher average goes first, and ties go to the item with more votes. No account is needed,
+        and the lists show how many votes stand behind each placement. The builds are creators' setups and our own
+        designs; the tiers are the players' call. The <a href="/tier-list/classes/">class tier list</a> is different:
+        it averages the published class tier lists, each one named, linked and dated, with the same cut-offs, and marks
+        our own pick as ours. We read those lists again every month.
       </p>
 
       <h2 id="news">News and patch notes</h2>
@@ -90,7 +110,17 @@ const pageLd = {
         News comes from official posts, and each article links the post it is based on. We do not publish anything
         datamined from the game files. Something unannounced is reported only when it has been seen in public (in the
         game's own screens or in an official post), and it is labeled unconfirmed until Ubisoft confirms it. When
-        Ubisoft has not said when something is coming, our pages say exactly that.
+        Ubisoft has not said when something is coming, our pages say exactly that. Patch notes are covered as soon as
+        Ubisoft publishes them, and the "Where the game is now" box on the <a href="/patch-notes/">patch notes page</a>
+        is checked against Ubisoft's channels, with the date of the last check.
+      </p>
+
+      <h2 id="map">Interactive map</h2>
+      <p>
+        The <a href="/division-resurgence-interactive-map/">map</a>'s pins start from The Division Wiki's community maps
+        and are lined up with screenshots of the in-game map. Every open-world safe house, landmark, mission instance and
+        SHD crate has been checked against the game. Collectible names, districts and descriptions come from the game's
+        own Collectibles screen.
       </p>
 
       <h2 id="reviews">Reviews of gear and books</h2>

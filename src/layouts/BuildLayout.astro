@@ -143,12 +143,13 @@ const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro
       </div></div></div>
 
       <div class="build-badges">
+        {/* What each label means is on /editorial-policy/#builds */}
         {verified ? (
-          <span class="build-badge build-badge--verified">✓ Verified for {patchLabel}</span>
+          <span class="build-badge build-badge--verified">Verified build · {patchLabel}</span>
         ) : original ? (
-          <span class="build-badge build-badge--original" title="Our own design, put together from the in-game Build-Making Database">Original build · {patchLabel}</span>
+          <span class="build-badge build-badge--original">Original build · {patchLabel}</span>
         ) : (
-          <span class="build-badge build-badge--creator" title="Documented from the creator's own videos and screens">Creator build · {patchLabel}</span>
+          <span class="build-badge build-badge--creator">Creator build · {patchLabel}</span>
         )}
         <TierBadge kind="build" id={buildSlug} />
         <span class="build-badges__more">Part of our <a href={`/class/${classSlug}/`}>{specialization} build collection</a></span>
@@ -234,10 +235,7 @@ const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro
         )}
 
         <div class="share-box">
-          <div>
-            <h3 class="share-box__title">{shareTitle || "Share this guide"}</h3>
-            <p class="share-box__text">{shareText || "Help other agents drop bodies in the Dark Zone."}</p>
-          </div>
+          <h3 class="share-box__title">{shareTitle || "Share this guide"}</h3>
           <div class="share-box__actions">
             <a href={twitterShareUrl} target="_blank" rel="noopener noreferrer" class="btn btn--primary share-box__x">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">

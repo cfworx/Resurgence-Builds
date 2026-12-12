@@ -81,7 +81,7 @@ const sponsorLine = sp && (
       </div>
       {product.buyNote && <p class="pbox__note">{product.buyNote}</p>}
       {otherPaid.length > 0 && <p class="pbox__note">{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
-      {hasAmazon && <p class="pbox__note">The Amazon button is a paid link: buy through it and we earn a commission, at no extra cost to you. {AMAZON_DISCLOSURE}</p>}
+      {hasAmazon && <p class="pbox__note">The Amazon button is a paid link. {AMAZON_DISCLOSURE} It costs you nothing extra.</p>}
     </div>
   )}
 </section>

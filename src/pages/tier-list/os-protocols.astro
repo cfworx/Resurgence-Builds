@@ -57,7 +57,7 @@ const itemListLd = {
 
 const faqs = [
   { question: "Who ranks these OS Protocols?", answer: "Players do. Tap Rank on any protocol here, or use the vote on its database page. S is worth 5 points down to 1 for D, a protocol's average sets its tier, and one vote is enough to place it. It's one vote per reader per protocol, and you can change it anytime." },
-  { question: "What is the best OS Protocol in Division Resurgence?", answer: "For the players' answer, check the S row above, which updates live. Going by creator results in Season 2 Phase 2, the two to know are Brains Over Brawn, on GGReborn's Season 2 Tactical Pharma build, and Cover Shooter, which TikTokAndy ran when he soloed Precious Cargo on Legendary with his Double Barrel Commando on October 6. In GGReborn's October 23 Lone Wolf test, Chain Reaction, Collateral Damage and Tactical Persistence finished within five seconds of Brains Over Brawn, so on that build the choice matters less than your stats." },
+  { question: "What is the best OS Protocol in Division Resurgence?", answer: "For the players' answer, see the S tier on this list, which updates live. Going by creator results in Season 2 Phase 2, the two to know are Brains Over Brawn, on GGReborn's Season 2 Tactical Pharma build, and Cover Shooter, which TikTokAndy ran when he soloed Precious Cargo on Legendary with his Double Barrel Commando on October 6. In GGReborn's October 23 Lone Wolf test, Chain Reaction, Collateral Damage and Tactical Persistence finished within five seconds of Brains Over Brawn, so on that build the choice matters less than your stats." },
   { question: "How do OS Protocols work in Division Resurgence?", answer: "OS Protocols are unique gear-talent items that slot into your Operating System loadout. Each provides a main stat, three sub-stats, and a unique Talent that triggers under specific combat conditions. Died Again Gaming points out that any agent level can equip any rarity; higher rarities roll bigger stats and better talents." },
   { question: "How do you get and upgrade OS Protocols?", answer: "For golds, Died Again Gaming names two routes: the OS Protocol Sealed Cache (2% for Tier S, guaranteed within 50, per Ubisoft's published odds) and the fourth Weekly Bounty boss, whose Key Rewards he says now guarantee a random gold every week. For purples, his June farm was re-running that fourth boss after the weekly clear, since every kill had a chance at one. To upgrade, you level a protocol with Algorithm Data from bounties and world activities, and feed duplicates of the same protocol into its Talent Upgrade. Gold duplicates are rare, so a purple you can actually max is often the better bet, and he still runs a purple over a gold." },
   { question: "What is the best OS Protocol for Vanguard?", answer: "For a Commando damage build, Cover Shooter (Firepower, High-End). TikTokAndy switched his Double Barrel build to it in early October and calls it second to none for PvE with that gun; before that he ran Augmented Lethality, and his October 27 Lightweight M4 build tries Explosive Round. For team support, we'd look at Strategic Assistance: its assist-based Signature Ability Charge Efficiency and Skill Cooldown reduction feed Tactical Link and Scanning Pulse uptime." },
@@ -80,7 +80,6 @@ const faqs = [
       <a href="/tier-list/classes/">Classes</a>
       <a href="/tier-list/os-protocols/" aria-current="page">OS Protocols</a>
     </nav>
-    <p class="tl-lede">All 66 protocols, ranked live by players. Tap <strong>Rank</strong> on any of them.</p>
 
     <p class="tlive tl-live" data-tv-live data-kind="os">
       <span class="tlive__on"><span class="tlive__dot" aria-hidden="true"></span><span data-tv-state>Live</span></span>
@@ -91,12 +90,6 @@ const faqs = [
       <span data-tv-ago>loading the latest</span>
     </p>
 
-    <ol class="thow">
-      <li><b>1</b><span>Find a protocol</span></li>
-      <li><b>2</b><span>Tap Rank <span class="tier-chips" aria-hidden="true">{TIERS.map((t) => <span class={`tier-chip tier-chip--${t.toLowerCase()}`}>{t}</span>)}</span></span></li>
-      <li><b>3</b><span>The average sets its tier</span></li>
-    </ol>
-
     <div class="tfilters" data-tv-filters data-for="os" role="group" aria-label="Show one type of OS Protocol">
       <button type="button" class="tfilter" data-tv-filter data-value="all" aria-pressed="true">All {items.length}</button>
       {['Engineering', 'Firepower', 'Toughness'].map((t) => (
@@ -106,25 +99,16 @@ const faqs = [
 
     <TierBoard kind="os" items={items} quick icons label="OS Protocols" />
 
-    <details class="tl-fine">
-      <summary>How the ranking works</summary>
-      <ul>
-        <li>Each vote is worth points: S 5, A 4, B 3, C 2, D 1. A protocol's average decides its tier: 4.5 and up is S, 3.5 A, 2.5 B, 1.5 C, anything lower D.</li>
-        <li>Inside a tier, the higher average goes first. Ties go to the protocol with more votes.</li>
-        <li>One vote per reader per protocol, changeable anytime, no account needed. Each protocol's database page has the same vote.</li>
-      </ul>
-    </details>
-
     <section class="tl-picks" aria-labelledby="tl-picks-h">
       <h2 id="tl-picks-h">What the creators run</h2>
-      <p>Season 2 creator picks per class. Demolitionist has no Season 2 creator result yet, so it shows our pick. <a href="/guides/best-os-protocol/">The full per-class guide</a> has a backup for each.</p>
       <div class="tl-picks__grid">
         <a class="tl-pick" href="/database/os-protocols/cover-shooter/"><span>Vanguard (Commando)</span>Cover Shooter</a>
         <a class="tl-pick" href="/database/os-protocols/brains-over-brawn/"><span>Field Medic (Tactical Pharma)</span>Brains Over Brawn</a>
         <a class="tl-pick" href="/database/os-protocols/pummeling-shield/"><span>Bulwark</span>Pummeling Shield</a>
-        <a class="tl-pick" href="/database/os-protocols/surgical-engineering/"><span>Demolitionist</span>Surgical Engineering</a>
+        <a class="tl-pick" href="/database/os-protocols/surgical-engineering/"><span>Demolitionist (our pick)</span>Surgical Engineering</a>
         <a class="tl-pick" href="/database/os-protocols/recursive-treatment/"><span>Tech Operator (Aegis healer)</span>Recursive Treatment</a>
       </div>
+      <p>A backup for every class: <a href="/guides/best-os-protocol/">best OS Protocol per class</a>.</p>
     </section>
 
 
@@ -140,39 +124,16 @@ const faqs = [
       </div>
     </section>
 
-    <p class="tl-related">Full stats and talents are in the <a href="/database/os-protocols/">OS Protocols database</a>. Builds get the same treatment on the <a href="/tier-list/">build tier list</a>.</p>
+    <p class="tl-related">Full stats and talents: <a href="/database/os-protocols/">OS Protocols database</a>.</p>
   </div>
 </BaseLayout>
 
 <style>
-  .tl-lede { margin: 0 0 var(--sp-3); font-size: var(--step-1); line-height: var(--lh-snug); color: var(--ink); max-width: var(--measure); }
   .tl-live { margin: 0 0 var(--sp-2); }
   .tfilter__n { margin-left: 4px; font-family: var(--font-mono); font-size: var(--step--2); opacity: 0.75; }
-  .tl-fine {
-    margin: var(--sp-5) 0 var(--sp-8);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: rgba(0, 0, 0, 0.15);
-  }
-  .tl-fine > summary {
-    display: flex;
-    align-items: center;
-    min-height: var(--control);
-    padding: 0 var(--inset);
-    font-family: var(--font-mono);
-    font-size: var(--step--2);
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-    cursor: pointer;
-  }
-  .tl-fine > summary:hover { color: var(--accent); }
-  .tl-fine ul { margin: 0; padding: 0 var(--inset) var(--sp-4) calc(var(--inset) * 2); color: var(--ink); font-size: var(--step--1); line-height: var(--lh-small); }
-  .tl-fine li { margin: 0 0 var(--sp-2); }
-  .tl-picks { margin: 0 0 var(--sp-8); }
-  .tl-picks h2 { font-size: var(--step-3); margin: 0 0 var(--sp-2); }
-  .tl-picks p { margin: 0 0 var(--sp-4); color: var(--ink-muted); font-size: var(--step--1); }
+  .tl-picks { margin: var(--sp-8) 0; }
+  .tl-picks h2 { font-size: var(--step-3); margin: 0 0 var(--sp-4); }
+  .tl-picks p { margin: var(--sp-3) 0 0; color: var(--ink-muted); font-size: var(--step--1); }
   .tl-picks p a { color: var(--accent); }
   .tl-picks__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); gap: var(--sp-2); }
   .tl-pick {

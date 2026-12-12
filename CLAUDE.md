@@ -28,6 +28,25 @@ from the owner (Cory) and override anything older in those files.
 - Write for readers: use the game's names (no notes correcting what a creator called something) and leave out how we
   worked something out from a screenshot unless the reader needs it.
 
+## Copy: no filler (owner, December 12, 2026)
+
+- Never add helper captions, instructional subtext or explanatory intros under headings or UI controls unless the
+  interface is genuinely non-obvious. Let clean headings, clear labels and data speak for themselves. No subtitle that
+  restates the heading above it, no "tap a name", "use the filters", "one vote each" hints, no captions under tiles or
+  quick links.
+- No layout meta-commentary ("see the table below", "the rest of this page explains", "sources are at the bottom").
+- How we check things (process, methodology, QA counts) lives on `/editorial-policy/`, which only the footer, /about/
+  and /partners/ link to. Not on the home page, the hubs or the tool pages.
+- Badges and stamps are compact and factual: a type and a patch ("Creator build · Season 2 · Phase 2"), a count or a
+  date ("As of December 12, 2026"). No QA narration ("checked against the game", "verified against source videos").
+  The "Last verified for <patch>" stamp on database pages stays: it says which patch an entry was last read in game.
+- One affiliate disclosure per page, before the first affiliate link (as near the top as the links allow), plus the
+  site-wide footer line. Never one under every button or card.
+- These stay, always: H1 to H3 headings and their keywords, titles, meta descriptions, canonicals, JSON-LD, FAQs, data
+  tables, verdicts, internal links, breadcrumbs, source credits, and genuine caveats a reader couldn't guess (math
+  assumptions, compatibility warnings, the date a price or a list was read). When a hub line carries internal links,
+  keep the links in one short factual sentence instead of deleting them.
+
 ## Every screenshot and video is an audit
 
 The owner sends screen recordings and screenshots of the game, his own or ones he captured from creators' videos. What

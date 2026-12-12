@@ -111,26 +111,22 @@ const ICON: Record<string, string> = {
 // open while they play (codes, safe codes) sit up here; the shopping guides are linked from the Gear and Book Reviews
 // row further down (owner, December 12, 2026).
 const tools = [
-  { href: '/tier-list/', label: 'Build Tier List', desc: 'Ranked by players', icon: 'trophy' },
-  { href: '/tier-list/classes/', label: 'Class Tier List', desc: 'From published lists', icon: 'rows' },
-  { href: '/guides/division-resurgence-codes/', label: 'Redeem Codes', desc: 'Active codes', icon: 'gift' },
-  { href: '/guides/division-resurgence-safe-codes/', label: 'Safe Codes', desc: 'Crate codes and clues', icon: 'lock' },
-  { href: '/database/', label: 'Database', desc: 'Talents and gear', icon: 'grid' },
-  { href: '/database/drop-rates/', label: 'Drop Rates', desc: "Ubisoft's odds", icon: 'dice' },
+  { href: '/tier-list/', label: 'Build Tier List', icon: 'trophy' },
+  { href: '/tier-list/classes/', label: 'Class Tier List', icon: 'rows' },
+  { href: '/guides/division-resurgence-codes/', label: 'Redeem Codes', icon: 'gift' },
+  { href: '/guides/division-resurgence-safe-codes/', label: 'Safe Codes', icon: 'lock' },
+  { href: '/database/', label: 'Database', icon: 'grid' },
+  { href: '/database/drop-rates/', label: 'Drop Rates', icon: 'dice' },
 ];
 
 const faqs = [
   {
     question: "What is Resurgence Builds?",
-    answer: "Resurgence Builds is a fan site for The Division Resurgence. We publish community builds, tier lists, a game database, an interactive map, patch note breakdowns and guides, and we check our claims against Ubisoft's official patch notes."
+    answer: "Resurgence Builds is an independent fan site for The Division Resurgence: community builds, tier lists, a game database, an interactive map, patch note breakdowns and guides."
   },
   {
     question: "What is The Division Resurgence?",
     answer: "The Division Resurgence is Ubisoft's free-to-play open-world RPG shooter, set in post-crisis New York with its own storyline, separate from The Division and The Division 2. It launched on iOS and Android on March 31, 2026 and on PC through Steam and Ubisoft Connect on August 5, 2026. Expect five specializations, the Dark Zone, and a loot grind that will eat your free time like a black hole."
-  },
-  {
-    question: "How often are builds and guides updated?",
-    answer: "Patch notes get covered as soon as Ubisoft publishes them. Builds and guides get re-checked when a patch touches them, and every page shows its Last Updated date and the patch it was checked against, so you can tell at a glance whether it is current or ancient history."
   },
   {
     question: "Is Division Resurgence free to play?",
@@ -212,7 +208,7 @@ const itemListLd = {
     {tools.map((t) => (
       <a href={t.href} class="home-tools__link">
         <span class="home-tools__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" set:html={ICON[t.icon]}></svg></span>
-        <span class="home-tools__text"><strong>{t.label}</strong><small>{t.desc}</small></span>
+        <span class="home-tools__text"><strong>{t.label}</strong></span>
       </a>
     ))}
   </nav>
@@ -481,15 +477,14 @@ const itemListLd = {
   }
   @media (min-width: 35em) { .home-tools { gap: var(--sp-3); grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .home-tools__link {
-    display: flex; align-items: center; gap: var(--sp-3); min-height: 64px; padding: var(--sp-3);
+    display: flex; align-items: center; gap: var(--sp-3); min-height: 56px; padding: var(--sp-3);
     border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface);
     color: var(--ink); text-decoration: none; transition: border-color 0.2s, background 0.2s;
   }
   .home-tools__link:hover { border-color: var(--accent); background: rgba(242, 104, 34, 0.06); }
   .home-tools__icon { display: inline-flex; flex: none; color: var(--accent); }
-  .home-tools__text { display: flex; flex-direction: column; min-width: 0; line-height: var(--lh-snug); }
+  .home-tools__text { min-width: 0; line-height: var(--lh-snug); }
   .home-tools__text strong { font-size: var(--step--1); color: var(--ink-heading); }
-  .home-tools__text small { font-size: var(--step--2); color: var(--ink-muted); overflow-wrap: anywhere; }
 
   .feed-more { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-5); margin: var(--sp-6) 0 0; max-width: none; font-size: var(--step--1); color: var(--ink-muted); }
   .feed-more a { display: inline-flex; align-items: center; min-height: var(--control); color: var(--accent); font-weight: 700; text-decoration: none; }

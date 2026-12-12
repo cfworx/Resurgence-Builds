@@ -59,7 +59,7 @@ Resurgence is a full cover shooter on a touchscreen, and a controller is the obv
 
 **First, find out what phone they have.** Controllers that plug into the phone need the right port: USB-C for Android phones and iPhone 15 or newer, Lightning for older iPhones. If you cannot find out, buy a Bluetooth controller, which does not care.
 
-The product names in the tables on this page link to Amazon. They are paid links: we earn a commission if you buy, and you pay the same.
+*Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
 
 | Gift | Works with | Why this one |
 |---|---|---|
@@ -119,7 +119,3 @@ One thing to tell them: it is a separate game. Ubisoft's help center says Resurg
 - **The collectibles from 2016 to 2019.** The Ubicollectibles SHD Agent figurine from 2017 is no longer sold by Ubisoft. The agent watch replica came with the first game's Sleeper Agent Collector's Edition. You will only find these on the resale market.
 - **The tabletop RPG, for this Christmas.** Arkhane Asylum funded it on Kickstarter from May 12 to June 3, 2026, and copies go to its 2,701 backers first.
 - **A plug-in controller for a phone you have not checked.** The wrong port means a return.
-
-The Amazon links on this page are paid links: we earn a commission if you buy, and you pay the same.
-
-*As an Amazon Associate I earn from qualifying purchases.*

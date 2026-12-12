@@ -106,7 +106,7 @@ const faqs = [
 
     <section class="ctl-sec" aria-labelledby="ctl-builds">
       <h2 id="ctl-builds">The builds players rank highest, class by class</h2>
-      <p>A class is only as good as the build you run on it. These are the top builds for each class on our <a href="/tier-list/">build tier list</a>, which readers vote on. It had {voteCount(Object.values(snap).reduce((n, s) => n + s.n, 0))} when this page was last built.</p>
+      <p>From the <a href="/tier-list/">build tier list</a>, which had {voteCount(Object.values(snap).reduce((n, s) => n + s.n, 0))} when this page was built.</p>
       <div class="ctl-grid">
         {rows.map((r) => (
           <div class="ctl-card">
@@ -128,7 +128,7 @@ const faqs = [
 
     <section class="ctl-sec" aria-labelledby="ctl-how">
       <h2 id="ctl-how">How this ranking is made</h2>
-      <p>There are several class tier lists for this game and they do not agree with each other. So this page does not add one more opinion to the pile. It averages the published ones and shows the working. S counts 5, A counts 4 and B counts 3, and the cut-offs are the ones our player-voted lists use: 4.5 and up is S, 3.5 and up is A, 2.5 and up is B.</p>
+      <p>Each class's tier is the average of {LISTS.length} published lists. S counts 5, A counts 4 and B counts 3, and the cut-offs are the ones our player-voted lists use: 4.5 and up is S, 3.5 and up is A, 2.5 and up is B.</p>
       <div class="ctl-wrap">
         <table class="ctl ctl--lists">
           <thead>
@@ -144,13 +144,11 @@ const faqs = [
           </tbody>
         </table>
       </div>
-      <p>Three things to keep in mind when you read it:</p>
       <ul>
         <li><strong>They are all older than the current patch.</strong> The newest was updated on August 17, 2026. Season 2 Phase 2 arrived on September 16 with a balance pass, including buffs across the Demolitionist skill tree. Our <a href="/patch-notes/">patch notes</a> have the details.</li>
         <li><strong>None of them ranks Tech Operator.</strong> That is a gap in the lists, not a verdict on the class.</li>
         <li><strong>They only agree on Vanguard.</strong> Demolitionist is S on two lists, A on one and B on another.</li>
       </ul>
-      <p>We read all four on {checkedLong}, and we read them again every month.</p>
     </section>
 
     <section class="faq-section tl-faq" aria-labelledby="ctl-faq">
@@ -165,7 +163,7 @@ const faqs = [
       </div>
     </section>
 
-    <p class="tl-related">Not sure which class suits you? <a href="/guides/which-specialization-to-pick/">Which specialization to pick</a> goes through all five. Then see the <a href="/tier-list/">build tier list</a> and the <a href="/tier-list/os-protocols/">OS Protocol tier list</a>.</p>
+    <p class="tl-related"><a href="/guides/which-specialization-to-pick/">Which specialization to pick</a> compares all five classes.</p>
   </div>
 </BaseLayout>
 

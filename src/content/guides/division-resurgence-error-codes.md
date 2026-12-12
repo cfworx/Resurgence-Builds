@@ -80,8 +80,6 @@ The full list, with verified fixes, is below. This page updates whenever Ubisoft
 | **Locked Golden OS icon** | OS appears locked but works fine | Visual only, no fix needed |
 | **iOS gamepad UI broken** | Controller binds and overlay disappear | Log into PC client once, return to iOS |
 
-Below is the full breakdown for each one.
-
 ---
 
 ## Error 271581191: Dynamic Batch Download Failed

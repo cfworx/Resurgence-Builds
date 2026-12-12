@@ -41,8 +41,6 @@ This guide is the order of operations from level 1 to your first real build at l
 7. **Read the real numbers** in Agent Career, Build Database.
 8. **At 40, farm a Tier 1 set,** then Tier 2 and Tactical Augmentation Modules.
 
-The rest of this page explains each step and why.
-
 ## 1. Pick a specialization and commit
 
 There are five specializations: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each has two **Focuses**, talent trees that change how it plays: Field Medic can heal (Combat Medicine) or melt rooms with chemicals (Tactical Pharma), and Tech Operator can run attack drones (Offensive Operations) or healing and defensive drones (Aegis Operations). Ubisoft's 2023 preview said skill points you earn count toward both Focuses of a specialization, so trying the other Focus isn't a restart. Each specialization levels on its own, to 30, with 49 talent points to spend, going by the specialization screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a brand-new account, Portuguese client, our translation).

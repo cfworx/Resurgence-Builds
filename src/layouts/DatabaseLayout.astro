@@ -9,7 +9,7 @@ interface Props {
   description: string;
   breadcrumbs: { name: string; url: string }[];
   heading: string;
-  subheading: string;
+  subheading?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   lastVerified?: string;
   faqs?: { question: string; answer: string }[];
@@ -38,7 +38,7 @@ const articleMeta = {
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Database" />
     <h1 class="db-heading heading-accent">{heading}</h1>
-    <p class="db-subheading">{subheading}</p>
+    {subheading && <p class="db-subheading">{subheading}</p>}
 
     {lastVerified && (
       <div class="db-verified">

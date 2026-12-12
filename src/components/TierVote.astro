@@ -25,7 +25,6 @@ const share = (t: string) => (now ? (now as any)[t.toLowerCase()] : 0);
 <section class="tv" id="rank" aria-labelledby="tv-q" data-tv data-kind={kind} data-id={id} data-name={name} data-place={beforeComments ? 'before-comments' : undefined}>
   <div class="tv__top">
     <h2 class="tv__q" id="tv-q">{question}</h2>
-    <p class="tv__hint">One vote each. Change it anytime.</p>
   </div>
   <div class="tv__picks" role="group" aria-label={`Your rank for ${name}`}>
     {TIERS.map((t) => (

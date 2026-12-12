@@ -43,6 +43,8 @@ sources:
 
 Six of these are on our own shelf, and each of those links to a page with photos of our copy.
 
+*Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
+
 ## The Division books in story order
 
 This order is ours, assembled from the statements in the last column. No publisher has issued it.
@@ -78,10 +80,6 @@ The three "between the games" titles share a place because no publisher sets an 
 | March 8, 2022 (US paperback) | Recruited | Thomas Parrott | Aconyte Books | [Amazon](https://www.amazon.com/dp/1839081163?tag=resurgencebuilds-20) |
 | December 20, 2022 (US paperback) | Compromised | Thomas Parrott | Aconyte Books | [Amazon](https://www.amazon.com/dp/1839081864?tag=resurgencebuilds-20) |
 | January 2, 2024 | Hunted | Thomas Parrott | Aconyte Books | [Amazon](https://www.amazon.com/dp/1839082747?tag=resurgencebuilds-20) |
-
-The Amazon links are paid links: we earn a commission if you buy, and you pay the same.
-
-*As an Amazon Associate I earn from qualifying purchases.*
 
 ## Hearts on Fire and the Operation Crossroads trilogy
 

@@ -17,7 +17,7 @@ faqs:
   - question: "What was the anti-cheat update on June 17 in Division Resurgence?"
     answer: "The dev team upgraded the game security protection on June 17, 2026, targeting speed hacks, mods, and other hacking tools. They warned that some legitimate players might be flagged and directed them to contact support."
   - question: "Where can I read previous Division Resurgence Reddit highlights?"
-    answer: "You scrolled past the Keep Reading section to get here, which means you are exactly the kind of thorough agent we respect. Previous editions cover the June 16 highlights, the May 28 highlights, and the May 18 highlights. Each edition pulls the best community posts from a multi-week window on r/thedivisionresurgence. Scroll back up. The links are right there. We believe in you."
+    answer: "The June 16, May 28 and May 18 editions, each linked under Keep Reading. Each edition pulls the best community posts from a multi-week window on r/thedivisionresurgence."
 noindex: true
 ---
 

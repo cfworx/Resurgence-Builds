@@ -64,7 +64,6 @@ const dzSafeHouses = pois.filter((p) => p.category === 'safe_house' && /dark zon
 const crates = pois.filter((p) => p.category === 'encrypted_crate');
 const randomCrates = crates.filter((p) => /random/i.test(p.code || '')).map((p) => p.crateNumber!).sort((a, b) => a - b);
 const disputedCrates = crates.filter((p) => !p.code).map((p) => p.crateNumber!).sort((a, b) => a - b);
-const verifiedCount = pois.filter((p) => p.verified).length;
 const total = pois.length;
 
 const groups: Record<string, Cat[]> = {};
@@ -138,7 +137,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
   <header class="map-head">
     <div class="map-head__title">
       <h1>Division Resurgence Interactive Map</h1>
-      <p>{total} locations in Midtown Manhattan and the Dark Zone. Checked against the game on {reviewedLabel} ({MAP_REVIEWED_PATCH}).</p>
+      <p>{total} locations in Midtown Manhattan and the Dark Zone, as of {reviewedLabel} ({MAP_REVIEWED_PATCH}).</p>
     </div>
     <div class="map-search">
       <label class="sr-only" for="map-search">Search the map</label>
@@ -192,7 +191,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
       </div>
 
       <div class="map-pane" id="pane-check" role="tabpanel" aria-labelledby="tab-check" hidden>
-        <p class="check-intro">Tick what you have found. Tap a name to fly to it. Items inside missions have no pin: they open the mission instead.</p>
+        <p class="check-intro">Items inside missions have no pin: they open the mission instead.</p>
         {checklist.map((c) => (
           <details class="check-cat" open={c.cat === 'echo'} data-check-cat={c.cat}>
             <summary style={`--c:${c.color}`}>
@@ -272,7 +271,7 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
     <p>Guides: <a href="/guides/division-resurgence-echo-locations/">all 24 ECHO locations</a>, <a href="/guides/division-resurgence-shd-crate-locations/">all 13 SHD crates</a>, <a href="/guides/division-resurgence-collectibles-guide/">artifacts, audio logs and comms</a> and the <a href="/guides/division-resurgence-safe-codes/">safe codes</a>.</p>
 
     <h2>How this map was made</h2>
-    <p>Pin positions start from The Division Wiki's community maps of <a href={poisData.attribution.sources[0]} target="_blank" rel="noopener noreferrer">New York City</a> and <a href={poisData.attribution.sources[1]} target="_blank" rel="noopener noreferrer">the Dark Zone</a> (Fandom, <a href={poisData.attribution.license} target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>). On {reviewedLabel} we lined screenshots of the in-game map up with ours and moved the pins that were off: {verifiedCount} markers are now checked against the game, including every open-world safe house, landmark, mission instance and SHD crate. The ECHO and comm names, districts and descriptions come from the game's own Collectibles screen. Dark Zone markers are still approximate.</p>
+    <p>Pin positions start from The Division Wiki's community maps of <a href={poisData.attribution.sources[0]} target="_blank" rel="noopener noreferrer">New York City</a> and <a href={poisData.attribution.sources[1]} target="_blank" rel="noopener noreferrer">the Dark Zone</a> (Fandom, <a href={poisData.attribution.license} target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>), lined up with the in-game map on {reviewedLabel}. ECHO and comm names, districts and descriptions come from the game's own Collectibles screen. Dark Zone markers are approximate.</p>
     <p>Spotted a wrong pin? <a href="/contact/">Tell us</a> (Shift+Click on desktop copies the coordinates).</p>
   </section>
 

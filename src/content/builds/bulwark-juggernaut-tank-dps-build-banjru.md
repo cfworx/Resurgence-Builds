@@ -115,7 +115,7 @@ loadout:
 ---
 **Most Bulwark tanks give up on damage. Banjru's doesn't: Healing Elites and Self-Propelled Shield push his Armor to 17,838 and his Health to 430,521, and the guns still roll Unhinged II, Performer II and Weapon Critical Hit Damage for 159.05k DPS on his loadout screen.**
 
-Build by **Banjru** (in game as Banita), on Season 2 Phase 2, and his video is on this page. Every card, roll and number below is read off his in-game screens.
+Build by **Banjru** (in game as Banita), on Season 2 Phase 2. Every card, roll and number here is read off his in-game screens.
 
 ## How It Works
 

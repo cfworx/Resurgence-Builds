@@ -482,6 +482,7 @@ body.has-dialog #main-content { z-index: 10002; }
   .cardx__row { margin-top: auto; }
 }
 .card-actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); padding: 0 var(--sp-5) var(--sp-3); }
+.card-actions:last-child { padding-bottom: var(--sp-5); }
 .card-actions .pl-btn { min-height: 48px; }
 .card-note { margin: 0; padding: 0 var(--sp-5) var(--sp-5); font-size: var(--step--2); line-height: 1.5; color: var(--pl-ink-3); }
 

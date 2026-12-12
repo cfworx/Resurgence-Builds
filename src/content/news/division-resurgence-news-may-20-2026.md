@@ -224,7 +224,7 @@ Expect new time-limited events, a refreshed Classified Ops Pass, and almost cert
 
 ### Season 3: Winter 2026
 
-A major story expansion is coming. No mission details, no new exotics announced, no new specializations confirmed yet. We'll cover it the moment Ubisoft says anything. Set your expectations to "intrigued but cautious," which is exactly where they should be for a live service in its first year. (As of October 24 there's still no Season 3 date; Ubisoft extended Season 2 Phase 2 on October 21 until a "much bigger update later this year.")
+A major story expansion is coming. No mission details, no new exotics announced, no new specializations confirmed yet. Set your expectations to "intrigued but cautious," which is exactly where they should be for a live service in its first year. (As of October 24 there's still no Season 3 date; Ubisoft extended Season 2 Phase 2 on October 21 until a "much bigger update later this year.")
 
 ---
 

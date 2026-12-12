@@ -1638,9 +1638,8 @@ details.toc[open] > summary { margin-bottom: var(--sp-2); }
   justify-content: space-between;
   gap: var(--sp-4);
 }
-.share-box .share-box__title { margin: 0 0 var(--sp-1); padding-left: 0; font-size: var(--text-lg); }
+.share-box .share-box__title { margin: 0; padding-left: 0; font-size: var(--text-lg); }
 .share-box .share-box__title::before { content: none; }
-.share-box__text { margin: 0; color: var(--ink-muted); font-size: var(--text-sm); }
 .share-box__actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .share-box__actions .btn { display: inline-flex; align-items: center; gap: var(--sp-2); color: #fff; }
 .share-box__actions .share-box__x, .share-box__actions .share-box__x:hover { background: #000; border: 1px solid #333; }

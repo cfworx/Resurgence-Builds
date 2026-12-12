@@ -58,9 +58,8 @@ const pageLd = {
     <SectionTag label="Creator" />
     <h1 class="heading-accent">{creator.name}'s Division Resurgence Builds</h1>
     <p class="crp-lede">
-      {builds.length} builds on this site come from {creator.name}: {joinNames(classes)}. Each page has the full
-      loadout, a build planner link and {videos.length === builds.length ? 'the video it came from' : 'its source'}.
-      The performance numbers are {creator.name}'s own; we check every piece against the game's roll lists.
+      {builds.length} builds on this site come from {creator.name}: {joinNames(classes)}. The performance numbers are
+      {creator.name}'s own.
       {creator.href && <> Follow <a href={creator.href} target="_blank" rel="noopener noreferrer">{creator.linkLabel}</a>.</>}
     </p>
 

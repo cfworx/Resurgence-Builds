@@ -45,8 +45,6 @@ sources:
 - **PC (Steam and Ubisoft Connect):** Ubisoft's FAQ says mouse and keyboard or "a controller of your choice".
 - **What we use:** a GameSir G8 Plus over Bluetooth. It is not on Ubisoft's list and it works. Photos and details are in our [GameSir G8 Plus review](/reviews/gamesir-g8-plus-division-resurgence/).
 
-Below, what Ubisoft and the stores say comes first, then what we and the review sites have seen.
-
 ## What Ubisoft officially supports
 
 | Ubisoft's statement | Where | Date |
@@ -69,6 +67,8 @@ RapidF5 plays on a GameSir G8 Plus, a Bluetooth pad with full-size grips that st
 
 We play Resurgence on one of these, the GameSir G8 Plus, so this table doesn't rank them. It shows what each maker states and which review site picked it in its general roundup of phone controllers.
 
+*Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
+
 | Controller | Connects by | Phones | Why it is on this list |
 |---|---|---|---|
 | [PS5 DualSense](https://www.amazon.com/dp/B0CQKLS4RP?tag=resurgencebuilds-20) | Bluetooth | iPhone, Android | Named by Ubisoft. Free if you already own one. No phone clip included. |
@@ -80,10 +80,6 @@ We play Resurgence on one of these, the GameSir G8 Plus, so this table doesn't r
 | [Razer Kishi V3 Pro](https://www.amazon.com/dp/B0F231T7BG?tag=resurgencebuilds-20) | Plugs into the phone | USB-C phones and small tablets | Premium pick at TechRadar, most comfortable at GamesRadar. |
 | [Scuf Nomad](https://www.amazon.com/dp/B0D49HBW9D?tag=resurgencebuilds-20) | Bluetooth | iPhone only | Best for iPhone at GamesRadar and Tom's Guide. Scuf says it does not work with Android. |
 | [ELO Vagabond](https://www.amazon.com/dp/B0DBQBP3D5?tag=resurgencebuilds-20) | Plugs into the phone | USB-C Android phones, iPhone 15 and newer | Top pick in GamesRadar's November 2026 list. |
-
-The links in that table go to Amazon and are paid links: we earn a commission if you buy, and you pay the same.
-
-*As an Amazon Associate I earn from qualifying purchases.*
 
 Three things to check before you order:
 

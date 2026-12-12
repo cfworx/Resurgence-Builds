@@ -104,7 +104,7 @@ A few things to keep in mind so you do not torch your weekend chasing the wrong 
 
 **Burnout is real.** Eight straight hours of Hostile Nests on a Saturday is how you learn to hate a game you love. Pace yourself. The multiplier is on for roughly 63 hours from announcement to Sunday midnight. You do not need to be online for all of them. Your kids and your spouse still remember what you look like. Probably.
 
-**Active bug awareness.** Before you commit a long session to a specific activity, glance at the public Trello known issues board linked above in this article. If items disappearing from inventory or specific mission progression bugs are live, you want to know before you waste 2x time on a broken loop. (These days, check Ubisoft's [official bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) instead; the Trello board stopped updating in July.)
+**Active bug awareness.** Before you commit a long session to a specific activity, glance at the [public Trello known issues board](/news/division-resurgence-known-issues-trello-board-breakdown/). If items disappearing from inventory or specific mission progression bugs are live, you want to know before you waste 2x time on a broken loop. (These days, check Ubisoft's [official bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) instead; the Trello board stopped updating in July.)
 
 ## When Does the Double XP Weekend End?
 

@@ -18,7 +18,7 @@ faqs:
   - question: "Can you recalibrate mods in Division Resurgence?"
     answer: "Not yet. A community campaign this month asked for one-attribute mod recalibration, like weapons and armor already have, and it's on Ubisoft's bug reporter as TDR-652 for players to upvote. Until then, mods are an RNG relationship and you're not in charge."
   - question: "Where can I read previous Division Resurgence Reddit highlights?"
-    answer: "Scroll to Keep Reading at the bottom. Previous editions cover June 17 to July 2, June 16, May 28 and May 18. This edition picks up after our summer break, so think of it as the 'previously on' episode with extra hearts on screen."
+    answer: "The June 17 to July 2, June 16, May 28 and May 18 editions, each linked under Keep Reading."
 noindex: true
 ---
 

@@ -200,7 +200,7 @@ Before publishing ANY post (build, guide, or news), every item below must be che
 - [ ] **`featuredImage`** - Path to image in `/public/images/`, filename uses keyword-dashes (e.g., `division-resurgence-vanguard-scout-build.png`)
 - [ ] **`imageAlt`** - Descriptive alt text with keywords (for AI parsers and image search)
 - [ ] **`shareTitle`** - Short, punchy title for X/Reddit share cards
-- [ ] **`shareText`** - One sentence that makes people click (shows under the card title on X)
+- [ ] **`shareText`** - Guides: the text of the post the "Share on X" button writes. It is not shown on the page.
 - [ ] **`faqs`** - At minimum 3 FAQ entries, maximum 6. Every FAQ must:
   - Hit a primary search keyword in the question
   - Be genuinely funny (our audience is middle-aged male gamers with edgy humor)

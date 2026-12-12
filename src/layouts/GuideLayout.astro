@@ -246,10 +246,7 @@ const howToLd = howTo ? {
 
       <!-- 1. Share -->
       <div class="share-box">
-        <div>
-          <h3 class="share-box__title">{shareTitle || (isGuide ? "Share this guide" : "Share this review")}</h3>
-          <p class="share-box__text">{shareText || (isGuide ? "Help other agents git gud." : "Know an agent who would want one?")}</p>
-        </div>
+        <h3 class="share-box__title">{shareTitle || (isGuide ? "Share this guide" : "Share this review")}</h3>
         <div class="share-box__actions">
           <a href={twitterShareUrl} target="_blank" rel="noopener noreferrer" class="btn btn--primary share-box__x">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
@@ -286,10 +283,10 @@ const howToLd = howTo ? {
       <nav class="explore-more" aria-label="Related Guides">
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Explore More</h2>
         <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-2);">
-          <li>Discover top-tier meta loadouts in our <a href="/builds/"><strong>Best Builds Tier List</strong></a></li>
-          <li>Browse every gear set bonus in the <a href="/database/gear-set-effects/"><strong>Gear Set Effects Database</strong></a></li>
-          <li>Stay updated with the latest <a href="/news/"><strong>Patch Notes and Breaking News</strong></a></li>
-          <li>Playing on a phone? See <a href="/guides/division-resurgence-controller-guide/"><strong>which controllers work with Resurgence</strong></a> and the <a href="/reviews/"><strong>gear and books we own</strong></a></li>
+          <li><a href="/builds/"><strong>Division Resurgence builds</strong></a> and the <a href="/tier-list/"><strong>build tier list</strong></a></li>
+          <li><a href="/database/gear-set-effects/"><strong>Gear Set Effects Database</strong></a></li>
+          <li><a href="/patch-notes/"><strong>Patch notes</strong></a> and <a href="/news/"><strong>news</strong></a></li>
+          <li><a href="/guides/division-resurgence-controller-guide/"><strong>Controllers that work with Resurgence</strong></a> and <a href="/reviews/"><strong>gear and book reviews</strong></a></li>
         </ul>
       </nav>
 
