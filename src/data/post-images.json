@@ -1616,6 +1616,30 @@
   "small": "/images/guides/division-resurgence-echo-locations-echo-hologram-480.webp",
   "thumb": "/images/guides/division-resurgence-echo-locations-echo-hologram-thumb.webp"
  },
+ "/images/guides/division-resurgence-encrypted-data-echo-holograms-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-encrypted-data-echo-holograms-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-encrypted-data-echo-holograms-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-encrypted-data-echo-holograms-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-encrypted-data-echo-holograms-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-encrypted-data-echo-holograms-480.webp",
+  "thumb": "/images/guides/division-resurgence-encrypted-data-echo-holograms-thumb.webp"
+ },
  "/images/guides/division-resurgence-endgame-tips-patrol-schedules-1200.webp": {
   "width": 1200,
   "height": 630,

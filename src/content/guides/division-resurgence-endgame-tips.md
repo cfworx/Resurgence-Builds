@@ -60,7 +60,7 @@ One more, in the game's own words. The Field Proficiency Caches item reads: "Aft
 
 What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP and 240 Pass XP** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty). PYM GameCat's four later that week paid the same for a Supply Run, an Arms Deal Disruption, a Hostage Rescue and a Hostile Nest, and each card had a reroll button marked 5,000 Basic Credits.
 
-Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
+Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/), and what to spend the Encrypted Data on is in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/).
 
 Phase 2 also increased weapon and gear rewards from replaying Main Missions, which makes the Main Mission daily a little sweeter.
 

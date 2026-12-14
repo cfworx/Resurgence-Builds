@@ -24,7 +24,7 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `story-trailer-character-close-up.webp` | `WtdLpIB02Xc` | 1:20.1 | Close-up of a young story character with an undercut and a fur-collared jacket, in a dark corridor (Winter Blossom story trailer). | |
 | `story-trailer-watchtower-lightning.webp` | `WtdLpIB02Xc` | 1:28.0 | A floodlit watchtower on a fortified compound at night, lightning behind it, an agent on the walkway (story trailer). | |
 | `story-trailer-agent-leap-gunfire.webp` | `WtdLpIB02Xc` | 1:32.2 | An agent leaping off a rooftop through tracer fire at night (story trailer). | |
-| `story-trailer-echo-holograms.webp` | `WtdLpIB02Xc` | 1:38.0 | Orange ECHO-style holograms of people unloading crates in a wet street (story trailer). | |
+| `story-trailer-echo-holograms.webp` | `WtdLpIB02Xc` | 1:38.0 | Orange ECHO-style holograms of people unloading crates in a wet street (story trailer). | Encrypted Data guide (featured image, December 14, 2026) |
 | `story-trailer-first-light-title-card.webp` | `WtdLpIB02Xc` | 1:42.5 | The story trailer's FIRST LIGHT title card (the faction name, blue emblem). Text only. | |
 | `story-trailer-fence-child.webp` | `WtdLpIB02Xc` | 1:44.5 | A child slipping through a cut chain-link fence, helped by a man in a red beanie, teal backlight (story trailer). | |
 | `story-trailer-red-stage-flashlights.webp` | `WtdLpIB02Xc` | 1:49.1 | Armed figures with flashlights in a red-lit yard, a child among them (story trailer). | |

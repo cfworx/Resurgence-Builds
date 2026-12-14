@@ -72,7 +72,7 @@ Our math, assuming duplicates can drop and the pity resets after any S result (t
 2. **S results for one specific exotic:** each S result is one of seven exotics with equal odds, so you need about **7 S results on average** to land a specific one.
 3. **Total:** roughly **7 × 32 ≈ 220 caches on average** for one specific exotic. Bad luck can push it well past that, because duplicates don't stop dropping just because you're sad.
 
-If you already own most of the pool, the math gets a little better in spirit but not on paper: a duplicate is still a duplicate. Ubisoft did make duplicates less painful in Season 2 Phase 2, when dismantling an exotic started granting **420 Encrypted Data** on top of the usual materials.
+If you already own most of the pool, the math gets a little better in spirit but not on paper: a duplicate is still a duplicate. Ubisoft did make duplicates less painful in Season 2 Phase 2, when dismantling an exotic started granting **420 Encrypted Data** on top of the usual materials. Save enough of it and the Encrypted Store's guaranteed Exotic Weapon Cache is yours for 1,200 ([Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/)).
 
 ## Deadlock in the cache pool
 

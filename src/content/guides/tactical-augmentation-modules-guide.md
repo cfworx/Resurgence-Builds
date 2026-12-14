@@ -128,7 +128,7 @@ So the Tier A pity hands you *a* module at least every 10 caches, with a 1-in-7 
 
 ### Unwanted modules aren't worthless
 
-Since Season 1 Phase 2, Weapon, Gear and Exotic modules **dismantle into Encrypted Data** instead of Clan Credits. If the weekly crate hands you your fifth shotgun module for a build that doesn't own a shotgun, it still pays toward the Encrypted Data store.
+Since Season 1 Phase 2, Weapon, Gear and Exotic modules **dismantle into Encrypted Data** instead of Clan Credits. If the weekly crate hands you your fifth shotgun module for a build that doesn't own a shotgun, it still pays toward the Encrypted Data store. Every other source of the currency, and what the store sells, is in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/).
 
 ## Tactical augmentation manuals
 

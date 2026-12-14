@@ -159,7 +159,7 @@ The lobby shows two **Daily Rewards** chests, marked "1 time(s)" and "2 time(s)"
 
 Ubisoft's patch notes add what the cache can hold: Weapon Enhancement Kits, Weapon, Gear and Exotic Weapon **Tactical Augmentation Modules**, and Weapon, Gear and Exotic Recalibration Booklets and Manuals. In TikTokAndy's December 3 video both chests read Claimed after two runs.
 
-Encrypted Data is the part worth planning around. The game calls it a "special currency used to purchase items in the Decryption Store", and in TikTokAndy's video that store's Tactical Augmentation Module tab sold an Exotic Weapon TAM Selection Cache for 1,200 and Weapon and Gear modules for 900 and 1,200. Two chests a day is 50 Encrypted Data, or 350 a week, which is his math rather than a number the game shows. What the modules do is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
+Encrypted Data is the part worth planning around. The game calls it a "special currency used to purchase items in the Decryption Store", and in TikTokAndy's video that store's Tactical Augmentation Module tab sold an Exotic Weapon TAM Selection Cache for 1,200 and Weapon and Gear modules for 900 and 1,200. Two chests a day is 50 Encrypted Data, or 350 a week, which is his math rather than a number the game shows. Every other way to earn it and what to save it for are in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/). What the modules do is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 
 ## How to run it
 
