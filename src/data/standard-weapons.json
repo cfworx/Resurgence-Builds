@@ -183,7 +183,18 @@
     "dmgType": "Shredding",
     "aliases": [
       "UMP-45"
-    ]
+    ],
+    "rpm": "600",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "a Level 50 copy",
+      "sources": [
+        {
+          "label": "PYM GameCat's",
+          "url": "https://www.youtube.com/watch?v=IC3jkyO9uJM&t=25s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-10",

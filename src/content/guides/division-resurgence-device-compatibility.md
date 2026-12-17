@@ -107,6 +107,8 @@ Supported Exynos parts run from the **Exynos 8895** (Galaxy Note 8 era) up throu
 
 Every Pixel from the **Pixel 6** generation through the **Pixel 10** generation is on the list, including the Fold, Pro XL, and a-series variants. Google Pixel Tablet is also supported.
 
+Ubisoft's official list stops at Tensor G5 and the Pixel 10 series (checked December 17, 2026), though UNCUT MOBILE ran the game on a **Pixel 11 Pro XL** (Tensor G6) at about 40-45 FPS on an on-screen performance overlay with Shadow Quality on High and VFX Quality on Very High ([video](https://youtu.be/jOhzS0RwXGQ?t=50)).
+
 ### MediaTek Dimensity and Helio
 
 A long list of Dimensity-powered phones from Infinix, TECNO, Redmi, POCO, OPPO, Realme, and others are supported. Includes recent budget hitters like the **Galaxy A16 5G** (yes, it is on the list under the MT6835V chipset entry, even though some players reported the official checker failing).
@@ -254,3 +256,4 @@ What to try:
 - [Ubisoft News: Controller Layout Update](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update)
 - [Ubisoft Help Center: Main FAQ Index](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)
 - [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)
+- [UNCUT MOBILE: The Division Resurgence on Google Pixel 11 Pro XL, Tensor G6 (YouTube)](https://youtu.be/jOhzS0RwXGQ) (graphics settings at [0:50](https://youtu.be/jOhzS0RwXGQ?t=50), performance overlay at 40-45 FPS from [0:50](https://youtu.be/jOhzS0RwXGQ?t=50) to [5:15](https://youtu.be/jOhzS0RwXGQ?t=315))

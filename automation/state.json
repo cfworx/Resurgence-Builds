@@ -935,6 +935,12 @@
         "members": 18876,
         "online": 2279,
         "source": "Discord discovery page, run 2026-12-14"
+      },
+      {
+        "date": "2026-12-17",
+        "members": 18765,
+        "online": 2789,
+        "source": "Discord invite API, local script"
       }
     ],
     "twitch": [

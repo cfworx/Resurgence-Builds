@@ -274,6 +274,34 @@ A day later GGReborn posted a second Legendary Water is Life duo with another De
 
 ![The Mission Completed screen in The Division Resurgence for Water is Life on Legendary in 12:02: 300 Pass XP and eight level 40 T2 cards (backpacks, a mask, an LMG, two pairs of gloves, knee pads and a piece with the Jackpot emblem; a green backpack and the knee pads carry the Fire Cycle emblem), materials, Specialization Level 30 Max and Field Proficiency +68417](/images/builds/division-resurgence-demolitionist-jackpot-build-second-legendary-run-eight-t2.webp "The second run, 12:02: eight level 40 T2 pieces. Frame from GGReborn's video.")
 
+## His Rampart vs. Collateral Damage Variant
+
+In another no-commentary build showcase ([Did I Find THE BEST Demolitionist Build?](https://youtu.be/HXw72y6Fqp8)), GGReborn opens a separate four-piece Jackpot and two-piece Fire Cycle setup built around **Glass Cannon** and **Minion Training II**, then swaps between two level 50 OS Protocols on the stat screen: **[Rampart](/database/os-protocols/rampart/)** (+36.00% Skill Critical Chance, Power Score 2,467) and **[Collateral Damage](/database/os-protocols/collateral-damage/)** (+45.00% Engineering and 4800% Engineering blast, Power Score 3,367).
+
+It carries the same two level 50 T2 guns as his December 10 setup (Lightweight M4 with In Sync and Revitalize at TAM 4/5; First Wave Vector 45 ACP with [Torrential Downpour](/database/weapon-talents/torrential-downpour/) II for +31.50% Engineering for 12 seconds and Rapid Charge at TAM 3/5) and the same **Cooling System** 3/3 and **Cooling Device** 3/3 combos on the Artillery Turret and Explosive Seeker Mine, while swapping the M32A1 Grenade Launcher to **Concentrated Fire** 3/3 (+14.40% Skill Intensity for 15 seconds after 5 launcher hits in 3 seconds).
+
+His six gear pieces in that video:
+
+| Slot | Piece | Set | Rolls shown | Talent |
+|---|---|---|---|---|
+| Mask | Javelina Mask | Fire Cycle | Skill Crit Damage +5.04%, Skill Duration +7.07% | |
+| Body Armor | Chatzatz Chest | Jackpot | Two Engineering gear modules | [Glass Cannon](/database/body-armor-talents/#glass-cannon) (+20% Damage, -10% Damage Reduction) |
+| Backpack | AMP24 | Fire Cycle | Skill Duration +6.88%, Skill Crit Chance +4.38% (TAM 3/4) | [Minion Training](/database/backpack-talents/#minion-training) II (+50% Skill Crit Hit Damage for 12s) |
+| Gloves | "Kote" Hand Guards | Jackpot | Skill Crit Damage +9.99%, Skill Radius +8.97% | |
+| Holster | Jags Sidearm Mount | Jackpot | Engineering gear module | |
+| Knee Pads | Urban Warfare Kneepads | Jackpot | Skill Intensity +3.89%, Skill Multi-Shot +3.83% | |
+
+On his AMP24 card, **Minion Training II** reads +50% Skill Critical Hit Damage for 12 seconds on Skill Critical Hit Kills (our [backpack talents database](/database/backpack-talents/#minion-training) lists the rank I value of +36%). Swapping only the OS Protocol changes two numbers on his stat screen while leaving Armor (8,870), Health (134,660), Skill Critical Damage (184.22%), Skill Multi-Shot Chance (34.21%), Skill Intensity (34.42%), Skill Radius (28.25%), Skill Duration (26.75%), Skill Cooldown Recovery (-3.04%) and Signature Ability Charge Efficiency (14.22%) untouched:
+
+| Stat screen line | With Rampart (level 50) | With Collateral Damage (level 50) |
+|---|---|---|
+| Power Score | 25.79k | 26.69k |
+| Sheet DPS | 1.01m | 848.45k |
+| Skill Critical Chance | 86.93% | 50.93% |
+| Skill Critical Damage | 184.22% | 184.22% |
+
+Those DPS figures are the in-game stat sheet readout, not a timed mission comparison, and Collateral Damage's 4800% Engineering proc does not show up as Skill Critical Chance on the sheet.
+
 ## Swaps
 
 - **No Lightweight M4:** the only other assault rifle that rolls both In Sync and Revitalize is the Classic FAL. Outside assault rifles, the PPSH-41, Copperhead and PP-19 (SMGs) and the PKM, Stoner LAMG, MG5 and Black Market RPK-74 E (LMGs) roll both too.
@@ -287,6 +315,7 @@ The Open in Build Planner button at the top loads his December 10 gear, sets, ta
 
 ## Sources
 
+- [GGReborn: Did I Find THE BEST Demolitionist Build? (YouTube)](https://youtu.be/HXw72y6Fqp8), the Rampart vs. Collateral Damage variant: Rampart card at [0:40](https://youtu.be/HXw72y6Fqp8?t=40), Collateral Damage at [0:45](https://youtu.be/HXw72y6Fqp8?t=45), weapons from [2:25](https://youtu.be/HXw72y6Fqp8?t=145), Torrential Downpour II at [3:05](https://youtu.be/HXw72y6Fqp8?t=185), Minion Training II on the AMP24 at [4:25](https://youtu.be/HXw72y6Fqp8?t=265), and the two stat screens at [5:45](https://youtu.be/HXw72y6Fqp8?t=345) and [6:05](https://youtu.be/HXw72y6Fqp8?t=365).
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), read frame by frame from the video file. Loadout at 0:05, skills at 0:10 to 0:50, the OS Protocol at 0:58, the M4 at 1:02 and the Vector at 1:20, gear at 1:40 to 3:10, skill mods at 3:12 to 3:33, Attributes at 3:38, the Playlist lobby at 3:54 and the end screen at 11:10.
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), the Fire Cycle version: loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
 - [GGReborn: DEMOLITIONIST Duo Legendary (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=GPaqzlyVOyk), the second Water is Life run: his HUD at 2:01 and the end screen at 11:31.

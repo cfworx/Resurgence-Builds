@@ -196,7 +196,7 @@ GGReborn's other gear mistakes deserve a line each: judging gear by level and ra
 
 ## Rule 8: learn the missions you'll farm
 
-Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame and a duo's December stream add runs of their own, Sergey Savchenko a challenge card, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
+Some missions you'll run dozens of times, so a few creator notes go a long way. Most of these come from TikTokAndy's runs (GGReborn, Demø2x, PerfectGame, PYM GameCat, Dox1, Victory Pao and a duo's December stream add runs of their own, Sergey Savchenko a challenge card, and the Lone Wolf notes add Ubisoft's patch notes, GGReborn's tests and a Died Again Gaming tip); the full routes are on the build pages linked below.
 
 ### Chinatown Rescue (Heroic)
 
@@ -240,6 +240,8 @@ The bar colors give away their weaknesses: Bert "RC" Lindstrom's is red, Blast b
 
 The result screen is worth a look if you play support. Next to Damage Dealt and Damage Taken it has an **Assists** tab with Healing, Defense Buff and Rescues. Demø2x's Aegis Operations build logged 30.84M of Defense Buff against 123.08K of healing, while nobody else on the team reached 1M. His loadout from that run is on our [Triple Threat Aegis Hybrid](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/) page.
 
+Solo clears happen too: PYM GameCat ran Take The Castle solo on Legendary with No Respawn in about 13 minutes (about 13:10 from briefing to "Mission Completed", no build screen shown) using his [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) ([video](https://youtu.be/nKWuakKwGZ4?t=10)).
+
 ### Liberty and Justice for All (Legendary)
 
 In Winter Blossom's first week the Elite Mission Challenge was **Liberty and Justice for All**, before Water is Life took over (below). [Sergey Savchenko's card](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s) asks for the same as the others: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, the No Respawn and Multi-Armored Enemy features, and two weekly chests. He was alone with a Piercing loadout, so the team check flagged missing Blast and Shredding damage, no tank, no healer, only one DPS specialization and fewer than 4 players.
@@ -259,7 +261,7 @@ His solo clear paid five level 40 T2 pieces: knee pads, two body armors, an assa
 
 ### Water is Life (Legendary)
 
-On December 10 the Elite Mission Challenge was **Water is Life**, and [PerfectGame's four-player Legendary run](https://www.youtube.com/watch?v=O3MztrCs52c) shows the whole mission. The card asks for the same as Precious Cargo's: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, and the No Respawn and Multi-Armored Enemy features. It lists 66,427 XP, 7,880 SXP, 300 Pass XP and 10,000 credits, a T2 item and materials, and two weekly chests. His team passed the check on damage types, numbers and power, and it still flagged the missing tank and healer. In the Activities Playlist the challenge's own card reads "Ultimate Difficulty Challenge", "Highest-value rewards" and "Co-op with 1-4 players" ([PapiKimchi's stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s), the same day).
+On December 10 the Elite Mission Challenge was **Water is Life**, and it was still the challenge on December 13 (Victory Pao's run below). [PerfectGame's four-player Legendary run](https://www.youtube.com/watch?v=O3MztrCs52c) shows the whole mission. The card asks for the same as Precious Cargo's: **Recommended Power Score 19.2k**, the three damage types Blast, Piercing and Shredding, and the No Respawn and Multi-Armored Enemy features. It lists 66,427 XP, 7,880 SXP, 300 Pass XP and 10,000 credits, a T2 item and materials, and two weekly chests. His team passed the check on damage types, numbers and power, and it still flagged the missing tank and healer. In the Activities Playlist the challenge's own card reads "Ultimate Difficulty Challenge", "Highest-value rewards" and "Co-op with 1-4 players" ([PapiKimchi's stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s), the same day).
 
 ![The Elite Mission Challenge card in The Division Resurgence for Water is Life: Blast, Piercing and Shredding damage types, the No Respawn and Multi-Armored Enemy instance features, Recommended Power Score 19.2k, two weekly reward chests, and possible rewards of 66427 XP, 7880 SXP, 300 Pass XP, 10000 credits, a T2 item and materials](/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card.webp "Water is Life on the Elite Mission Challenge card, December 10. Frame from PerfectGame's video.")
 
@@ -277,13 +279,15 @@ The steps are the same on Heroic: PYM GameCat's solo run with all three of the d
 | Run | Team | Time |
 |---|---|---|
 | [GGReborn, December](https://www.youtube.com/watch?v=E7yXPrurVh0&t=482s) | Three Demolitionists, by his video's title | 09:04 |
+| [Dox1](https://youtu.be/CBswrZhH5nM) | Two players (Dox1 at 27.1k Power Score) | 09:15 (by video title; video runs about 9:20) |
 | PerfectGame, December 10 | Four players | 09:57 |
 | [えむわいけいてぃ, December](https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=645s) | Solo, a Demolitionist at 29.5k Power Score | 10:34 |
 | GGReborn, December 8 | Two [Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) | 10:58 |
 | PYM GameCat, December 7 | Two players, his [Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) | 11:03 |
 | GGReborn, December 9 | Two Demolitionists | 12:02 |
+| [Victory Pao, December 13](https://youtu.be/rPHgt7hjerw) | Solo, at about 25.5k Power Score | about 17:20 (by on-screen clock) |
 
-Solo works. えむわいけいてぃ (MYKT in game) took the challenge alone with Piercing and Shredding weapons, so the card's team check flagged no Blast damage, no tank, no healer, only one DPS specialization and fewer than 4 players, and he finished it anyway, with nobody there to revive him on a No Respawn mission. His end screen paid 300 Pass XP and at least eleven gold level 40 T2 items. In GGReborn's three-player run nobody went down (Rescues 0, Deceases 0).
+Duos and solos both work, even when the Team Info panel lights up red. On Dox1's two-player lobby card (German client, translated), the pair passed the recommended power check while the game still warned about a missing tank specialization, only one DPS specialization, missing Shredding damage and fewer than four members, and they cleared it in 09:15 by his video's title. Solo works too: えむわいけいてぃ (MYKT in game) took the challenge alone with Piercing and Shredding weapons, so the card's team check flagged no Blast damage, no tank, no healer, only one DPS specialization and fewer than 4 players, and he finished it anyway, with nobody there to revive him on a No Respawn mission. His end screen paid 300 Pass XP and at least eleven gold level 40 T2 items. On December 13, Victory Pao cleared it solo at about 25.5k Power Score past the same five solo warnings in about 17 minutes (8:10:03 to 8:27:28 AM on his clock overlay; no build screen shown). In GGReborn's three-player run nobody went down (Rescues 0, Deceases 0).
 
 PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two purple (gloves and an assault rifle), plus materials. Nobody died (Deceases 0 across the scoreboard), but the Assists tab counts three Rescues: on a No Respawn mission a teammate's revive is the only way back up. He dealt 150.71M of the team's 323.85M. What the duo runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
 
@@ -295,7 +299,7 @@ Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the w
 2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstation before the upload finishes.
 3. **Give Chloe access to the mainframe:** reach the broadcast mainframe. After a short cutscene "Mission Completed" comes up, with "Exit the building" still on the tracker.
 
-TikTokAndy's four-player Legendary run took 17:23, and the duo's Challenging run 11:57 for 210 Pass XP. What the Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+TikTokAndy's four-player Legendary run took 17:23, the duo's Challenging run 11:57 for 210 Pass XP, and PYM GameCat cleared it solo on Heroic in **08:03** on the Mission Completed screen with his [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) ([video](https://youtu.be/IC3jkyO9uJM?t=490)). What the Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
 
 ### Lone Wolf Challenge
 
@@ -370,3 +374,7 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (SHD level-up and commendation screens)
 - [Tom Clancy's The Division Resurgence: Focusing on the main and side missions (YouTube, December 2026)](https://www.youtube.com/watch?v=c0ni-iuItU8&t=2118s) (the story version of On The Radio on the Missions tab at 35:18: Pennsylvania Plaza, the card's text and the first steps)
+- [Dox1: Division Resurgence water is life legendary duo 9:15 (YouTube)](https://youtu.be/CBswrZhH5nM) (Water is Life lobby card and Team Info warnings at [0:00](https://youtu.be/CBswrZhH5nM?t=0); German client)
+- [Victory Pao: The Division Resurgence 2026-12-13 Solo Legendary Water is Life (YouTube, December 13, 2026)](https://youtu.be/rPHgt7hjerw) (Water is Life challenge card at [0:05](https://youtu.be/rPHgt7hjerw?t=5), on-screen clock from 8:10:03 to 8:27:28 AM; Traditional Chinese client)
+- [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
+- [PYM GameCat: Heroic Solo (3 Modifiers) Main Mission Playlist, Tactical Pharma Build (YouTube)](https://youtu.be/IC3jkyO9uJM) (On The Radio Heroic result screen at [8:10](https://youtu.be/IC3jkyO9uJM?t=490): 08:03)
