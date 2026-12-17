@@ -12,18 +12,18 @@ shareTitle: "What the builds actually shoot"
 shareText: "We counted every weapon in 26 Division Resurgence builds. The Lightweight M4 leads, two Vectors and a Double Barrel follow, and SMGs fill 21 of 52 slots."
 faqs:
   - question: "What is the best weapon in Division Resurgence?"
-    answer: "Going by what the builds run, the Lightweight M4: it sits in 5 of the 26 builds on this site, from GGReborn, TikTokAndy and Saiynergy. The Double Barrel Shotgun and the First Wave Vector 45 ACP follow with 4 each. That's a count, not a lab result, but when four creators independently reach for the same rifle, the rifle is probably not the problem."
+    answer: "Going by what the builds run, the Lightweight M4: it sits in 5 of the 26 builds on this site, across three creators (GGReborn, TikTokAndy and Saiynergy). The Double Barrel Shotgun and the First Wave Vector 45 ACP follow with 4 each."
   - question: "What is the best SMG in Division Resurgence?"
-    answer: "The Vectors. The First Wave Vector 45 ACP (T2) is in 4 builds and the Vector 45 ACP (T0) in 3, mostly with Torrential Downpour for Engineering. SMGs are also the most common class overall: 21 of the 52 weapon slots we counted. Close range, high fire rate, and an excuse to never learn to aim."
+    answer: "The Vectors. The First Wave Vector 45 ACP (T2) is in 4 builds and the Vector 45 ACP (T0) in 3, mostly paired with Torrential Downpour for Engineering. SMGs are also the most common class overall at 21 of 52 weapon slots."
   - question: "What is the best exotic weapon in Division Resurgence?"
     answer: "In the builds, the Scorpio: 3 builds carry it. The Warlord is in 2 (both from the older 1.1.2.2 patch), and The Bighorn, Strawberry Milkshake and Lady Death are in 1 each, though GGReborn keeps his Bighorn for show. No build here runs the Diamondback or Deadlock. Deadlock is the easiest to get: level 25 on the free track of the Run & Gun pass."
   - question: "Which weapon talents are best in Division Resurgence?"
-    answer: "In Sync and Torrential Downpour, by a distance: In Sync is on 11 of the 52 weapons and Torrential Downpour on 10. Both feed skill builds. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before you recalibrate: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 aren't coming no matter how many materials you burn."
+    answer: "In Sync and Torrential Downpour lead by a wide margin: In Sync is on 11 of the 52 weapons and Torrential Downpour on 10, both feeding skill builds. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
   - question: "Is there a weapon tier list for Division Resurgence?"
-    answer: "Not from us. Players rank builds on our build tier list, and this page counts the weapons inside those builds instead of inventing S to D grades for guns. Grades without testing are just vibes with a color scheme."
+    answer: "No. Players rank full builds on our build tier list, and this page counts the weapons inside those builds instead of grading individual guns without testing."
 ---
 
-**Ask ten agents for the best weapon and you get eleven answers, two of them shotguns.** So we skipped the opinions and counted. Every build on this site lists two weapons; across our 26 builds that's 52 weapon slots. This page shows which guns fill them, which talents ride on them, and where the exotics come from. It's a count of what named builds run, not our own ranking.
+Every build on this site lists two weapons, giving 52 weapon slots across 26 builds. The numbers are a count of what those named builds actually run, not a subjective ranking.
 
 > [!INFO] The short version
 > - **Most used:** the [Lightweight M4](/database/weapons/lightweight-m4/), in 5 of 26 builds.
@@ -34,7 +34,7 @@ faqs:
 
 ## The most-used weapons
 
-Twenty of the 26 builds come from creators; six are our own designs. The table counts both and says which is which.
+Twenty of the 26 builds come from creators; six are our own designs.
 
 | Weapon | Class | Armory tier | Builds | Who runs it |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Twenty of the 26 builds come from creators; six are our own designs. The table c
 
 Sixteen more weapons show up once each, from the [Enhanced ACR-E](/database/weapons/enhanced-acr-e/) to the [Hunting M44](/database/weapons/hunting-m44/), the only marksman rifle in any build.
 
-Two things the table hides. The two Vectors are separate guns in the Armory, but together they fill 7 slots, more than anything else. And the Lightweight M4 is a primary in all five of its builds: nobody carries it as a spare.
+The two Vectors are separate guns in the Armory, but together they fill 7 slots, more than any other model family. The Lightweight M4 is a primary in all five of its builds; nobody carries it as a spare.
 
 ## By weapon class
 
@@ -65,7 +65,7 @@ Two things the table hides. The two Vectors are separate guns in the Armory, but
 | Shotgun | **7** | Double Barrel Shotgun (4), Scorpio (3) |
 | LMG | **7** | Military MK46 (2), PKM (2) |
 | Marksman Rifle | **1** | Hunting M44 |
-| Rifle | **0** | |
+| Rifle | **0** | None |
 
 SMGs win on numbers because skill builds love them: three of the four Tactical Pharma builds and three of the four Aegis Operations builds carry at least one, for the fast hits that trigger Engineering talents. LMGs are rarer than you'd think, and five of the seven LMG slots are in our own designs.
 
@@ -81,7 +81,7 @@ SMGs win on numbers because skill builds love them: three of the four Tactical P
 | [TikTokAndy's Lightweight M4 Commando](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) | Unhinged, Precise Support |
 | [Saiynergy's Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/) | Steady Hands, Medical Accuracy |
 
-Two jobs, one rifle. GGReborn's skill builds use **In Sync** (weapon hits give +9% Skill Damage, skill hits give +9% Weapon Damage, doubled when both are up) with **Revitalize** for Health on kills. TikTokAndy's gun builds take **Unhinged** instead: +18% Weapon Damage for -10% Stability and -10% Accuracy, which is a trade most of us made with our aim years ago.
+GGReborn's skill builds run **In Sync** (weapon hits give +9% Skill Damage, skill hits give +9% Weapon Damage, doubled when both are up) with **Revitalize** for Health on kills. TikTokAndy's gun builds take **Unhinged** instead: +18% Weapon Damage for -10% Stability and -10% Accuracy.
 
 ### Double Barrel Shotgun
 
@@ -92,7 +92,7 @@ Two jobs, one rifle. GGReborn's skill builds use **In Sync** (weapon hits give +
 | [TikTokAndy's Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) | Misdirection Insurance, Still Alive |
 | [TikTokAndy's Lightweight M4 Commando](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) | Misdirection Insurance, Precise Crit |
 
-All four are Vanguard Commando builds. Three run **Misdirection Insurance** (a missed shot has a 30% chance of returning the bullet to the magazine), and the Winter Blossom update changed it on shotguns: it now triggers only when **every pellet** misses, per the [patch notes](/patch-notes/winter-blossom-update/). At Double Barrel range that's rare, so GGReborn's **Precise Crit** and **Last Stand** copy is the one the change doesn't touch. Precise Crit gives +15% Weapon and Skill Critical Damage to every ally within 40 meters after 10 hits, which also makes you popular in a group.
+All four are Vanguard Commando builds. Three run **Misdirection Insurance** (a missed shot has a 30% chance of returning the bullet to the magazine), which the Winter Blossom update changed on shotguns so it triggers only when **every pellet** misses, per the [patch notes](/patch-notes/winter-blossom-update/). At Double Barrel range that is rare, leaving GGReborn's **Precise Crit** and **Last Stand** copy unaffected by the change. Precise Crit gives +15% Weapon and Skill Critical Damage to allies within 40 meters after 10 hits.
 
 ### First Wave Vector 45 ACP and Vector 45 ACP
 
@@ -106,7 +106,7 @@ All four are Vanguard Commando builds. Three run **Misdirection Insurance** (a m
 | [TikTokAndy's Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) | Vector 45 ACP | Torrential Downpour, Last Stand |
 | [RogueMadras's Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) | Vector 45 ACP | Backup Battery, Backup Magazine |
 
-**Torrential Downpour** is the Vector's signature: 10 hits within 5 seconds grant +22.5% Engineering for 12 seconds, and a Vector gets to 10 hits before you finish reading this sentence. **Rapid Charge** (5 hits in 3 seconds for 50 Signature Ability Charge) and **Last Stand** (hits behind cover for +24% Skill Duration) round it out. GGReborn's Fully Charged is an older roll: a First Wave Vector you get now can't roll it.
+**Torrential Downpour** is the main reason skill builds run a Vector: 10 hits within 5 seconds grant +22.5% Engineering for 12 seconds, and a high-RPM SMG reaches 10 hits quickly. **Rapid Charge** (5 hits in 3 seconds for 50 Signature Ability Charge) and **Last Stand** (hits behind cover for +24% Skill Duration) round out the usual pairings. GGReborn's Fully Charged is an older roll: a First Wave Vector you get now can't roll it.
 
 ### Scorpio and PPSH-41
 
@@ -125,7 +125,7 @@ The **Scorpio** runs In Sync with Calm and Collected in [Demø2x's Triple Threat
 
 Performer, Backup Battery and Multitasking are on 4 weapons each as well. Base values from the in-game Build-Making Database; ranked-up II copies read higher. One of the 11 In Sync weapons is an older roll: LtFoe's [Enhanced ACR-E](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), and a new ACR-E can't roll In Sync. Which guns roll each talent is on its database page.
 
-The pattern is simple. Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, Rapid Charge). Gun builds take crit and ammo talents (Precise Crit, Misdirection Insurance). Tanks take whatever keeps them alive: Backup Protection, Thick Skin, Swift Taunt and Sentinel Aura each turn up in Bulwark Juggernaut builds.
+Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, Rapid Charge). Gun builds take crit and ammo talents (Precise Crit, Misdirection Insurance). Tanks pick survival and threat talents: Backup Protection, Thick Skin, Swift Taunt and Sentinel Aura each turn up in Bulwark Juggernaut builds.
 
 ## Exotics in the builds
 
@@ -137,7 +137,7 @@ The pattern is simple. Skill builds stack Engineering and skill damage (In Sync,
 | [Strawberry Milkshake](/database/exotic-weapons/strawberry-milkshake/) | 1 | Exotic Sealed Caches, the Ops 2: Ignition pass |
 | [Lady Death](/database/exotic-weapons/lady-death/) | 1 | Exotic Sealed Caches |
 | [Diamondback](/database/exotic-weapons/diamondback/) | 0 | The Ops 5: Might and Blight pass |
-| Deadlock | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
+| [Deadlock](/database/exotic-weapons/deadlock/) | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
 
 Eight of the 52 slots are exotics. Both Warlords are in builds from the 1.1.2.2 patch, and GGReborn's Bighorn sits in his second slot for show: he says he doesn't use it. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
 
@@ -162,7 +162,7 @@ Each class has its own page with skills and builds: start from [which specializa
 
 Sixteen of the 26 builds are from Season 2 Phase 2 or the Winter Blossom update; ten are older. In the sixteen newer ones the top of the list barely moves: Double Barrel Shotgun 4, Lightweight M4 4, First Wave Vector 45 ACP 3, Scorpio 3, then the Vector 45 ACP, PKM, Military MK46 and Modified USC on 2 each. The Warlord drops out entirely. The newest is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), recorded after the Winter Blossom buff, and it runs the same pair as his Tactical Pharma: a Lightweight M4 and a First Wave Vector.
 
-Want a whole loadout instead of a gun? The [builds page](/builds/) has all 26, and players rank them on the [tier list](/tier-list/). To plan one around a weapon, every standard gun is in the [weapons database](/database/weapons/) with its stats and talent pool.
+Full loadouts for all 26 builds are on the [builds page](/builds/), with player rankings on the [tier list](/tier-list/) and stats and talent pools in the [weapons database](/database/weapons/).
 
 ## Sources
 
