@@ -141,3 +141,22 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
   page lists posts by date, and a fix must not push an older post ahead of the new ones.
 - Push to `main` (Cloudflare Pages deploys it) and to `accuracy-pass-2026-10-28`.
 - No em dashes or en dashes in site content.
+
+## Who writes the words (owner, December 17, 2026)
+
+- Gemini 4 Neon writes every word that readers see on this site. Claude, in T3 Code or anywhere else, does not
+  write or rewrite reader-facing text, even a single sentence.
+- Reader-facing text: post and guide bodies, headings, titles, meta descriptions, FAQ answers, captions, image alt
+  text, button and link labels, and text values in data files that pages show.
+- Claude may: audit, research, and change code, config, layout, JSON-LD structure, redirects, sitemaps, robots,
+  build scripts, and non-prose data values (numbers, IDs, URLs, dates) that a source supports.
+- When reader-facing text must change, Claude writes a brief and hands it to the site's Gemini editor:
+  1. Write the brief to a file. First line: a short title. Then: the page URL and file path, what is wrong, the
+     rule or source behind it (with a link), the facts the text must keep, and what "done" looks like. Do not draft
+     the new wording.
+  2. Run `python3 ~/OpenBot/Tools/siteops/siteops.py ask <site> <brief file>`. Site codes: resurgence, division3,
+     sod3, backuppower.
+  3. The editor writes the text and opens a pull request. PR Reviewer checks it. Cory merges.
+- When one file needs both a technical fix and new text, finish and commit the technical part first, then send the
+  brief.
+- Cory can lift this rule for one task by saying so in plain words in that thread.
