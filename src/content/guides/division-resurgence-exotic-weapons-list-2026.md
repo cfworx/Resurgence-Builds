@@ -281,11 +281,12 @@ It shifts every patch, and Season 2 shifted a lot: damage type bonus rolls are g
 - **The Bighorn** for players with good aim who want an AR that rewards headshots.
 - **Diamondback** because it's free on the current pass, and free is a strong stat.
 
-See the [exotics database](/database/exotic-weapons/) for each weapon's full page, and the [tier lists](/tier-list/) for where builds stand.
+See the [exotics database](/database/exotic-weapons/) for each weapon's full page, the [tier lists](/tier-list/) for where builds stand, and [best weapons](/guides/division-resurgence-best-weapons/) for how many of our builds carry each exotic.
 
 ## Related pages on Resurgence Builds
 
 - [Exotic Sealed Caches: drop rates and odds](/guides/exotic-sealed-caches/)
+- [Best weapons: what the builds run](/guides/division-resurgence-best-weapons/)
 - [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/)
 - [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/)
 - [Lady Death](/database/exotic-weapons/lady-death/), [Warlord](/database/exotic-weapons/warlord/), [Strawberry Milkshake](/database/exotic-weapons/strawberry-milkshake/), [Scorpio](/database/exotic-weapons/scorpio/), [The Bighorn](/database/exotic-weapons/the-bighorn/) and [Diamondback](/database/exotic-weapons/diamondback/) database pages

@@ -1197,6 +1197,30 @@
   "small": "/images/guides/division-resurgence-best-pve-dps-builds-damage-numbers-480.webp",
   "thumb": "/images/guides/division-resurgence-best-pve-dps-builds-damage-numbers-thumb.webp"
  },
+ "/images/guides/division-resurgence-best-weapons-agent-embers-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-best-weapons-agent-embers-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-best-weapons-agent-embers-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-best-weapons-agent-embers-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-best-weapons-agent-embers-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-best-weapons-agent-embers-480.webp",
+  "thumb": "/images/guides/division-resurgence-best-weapons-agent-embers-thumb.webp"
+ },
  "/images/guides/division-resurgence-clan-guide-hero.webp": {
   "width": 1200,
   "height": 634,
