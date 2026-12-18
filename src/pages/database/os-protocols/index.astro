@@ -3,6 +3,7 @@ import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
 import osProtocols from '../../../data/os-protocols.json';
 import { verifiedPatch } from '../../../data/site-config';
 import { snapshotItems } from '../../../utils/votes';
+import { isOsProtocolIndexable } from '../../../utils/indexability.mjs';
 import '../../../styles/tier-votes.css';
 // All 66 protocols were re-checked in the in-game Build-Making Database on 2026-10-28 (Season 2 Phase 2).
 const lastVerified = verifiedPatch();
@@ -29,19 +30,25 @@ const itemListLd = {
   name: 'The Division Resurgence OS Protocols',
   description: description,
   numberOfItems: osProtocols.length,
-  itemListElement: osProtocols.map((item: any, i: number) => ({
-    '@type': 'ListItem',
-    position: i + 1,
-    url: `${Astro.url.origin}/database/os-protocols/${slugify(item.name)}/`,
-    item: {
-      '@type': 'Thing',
-      '@id': `${Astro.url.href}#item-${i}`,
-      name: item.name,
-      description: item.talentDescription,
-      url: `${Astro.url.origin}/database/os-protocols/${slugify(item.name)}/`,
-      subjectOf: { '@id': 'https://resurgencebuilds.com/#division-resurgence' }
-    }
-  })),
+  itemListElement: osProtocols.map((item: any, i: number) => {
+    const slug = slugify(item.name);
+    const itemUrl = isOsProtocolIndexable(item)
+      ? `${Astro.url.origin}/database/os-protocols/${slug}/`
+      : `${Astro.url.origin}/database/os-protocols/#${slug}`;
+    return {
+      '@type': 'ListItem',
+      position: i + 1,
+      url: itemUrl,
+      item: {
+        '@type': 'Thing',
+        '@id': `${Astro.url.href}#item-${i}`,
+        name: item.name,
+        description: item.talentDescription,
+        url: itemUrl,
+        subjectOf: { '@id': 'https://resurgencebuilds.com/#division-resurgence' }
+      }
+    };
+  }),
 };
 
 const faqs = [
@@ -90,14 +97,18 @@ const faqs = [
   <p class="osdb-count"><span id="osdb-count" aria-live="polite">{total} protocols</span> · stats at level 1, no talent upgrades</p>
 
   <ul class="osdb-list" id="osdb-list">
-    {osProtocols.map((p: any, i: number) => (
+    {osProtocols.map((p: any, i: number) => {
+      const slug = slugify(p.name);
+      const indexed = isOsProtocolIndexable(p);
+      const CardTag = indexed ? 'a' : 'div';
+      return (
       <li
-        id={slugify(p.name)}
+        id={slug}
         data-type={p.specialization}
         data-rarity={p.rarity}
         data-s={norm([p.name, p.specialization, p.rarity, p.mainStat, p.talentDescription, p.attr1, p.attr2, p.attr3, p.cooldown ? 'cooldown' : ''].join(' '))}
       >
-        <a class={`osdb-card osdb-card--${slugify(p.rarity)}`} href={`/database/os-protocols/${slugify(p.name)}/`}>
+        <CardTag class={`osdb-card osdb-card--${slugify(p.rarity)}`} href={indexed ? `/database/os-protocols/${slug}/` : undefined}>
           {p.image && (
             <img
               class="osdb-card__img"
@@ -112,14 +123,15 @@ const faqs = [
           <div class="osdb-card__top">
             <h2 class="osdb-card__name">{p.name}</h2>
             <span class="osdb-card__rarity">{p.rarity}</span>
-            <span class={`tier-chip tchip-live osdb-card__tier${ranks[slugify(p.name)] ? ` tier-chip--${ranks[slugify(p.name)].tier!.toLowerCase()}` : ''}`} data-tv-chip data-kind="os" data-id={slugify(p.name)} hidden={!ranks[slugify(p.name)]} title={ranks[slugify(p.name)] ? `Player rank ${ranks[slugify(p.name)].tier}` : undefined}>{ranks[slugify(p.name)]?.tier}</span>
+            <span class={`tier-chip tchip-live osdb-card__tier${ranks[slug] ? ` tier-chip--${ranks[slug].tier!.toLowerCase()}` : ''}`} data-tv-chip data-kind="os" data-id={slug} hidden={!ranks[slug]} title={ranks[slug] ? `Player rank ${ranks[slug].tier}` : undefined}>{ranks[slug]?.tier}</span>
           </div>
           <span class="osdb-card__main"><span class="osdb-card__type">{p.specialization}</span> Main stat <span class="osdb-card__stat">{p.mainStat} <strong>{p.mainValue}</strong></span></span>
           <p class="osdb-card__talent">{p.talentDescription}</p>
           <span class="osdb-card__foot">{p.val1} {p.attr1} · {p.val2} {p.attr2} · {p.val3} {p.attr3}{p.cooldown && ` · ${p.cooldown.replace(' seconds', 's').replace(' second', 's')} cooldown`}</span>
-        </a>
+        </CardTag>
       </li>
-    ))}
+      );
+    })}
   </ul>
   <p class="osdb-empty" id="osdb-empty" hidden>No protocol matches that. Try a single word, like "cover" or "headshot".</p>
 

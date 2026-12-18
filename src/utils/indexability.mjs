@@ -7,8 +7,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const dataDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'data');
+const candidateDataDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'data');
+const dataDir = fs.existsSync(path.join(candidateDataDir, 'weapon-talents.json'))
+  ? candidateDataDir
+  : path.resolve(process.cwd(), 'src', 'data');
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(dataDir, file), 'utf-8'));
+
+/** Indexable topic tags (must match src/data/tag-intros.json). */
+export const INDEXED_TAGS = new Set(Object.keys(readJson('tag-intros.json')));
+
+export function isTagIndexable(tag) {
+  return INDEXED_TAGS.has(String(tag).toLowerCase().replace(/\s+/g, '-'));
+}
 
 /** An item page is thin (→ noindex, out of sitemap) below this unique word count. */
 export const THIN_WORD_THRESHOLD = 150;
@@ -51,6 +61,20 @@ export function isSkillModIndexable(mod, notes) {
 }
 
 /**
+ * High-End, Superior, and build-featured Specialized OS Protocols (Brains Over Brawn)
+ * remain indexable; the 25 low-tier Standard/Specialized shells stay live with noindex
+ * because template text makes up ~75% of their main content (ST-A5).
+ */
+export function isOsProtocolIndexable(protocol) {
+  if (!protocol) return false;
+  return (
+    protocol.rarity === 'High-End' ||
+    protocol.rarity === 'Superior' ||
+    protocol.name === 'Brains Over Brawn'
+  );
+}
+
+/**
  * Full set of database item pathnames that must be EXCLUDED from the sitemap
  * (they carry a noindex meta tag). Pathnames include trailing slash.
  */
@@ -59,6 +83,7 @@ export function getNoindexedDatabasePaths() {
   const wtNotes = readJson('weapon-talent-notes.json');
   const skillMods = readJson('skill-mod-combos.json');
   const smcNotes = readJson('skill-mod-combo-notes.json');
+  const osProtocols = readJson('os-protocols.json');
 
   const talentSources = readJson('weapon-talent-sources.json').talents;
   const paths = [];
@@ -72,5 +97,46 @@ export function getNoindexedDatabasePaths() {
       paths.push(`/database/skill-mod-combos/${toSlug(m.name)}/`);
     }
   }
+  for (const p of osProtocols) {
+    if (!isOsProtocolIndexable(p)) {
+      paths.push(`/database/os-protocols/${toSlug(p.name)}/`);
+    }
+  }
   return new Set(paths);
+}
+
+let _cachedNoindexSet = null;
+function noindexSet() {
+  if (!_cachedNoindexSet) _cachedNoindexSet = getNoindexedDatabasePaths();
+  return _cachedNoindexSet;
+}
+
+export function isWeaponTalentSlugIndexable(slug) {
+  return !noindexSet().has(`/database/weapon-talents/${slug}/`);
+}
+
+export function isSkillModSlugIndexable(slug) {
+  return !noindexSet().has(`/database/skill-mod-combos/${slug}/`);
+}
+
+export function isOsProtocolSlugIndexable(slug) {
+  return !noindexSet().has(`/database/os-protocols/${slug}/`);
+}
+
+export function weaponTalentHref(slug) {
+  return isWeaponTalentSlugIndexable(slug)
+    ? `/database/weapon-talents/${slug}/`
+    : `/database/weapon-talents/#${slug}`;
+}
+
+export function skillModHref(slug) {
+  return isSkillModSlugIndexable(slug)
+    ? `/database/skill-mod-combos/${slug}/`
+    : `/database/skill-mod-combos/#${slug}`;
+}
+
+export function osProtocolHref(slug) {
+  return isOsProtocolSlugIndexable(slug)
+    ? `/database/os-protocols/${slug}/`
+    : `/database/os-protocols/#${slug}`;
 }

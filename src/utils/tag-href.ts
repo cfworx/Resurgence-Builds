@@ -3,6 +3,8 @@
 // elsewhere (see public/_redirects and the redirects in astro.config.mjs), so chips for
 // those tags link straight to the destination instead of through a redirect.
 
+import { isTagIndexable } from './indexability.mjs';
+
 const RETIRED_TAG_DESTINATIONS: Record<string, string> = {
   general: '/guides/',
   'v1.1.1': '/patch-notes/',
@@ -19,6 +21,13 @@ export function tagSlug(tag: string): string {
 export function tagHref(tag: string): string {
   const slug = tagSlug(tag);
   return RETIRED_TAG_DESTINATIONS[slug] ?? `/tag/${slug}/`;
+}
+
+/** Returns a link href only for indexable topic tags or retired tag destinations; null for noindex tag shells. */
+export function tagLinkHref(tag: string): string | null {
+  const slug = tagSlug(tag);
+  if (RETIRED_TAG_DESTINATIONS[slug]) return RETIRED_TAG_DESTINATIONS[slug];
+  return isTagIndexable(slug) ? `/tag/${slug}/` : null;
 }
 
 // What a tag chip shows. Older posts carry slug-style tags ("tech-operator", "build-guide") next to

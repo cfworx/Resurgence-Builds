@@ -16,6 +16,7 @@ import { getCollection } from 'astro:content';
 import { weaponPool, TALENT_ROLE, ROLE_ORDER, talentDescription, POOL_TALENT_COUNT, SOURCES_RECORDED, RECAL_FIX, recalFixed } from '../../../utils/rolls';
 import talentSlots from '../../../data/weapon-talent-slots.json';
 import rollExceptionData from '../../../data/roll-exceptions.json';
+import { weaponTalentHref } from '../../../utils/indexability.mjs';
 
 export function getStaticPaths() {
   return standardWeapons.map((weapon: any) => ({
@@ -189,13 +190,13 @@ const itemLd = {
           <p class="weapon-rolls__lead">{pool.length} of the {POOL_TALENT_COUNT} weapon talents, the same at every rarity. A talent that isn't listed never rolls on the {weapon.name} (the game's Source lists, recorded {sourcesRecorded}).</p>
           {recalNote && <p class="weapon-rolls__lead">{recalNote} <a href={RECAL_FIX.notes} style="color: var(--accent);">Patch notes</a>.</p>}
           {rollExceptions.map((e: any) => (
-            <p class="weapon-rolls__lead">One copy we know of sits outside this list: {e.what} carries <a href={`/database/weapon-talents/${e.talent}/`} style="color: var(--accent);">{e.talentName}</a> ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). {e.note}</p>
+            <p class="weapon-rolls__lead">One copy we know of sits outside this list: {e.what} carries <a href={weaponTalentHref(e.talent)} style="color: var(--accent);">{e.talentName}</a> ({e.seenText}, in <a href={e.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{e.source.label}</a>). {e.note}</p>
           ))}
           {slotSplit && (
             <p class="weapon-rolls__lead">
               The two talent lines don't share the whole list. On <a href={slotSplit.source.url} style="color: var(--accent);" target="_blank" rel="noopener noreferrer">{slotSplit.source.label}</a> ({slotSplit.seen}), the {weapon.name}'s second talent line can roll only these nine, {slotSplit.odds}:{' '}
               {slotSplit.second.map((name: string, i: number) => (
-                <>{i > 0 && (i === slotSplit.second.length - 1 ? ' and ' : ', ')}{talentSlug(name) ? <a href={`/database/weapon-talents/${talentSlug(name)}/`}>{name}</a> : name}</>
+                <>{i > 0 && (i === slotSplit.second.length - 1 ? ' and ' : ', ')}{talentSlug(name) ? <a href={weaponTalentHref(talentSlug(name)!)}>{name}</a> : name}</>
               ))}. {slotSplit.firstNote}
             </p>
           )}
@@ -205,7 +206,7 @@ const itemLd = {
               <dl class="weapon-rolls__list">
                 {g.talents.map((t) => (
                   <div class="weapon-rolls__item">
-                    <dt><a href={`/database/weapon-talents/${t.slug}/`}>{t.name}</a></dt>
+                    <dt><a href={weaponTalentHref(t.slug)}>{t.name}</a></dt>
                     <dd>{talentDescription(t.name)}</dd>
                   </div>
                 ))}

@@ -156,16 +156,13 @@ for (const [pagePath, html] of pageHtmlMap) {
   }
 }
 
-// This is a warning, not a failure — runtime noindex decisions (like isVague)
-// can't be filtered at Astro sitemap generation time.
+check('Zero noindex pages in sitemap', noindexInSitemap === 0,
+  `${noindexInSitemap} noindex page(s) found in sitemap`);
 if (noindexInSitemap > 0) {
-  console.log(`  ⚠ WARNING: ${noindexInSitemap} noindex page(s) found in sitemap (review but not blocking):`);
   noindexIssues.forEach(i => console.log(i));
 } else {
   console.log(`  Noindex-in-sitemap violations: 0`);
 }
-// Count as pass — this is informational only
-pass++;
 
 /* ── 5. Every URL in llms.txt is also in the sitemap ─────── */
 
@@ -244,9 +241,12 @@ for (const [, html] of pageHtmlMap) {
   }
 }
 
+const indexableSet = new Set(indexablePages);
 const orphanPages = [];
 for (const [pagePath, count] of inlinkCount) {
   if (EXEMPT_PATHS.has(pagePath)) continue;
+  // Only indexable pages need internal inlinks; noindex shells intentionally stay unlinked (TE-23).
+  if (!indexableSet.has(pagePath)) continue;
   // Redirect stubs (astro.config.mjs redirects become meta refresh pages; public/_redirects
   // serves a real 301 for each). Nothing should link to them, so zero inlinks is correct.
   if (/<meta http-equiv="refresh"/i.test(pageHtmlMap.get(pagePath) || '')) continue;
@@ -255,14 +255,14 @@ for (const [pagePath, count] of inlinkCount) {
   }
 }
 
-check('All content pages have ≥1 internal inlink', orphanPages.length === 0,
-  `${orphanPages.length} pages with zero inlinks`);
+check('All indexable content pages have ≥1 internal inlink', orphanPages.length === 0,
+  `${orphanPages.length} indexable pages with zero inlinks`);
 if (orphanPages.length > 0) {
   console.log('  Orphan pages (zero inlinks):');
   orphanPages.sort().slice(0, 30).forEach(p => console.log(`    ✗ ${p}`));
   if (orphanPages.length > 30) console.log(`  ... and ${orphanPages.length - 30} more`);
 }
-console.log(`  Content pages checked: ${contentPages.length - EXEMPT_PATHS.size}, orphans: ${orphanPages.length}`);
+console.log(`  Indexable pages checked: ${indexablePages.filter(p => !EXEMPT_PATHS.has(p)).length}, orphans: ${orphanPages.length}`);
 
 /* ── 7. Ad placement ─────────────────────────────────────── */
 // Ads are Journey by Mediavine: one script in <head> (JOURNEY_TAG in src/data/site-config.ts) and Journey

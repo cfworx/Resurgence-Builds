@@ -9,6 +9,7 @@ import { truncateDesc, metaDescription } from '../../../utils/seo';
 import exoticWeapons from '../../../data/exotic-weapons.json';
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
+import { weaponTalentHref } from '../../../utils/indexability.mjs';
 
 export function getStaticPaths() {
   // Exotics with unverified stat lines (statsVerified: false) are in the planner only.
@@ -183,7 +184,7 @@ const itemLd = {
                 <h4 class="weapon-talent__slot-title">{label}</h4>
                 <ul class="weapon-talent__pool-list">
                   {list.map((t: string) => (
-                    <li><a href={`/database/weapon-talents/${t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}/`}>{t}</a></li>
+                    <li><a href={weaponTalentHref(t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''))}>{t}</a></li>
                   ))}
                 </ul>
               </Fragment>
@@ -195,7 +196,7 @@ const itemLd = {
             <p class="weapon-talent__pool-note">Every exotic has three talents: its own fixed talent plus two rolled from this pool of {weapon.possibleTalents.length} (pool from the in-game Build-Making Database card, October 28, 2026).</p>
             <ul class="weapon-talent__pool-list">
               {weapon.possibleTalents.map((t: string) => (
-                <li><a href={`/database/weapon-talents/${t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}/`}>{t}</a></li>
+                <li><a href={weaponTalentHref(t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''))}>{t}</a></li>
               ))}
             </ul>
           </div>

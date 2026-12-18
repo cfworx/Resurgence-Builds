@@ -6,6 +6,7 @@ import TierBoard from '../../components/TierBoard.astro';
 import osProtocols from '../../data/os-protocols.json';
 import { dbImage } from '../../utils/db-images';
 import { TIERS, compareItems, snapshotItems, snapshotUpdated, snapshotVotes, voteCount } from '../../utils/votes';
+import { osProtocolHref } from '../../utils/indexability.mjs';
 import '../../styles/tier-votes.css';
 
 // Ranked by player votes since October 31, 2026 (Cory's call): every protocol can be ranked S to D right on this page
@@ -20,7 +21,7 @@ const items = [...osProtocols]
     return {
       id: slug,
       name: p.name,
-      href: `/database/os-protocols/${slug}/`,
+      href: osProtocolHref(slug),
       sub: `${p.specialization} · ${p.rarity}`,
       image: dbImage(`os-protocols/${slug}`, 'icon')?.srcset[0][1],
       dot: SPEC_COLOR[p.specialization],

@@ -11,6 +11,7 @@ import osProtocols from '../data/os-protocols.json';
 import skillModCombos from '../data/skill-mod-combos.json';
 import gearSources from '../data/gear-sources.json';
 import { dbImage, exoticPicture, type DbImage } from './db-images';
+import { weaponTalentHref, osProtocolHref, skillModHref } from './indexability.mjs';
 
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -83,7 +84,7 @@ export function resolveLoadout(lo: LoadoutData) {
   const talentChip = (name: string): Chip => {
     const t = findWeaponTalent(name);
     const slug = slugify(t.name);
-    return { name: t.name, slug, href: `/database/weapon-talents/${slug}/`, icon: dbImage(`weapon-talents/${slug}`, 'icon') };
+    return { name: t.name, slug, href: weaponTalentHref(slug), icon: dbImage(`weapon-talents/${slug}`, 'icon') };
   };
 
   const weapons = lo.weapons.map((w) => {
@@ -113,14 +114,14 @@ export function resolveLoadout(lo: LoadoutData) {
   const os = lo.os ? (() => {
     const o = findOs(lo.os!.name);
     const slug = slugify(o.name);
-    return { name: o.name, slug, href: `/database/os-protocols/${slug}/`, icon: dbImage(`os-protocols/${slug}`, 'icon'),
+    return { name: o.name, slug, href: osProtocolHref(slug), icon: dbImage(`os-protocols/${slug}`, 'icon'),
       meta: [o.rarity, lo.os!.note].filter(Boolean).join(' · ') };
   })() : undefined;
 
   const mods = (lo.mods ?? []).map((n) => {
     const m = findMod(n);
     const slug = slugify(m.name);
-    return { name: m.name, slug, skill: m.skill as string, href: `/database/skill-mod-combos/${slug}/`, icon: dbImage(`skill-mod-combos/${slug}`, 'icon') };
+    return { name: m.name, slug, skill: m.skill as string, href: skillModHref(slug), icon: dbImage(`skill-mod-combos/${slug}`, 'icon') };
   });
 
   // Gear sets: count, order (biggest first, then first seen), color, active bonuses

@@ -1,5 +1,5 @@
 ---
-import { tagHref, tagLabel } from '../utils/tag-href';
+import { tagLinkHref, tagLabel } from '../utils/tag-href';
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import SectionTag from '../components/SectionTag.astro';
@@ -122,7 +122,6 @@ const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro
     modifiedDate: lastUpdated.toISOString(),
     author,
     tags,
-    ...(wordCount && { wordCount }),
   }}
   ogImage={featuredImage}
   keywords={[specialization, playstyle, ...(pve ? ['PVE'] : []), ...(pvp ? ['PVP'] : []), 'Division Resurgence', 'build guide', ...tags.slice(0, 5)]}
@@ -195,7 +194,12 @@ const redditShareUrl = `https://reddit.com/submit?url=${encodeURIComponent(Astro
 
         {tagChips.length > 0 && (
           <div class="build-tags">
-            {tagChips.map(tag => <a href={tagHref(tag)} class="tag">{tagLabel(tag)}</a>)}
+            {tagChips.map(tag => {
+              const link = tagLinkHref(tag);
+              return link
+                ? <a href={link} class="tag">{tagLabel(tag)}</a>
+                : <span class="tag">{tagLabel(tag)}</span>;
+            })}
           </div>
         )}
 

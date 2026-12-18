@@ -10,6 +10,7 @@ import DbItemExtras from '../../../components/DbItemExtras.astro';
 import { verifiedPatch, DATABASE_UPDATED } from '../../../data/site-config';
 import TierVote from '../../../components/TierVote.astro';
 import TierBadge from '../../../components/TierBadge.astro';
+import { isOsProtocolIndexable } from '../../../utils/indexability.mjs';
 
 export function getStaticPaths() {
   return osProtocols.map((protocol: any) => ({
@@ -63,9 +64,10 @@ const protocolLd = {
 };
 
 const ogImage = cardImage?.src || (protocol.image ? `${siteUrl}${protocol.image}` : undefined);
+const indexable = isOsProtocolIndexable(protocol);
 ---
 
-<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} jsonLd={protocolLd} ogImage={ogImage}>
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} jsonLd={protocolLd} ogImage={ogImage} noindex={!indexable}>
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="OS Protocol" />

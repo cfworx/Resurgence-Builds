@@ -15,10 +15,11 @@ import allExoticWeapons from '../data/exotic-weapons.json';
 const exoticWeapons = allExoticWeapons.filter((w: any) => w.statsVerified !== false);
 import gearSetEffects from '../data/gear-set-effects.json';
 import skillModCombos from '../data/skill-mod-combos.json';
+import { isTagIndexable, isOsProtocolIndexable, isWeaponTalentSlugIndexable, isSkillModSlugIndexable } from '../utils/indexability.mjs';
 
 const builds = await getCollection('builds');
 const guides = await getCollection('guides');
-const news = await getCollection('news');
+const news = (await getCollection('news')).filter((post) => !post.data.noindex);
 const patchNotes = await getCollection('patchNotes');
 const reviews = await getCollection('reviews');
 
@@ -58,8 +59,17 @@ extractTags(news);
 extractTags(patchNotes);
 
 const excludeTags = ['tag1', 'tag2'];
-const uniqueTags = Array.from(allTags).filter(t => !excludeTags.includes(t)).sort();
 const tagSlugify = (tag: string) => tag.toLowerCase().replace(/\s+/g, '-');
+const uniqueTags = Array.from(
+  new Map(
+    Array.from(allTags)
+      .filter((t) => !excludeTags.includes(t) && isTagIndexable(t))
+      .map((t) => [tagSlugify(t), t])
+  ).values()
+).sort();
+const indexedOsProtocols = osProtocols.filter((item: any) => isOsProtocolIndexable(item));
+const indexedWeaponTalents = weaponTalents.filter((item: any) => isWeaponTalentSlugIndexable(slugify(item.name)));
+const indexedSkillModCombos = skillModCombos.filter((item: any) => isSkillModSlugIndexable(slugify(item.name)));
 ---
 <BaseLayout noAds title="HTML Sitemap" description="A complete HTML sitemap of every build, guide, database entry, and news post on Resurgence Builds for easy navigation.">
   <div class="container section">
@@ -124,7 +134,7 @@ const tagSlugify = (tag: string) => tag.toLowerCase().replace(/\s+/g, '-');
 
       <h2>Database: OS Protocols</h2>
       <ul class="sitemap-list sitemap-list--wide">
-        {osProtocols.map((item: any) => (
+        {indexedOsProtocols.map((item: any) => (
           <li><a href={`/database/os-protocols/${slugify(item.name)}/`}>{item.name}</a></li>
         ))}
       </ul>
@@ -145,7 +155,7 @@ const tagSlugify = (tag: string) => tag.toLowerCase().replace(/\s+/g, '-');
 
       <h2>Database: Weapon Talents</h2>
       <ul class="sitemap-list sitemap-list--wide">
-        {weaponTalents.map((item: any) => (
+        {indexedWeaponTalents.map((item: any) => (
           <li><a href={`/database/weapon-talents/${slugify(item.name)}/`}>{item.name}</a></li>
         ))}
       </ul>
@@ -159,7 +169,7 @@ const tagSlugify = (tag: string) => tag.toLowerCase().replace(/\s+/g, '-');
 
       <h2>Database: Skill Mod Combos</h2>
       <ul class="sitemap-list sitemap-list--wide">
-        {skillModCombos.map((item: any) => (
+        {indexedSkillModCombos.map((item: any) => (
           <li><a href={`/database/skill-mod-combos/${slugify(item.name)}/`}>{item.name}</a></li>
         ))}
       </ul>

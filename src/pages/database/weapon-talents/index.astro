@@ -4,6 +4,7 @@ import weaponTalents from '../../../data/weapon-talents.json';
 import DbIcon from '../../../components/DbIcon.astro';
 import { verifiedPatch } from '../../../data/site-config';
 import talentSources from '../../../data/weapon-talent-sources.json';
+import { isWeaponTalentSlugIndexable } from '../../../utils/indexability.mjs';
 // All 69 talents were re-checked in the in-game Build-Making Database on 2026-10-28 (Season 2 Phase 2).
 const lastVerified = verifiedPatch();
 
@@ -31,19 +32,25 @@ const itemListLd = {
   name: 'The Division Resurgence Weapon Talents',
   description: description,
   numberOfItems: weaponTalents.length,
-  itemListElement: weaponTalents.map((item: any, i: number) => ({
-    '@type': 'ListItem',
-    position: i + 1,
-    url: `${Astro.url.origin}/database/weapon-talents/${toSlug(item.name)}/`,
-    item: {
-      '@type': 'Thing',
-      '@id': `${Astro.url.href}#item-${i}`,
-      name: item.name || item.talent || item.attribute || item.protocolName || 'Item',
-      description: item.description || item.talentDescription || item.effect || item.notes || `Details for ${item.name || item.talent || item.attribute || item.protocolName || 'item'}`,
-      url: `${Astro.url.origin}/database/weapon-talents/${toSlug(item.name)}/`,
-      subjectOf: { '@id': 'https://resurgencebuilds.com/#division-resurgence' }
-    }
-  })),
+  itemListElement: weaponTalents.map((item: any, i: number) => {
+    const slug = toSlug(item.name);
+    const itemUrl = isWeaponTalentSlugIndexable(slug)
+      ? `${Astro.url.origin}/database/weapon-talents/${slug}/`
+      : `${Astro.url.origin}/database/weapon-talents/#${slug}`;
+    return {
+      '@type': 'ListItem',
+      position: i + 1,
+      url: itemUrl,
+      item: {
+        '@type': 'Thing',
+        '@id': `${Astro.url.href}#item-${i}`,
+        name: item.name || item.talent || item.attribute || item.protocolName || 'Item',
+        description: item.description || item.talentDescription || item.effect || item.notes || `Details for ${item.name || item.talent || item.attribute || item.protocolName || 'item'}`,
+        url: itemUrl,
+        subjectOf: { '@id': 'https://resurgencebuilds.com/#division-resurgence' }
+      }
+    };
+  }),
 };
 ---
 
@@ -58,11 +65,15 @@ const itemListLd = {
   {faqs}
 >
   <div class="db-grid" id="talents-grid">
-    {weaponTalents.map((talent) => (
-      <a href={`/database/weapon-talents/${toSlug(talent.name)}/`} class="db-card-link">
+    {weaponTalents.map((talent) => {
+      const slug = toSlug(talent.name);
+      const indexed = isWeaponTalentSlugIndexable(slug);
+      const WrapTag = indexed ? 'a' : 'div';
+      return (
+      <WrapTag id={slug} href={indexed ? `/database/weapon-talents/${slug}/` : undefined} class="db-card-link">
         <article class="db-card">
           <div class="db-card__header talent-head">
-            <DbIcon id={`weapon-talents/${toSlug(talent.name)}`} size={52} />
+            <DbIcon id={`weapon-talents/${slug}`} size={52} />
             <h2 class="db-card__title">{talent.name}</h2>
           </div>
           
@@ -70,13 +81,14 @@ const itemListLd = {
             <div class="talent-desc">
               <p>{talent.description}</p>
             </div>
-            {sourceTalents[toSlug(talent.name)] && (
-              <p class="talent-rolls">Rolls on {sourceTalents[toSlug(talent.name)].weapons.length} weapons</p>
+            {sourceTalents[slug] && (
+              <p class="talent-rolls">Rolls on {sourceTalents[slug].weapons.length} weapons</p>
             )}
           </div>
         </article>
-      </a>
-    ))}
+      </WrapTag>
+      );
+    })}
   </div>
 </DatabaseLayout>
 

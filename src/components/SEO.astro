@@ -212,7 +212,6 @@ if (article) {
     publisher: { '@id': `${siteUrl}/#organization` },
     about: article.about ?? { '@id': `${siteUrl}/#division-resurgence` },
     inLanguage: lang === 'en' ? 'en-US' : lang,
-    ...(article.wordCount && { wordCount: article.wordCount }),
   };
 
   if (isPatchNote) {
@@ -223,8 +222,11 @@ if (article) {
   graph.push(articleNode);
 }
 
+const isNoindex = noindex || (!!robots && /noindex/i.test(robots));
+const cleanFaqText = (s: string) => s.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
+
 // 7. FAQs
-if (faqs.length > 0) {
+if (faqs.length > 0 && !isNoindex) {
   graph.push({
     '@type': 'FAQPage',
     '@id': `${canonicalURL}#faq`,
@@ -235,10 +237,10 @@ if (faqs.length > 0) {
     },
     mainEntity: faqs.map(faq => ({
       '@type': 'Question',
-      name: faq.question,
+      name: cleanFaqText(faq.question),
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer,
+        text: cleanFaqText(faq.answer),
       },
     })),
   });
@@ -312,4 +314,4 @@ const finalJsonLd = {
 <meta name="twitter:site" content="@ResurgenceBuild" />
 {article && <meta name="author" content={article.author} />}
 
-<script type="application/ld+json" set:html={JSON.stringify(finalJsonLd)} />
+{!isNoindex && <script type="application/ld+json" set:html={JSON.stringify(finalJsonLd)} />}

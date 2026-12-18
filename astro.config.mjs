@@ -12,6 +12,7 @@ import rehypeTableA11y from './scripts/rehype-table-a11y.mjs';
 import rehypeTableCards from './scripts/rehype-table-cards.mjs';
 import rehypePostFigures from './scripts/rehype-post-figures.mjs';
 import rehypeImgSize from 'rehype-img-size';
+import rehypeIndexableDbLinks from './scripts/rehype-indexable-db-links.mjs';
 import { getNoindexedDatabasePaths } from './src/utils/indexability.mjs';
 // Stable fallback date. Do NOT use new Date() here — it makes every URL look
 // modified on every deploy and creates noisy sitemap discovery hints.
@@ -182,6 +183,7 @@ export default defineConfig({
       rehypeTableA11y,
       rehypeTableCards,
       rehypePostFigures,
+      rehypeIndexableDbLinks,
       [rehypeImgSize, { dir: 'public' }]
     ]
   },

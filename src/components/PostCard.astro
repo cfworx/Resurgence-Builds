@@ -1,5 +1,5 @@
 ---
-import { tagHref, tagLabel } from '../utils/tag-href';
+import { tagLinkHref, tagLabel } from '../utils/tag-href';
 import { postImage, srcsetAttr, CARD_SIZES } from '../utils/post-images';
 
 export interface Props {
@@ -75,9 +75,12 @@ const creator = (author.match(/via\s+([^)]+)\)?\s*$/) || [])[1]?.trim();
       <p class="card__description">{description}</p>
       {showTags && tags.length > 0 && (
         <div class="post-card__tags">
-          {tags.slice(0, 4).map(tag => tagLinks
-            ? <a href={tagHref(tag)} class="tag" style="text-decoration:none;">{tagLabel(tag)}</a>
-            : <span class="tag">{tagLabel(tag)}</span>)}
+          {tags.slice(0, 4).map(tag => {
+            const link = tagLinks ? tagLinkHref(tag) : null;
+            return link
+              ? <a href={link} class="tag" style="text-decoration:none;">{tagLabel(tag)}</a>
+              : <span class="tag">{tagLabel(tag)}</span>;
+          })}
         </div>
       )}
     </div>
