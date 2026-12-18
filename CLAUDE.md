@@ -160,3 +160,18 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
 - When one file needs both a technical fix and new text, finish and commit the technical part first, then send the
   brief.
 - Cory can lift this rule for one task by saying so in plain words in that thread.
+
+## Site rulebook skills (owner, December 18, 2026)
+
+- To build or change this site (a page type, a template, pages generated from data, a funnel), use the `site-build` skill.
+  For an audit, or for fixes from an audit report, use the `site-audit` skill. Both follow the two rulebooks in the skill:
+  `references/rules.md` and `references/search-deranking-rulebook.md` (the search de-ranking rules; a new page passes its
+  pre-publish gate, section 4.4, and Cory's merge is the human review record, rule AI-01).
+- The Site Auditor agent audits this site once a month. Its reports are in
+  `~/OpenBot/Shared/audits/resurgence/<date>/` (`site-audit.md`, `site-check-report.json`, and `t3-fix-plan.md` after Cory
+  approved fixes). For Phase 2, start from that folder and copy it to `audits/<date>/` in this repo, as the skill says.
+- "Who writes the words" still holds. When a skill calls for new or rewritten reader-facing text, send a brief to Gemini
+  with `siteops.py ask` and quote the rule IDs. Claude does the code, templates, config, redirects and guardrails.
+- Do not push or deploy without Cory's go-ahead. The guardrail files (`scripts/check-site.mjs`, `scripts/deranking-check.mjs`,
+  `site-check.config.json`, `RULES.md`, `GATES.md`, the `package.json` wiring) change only in a T3 Code session with Cory, never in
+  an agent pull request.
