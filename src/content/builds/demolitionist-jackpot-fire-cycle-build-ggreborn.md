@@ -302,6 +302,28 @@ On his AMP24 card, **Minion Training II** reads +50% Skill Critical Hit Damage f
 
 Those DPS figures are the in-game stat sheet readout, not a timed mission comparison, and Collateral Damage's 4800% Engineering proc does not show up as Skill Critical Chance on the sheet.
 
+## ALMERDA's Pressing Matter Variant
+
+In [BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0](https://youtu.be/zJfuz5jUvUE?t=780), **ALMERDA** runs the same four-piece Jackpot and two-piece Mechanical Expert core (putting Mechanical Expert on the backpack and gloves, with Deep Focus on the body armor and Brainstorm on the backpack) and solos the Elite Mission Challenge version of Take The Castle (19.2k recommended Power) at 27.40k Power Score in his run. Three swaps separate his setup from GGReborn's December 10 list:
+
+- **OS Protocol:** **[Pressing Matter](/database/os-protocols/pressing-matter/)** (level 50 Superior, 5-star: +24.00% Skill Intensity, +358 Engineering, +286 Skill Damage, +9,402 Health and +20% Skill Cooldown Recovery) instead of Collateral Damage, trading the burst proc for Skill Intensity and cooldown recovery.
+- **Explosive Seeker Mine combo:** **[Area Denial](/database/skill-mod-combos/area-denial/)** (3/3) in place of Cooling Device. Area Denial adds Explosive Seeker Mine Radius and extends active Artillery Turret duration on Seeker Mine hits, stacking with Field Mortar's turret duration bonus on the M32A1 Grenade Launcher.
+- **Weapons:** a level 50 T2 **[AUG A3 Para XS](/database/weapons/aug-a3-para-xs/)** (725 RPM, 39-round magazine, +18.9% Weapon Critical Hit Damage) alongside the level 50 T2 **First Wave Vector 45 ACP** (+16.52% Skill Critical Damage, +7.98% Skill Intensity), carrying two SMGs instead of the Lightweight M4.
+
+ALMERDA's stat sheet in his run reads **27.40k Power Score**, **2.02k Engineering** (301 Firepower, 477 Toughness), **1.15m Sheet DPS**, 11,206 Armor and 151,351 Health:
+
+| Attribute | ALMERDA's sheet |
+|---|---|
+| Skill Critical Chance | 50.89% |
+| Skill Critical Damage | 178.99% |
+| Skill Intensity | 55.31% |
+| Skill Multi-Shot Chance | 31.46% |
+| Signature Ability Charge Efficiency | 30.96% |
+| Damage to Elites | 23.15% |
+| Skill Duration | 21.10% |
+| Skill Radius | 12.00% |
+| Skill Cooldown Recovery | -3.08% |
+
 ## Swaps
 
 - **No Lightweight M4:** the only other assault rifle that rolls both In Sync and Revitalize is the Classic FAL. Outside assault rifles, the PPSH-41, Copperhead and PP-19 (SMGs) and the PKM, Stoner LAMG, MG5 and Black Market RPK-74 E (LMGs) roll both too.
@@ -315,6 +337,7 @@ The Open in Build Planner button at the top loads his December 10 gear, sets, ta
 
 ## Sources
 
+- [ALMERDA: BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0 (YouTube)](https://youtu.be/zJfuz5jUvUE?t=780), the Pressing Matter variant: Take The Castle Elite Mission Challenge lobby at [0:05](https://youtu.be/zJfuz5jUvUE?t=5), loadout overview at [13:00](https://youtu.be/zJfuz5jUvUE?t=780), Attributes panel from [13:05](https://youtu.be/zJfuz5jUvUE?t=785) to [13:15](https://youtu.be/zJfuz5jUvUE?t=795), Field Mortar at [13:25](https://youtu.be/zJfuz5jUvUE?t=805), Area Denial at [13:40](https://youtu.be/zJfuz5jUvUE?t=820), Pressing Matter at [13:50](https://youtu.be/zJfuz5jUvUE?t=830), weapons at [13:55](https://youtu.be/zJfuz5jUvUE?t=835) and [14:05](https://youtu.be/zJfuz5jUvUE?t=845), and gear pieces from [14:20](https://youtu.be/zJfuz5jUvUE?t=860) to [14:45](https://youtu.be/zJfuz5jUvUE?t=885).
 - [GGReborn: Did I Find THE BEST Demolitionist Build? (YouTube)](https://youtu.be/HXw72y6Fqp8), the Rampart vs. Collateral Damage variant: Rampart card at [0:40](https://youtu.be/HXw72y6Fqp8?t=40), Collateral Damage at [0:45](https://youtu.be/HXw72y6Fqp8?t=45), weapons from [2:25](https://youtu.be/HXw72y6Fqp8?t=145), Torrential Downpour II at [3:05](https://youtu.be/HXw72y6Fqp8?t=185), Minion Training II on the AMP24 at [4:25](https://youtu.be/HXw72y6Fqp8?t=265), and the two stat screens at [5:45](https://youtu.be/HXw72y6Fqp8?t=345) and [6:05](https://youtu.be/HXw72y6Fqp8?t=365).
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), read frame by frame from the video file. Loadout at 0:05, skills at 0:10 to 0:50, the OS Protocol at 0:58, the M4 at 1:02 and the Vector at 1:20, gear at 1:40 to 3:10, skill mods at 3:12 to 3:33, Attributes at 3:38, the Playlist lobby at 3:54 and the end screen at 11:10.
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), the Fire Cycle version: loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
