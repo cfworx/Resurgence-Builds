@@ -28,9 +28,22 @@ own yet. Link it both ways with the pages named in its notes.
    (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
    attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
    Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
+5. `ready` **Best body armor and backpack talents** (guide). Count all 26 builds' body armor and backpack talents
+   against `src/data/body-armor-talents.json` and `src/data/backpack-talents.json`, showing which talents lead for
+   skill, gun and tank loadouts and which Armory pieces roll them. Link both ways with `/builds/`,
+   `/database/body-armor-talents/` and `/database/backpack-talents/`.
+6. `ready` **Best skill mod combos** (guide). Count which skill mod combos the 26 builds run against
+   `src/data/skill-mod-combos.json`, broken down by specialization and 3/3 activation thresholds. Link both ways with
+   `/builds/` and `/database/skill-mod-combos/`.
+7. `ready` **Classified Ops Pass guide (Winter Blossom)** (guide). Explain the post-Winter Blossom pass revamp from
+   official Help Center article 2590 and the Winter Blossom patch notes: permanent non-expiring passes, the 25,000
+   Pass XP storage cap, free vs premium tracks (Deadlock at free level 25 / premium level 5), and how previous passes
+   carry each exotic. Link both ways with `/patch-notes/winter-blossom-update/` and `/guides/division-resurgence-exotic-weapons-list-2026/`.
 
 ## Done
 
+- 2026-12-19: Best gear sets, what the 26 builds wear (morning run):
+  https://resurgencebuilds.com/guides/division-resurgence-best-gear-sets/
 - 2026-12-17: Best weapons, what the 26 builds run (morning run):
   https://resurgencebuilds.com/guides/division-resurgence-best-weapons/
 - 2026-12-14: Encrypted Data and the Encrypted Store guide (morning run, done by hand after the scheduled run hit a usage limit):
