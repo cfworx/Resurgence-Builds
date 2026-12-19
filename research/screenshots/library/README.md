@@ -29,7 +29,7 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `story-trailer-fence-child.webp` | `WtdLpIB02Xc` | 1:44.5 | A child slipping through a cut chain-link fence, helped by a man in a red beanie, teal backlight (story trailer). | |
 | `story-trailer-red-stage-flashlights.webp` | `WtdLpIB02Xc` | 1:49.1 | Armed figures with flashlights in a red-lit yard, a child among them (story trailer). | |
 | `story-trailer-agent-rifle-embers.webp` | `WtdLpIB02Xc` | 1:58.3 | An agent with a rifle standing in orange embers, the Division watch lit (story trailer, just before the "We swore an oath" text). | Best weapons guide (featured image, December 17, 2026) |
-| `dark-zone-pve-gas-masks-close-up.webp` | `WtdLpIB02Xc` | 2:37.8 | Two agents in gas masks moving through a snowy street, close up (Dark Zone PvE trailer; letterbox bars removed, 1920 x 824). | |
+| `dark-zone-pve-gas-masks-close-up.webp` | `WtdLpIB02Xc` | 2:37.8 | Two agents in gas masks moving through a snowy street, close up (Dark Zone PvE trailer; letterbox bars removed, 1920 x 824). | Best gear sets guide (featured image, December 19, 2026) |
 | `dark-zone-pve-snowy-street-run.webp` | `WtdLpIB02Xc` | 2:54.0 | Agents running down a snowy, fire-lit street at night (Dark Zone PvE trailer, 1920 x 824). | |
 | `dark-zone-pve-warning-virus-searchlights.webp` | `WtdLpIB02Xc` | 3:02.0 | Searchlights and a "WARNING VIRUS" sign over a Dark Zone checkpoint in falling snow (Dark Zone PvE trailer, 1920 x 824). | |
 | `dark-zone-pve-agent-aims-between-two.webp` | `WtdLpIB02Xc` | 3:10.8 | An agent aims straight at the camera between two agents in the foreground, heavy snow (Dark Zone PvE trailer, 1920 x 824). | |

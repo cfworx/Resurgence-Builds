@@ -162,7 +162,7 @@ Each class has its own page with skills and builds: start from [which specializa
 
 Sixteen of the 26 builds are from Season 2 Phase 2 or the Winter Blossom update; ten are older. In the sixteen newer ones the top of the list barely moves: Double Barrel Shotgun 4, Lightweight M4 4, First Wave Vector 45 ACP 3, Scorpio 3, then the Vector 45 ACP, PKM, Military MK46 and Modified USC on 2 each. The Warlord drops out entirely. The newest is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), recorded after the Winter Blossom buff, and it runs the same pair as his Tactical Pharma: a Lightweight M4 and a First Wave Vector.
 
-Full loadouts for all 26 builds are on the [builds page](/builds/), with player rankings on the [tier list](/tier-list/) and stats and talent pools in the [weapons database](/database/weapons/).
+Full loadouts for all 26 builds are on the [builds page](/builds/), with player rankings on the [tier list](/tier-list/), stats and talent pools in the [weapons database](/database/weapons/), and the gear sets they wear counted in [best gear sets](/guides/division-resurgence-best-gear-sets/).
 
 ## Sources
 
