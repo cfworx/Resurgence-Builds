@@ -1,5 +1,5 @@
+param([string]$docPath = (Join-Path $PSScriptRoot "..\game_knowledge\game_knowledge.docx"))  # pass -docPath to use another file
 # Append Build Authoring Rules to game_knowledge.docx via Word COM
-$docPath = "C:\Users\cfwor\OneDrive\Documents\projects\resurgence-builds\game_knowledge\game_knowledge.docx"
 
 $word = New-Object -ComObject Word.Application
 $word.Visible = $false
