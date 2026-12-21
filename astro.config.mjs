@@ -178,7 +178,7 @@ export default defineConfig({
     },
     rehypePlugins: [
       [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
-      rehypeAffiliateLinks,
+      [rehypeAffiliateLinks, { rel: ['sponsored', 'nofollow', 'noopener'] }],
       rehypeCallouts,
       rehypeTableA11y,
       rehypeTableCards,
