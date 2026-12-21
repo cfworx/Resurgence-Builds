@@ -181,7 +181,7 @@ export default defineConfig({
     },
     rehypePlugins: [
       [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
-      [rehypeAffiliateLinks, { rel: ['sponsored', 'nofollow', 'noopener'] }],
+      [rehypeAffiliateLinks, { rel: ['sponsored', 'nofollow', 'noopener'], disclosure: 'As an Amazon Associate I earn from qualifying purchases.' }],
       rehypeCallouts,
       rehypeTableA11y,
       rehypeTableCards,

@@ -75,8 +75,8 @@ const sponsorLine = sp && (
 
   {buy.length > 0 && (
     <div class="pbox__buy">
-      {otherPaid.length > 0 && <p class="pbox__note">{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
-      {hasAmazon && <p class="pbox__note">The Amazon button is a paid link. {AMAZON_DISCLOSURE} It costs you nothing extra.</p>}
+      {otherPaid.length > 0 && <p class="pbox__note" data-disclosure>{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
+      {hasAmazon && <p class="pbox__note" data-disclosure>The Amazon button is a paid link. {AMAZON_DISCLOSURE} It costs you nothing extra.</p>}
       <div class="pbox__btns">
         {buy.map((b) => isAmazon(b.href) || b.paid
           ? <a class="pbox__btn pbox__btn--main" href={b.href} target="_blank" rel="sponsored nofollow noopener">{b.label}</a>
