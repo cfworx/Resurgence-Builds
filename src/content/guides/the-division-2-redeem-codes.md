@@ -3,6 +3,7 @@ title: "The Division 2 Redeem Codes: What Is Real and What Is Free (2026)"
 category: "General"
 publishDate: 2026-11-16
 lastUpdated: 2026-11-16
+reviewed: 2026-12-21
 tags: ["The Division 2", "Codes", "Twitch Drops", "Cross-Game Rewards"]
 description: "The Division 2 has an official code site but no public list of free codes. Where codes are redeemed, the codes other sites list and whether they hold up, and what a Division 2 player can claim free right now, including the Resurgence rewards."
 author: "RapidF5"
@@ -12,7 +13,7 @@ shareTitle: "Division 2 codes, without the filler"
 shareText: "The Division 2 has a real code site and no public code list. Here is what is actually free right now."
 faqs:
   - question: "Are there any free The Division 2 redeem codes right now?"
-    answer: "Not as a public list, as of December 7, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
+    answer: "Not as a public list, as of December 21, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Polar Light winter event and its Twitch Drops, the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
   - question: "Where do I redeem a code for The Division 2?"
     answer: "On Ubisoft's official code site for the game, redeem.ubisoft.com/thedivision2. Log in with your Ubisoft account, type the code and submit it. Ubisoft says the content is available the next time you start the game. The site covers PC, PlayStation and Xbox."
   - question: "What does a The Division 2 code look like?"
@@ -23,6 +24,8 @@ faqs:
     answer: "Launch both games at least once on the same Ubisoft account, then log in to Ubisoft Connect, open the Rewards section and choose the rewards. Ubisoft lists the Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost for The Division 2."
 sources:
   - '<a href="https://redeem.ubisoft.com/thedivision2/" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2 code redemption site</a>, read November 16, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/5ypyDvJjg2dV5jYquXHtty/the-division-2-polar-light-event-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Polar Light Event Twitch Drops</a>, December 17, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md/tuy8s41-polar-light-event-central-park-updates-more" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S4.1] Polar Light Event, Central Park Updates &amp; More</a>, December 15, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3PTrbamgqs4rzoxSJ3bKQd/the-division-2-spearfall" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Spearfall</a>, November 25, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/2d5HeiKrddY3JbjYT9QAGF/the-division-2-spearfall-season-launch-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: Spearfall Season Launch Twitch Drops</a>, November 26, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/5jeY7kzIeBLvfHja0iBIuX/the-division-2-echoes-of-central-park-event-pass-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: Echoes of Central Park Event Pass Twitch Drops</a>, November 10, 2026'
@@ -36,7 +39,7 @@ sources:
 > [!INFO]
 > This page is about **The Division 2** on PC, PlayStation and Xbox. For the mobile and PC game this site covers, see [The Division Resurgence codes](/guides/division-resurgence-codes/).
 
-**Checked December 7, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the new Spearfall season (its free Season Pass track and a login reward), referrals and the rewards for also playing The Division Resurgence.
+**Checked December 21, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the Polar Light winter event and its Twitch Drops, the Spearfall Season Pass free track, Veteran Rewards, referrals and the rewards for also playing The Division Resurgence.
 
 ## Where codes are redeemed
 
@@ -61,12 +64,14 @@ A page that promises "active codes" for The Division 2 every month is filling sp
 
 | What | When | What you get | How |
 |---|---|---|---|
+| Polar Light Twitch Drops | December 17 to December 24, 2026 | Polar 1 Arm Patch (30 min), Legacy Twitch Drops Cache (1 hr), Polar 2 Arm Patch (2 hr), Exotic Cache (3 hr), Polar Light Weapon Skin (4 hr) | Link Twitch and Ubisoft Connect, watch drop-enabled streams from partnered creators, claim on Twitch and log in |
+| Polar Light Event (TUY8S4.1) | December 17, 2026 to January 7, 2027 | Cold Weave login reward (in-game mailbox), free access to Warlords of New York for the event, Polar Keys for Haven Event Vendor caches (Apparel, Gear and Community), Drífa's mask, Jökull's Arm Patch, and four Treasury Caches from event bounties | Log in anytime during the event for Cold Weave; play in Lower Manhattan with a Level 40 character |
 | Spearfall Season Pass, free track | The Spearfall season, from November 26, 2026 | 3 Arm Patches, White Tusk Turret Skill VFX, Stymphalian Outfit, Forward Observer Exotic Mask, the August Exotic Weapon, Convergent Universal Weapon Skin, 2 Named Weapons, 4 Named Gear Items, 2 Exotic Caches, 18 Spearfall Caches, 3 Named Item Caches | Earned by leveling the season's pass; the premium track costs 1,000 Premium Credits |
 | Veteran Rewards | November 26, 2026 to January 6, 2027 | The Quartermaster Rifle, plus weapon skins that depend on when you first played | Log in while the event runs |
 | Friend Referral | Ongoing | Cyclops Outfit for the first friend, Esprit de Corps Outfit for the second | Get your link on Ubisoft's [referral site](https://referral.ubisoft.com/the-division-2-referral/); each friend has to play at least 2 hours |
 | Cross-game rewards | Since March 31, 2026, "for a limited time" | Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost | See the next section |
 
-The Spearfall Twitch Drops ran from November 26 to December 3 and have ended. Before them, Ubisoft ran drops campaigns on October 15 to 22, November 3 to 10 and November 10 to 17, one with each recent event or release, so expect the next one with the next event. The Spearfall season also runs two boosts that are not rewards but help the grind: double Proficiency XP until December 1, then Redline Overdrive (critical hit and magazine bonuses) from December 1 to 8. The dates above are from Ubisoft's own posts, linked under Sources.
+Title Update Y8S4.1 also runs three scheduled multiplier weeks around the winter event: Optimization Surge (double Optimization Material drops) from December 15 to 22, SHD XP Boost (3x SHD XP) from December 22 to 29, and Tech Overdrive (+3 Skill Tiers, +50% Skill Damage, +50% Skill Duration, +25% Skill Health and +25% Skill Haste) from December 29 to January 5. The dates and rewards above come from Ubisoft's own posts, linked under Sources.
 
 ## The rewards for playing both Division games
 
