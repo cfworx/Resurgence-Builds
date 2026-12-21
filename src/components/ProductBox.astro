@@ -1,8 +1,9 @@
 ---
 // The box at the top of a review: what the thing is, that we own it, the facts, who it suits, where to buy.
 // Data: the `product` block in the review's frontmatter (src/content.config.ts).
-// Amazon buttons are affiliate links, so they carry rel="sponsored" and the Associates sentence sits under them
-// (scripts/audit-indexation.mjs checks both). No price is ever shown next to an Amazon button: Amazon's rules.
+// Amazon buttons are affiliate links, so they carry rel="sponsored nofollow" and the Associates sentence comes before
+// them (CLAUDE.md: one disclosure per page, before the first affiliate link). scripts/audit-indexation.mjs checks both.
+// No price is ever shown next to an Amazon button: Amazon's rules.
 import { AMAZON_DISCLOSURE } from '../data/site-config';
 
 interface Props {
@@ -74,14 +75,14 @@ const sponsorLine = sp && (
 
   {buy.length > 0 && (
     <div class="pbox__buy">
+      {otherPaid.length > 0 && <p class="pbox__note">{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
+      {hasAmazon && <p class="pbox__note">The Amazon button is a paid link. {AMAZON_DISCLOSURE} It costs you nothing extra.</p>}
       <div class="pbox__btns">
         {buy.map((b) => isAmazon(b.href) || b.paid
-          ? <a class="pbox__btn pbox__btn--main" href={b.href} target="_blank" rel="sponsored noopener">{b.label}</a>
+          ? <a class="pbox__btn pbox__btn--main" href={b.href} target="_blank" rel="sponsored nofollow noopener">{b.label}</a>
           : <a class="pbox__btn" href={b.href} target="_blank" rel="noopener noreferrer">{b.label}</a>)}
       </div>
       {product.buyNote && <p class="pbox__note">{product.buyNote}</p>}
-      {otherPaid.length > 0 && <p class="pbox__note">{otherPaid.map((b) => b.label).join(' and ')} {otherPaid.length > 1 ? 'are paid links' : 'is a paid link'}: buy through {otherPaid.length > 1 ? 'one' : 'it'} and we earn a commission, at no extra cost to you.</p>}
-      {hasAmazon && <p class="pbox__note">The Amazon button is a paid link. {AMAZON_DISCLOSURE} It costs you nothing extra.</p>}
     </div>
   )}
 </section>
@@ -128,6 +129,7 @@ const sponsorLine = sp && (
 
   .pbox__buy { margin-top: var(--sp-5); }
   .pbox__btns { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+  .pbox__note + .pbox__btns { margin-top: var(--sp-3); }
   .pbox__btn {
     display: inline-flex; align-items: center; justify-content: center; min-height: var(--control-lg);
     padding: 0 var(--sp-5); border-radius: var(--radius-sm); border: 1px solid var(--line-strong);
