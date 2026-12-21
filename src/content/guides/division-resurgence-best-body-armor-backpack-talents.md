@@ -4,37 +4,37 @@ category: "General"
 publishDate: 2026-12-21
 lastUpdated: 2026-12-21T14:00:00Z
 tags: ["body armor talents", "backpack talents", "gear talents", "builds", "loadouts", "Winter Blossom"]
-description: "The body armor and backpack talents Division Resurgence builds run: 26 builds counted across all 50 talents, with the Armory pieces that roll them."
+description: "The body armor and backpack talents on our 26 Division Resurgence build sheets across all 50 talents, plus the Armory pieces that roll them."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-1200.webp"
 imageAlt: "Two Division Resurgence agents in foreground tactical backpacks facing a third agent in body armor and a green pack aiming down a snowy Dark Zone street"
-shareTitle: "Which gear talents the 26 builds run"
-shareText: "We counted all 26 Division Resurgence builds against all 50 chest and backpack talents. Suppressive Fire, Glass Cannon and Unflinching tie on chest; Brainstorm leads on backpack."
+shareTitle: "Which gear talents our 26 build sheets list"
+shareText: "We counted all 26 Division Resurgence build sheets against all 50 chest and backpack talents. Suppressive Fire, Glass Cannon and Unflinching tie on chest; Brainstorm leads on backpack."
 faqs:
   - question: "What is the best body armor talent in Division Resurgence?"
-    answer: "Three talents tie at 4 builds each across the 26 loadouts on this site, one per archetype: Suppressive Fire for Vanguard gun builds (+18% Magazine Size, stacking Rate of Fire on reload), Unflinching for Bulwark tanks (70% chance on taking damage to restore 300% Toughness), and Glass Cannon (+20% Damage, -10% Damage Reduction) for high-risk DPS. Among the 16 newer Season 2 Phase 2 and Winter Blossom builds, Suppressive Fire leads with 4 builds and Deep Focus sits second with 3."
+    answer: "Three talents tie at 4 build sheets each across the 26 loadouts on this site, one per archetype: Suppressive Fire for Vanguard gun builds (+18% Magazine Size, stacking Rate of Fire on reload), Unflinching for Bulwark tanks (70% chance on taking damage to restore 300% Toughness), and Glass Cannon (+20% Damage, -10% Damage Reduction) for high-risk DPS (including RogueMadras's sheet, which lists his recommended Glass Cannon rather than the Energize II he was running). Among the 16 newer Season 2 Phase 2 and Winter Blossom build sheets, Suppressive Fire leads with 4 and Deep Focus sits second with 3."
   - question: "What is the best backpack talent in Division Resurgence?"
-    answer: "Brainstorm leads with 5 of the 25 builds that name a backpack talent (+15% Skill Duration, plus another +15% within 20 meters of an ally). Inspiration (+30% Rate of Fire while skills are deployed) and Rock Solid (+15% Damage Reduction for 3 seconds on receiving healing) tie for second at 4 builds each."
+    answer: "Across the 25 build sheets on this site that name a backpack talent, Brainstorm leads with 5 (+15% Skill Duration, plus another +15% within 20 meters of an ally), ahead of Inspiration (+30% Rate of Fire while skills are deployed) and Rock Solid (+15% Damage Reduction for 3 seconds on receiving healing) at 4 each. That 5-to-4 edge includes our Brainstorm swap on AgentHuntzman's Vanguard Support sheet, where his video showed Intense Performance II."
   - question: "Why did my chest piece never roll Suppressive Fire or Deep Focus?"
     answer: "Because no single piece can roll all 25 talents. Every body armor and backpack in the game rolls 12 of its slot's 25 talents, and each piece also carries a fixed list of gear sets. For example, Suppressive Fire rolls on only 5 of the 12 body armors (including X-TREYME Pro Ribcage and Big Drum Body Armor), and never on Chatzatz Chest or Ops Armor."
   - question: "Is Glass Cannon still worth running in Winter Blossom?"
-    answer: "Only if your dodging is better than your internet connection. Glass Cannon appears in 4 builds total, but 3 of those are older pre-Phase 2 loadouts. In the 16 newer Season 2 Phase 2 and Winter Blossom builds, skill players lean toward Deep Focus (3 builds) for longer turret, mortar and poison uptime without the -10% Damage Reduction penalty."
+    answer: "Only if your dodging is better than your internet connection. Glass Cannon appears on 4 build sheets total (including RogueMadras's recommended pick, though he was running Energize II), and 3 of those are older pre-Phase 2 loadouts. Across the 16 newer Season 2 Phase 2 and Winter Blossom build sheets, skill players lean toward Deep Focus (3) for longer turret, mortar and poison uptime without the -10% Damage Reduction penalty."
   - question: "What is the best chest and backpack talent combo for tanks?"
-    answer: "Unflinching on body armor paired with Rock Solid on the backpack. Three of the site's four tank and tank-medic builds run that exact pair, and both talents roll on the T2 tank pieces (Big Drum Body Armor and Roamer Pack Sow) that carry Healing Elites, Self-Propelled Shield and Fearless Warrior."
+    answer: "Unflinching on body armor paired with Rock Solid on the backpack. Three of the site's four tank and tank-medic build sheets list that exact pair, and both talents roll on the T2 tank pieces (Big Drum Body Armor and Roamer Pack Sow) that carry Healing Elites, Self-Propelled Shield and Fearless Warrior."
 ---
 
-Every build on this site fills one body armor talent slot (26 of 26 named) and one backpack talent slot (25 of 26 named; Tampishach's Tech Aegis leaves the backpack as a placeholder). The tables below count what those named loadouts actually equip against all 50 gear talents in the in-game Build-Making Database.
+This tally counts the talents listed on this site's 26 build sheets against all 50 gear talents in the in-game Build-Making Database: 26 of 26 sheets name a body armor talent and 25 of 26 name a backpack talent (Tampishach's Tech Aegis leaves the backpack as a placeholder). Two build sheets differ from what the creator was wearing in their video: [AgentHuntzman's Vanguard Support](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/) lists our Brainstorm swap where his video showed Intense Performance II, and [RogueMadras's 800k DPS Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) lists his recommended Glass Cannon where he was running Energize II.
 
 > [!INFO] The short version
-> - **Top body armor talents (all 26 builds):** [Glass Cannon](/database/body-armor-talents/#glass-cannon), [Suppressive Fire](/database/body-armor-talents/#suppressive-fire) and [Unflinching](/database/body-armor-talents/#unflinching) tie at 4 builds each, followed by [Deep Focus](/database/body-armor-talents/#deep-focus) and [Injured Concealment](/database/body-armor-talents/#injured-concealment) at 3 each.
-> - **Top backpack talents (25 named):** [Brainstorm](/database/backpack-talents/#brainstorm) leads with 5 builds, ahead of [Inspiration](/database/backpack-talents/#inspiration) (4) and [Rock Solid](/database/backpack-talents/#rock-solid) (4).
-> - **Most common pairing:** Unflinching + Rock Solid (3 builds), followed by Deep Focus + Brainstorm, Glass Cannon + Prime Engineer and Suppressive Fire + Emergency Measures (2 each).
-> - **Current patch shift (16 Season 2 Phase 2 / Winter Blossom builds):** Suppressive Fire (4) and Deep Focus (3) lead on chest; Brainstorm (4) and Inspiration (3) lead on backpack.
-> - **Unused talents:** 12 of the 25 body armor talents and 14 of the 25 backpack talents sit at 0 builds.
+> - **Top body armor talents (all 26 build sheets):** [Glass Cannon](/database/body-armor-talents/#glass-cannon), [Suppressive Fire](/database/body-armor-talents/#suppressive-fire) and [Unflinching](/database/body-armor-talents/#unflinching) tie at 4 sheets each (counting RogueMadras's recommended Glass Cannon, though he was running Energize II), followed by [Deep Focus](/database/body-armor-talents/#deep-focus) and [Injured Concealment](/database/body-armor-talents/#injured-concealment) at 3 each.
+> - **Top backpack talents (25 named sheets):** [Brainstorm](/database/backpack-talents/#brainstorm) leads at 5 sheets (including our Brainstorm swap on AgentHuntzman's build, where he wore Intense Performance II), ahead of [Inspiration](/database/backpack-talents/#inspiration) (4) and [Rock Solid](/database/backpack-talents/#rock-solid) (4).
+> - **Most common pairing:** Unflinching + Rock Solid (3 sheets), followed by Deep Focus + Brainstorm, Glass Cannon + Prime Engineer and Suppressive Fire + Emergency Measures (2 each).
+> - **Current patch shift (16 Season 2 Phase 2 / Winter Blossom build sheets):** Suppressive Fire (4) and Deep Focus (3) lead on chest; Brainstorm (4) and Inspiration (3) lead on backpack.
+> - **Unused talents:** 12 of the 25 body armor talents (including Energize, since RogueMadras's sheet uses his recommended Glass Cannon) and 14 of the 25 backpack talents sit at 0 build sheets.
 
 ## Most-used body armor talents
 
-Twenty of the 26 builds come from named creators; six are our own designs. All rank I tooltip values and Armory piece roll lists come from the in-game Build-Making Database (rank II rolls scale roughly 1.4x higher on screen).
+Twenty of the 26 build sheets adapt named creators' loadouts; six are our own designs. All rank I tooltip values and Armory piece roll lists come from the in-game Build-Making Database (rank II rolls scale roughly 1.4x higher on screen).
 
 | Body Armor Talent | Builds (of 26) | Rank I effect | Rolls on (of 12 chests) |
 |---|---|---|---|
@@ -52,11 +52,11 @@ Twenty of the 26 builds come from named creators; six are our own designs. All r
 | [Territory Expansion](/database/body-armor-talents/#territory-expansion) | **1** | +30% Skill Radius at full Health | 6 pieces (incl. Ops Armor, X-TREYME Pro Ribcage) |
 | [Toymaker](/database/body-armor-talents/#toymaker) | **1** | +15% Skill Multi-shot Chance with no enemy within 20m | 5 pieces (incl. Ops Armor, "Big Drum" Body Armor) |
 
-Twelve body armor talents have zero builds: Battlelust, Boosted Shield, Defensive Charge, Emergency Retreat, Energize, Energy Drink, Instant Triage, Nothing to Lose, Recycling, Rescue Signal, Second Wind and Suppression Rescue.
+Twelve body armor talents appear on zero build sheets: Battlelust, Boosted Shield, Defensive Charge, Emergency Retreat, Energize (RogueMadras was running Energize II in his video, though his build sheet lists his recommended Glass Cannon), Energy Drink, Instant Triage, Nothing to Lose, Recycling, Rescue Signal, Second Wind and Suppression Rescue.
 
 ## Most-used backpack talents
 
-Twenty-five builds name a backpack talent. One older build ([Tampishach's Tech Aegis](/builds/tech-aegis-engineering-build-tampishach/)) keeps a Mountain Hiking Pack placeholder for its set bonus without a named talent on screen.
+Twenty-five build sheets name a backpack talent. One older build ([Tampishach's Tech Aegis](/builds/tech-aegis-engineering-build-tampishach/)) keeps a Mountain Hiking Pack placeholder for its set bonus without a named talent on screen.
 
 | Backpack Talent | Builds (of 25) | Rank I effect | Rolls on (of 12 backpacks) |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Twenty-five builds name a backpack talent. One older build ([Tampishach's Tech A
 | [Overwatch](/database/backpack-talents/#overwatch) | **1** | +15% Skill Damage behind cover for at least 3s | 5 pieces (incl. Ziba Low Profile Pack, All Hazards Nitro Backpack) |
 | [Siege](/database/backpack-talents/#siege) | **1** | Extra Health equal to 37.50% Max Health for 15s when 2 enemies are within 20m (30s CD) | 6 pieces (incl. Mountain Hiking Pack, Trekking Elite Pack) |
 
-Fourteen backpack talents have zero builds: Combat Inspiration, Defense Enhancement, Double-edged Bullet, Electrical Protection, Explosive Burst, Explosive Fury, Injured Taunt, Meditation, Open Fire, Painkillers, Rescue Protection, Simple Pleasures, Street Fighter and Unstoppable.
+Fourteen backpack talents appear on zero build sheets: Combat Inspiration, Defense Enhancement, Double-edged Bullet, Electrical Protection, Explosive Burst, Explosive Fury, Injured Taunt, Meditation, Open Fire, Painkillers, Rescue Protection, Simple Pleasures, Street Fighter and Unstoppable.
 
 ## Best talents by playstyle
 
@@ -81,7 +81,7 @@ Fourteen backpack talents have zero builds: Combat Inspiration, Defense Enhancem
 Skill loadouts split into two camps: uptime and raw burst.
 
 - **Uptime (Deep Focus + Brainstorm):** [GGReborn's Winter Blossom Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) and [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) stack +28% Skill Duration from Deep Focus with +15% to +30% from Brainstorm so turrets, seekers and corrosive clouds stay active longer without giving up Damage Reduction. [Demø2x's Triple Threat Aegis](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/) also picks Deep Focus on chest and pairs it with Minion Training for +36% Skill Critical Hit Damage on skill crit kills.
-- **Raw burst (Glass Cannon + Prime Engineer or Minion Training):** [LtFoe's Double Agent Tech Op](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) and [RogueMadras's 800k DPS Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) pair Glass Cannon (+20% Damage) with Prime Engineer (+22.50% Engineering at full Health). [GGReborn's Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) pairs Glass Cannon with Minion Training instead.
+- **Raw burst (Glass Cannon + Prime Engineer or Minion Training):** [LtFoe's Double Agent Tech Op](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) pairs Glass Cannon (+20% Damage) with Prime Engineer (+22.50% Engineering at full Health). [RogueMadras's 800k DPS Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) also lists that pair on its sheet because he recommends Glass Cannon as the best chest option, though he was running Energize II in his video. [GGReborn's Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) pairs Glass Cannon with Minion Training instead.
 - **Radius stacking (Intense Performance):** [PVE Enjoyer's Glass Cannon Demolitionist](/builds/demolitionist-glass-cannon-build-pveenjoyer/) and our [Noise Complaint Demolitionist](/builds/noise-complaint-skill-radius-demolitionist-build/) both run Intense Performance (+33% Skill Radius) to blanket choke points with blast skills.
 
 ### Gun DPS builds: Suppressive Fire + Inspiration or Emergency Measures
@@ -97,11 +97,11 @@ On the backpack, gun builds pick between fire rate and a cheat-death safety net:
 
 Every single Bulwark build on the site (4 of 4) runs **Unflinching** on chest: [Banjru's Bulwark Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/), [TikTokAndy's Unflinching Bulwark Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/), [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) and [Saiynergy's Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/). Three of the four pair it with **Rock Solid** on the backpack so every self-heal or team heal adds +15% Damage Reduction for 3 seconds (+20% at rank II, per TikTokAndy's Roamer Pack "Sow" copies). [Nadie's Muscular Nurse](/builds/muscular-nurse-combat-medicine-build-nadie/) runs Rock Solid with **Hypervigilant** on chest instead to stack even more healing-triggered Damage Reduction.
 
-For pure support uptime, **Brainstorm** shows up on both [TikTokAndy's Aegis Team Healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/) and [AgentHuntzman's Vanguard Support](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/), plus our [Malpractice Tactical Pharma](/builds/malpractice-no-heal-tactical-pharma-support-build/), where allies stay inside 20 meters for the full +30% Skill Duration.
+For pure support uptime, **Brainstorm** shows up on [TikTokAndy's Aegis Team Healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/) and our [Malpractice Tactical Pharma](/builds/malpractice-no-heal-tactical-pharma-support-build/), plus our build sheet for [AgentHuntzman's Vanguard Support](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/) (Brainstorm is our swap on his sheet; his video showed Intense Performance II), where allies stay inside 20 meters for the full +30% Skill Duration.
 
 ## Most common chest and backpack pairings
 
-Across the 25 builds that name both slots, four combinations appear more than once:
+Across the 25 build sheets that name both slots, four combinations appear more than once:
 
 | Pairing | Builds | Archetype |
 |---|---|---|
@@ -110,7 +110,7 @@ Across the 25 builds that name both slots, four combinations appear more than on
 | Glass Cannon + Prime Engineer | **2** | High-risk skill burst (Tech Operator, Field Medic) |
 | Suppressive Fire + Emergency Measures | **2** | Vanguard Commando gun DPS |
 
-The other 16 builds each run a distinct chest-and-backpack pair.
+The other 16 build sheets each list a distinct chest-and-backpack pair.
 
 ## Best talents by specialization
 
@@ -130,7 +130,7 @@ In Division Resurgence, every body armor and backpack rolls only 12 of its slot'
 
 - **Suppressive Fire** rolls on 5 chests: **X-TREYME Pro Ribcage** (T2: Fury Strike, Quick Draw, One Shot One Kill, Gunny Johnny), **"Big Drum" Body Armor** (T2: Healing Elites, Self-Propelled Shield, Fearless Warrior, Captain Cow), **Phalanx Precision Vest** (T1), **Ranger Ballistics Vest** (T0: Phalanx Attack, Boom-Shakalaka) and **Stridsvast Combat Vest** (T0). Neither T2 Phalanx Attack chest (Ops Armor) nor the Jackpot chests can roll it, which is why T2 Vanguard builds wear X-TREYME Pro Ribcage for their Gunny Johnny or Quick Draw set slots and put Phalanx Attack on other gear pieces.
 - **Unflinching** rolls on 6 chests, led by **"Big Drum" Body Armor** (T2), which carries all three tank sets (Healing Elites, Self-Propelled Shield, Fearless Warrior). Pair it with **Roamer Pack "Sow"** (T2), the matching tank backpack that rolls **Rock Solid**, and both tank talents stay inside your 4+2 tank split.
-- **Deep Focus** rolls on 7 chests, covering every major skill set at T2 and T1: **Chatzatz Chest** (T2: Jackpot, Long-term Effect, Mechanical Enemy, Dr. Medic), **Ops Armor** (T2: Fire Cycle, Mechanical Expert, Phalanx Attack, Boom-Shakalaka) and **Flimsy Body Armor v2** (T1: Mechanical Expert, Phalanx Attack, Boom-Shakalaka).
+- **Deep Focus** rolls on 7 chests, covering every major skill set at T2 on **Chatzatz Chest** (T2: Jackpot, Long-term Effect, Mechanical Enemy, Dr. Medic) and **Ops Armor** (T2: Fire Cycle, Mechanical Expert, Phalanx Attack, Boom-Shakalaka). At T1, only **Flimsy Body Armor v2** (Mechanical Expert, Phalanx Attack, Boom-Shakalaka) covers skill sets: the T1 **Athena Missile Vest** cannot roll Deep Focus, so Jackpot, Long-term Effect and Dr. Medic need the T2 Chatzatz Chest (the T0 **Mechanized Infantry Armor** also rolls Deep Focus for Jackpot and Long-term Effect).
 - **Glass Cannon** rolls on 7 chests, including **Chatzatz Chest** (T2), **"Big Drum" Body Armor** (T2), **Athena Missile Vest** (T1) and **Flimsy Body Armor v2** (T1), but never on Ops Armor or X-TREYME Pro Ribcage.
 - **Brainstorm** rolls on 6 backpacks, anchored by **Mountain Hiking Pack** (T2: Jackpot, Long-term Effect) and **"Horo" CarryBack** (T1: Mechanical Expert, Phalanx Attack, Boom-Shakalaka). It cannot roll on AMP24 (T2 Fire Cycle / Mechanical Expert).
 - **Inspiration** rolls on 5 backpacks: **All Hazards Nitro Backpack** (T2: Gunny Johnny, Fury Strike, Quick Draw, One Shot One Kill), **Roamer Pack "Sow"** (T2), **Big Horn Pack** (T1), **Element Outdoors Rucksack** (T0) and **RUSH72 Backpack** (T0).
@@ -140,10 +140,10 @@ You can test any chest, backpack and gear set combination against these exact ro
 
 ## The current patch
 
-Sixteen of the 26 builds come from Season 2 Phase 2 or the Winter Blossom update; ten are older. Limiting the count to those 16 newer loadouts shows a clear shift on body armor:
+Sixteen of the 26 build sheets come from Season 2 Phase 2 or the Winter Blossom update; ten are older. Limiting the count to those 16 newer build sheets shows a clear shift on body armor:
 
-- **Body armor (16 newer builds):** **Suppressive Fire** leads outright (4), **Deep Focus** climbs to second (3), and **Unflinching** sits third (2). **Glass Cannon** drops to 1 newer build (down from 3 of the 10 older builds), tied with six other single-build picks.
-- **Backpack (16 newer builds):** **Brainstorm** leads (4), **Inspiration** is second (3), and **Rock Solid**, **Emergency Measures** and **Minion Training** tie at 2 each.
+- **Body armor (16 newer build sheets):** **Suppressive Fire** leads outright (4), **Deep Focus** climbs to second (3), and **Unflinching** sits third (2). **Glass Cannon** drops to 1 newer sheet (down from 3 of the 10 older sheets), tied with six other single-build picks.
+- **Backpack (16 newer build sheets):** **Brainstorm** leads (4), **Inspiration** is second (3), and **Rock Solid**, **Emergency Measures** and **Minion Training** tie at 2 each.
 
 Browse every loadout on the [builds page](/builds/), check every chest talent and roll list in the [body armor talents database](/database/body-armor-talents/), and compare all 25 backpack options in the [backpack talents database](/database/backpack-talents/).
 
