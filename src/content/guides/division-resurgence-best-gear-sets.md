@@ -117,7 +117,7 @@ Ten other 4+2 splits appear once each, including two [Long-term Effect](/databas
 | Bulwark | 4 | Self-Propelled Shield (3), Healing Elites (2), Fury Strike (1), Phalanx Attack (1), Fearless Warrior (1) |
 | Demolitionist | 4 | Jackpot (3), Fire Cycle (1), Mechanical Expert (1), Boom-Shakalaka (1), Mechanical Enemy (1), Gunny Johnny (1) |
 
-For weapons that pair with these sets, see [best weapons in Division Resurgence](/guides/division-resurgence-best-weapons/), or start with [which specialization to pick](/guides/which-specialization-to-pick/) if you are still choosing a class.
+For weapons that pair with these sets, see [best weapons in Division Resurgence](/guides/division-resurgence-best-weapons/), for chest and backpack rolls see [best body armor and backpack talents](/guides/division-resurgence-best-body-armor-backpack-talents/), or start with [which specialization to pick](/guides/which-specialization-to-pick/) if you are still choosing a class.
 
 ## The three sets nobody wears
 
