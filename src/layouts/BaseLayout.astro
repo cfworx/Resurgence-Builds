@@ -3,7 +3,7 @@ import SEO from '../components/SEO.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
-import { GA4_ID, JOURNEY_TAG } from '../data/site-config';
+import { GA4_ID, CONSENT_REGIONS, JOURNEY_TAG } from '../data/site-config';
 import '../styles/global.css';
 
 export interface Props {
@@ -45,6 +45,12 @@ const { title, description, ogType, ogImage, article, keywords, breadcrumbs, jso
 // at the end of .lom__card on build pages, and a banner fixed to the bottom of the screen.
 const suppressAds = noAds || noindex || !!robots;
 const loadAdScript = !!JOURNEY_TAG && (!suppressAds || !!adNotice);
+// Consent mode: Analytics starts "denied" where the law asks for consent first, and Journey's banner updates it. It has
+// to run before gtag('config'), or the page view goes out before anyone has answered.
+const consentDefault = JSON.stringify({
+  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+  region: CONSENT_REGIONS, wait_for_update: 500,
+});
 ---
 
 <!DOCTYPE html>
@@ -59,6 +65,7 @@ const loadAdScript = !!JOURNEY_TAG && (!suppressAds || !!adNotice);
       <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`}></script>
       <script is:inline set:html={`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', ${consentDefault});
 gtag('js', new Date());
 gtag('config', '${GA4_ID}');`}></script>
     </>
