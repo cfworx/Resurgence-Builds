@@ -5,6 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
 import { getCollection } from 'astro:content';
 import tagIntros from '../../data/tag-intros.json';
+import { RETIRED_TAG_DESTINATIONS } from '../../utils/tag-href';
 
 export async function getStaticPaths() {
   const allBuilds = await getCollection('builds');
@@ -94,7 +95,7 @@ export async function getStaticPaths() {
   });
 
   // Filter out placeholder tags and retired tag redirects (301s in astro.config.mjs / public/_redirects)
-  const excludeTags = ['tag1', 'tag2', 'general', 'v1.1.1', 'v1.1.2', 'v1.1.2.2', 'v1.2.0', 'v1.2.1'];
+  const excludeTags = ['tag1', 'tag2', ...Object.keys(RETIRED_TAG_DESTINATIONS)];
   
   return [...tagMap.entries()]
     .filter(([slug]) => !excludeTags.includes(slug))
