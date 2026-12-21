@@ -224,8 +224,10 @@
     if (!isLoaded) {
       try {
         const res = await fetch('/api/search.json');
-        searchIndex = await res.json();
+        searchIndex = (await res.json()).map(prepare);
         isLoaded = true;
+        // Anything typed while it was loading gets its results now
+        if (searchInput?.value) searchInput.dispatchEvent(new Event('input'));
       } catch (e) {
         console.error("Failed to load search index", e);
       }
@@ -254,18 +256,44 @@
     }
   });
 
-  // Escape HTML to prevent XSS in rendered search results
-  function esc(str: string): string {
-    const d = document.createElement('div');
-    d.textContent = str;
-    return d.innerHTML;
-  }
-
   const searchStatus = document.getElementById('search-status');
   const announce = (text: string) => { if (searchStatus) searchStatus.textContent = text; };
 
+  // "SRS-A1", "srs a1" and "srsa1" are the same search, and so are "Cat's" and "cats"
+  const plain = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'\u2018\u2019]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  // Words that say nothing about which page is wanted (every page here is about Division Resurgence)
+  const FILLER = new Set(['a', 'an', 'the', 'of', 'for', 'in', 'to', 'and', 'or', 'on', 'with', 'is', 'how', 'what', 'division', 'resurgence']);
+
+  // The texts a page is matched on, worked out once when the index loads instead of on every key press
+  const prepare = (item: any) => {
+    const name = plain(item.title);
+    const near = ` ${name} ${plain(item.type)} ${item.tags.map(plain).join(' ')}`;
+    return { ...item, name, near, all: `${near} ${plain(item.content)}` };
+  };
+
+  // How well a page answers the search; 0 is not at all. The name counts most, then the words around it.
+  function score(item: any, q: string): number {
+    if (!q) return 0;
+    const { name, near, all } = item;
+    const [tightName, tightQ] = [name.replace(/ /g, ''), q.replace(/ /g, '')];
+    if (name === q || name === `the ${q}` || tightName === tightQ) return 100;
+    if (item.type === 'Class Hub' && item.tags.some((t: string) => plain(t) === q)) return 95; // a class name: its hub, then its builds
+    if (name.startsWith(`${q} `)) return 90;
+    if (` ${name}`.includes(` ${q}`)) return 80;
+    if (q.length > 2 && tightName.includes(tightQ)) return 70;
+    const words = q.split(' ').filter((w) => !FILLER.has(w));
+    if (!words.length) return 0;
+    const starts = (text: string) => words.filter((w) => text.includes(` ${w}`)).length;
+    if (starts(` ${name}`) === words.length) return 60;
+    if (starts(near) === words.length) return 50;
+    if (starts(all) === words.length) return 40;
+    if (all.includes(q)) return 30;
+    // Most of a longer search is better than nothing; a page with every word above always comes first
+    return words.length > 1 && starts(all) / words.length > 0.5 ? 10 : 0;
+  }
+
   searchInput?.addEventListener('input', (e) => {
-    const query = (e.target as HTMLInputElement).value.toLowerCase().trim();
+    const query = (e.target as HTMLInputElement).value.trim();
     
     if (!resultsContainer) return;
 
@@ -280,10 +308,11 @@
       return;
     }
 
-    const matches = searchIndex.filter(item => 
-      item.content.toLowerCase().includes(query) || 
-      item.tags.some((t: string) => t.toLowerCase().includes(query))
-    ).slice(0, 10); // Limit to 10 results
+    const ranked = searchIndex.map((item) => ({ item, points: score(item, plain(query)) }))
+      .filter((r) => r.points > 0)
+      .sort((a, b) => b.points - a.points); // equal scores keep the index's order
+    const full = ranked.filter((r) => r.points > 10);
+    const matches = (full.length ? full : ranked).slice(0, 10).map((r) => r.item); // Limit to 10 results
 
     if (matches.length === 0) {
       resultsContainer.innerHTML = '<div class="search-empty-state">No results found.</div>';
@@ -306,19 +335,22 @@
       h3.className = 'search-result-item__title';
       h3.textContent = m.title;
 
-      const span = document.createElement('span');
-      span.className = 'search-result-item__type';
-      span.textContent = m.type;
-
       header.appendChild(h3);
-      header.appendChild(span);
-
-      const p = document.createElement('p');
-      p.className = 'search-result-item__desc';
-      p.textContent = m.description;
-
       a.appendChild(header);
-      a.appendChild(p);
+
+      if (m.type) {
+        const span = document.createElement('span');
+        span.className = 'search-result-item__type';
+        span.textContent = m.type;
+        header.appendChild(span);
+      }
+
+      if (m.description) {
+        const p = document.createElement('p');
+        p.className = 'search-result-item__desc';
+        p.textContent = m.description;
+        a.appendChild(p);
+      }
       resultsContainer.appendChild(a);
     });
   });

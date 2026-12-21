@@ -420,6 +420,21 @@ check('Every vote box names an item the vote server accepts', votesRefused.lengt
 votesRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Comment boxes: ${commentBoxes} (${commentsRefused.length} refused). Vote boxes: ${voteBoxes} (${votesRefused.length} refused)`);
 
+// ---- 10. Site search coverage ----
+// The search box can only find what src/pages/api/search.json.ts puts in its index. It went up on May 23, 2026, the
+// database entry pages came a week later and nobody added them, so until December 2026 it found nothing for 298 of
+// 384 database names. Posts and database entries get in by themselves; this catches a new kind of page.
+console.log('\n=== 10. Site search coverage ===');
+const searchFile = path.join(dist, 'api', 'search.json');
+const searchable = new Set((fs.existsSync(searchFile) ? JSON.parse(fs.readFileSync(searchFile, 'utf8')) : []).map((e) => e.url.split('#')[0]));
+const SEARCH_SECTIONS = /^\/(builds|guides|news|patch-notes|reviews|class|tier-list|database)\//;
+const notSearchable = allPages.filter((p) => SEARCH_SECTIONS.test(p) && !searchable.has(p)
+  && !/<meta http-equiv="refresh"/i.test(pageHtmlMap.get(p) || ''));
+check('Every post, tool and database page is in the site search', notSearchable.length === 0,
+  `${notSearchable.length} pages the search box can't find: add them in src/pages/api/search.json.ts`);
+notSearchable.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+console.log(`  Pages the search box can open: ${searchable.size}`);
+
 /* ── Summary ─────────────────────────────────────────────── */
 
 console.log('\n' + '='.repeat(50));

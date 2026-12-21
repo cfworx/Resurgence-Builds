@@ -151,7 +151,7 @@ If Giscus (GitHub Discussions-based comments) is added in the future:
 
 ### "Search isn't finding new content"
 
-**Cause:** The Pagefind search index is generated at build time. If you added content and deployed, it should be indexed automatically.
+**Cause:** The site search reads `/api/search.json`, which every build writes (`src/pages/api/search.json.ts`). Posts and database entries get in by themselves. A new kind of page has to be added in that file, and the build's audit (check 10) fails until it is.
 
 **Fix:** If search still doesn't find it, trigger a manual rebuild in Cloudflare Pages (Deployments → Retry deployment on the latest).
 
