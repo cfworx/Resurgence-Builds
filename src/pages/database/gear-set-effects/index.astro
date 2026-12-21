@@ -3,7 +3,7 @@ import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
 import gearSets from '../../../data/gear-set-effects.json';
 import DbIcon from '../../../components/DbIcon.astro';
 import { verifiedPatch } from '../../../data/site-config';
-import { buildSetLoadouts } from '../../../utils/db-enrich';
+import { buildSetLoadouts, sectionUpdated } from '../../../utils/db-enrich';
 const lastVerified = verifiedPatch(); // All 16 sets, their bonuses and the tiers they roll on re-checked in game on 2026-10-28 (Season 2 Phase 2)
 
 const slugify = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -64,7 +64,7 @@ const itemListLd = {
   {title}
   {description}
   {breadcrumbs}
-  modified="2026-10-28"
+  modified={sectionUpdated('gear-set')}
   heading="Gear Set Effects"
   jsonLd={itemListLd}
   lastVerified={lastVerified}

@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import SectionTag from '../../../components/SectionTag.astro';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
-import { DATABASE_UPDATED } from '../../../data/site-config';
+import { entryUpdated } from '../../../utils/db-enrich';
 import WeaponAttributes from '../../../components/WeaponAttributes.astro';
 import { truncateDesc, metaDescription } from '../../../utils/seo';
 import exoticWeapons from '../../../data/exotic-weapons.json';
@@ -64,7 +64,7 @@ const weaponLd = {
   publisher: { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Resurgence Builds' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/database/exotic-weapons/${slug}/`, lastReviewed: weapon.verifiedInGame || '2026-05-30' },
   datePublished: '2026-05-29',
-  dateModified: DATABASE_UPDATED,
+  dateModified: entryUpdated('exotic-weapon', weapon.name),
   image: heroImage ? imageObject(heroImage) : { '@type': 'ImageObject', url: `${siteUrl}/images/resurgence-builds-official-logo.png`, width: 1024, height: 1024 },
   inLanguage: 'en-US',
   about: { '@id': `${siteUrl}/#division-resurgence` },

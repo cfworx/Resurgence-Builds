@@ -49,6 +49,8 @@ The in-game Build-Making Database is the source of truth for item stats and tale
    (Ammo Refill still showed its pre-Season 2 text in October 2026), so check differences against the patch notes before
    changing the site.
 4. Re-read the builds and guides that use anything that changed.
+5. Build, and commit `src/data/entry-dates.json` with the data. The build gives every entry whose data changed a new
+   "Page updated" date there (`scripts/entry-dates.mjs`); nobody has to set one.
 
 ## How to Publish Patch Notes
 

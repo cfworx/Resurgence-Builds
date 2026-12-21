@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { sectionUpdated } from '../../../utils/db-enrich';
 import WeaponAttributes from '../../../components/WeaponAttributes.astro';
 import allStandardWeapons from '../../../data/standard-weapons.json';
 // Every standard weapon is listed with its class, Armory tier and damage type (from the in-game Armory,
@@ -50,6 +51,7 @@ const faqs = [
   {description}
   {breadcrumbs}
   heading="All Weapons"
+  modified={sectionUpdated('weapon')}
   {faqs}
 >
   <p style="color:var(--ink-muted);margin-bottom:var(--sp-4);">
