@@ -1173,6 +1173,30 @@
   "small": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-480.webp",
   "thumb": "/images/guides/division-resurgence-beginner-military-416-blueprint-target-acquisition-thumb.webp"
  },
+ "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-1200.webp": {
+  "width": 1200,
+  "height": 515,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-480.webp",
+  "thumb": "/images/guides/division-resurgence-best-body-armor-backpack-talents-agents-snow-thumb.webp"
+ },
  "/images/guides/division-resurgence-best-gear-sets-agents-gas-masks-1200.webp": {
   "width": 1200,
   "height": 515,

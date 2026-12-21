@@ -32,7 +32,7 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `dark-zone-pve-gas-masks-close-up.webp` | `WtdLpIB02Xc` | 2:37.8 | Two agents in gas masks moving through a snowy street, close up (Dark Zone PvE trailer; letterbox bars removed, 1920 x 824). | Best gear sets guide (featured image, December 19, 2026) |
 | `dark-zone-pve-snowy-street-run.webp` | `WtdLpIB02Xc` | 2:54.0 | Agents running down a snowy, fire-lit street at night (Dark Zone PvE trailer, 1920 x 824). | |
 | `dark-zone-pve-warning-virus-searchlights.webp` | `WtdLpIB02Xc` | 3:02.0 | Searchlights and a "WARNING VIRUS" sign over a Dark Zone checkpoint in falling snow (Dark Zone PvE trailer, 1920 x 824). | |
-| `dark-zone-pve-agent-aims-between-two.webp` | `WtdLpIB02Xc` | 3:10.8 | An agent aims straight at the camera between two agents in the foreground, heavy snow (Dark Zone PvE trailer, 1920 x 824). | |
+| `dark-zone-pve-agent-aims-between-two.webp` | `WtdLpIB02Xc` | 3:10.8 | An agent aims straight at the camera between two agents in the foreground, heavy snow (Dark Zone PvE trailer, 1920 x 824). | Best body armor and backpack talents guide (featured image, December 21, 2026) |
 | `dark-zone-pve-over-shoulder-snowy-street.webp` | `WtdLpIB02Xc` | 3:16.0 | Over-the-shoulder view of masked agents watching a snowy street (Dark Zone PvE trailer, 1920 x 824). | |
 | `run-and-gun-times-square-billboards-night.webp` | `WtdLpIB02Xc` | 4:33.0 | Times Square billboards at night in the snow, no people (Run & Gun trailer). | |
 | `run-and-gun-times-square-barricades-orange.webp` | `WtdLpIB02Xc` | 4:54.0 | Times Square barricades and debris in orange light, from above (Run & Gun trailer). | |
