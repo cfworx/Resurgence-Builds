@@ -220,7 +220,7 @@ const bylineOf = (author: string) => {
     <Breadcrumbs items={breadcrumbItems} />
     <SectionTag label="Class Hub" />
     
-    <div style="margin-bottom: var(--sp-8); padding-bottom: var(--sp-6); border-bottom: 1px solid var(--border);">
+    <div>
       <div style="display: flex; align-items: baseline; gap: var(--sp-3); margin-bottom: var(--sp-2);">
         <h1 class="heading-accent" style="margin: 0;">Best {classData.name} Builds</h1>
         <span class="tag tag--accent">{classData.role}</span>
@@ -229,7 +229,40 @@ const bylineOf = (author: string) => {
       <p style="font-size: var(--text-lg); color: var(--ink-muted); max-width: var(--measure); margin-bottom: var(--sp-6); line-height: 1.6;">
         {classData.description}
       </p>
+    </div>
 
+    {/* The builds come first: the page is called "Best <class> Builds", and on a phone they used to start five to six screens down */}
+    <h2 class="heading-accent" style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Top {classData.name} Builds</h2>
+    
+    {builds.length > 0 ? (
+      <div class="grid grid--3">
+        {builds.map((build) => (
+          <div style="display: flex; height: 100%;">
+            <BuildCard
+              title={build.data.title}
+              href={`/builds/${build.id}/`}
+              specialization={build.data.specialization}
+              playstyle={build.data.playstyle}
+              description={build.data.description}
+              patch={build.data.patch}
+              pve={build.data.pve}
+              pvp={build.data.pvp}
+              tags={build.data.tags}
+              featuredImage={build.data.featuredImage}
+              imageAlt={build.data.imageAlt}
+              creator={bylineOf(String(build.data.author || 'RapidF5')).name}
+              creatorHref={bylineOf(String(build.data.author || 'RapidF5')).href}
+            />
+          </div>
+        ))}
+      </div>
+    ) : (
+      <div style="text-align: center; padding: var(--sp-8) 0; background: rgba(0,0,0,0.1); border-radius: var(--border-radius); border: 1px dashed var(--border);">
+        <p style="color: var(--ink-muted);">No builds have been published for this class yet.</p>
+      </div>
+    )}
+
+    <div style="margin: var(--sp-10) 0 var(--sp-8); padding: var(--sp-8) 0 var(--sp-6); border-block: 1px solid var(--border);">
       {classData.signatures ? (
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--sp-6);">
           {classData.signatures.map((sig: any) => (
@@ -302,36 +335,6 @@ const bylineOf = (author: string) => {
       <a href="/database/os-protocols/" class="class-res">OS Protocols</a>
       <a href="/database/gear-set-effects/" class="class-res">Gear Sets</a>
     </div>
-
-    <h2 class="heading-accent" style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Top {classData.name} Builds</h2>
-    
-    {builds.length > 0 ? (
-      <div class="grid grid--3">
-        {builds.map((build) => (
-          <div style="display: flex; height: 100%;">
-            <BuildCard
-              title={build.data.title}
-              href={`/builds/${build.id}/`}
-              specialization={build.data.specialization}
-              playstyle={build.data.playstyle}
-              description={build.data.description}
-              patch={build.data.patch}
-              pve={build.data.pve}
-              pvp={build.data.pvp}
-              tags={build.data.tags}
-              featuredImage={build.data.featuredImage}
-              imageAlt={build.data.imageAlt}
-              creator={bylineOf(String(build.data.author || 'RapidF5')).name}
-              creatorHref={bylineOf(String(build.data.author || 'RapidF5')).href}
-            />
-          </div>
-        ))}
-      </div>
-    ) : (
-      <div style="text-align: center; padding: var(--sp-8) 0; background: rgba(0,0,0,0.1); border-radius: var(--border-radius); border: 1px dashed var(--border);">
-        <p style="color: var(--ink-muted);">No builds have been published for this class yet.</p>
-      </div>
-    )}
 
     <div class="faq-section" id="faq" style="margin-top: var(--sp-8);">
       <h2 class="heading-accent" style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Frequently Asked Questions</h2>
