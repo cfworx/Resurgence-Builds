@@ -177,6 +177,21 @@ screenshots in phone emulation are misleading).
 - No ad script at all, on purpose: pages kept out of search, tag archives, the HTML sitemap and the language
   hubs (Google's rules, see above). Since December 5, 2026 the Build Planner and the short database cards carry
   ads too; the planner's score bar, toast and phone status bar sit on `--ad-bottom`, above the banner.
+- The long database pages have in-article ads since December 22, 2026: every exotic, weapon, gear set and skill mod
+  combo page, and ten lists (weapons, exotics, gear sets, gear pieces, OS Protocols, skill mod combos, weapon talents,
+  backpack talents, body armor talents, drop rates). They are the exception to "not on list pages" above, because each
+  is long and mostly text. The short pages stay without: one OS Protocol or weapon talent (around 230 and 300 words),
+  the database home and bonus attributes.
+  - `DbArticle.astro` is their frame: the article column, the Contents list and the sidebar ads. A list gets it when it
+    passes `contents` to `DatabaseLayout`.
+  - Cards sit in rows of two, each row an `<li>` of one `<ul class="db-rows">` (`src/utils/card-rows.ts`). The script
+    goes into a long list and puts an ad at the end of an `<li>`, never between the cards of a grid. A filter moves the
+    matching cards up into the first rows and hides the empty rows with their ads, so two ads never follow each other.
+    Hiding cards one by one would leave stacks of ads.
+  - Links to one card jump there instead of gliding: ads that load during the glide leave the reader short of the card.
+  - The weapons list opens whole classes per tap on "Load More" and hands each new one to the script through
+    `window.$adManagementConfig.web.insertContentAds`, which the script (3.103.6) exposes for new content. Journey doesn't
+    document it. Without it those classes have no ads and nothing else changes.
 - Journey's live settings (read from `scripts.scriptwrapper.com/tags/<site id>.json`, December 5, 2026):
   `content_selector` `.build-article`, `sidebar_btf_selector` `.build-main > .lom > .lom__card`, in-content
   density 20% of the article on desktop and 28% on phones, interstitials off on both. No leaderboard, sidebar_atf,
