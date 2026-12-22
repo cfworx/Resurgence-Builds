@@ -24,7 +24,7 @@ npm run dev          # starts dev server at localhost:4321
 ## Build for Production
 
 ```bash
-npm run build        # builds site + generates Pagefind index
+npm run build        # checks and builds the site into dist/
 npm run preview      # preview the production build locally
 ```
 
