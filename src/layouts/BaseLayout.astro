@@ -62,13 +62,36 @@ const consentDefault = JSON.stringify({
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no" />
   {GA4_ID && (
     <>
-      {/* Google tag (gtag.js), as Google gives it: high in <head>, gtag() global so consent mode and events can call it. */}
-      <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`}></script>
+      {/* Google tag (gtag.js): gtag() is global and its queue open from the first line of <head>, so consent mode and
+          events can call it at any time. The library that sends the queue is 185 KB, more than the page itself, so it is
+          fetched when the page is drawn: right after the main picture (the fetchpriority="high" one), 2.5 seconds at most,
+          or as soon as the text is up on a page without one. As a plain script in <head> it shared the connection with that
+          picture and showed it about half a second later on a slow phone. */}
       <script is:inline set:html={`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', ${consentDefault});
 gtag('js', new Date());
-gtag('config', '${GA4_ID}');`}></script>
+gtag('config', '${GA4_ID}');
+(function (d) {
+  var on = 0;
+  function load() {
+    if (on) return;
+    on = 1;
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
+    d.head.appendChild(s);
+  }
+  d.addEventListener('DOMContentLoaded', function () {
+    var img = d.querySelector('img[fetchpriority="high"]');
+    if (img && !img.complete) {
+      img.addEventListener('load', load);
+      img.addEventListener('error', load);
+      setTimeout(load, 2500);
+    } else if (d.hidden) load(); // opened in a background tab: nothing is drawn yet, count it now
+    else requestAnimationFrame(function () { setTimeout(load, 0); });
+  });
+})(document);`}></script>
     </>
   )}
   <meta name="theme-color" content="#0D0D0F" />
