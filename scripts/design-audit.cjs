@@ -63,7 +63,7 @@ const PAGES = [
   ['db-talent', '/database/weapon-talents/adaptation/', 'content'],
   ['db-gear', '/database/gear/', 'listing'],
   ['db-armor', '/database/body-armor-talents/', 'listing'],
-  ['tag', '/tag/field-medic/', 'listing'],
+  ['tag', '/tag/beginner/', 'listing'],
   ['author', '/author/rapidf5/', 'content'],
   ['about', '/about/', 'content'],
   ['contact', '/contact/', 'content'],
