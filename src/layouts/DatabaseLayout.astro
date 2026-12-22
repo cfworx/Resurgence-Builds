@@ -587,5 +587,5 @@ const columnProps = contents ? {
     letter-spacing: 0.02em;
   }
   /* keep the patch name on one line ("Season 2 · Phase 2" left a lone "2" at 360px) */
-  .db-verified strong { white-space: nowrap; }
+  .db-verified strong { display: inline-block; } /* moves to the next line whole, and only breaks when it is longer than the screen */
 </style>
