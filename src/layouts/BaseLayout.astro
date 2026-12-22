@@ -141,6 +141,20 @@ gtag('config', '${GA4_ID}');
 
   <slot name="head" />
 
+  {/* The next page's HTML is fetched when a reader points at or touches its link, so it is there when they arrive (Chrome,
+      Edge and other Chromium browsers; the rest ignore this). "prefetch", never "prerender": nothing on that page runs
+      until it is opened, so no ad loads and Analytics counts no visit early. */}
+  <script is:inline type="speculationrules" set:html={JSON.stringify({
+    prefetch: [{
+      where: { and: [
+        { href_matches: '/*' },
+        { not: { href_matches: ['/api/*', '/*.txt', '/*.xml'] } },
+        { not: { selector_matches: '[target="_blank"], [rel~="nofollow"], [download]' } },
+      ] },
+      eagerness: 'moderate',
+    }],
+  })}></script>
+
   {loadAdScript && <Fragment set:html={JOURNEY_TAG} />}
 </head>
 <body>
