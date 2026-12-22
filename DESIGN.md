@@ -186,14 +186,15 @@ screenshots in phone emulation are misleading).
 - One ad unit can be switched off on one page with `data-blocklist-<unit>="1"` on the settings element below
   (units: `adhesion-mobile`, `adhesion-desktop`, `content-mobile`, `content-desktop`, `sidebar-btf`,
   `universal-player-mobile`, `universal-player-desktop`).
-- The privacy page loads the script with every ad off (`adNotice`): the script appends Mediavine's privacy
-  notice to the `.entry-content` element there. Keep that element.
+- On the privacy page the script also appends Mediavine's privacy notice, to the `.entry-content` element. Keep that
+  element. The page had every ad off (`adNotice`) until December 5, 2026; since then it carries ads like the other
+  info pages (see "Database pages and ads").
 - `/ads.txt` is a redirect (`public/_redirects`) to the file Journey hosts for this site; there is no
   `public/ads.txt`.
 - The security header (`public/_headers`) allows scripts, frames and connections from any https address: the ad
   stack loads from dozens of companies. A policy that lists hosts blocks ads without saying so.
 - To turn every ad off on one page that keeps the script, add
-  `<div id="ad-management-config-settings" data-blocklist-all="1"></div>` (what the privacy page does).
+  `<div id="ad-management-config-settings" data-blocklist-all="1"></div>` (`noAds adNotice` on `BaseLayout` does it).
 
 ## Amazon affiliate links, November 15, 2026
 
