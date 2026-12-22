@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { GA4_ID } from '../data/site-config';
 ---
 
-<BaseLayout noAds adNotice title="Privacy Policy" description="Privacy Policy for Resurgence Builds: how we handle your data, cookies, and third-party advertising." breadcrumbs={[{ name: 'Privacy Policy', url: '/privacy/' }]}>
+<BaseLayout title="Privacy Policy" description="Privacy Policy for Resurgence Builds: how we handle your data, cookies, and third-party advertising." breadcrumbs={[{ name: 'Privacy Policy', url: '/privacy/' }]}>
   <div class="container section content-width">
     <h1 class="heading-accent">Privacy Policy</h1>
     <p style="color:var(--ink-muted);">Last updated: December 21, 2026</p>
@@ -27,7 +27,7 @@ import { GA4_ID } from '../data/site-config';
           first .entry-content element on the page whose address is the privacy link saved in Journey. */}
       <div class="entry-content"></div>
       <p>If no notice from Mediavine shows above this line, your browser is blocking the ad script, and with it the ads and their cookies. The opt-out tools the notice lists work either way: the <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer">Digital Advertising Alliance's WebChoices tool</a> and the <a href="https://thenai.org/opt-out/" target="_blank" rel="noopener noreferrer">Network Advertising Initiative's opt-out page</a>.</p>
-      <p>Ads run on our content, tool and info pages, including the Build Planner, database entries and our other policy pages. This page itself shows no ads: it loads the ad script only to display Mediavine's own privacy notice above. Pages kept out of search (the 404 page among them), lists of links (tag archives, the HTML sitemap and the language hubs) and near-empty pages carry no ads.</p>
+      <p>Ads run on our content, tool and info pages, including the Build Planner, database entries and our policy pages (this page included). Pages kept out of search (the 404 page among them), lists of links (tag archives, the HTML sitemap and the language hubs) and near-empty pages carry no ads.</p>
 
       {GA4_ID && (
         <>
