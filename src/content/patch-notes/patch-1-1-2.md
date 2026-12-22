@@ -16,7 +16,7 @@ faqs:
   - question: "Should I re-farm my gear after Patch 1.1.2?"
     answer: "No. Nothing in 1.1.2 touched a talent, gear set, OS Protocol or weapon number, so there is nothing to re-farm for. Don't re-farm out of paranoia. Re-farm out of confirmed patch notes, and these notes confirm that nothing changed. Your build works exactly like it did on April 27."
   - question: "When is the next big content update for Division Resurgence?"
-    answer: "When this patch shipped, the next drop was Season 1 Phase 2 (mid-May, with the Strawberry Milkshake). That's ancient history in live-service years. As of October 2026 the live phase is Season 2 Phase 2, which Ubisoft extended on October 21 'until we are ready to release a much bigger update later this year'. No date yet. The cycle of content drought and content flood is the looter shooter circle of life."
+    answer: "When this patch shipped, the next drop was Season 1 Phase 2 (mid-May, with the Strawberry Milkshake). That's ancient history in live-service years. On October 21, 2026 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year'. The Winter Blossom update went live on December 1, 2026 with no season, phase or version number, and Season 3 has no announced date. The cycle of content drought and content flood is the looter shooter circle of life."
 ---
 
 Patch 1.1.2 deployed alongside the PC Early Access launch. The update was a stability and quality-of-life pass with no balance changes, and a heavy emphasis on mouse-and-keyboard support, clearly to prep for PC players coming in fresh.
@@ -78,3 +78,4 @@ If you're experiencing remaining issues after this patch, check the [error codes
 ## Sources
 
 - [Patch Note 1.1.2 (28 Apr 2026), Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2508-patch-note---1-1-2-update-28-apr-2026/)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

@@ -14,7 +14,7 @@ faqs:
   - question: "Where is Chloë Aguilar in the game?"
     answer: "On your comms. She talks you through the main mission On The Radio, whose last step is 'Give Chloe access to the mainframe', as GGReborn's November 12, 2026 run shows. Her file lists her main location as Spring Blossom Settlement, which is on our interactive map with its main and side missions."
   - question: "Does Chloë Aguilar's file mean Season 3 is coming?"
-    answer: "Ubisoft didn't connect the post to any update. The official word is still the October 21 extension of Season 2 Phase 2 'until we are ready to release a much bigger update later this year,' and the April roadmap's plan for a Season 3 story expansion this winter that would let you 'learn more about the people and factions you have been introduced to.' A character file fits that promise, but there's no date and no announcement yet."
+    answer: "Ubisoft didn't connect the post to any update. On October 21, 2026 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year,' and the April roadmap planned a Season 3 story expansion for winter that would let you 'learn more about the people and factions you have been introduced to.' The Winter Blossom update launched on December 1, 2026 with no season, phase or version number, and Season 3 still has no announced date."
   - question: "Is it Chloé or Chloë?"
     answer: "The game says Chloë: that's the name on her subtitles in On The Radio, and on the dossier header. The same mission's objective writes Chloe, so does the background text on the file, and Ubisoft's X post says Chloé. We go with her subtitles. Three spellings for one encryption expert seems about right."
 ---
@@ -40,7 +40,7 @@ She isn't a new face. Chloë is already in the game as the voice on your comms i
 
 Spring Blossom Settlement, the main location on her file, is on our [interactive map](/division-resurgence-interactive-map/) with main and side missions of its own.
 
-The bigger question is whether this is the start of something. On October 21, Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)), and the April roadmap promised a Season 3 story expansion this winter that would let you "learn more about the people and factions you have been introduced to" ([roadmap](/news/season-1-2-3-roadmap/)). A dossier on a support character fits that description. It's also exactly the kind of post a social team publishes in a quiet week. Until Ubisoft says more, treat it as lore, not a release date.
+At the time, the bigger question was whether this was the start of something. On October 21, 2026, Ubisoft had extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)), and the April roadmap planned a Season 3 story expansion for winter that would let you "learn more about the people and factions you have been introduced to" ([roadmap](/news/season-1-2-3-roadmap/)). Since then, the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026 with no season, phase or version number, while Season 3 still has no announced date. Treat the dossier as lore, not a release date.
 
 ## Everything else this week
 
@@ -51,6 +51,7 @@ The bigger question is whether this is the start of something. On October 21, Ub
 
 - [@TheDivMobile on X: Meet Chloé Aguilar (October 27, 2026)](https://x.com/TheDivMobile/status/2115126383202467904)
 - [@TheDivMobile on X: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Ubisoft: PC Early Access & Game Roadmap (April 28, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/5LqRsprrdgtEnUmStmBi0d/pc-early-access-game-roadmap)
 - [Ubisoft: The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) (checked October 28, 2026)
 - [Steam: The Division Resurgence news](https://store.steampowered.com/news/app/3749720)

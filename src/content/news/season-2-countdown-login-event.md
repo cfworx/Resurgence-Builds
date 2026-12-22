@@ -19,7 +19,7 @@ faqs:
   - question: "Will my Division Resurgence progress carry over to Steam?"
     answer: "Yes, through your Ubisoft Connect account. Ubisoft's April roadmap said early access progress carries over to the official PC launch, and its PC guidance ties progression to your Ubisoft Connect account, not the device. If you play as a guest on mobile, link to Ubisoft Connect first, before logging into an existing Ubisoft Connect account anywhere else."
   - question: "Is Division Resurgence Season 3 still coming this winter?"
-    answer: "Ubisoft's April roadmap says Season 3 arrives 'this winter' with a major story expansion. As of October 24, 2026 there's no Season 3 date. On October 21 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year,' and it hasn't said whether that update is Season 3."
+    answer: "Ubisoft's April roadmap planned Season 3 for 'this winter' with a major story expansion, and Season 3 still has no announced date. On October 21, 2026 Ubisoft extended Season 2 Phase 2 'until we are ready to release a much bigger update later this year.' The Winter Blossom update went live on December 1, 2026 with no season, phase or version number."
 ---
 
 **The Season 2 Countdown daily login event runs from Monday, July 27 to Monday, August 10, 2026.** Ubisoft's description: "Log in every day to begin Season 2 with a Head Start." The announcement doesn't list the daily rewards, so the plan is simple: open the game once a day for the next two weeks, even if it's just to claim the reward and go to bed. Your login record is only as good as your worst Tuesday.
@@ -68,3 +68,4 @@ Season 1 Phase 3 started on June 24. Six weeks after June 24 is **Wednesday, Aug
 - [MassivelyOP: The Division Resurgence locks down a full PC release date of August 5 (July 31, 2026)](https://massivelyop.com/2026/07/31/mobile-looter-shooter-the-division-resurgence-locks-down-a-full-pc-release-date-of-august-5/) (for the update)
 - [Ubisoft: Season 2 Has Just Begun (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun) (for the update)
 - [@TheDivMobile on X: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123) (Season 3 FAQ)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

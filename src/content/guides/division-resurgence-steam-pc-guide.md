@@ -221,7 +221,7 @@ Mixed. PC Gamer reported on August 9 that the Steam reviews sat at 46% positive,
 2. **Pick a specialization by playstyle:** Vanguard (weapons), Demolitionist (explosives), Tech Operator (drones and skills), Field Medic (healing and skill damage) or Bulwark (tank). Our [specialization guide](/guides/which-specialization-to-pick/) explains each.
 3. **Run your dailies.** Since Season 2 Phase 2 there's no daily XP cap, and daily quests reward weapons, gear, skill mods and mods by quest type.
 4. **Upgrade gear you'll keep** instead of swapping every drop. Our [endgame tips](/guides/division-resurgence-endgame-tips/) explain why.
-5. **Read the patch notes.** The live version is **Season 2 Phase 2**, extended by Ubisoft until "a much bigger update later this year" ([details](/news/season-2-phase-2-extended/)).
+5. **Read the patch notes.** The live update is **Winter Blossom**, launched December 1, 2026 with no season, phase or version number ([Winter Blossom patch notes](/patch-notes/winter-blossom-update/)).
 
 When you're ready to go deeper: the [builds](/builds/), the [build tier list](/tier-list/), the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), the [interactive map](/division-resurgence-interactive-map/) and the [build planner](/builder/).
 
@@ -260,6 +260,7 @@ Steam lists 11 supported languages, with full audio in English. French, Italian,
 - [Game Developer (press release): The Division Resurgence is now available on PC via Ubisoft Connect and Steam](https://www.gamedeveloper.com/press-release/tom-clancy-s-the-division-resurgence-is-now-available-on-pc-via-ubisoft-connect-and-steam)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [PC Gamer: Free-to-play Division game launches on Steam to mixed reviews](https://www.pcgamer.com/games/third-person-shooter/free-to-play-division-game-launches-on-steam-to-mixed-reviews-calling-it-slop-disrespects-actual-slop/)
 - [Ubisoft official PC info page (April 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know)
 - [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: Quick Settings at 4:53, the Controller Mapping tab at 5:04, the Keyboard + mouse Mapping tab from 5:06)

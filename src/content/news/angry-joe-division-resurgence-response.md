@@ -69,7 +69,7 @@ Exotics have free routes too: the Dark Zone vendor sells them for **15,000 DZ Cr
 
 - **Five specializations:** Demolitionist, Tech Operator, Bulwark, Vanguard and Field Medic ([which one to pick](/guides/which-specialization-to-pick/)).
 - **Builds:** gear sets, weapon talents, OS Protocols and skill mods that stack into the numbers above ([all builds](/builds/)).
-- **Seasons:** a new season every four months and a new phase every six weeks, per Ubisoft's roadmap. On October 21 Ubisoft extended Season 2 Phase 2 until a much bigger update later this year ([what that means](/news/season-2-phase-2-extended/)), and the roadmap promises a major story expansion with Season 3 this winter ([roadmap](/news/season-1-2-3-roadmap/)).
+- **Seasons:** a new season every four months and a new phase every six weeks, per Ubisoft's roadmap. On October 21, 2026 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([what that means](/news/season-2-phase-2-extended/)), and the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026 with no season, phase or version number. The April roadmap planned a major story expansion with Season 3 for winter ([roadmap](/news/season-1-2-3-roadmap/)); Season 3 has no announced date.
 
 ## Joe, Round Two?
 
@@ -77,7 +77,7 @@ We mean it. Come back at level 40 and we'll hand you the loadout: TikTokAndy's [
 
 ## The Bottom Line
 
-Joe's first impression is honest, and it's a first impression: 30 minutes, level 10, blue gear. Resurgence is free on your phone and your PC, Ubisoft says a much bigger update is coming later this year, and the best part of the game starts where his video ended. Get to 40, then decide.
+Joe's first impression is honest, and it's a first impression: 30 minutes, level 10, blue gear. Resurgence is free on your phone and your PC, the [Winter Blossom update](/patch-notes/winter-blossom-update/) went live on December 1, 2026, and the best part of the game starts where his video ended. Get to 40, then decide.
 
 ## Sources
 
@@ -87,6 +87,7 @@ Joe's first impression is honest, and it's a first impression: 30 minutes, level
 - [Ubisoft: The Division Resurgence now available on Steam (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
 - [Ubisoft News: Roadmap, PC launch, story expansion and more (April 28, 2026)](https://news.ubisoft.com/en-us/article/9ZzMWcx5ADnaxAiOO3e0w/the-division-resurgence-roadmap-pc-launch-story-expansion-and-more)
 - [@TheDivMobile: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Ubisoft: The Division 2 Echoes of Central Park coming on November 3 (September 24, 2026)](https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/23q5ICm6Mf4PUPuPUUS0uP/the-division-2-echoes-of-central-park-coming-on-november-3)
 - [MP1st: The Division 3 is in production (January 8, 2026)](https://mp1st.com/news/the-division-3-big-impact-first-division-shaping-up-monster)
 - DPS figures from the creators' own screens, as recorded in our build posts: [Tampishach](/builds/tech-aegis-engineering-build-tampishach/), [LtFoe](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), [TikTokAndy](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
