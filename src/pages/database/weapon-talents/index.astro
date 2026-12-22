@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
 import weaponTalents from '../../../data/weapon-talents.json';
 import DbIcon from '../../../components/DbIcon.astro';
@@ -64,9 +65,10 @@ const itemListLd = {
   jsonLd={itemListLd}
   lastVerified={lastVerified}
   {faqs}
+  contents={weaponTalents.map((talent) => ({ depth: 2, slug: toSlug(talent.name), text: talent.name }))}
 >
-  <div class="db-grid" id="talents-grid">
-    {weaponTalents.map((talent) => {
+  <ul class="db-rows" role="none">
+    {inRows(weaponTalents).map((row) => <li role="none"><div class="db-grid">{row.map((talent) => {
       const slug = toSlug(talent.name);
       const indexed = isWeaponTalentSlugIndexable(slug);
       const WrapTag = indexed ? 'a' : 'div';
@@ -89,8 +91,8 @@ const itemListLd = {
         </article>
       </WrapTag>
       );
-    })}
-  </div>
+    })}</div></li>)}
+  </ul>
 </DatabaseLayout>
 
 <style>

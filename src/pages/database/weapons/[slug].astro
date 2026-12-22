@@ -7,6 +7,7 @@ import RandomizedAttributes from '../../../components/RandomizedAttributes.astro
 import { truncateDesc, metaDescription } from '../../../utils/seo';
 import standardWeapons from '../../../data/standard-weapons.json';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
+import DbArticle from '../../../components/DbArticle.astro';
 import { entryUpdated } from '../../../utils/db-enrich';
 import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
@@ -148,7 +149,7 @@ const itemLd = {
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Weapon Database" />
 
-    <div style="max-width: 700px;">
+    <DbArticle class="weapon-page">
       <!-- Header -->
       <div style="margin-bottom: var(--sp-8); padding-bottom: var(--sp-6); border-bottom: 1px solid rgba(255,255,255,0.08);">
         <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-4);">
@@ -172,7 +173,7 @@ const itemLd = {
 
       <!-- Overview -->
       <div style="margin-bottom: var(--sp-8);">
-        <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">Overview</h2>
+        <h2 id="overview" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">Overview</h2>
         <p style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
           The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with a <strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
         </p>
@@ -185,8 +186,9 @@ const itemLd = {
         </figure>
       )}
 
+      {/* No box around the talents: ads only go between blocks that sit directly in the article column (DESIGN.md, "Ads") */}
       {pool.length > 0 && (
-        <section class="weapon-rolls" aria-labelledby="weapon-rolls-title">
+        <>
           <h2 id="weapon-rolls-title" class="weapon-rolls__title">Weapon Talents the {weapon.name} Can Roll</h2>
           <p class="weapon-rolls__lead">{pool.length} of the {POOL_TALENT_COUNT} weapon talents, the same at every rarity. A talent that isn't listed never rolls on the {weapon.name} (the game's Source lists, recorded {sourcesRecorded}).</p>
           {recalNote && <p class="weapon-rolls__lead">{recalNote} <a href={RECAL_FIX.notes} style="color: var(--accent);">Patch notes</a>.</p>}
@@ -201,8 +203,8 @@ const itemLd = {
               ))}. {slotSplit.firstNote}
             </p>
           )}
-          {poolGroups.map((g) => (
-            <div class="weapon-rolls__group">
+          {poolGroups.map((g, i) => (
+            <div class:list={['weapon-rolls__group', i === poolGroups.length - 1 && 'weapon-rolls__group--last']}>
               <h3 class="weapon-rolls__role">{g.role} <span>{g.talents.length}</span></h3>
               <dl class="weapon-rolls__list">
                 {g.talents.map((t) => (
@@ -214,7 +216,7 @@ const itemLd = {
               </dl>
             </div>
           ))}
-        </section>
+        </>
       )}
 
       {armoryImage && (
@@ -259,7 +261,7 @@ const itemLd = {
       <!-- Our builds that use this weapon -->
       {usedIn.length > 0 && (
       <div style="margin-bottom: var(--sp-8);">
-        <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">{weapon.name} in Our Build Guides</h2>
+        <h2 id="build-guides" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">{weapon.name} in Our Build Guides</h2>
         <div style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
           <ul style="padding-left: var(--inset); margin: 0;">
             {usedIn.map((u: any) => (
@@ -280,7 +282,7 @@ const itemLd = {
         <a href="/database/gear-set-effects/" style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--accent); text-decoration: none; padding: var(--sp-2) var(--sp-4); background: rgba(242,104,34,0.08); border: 1px solid rgba(242,104,34,0.2); border-radius: 6px; transition: all 0.2s;">Gear Sets</a>
         <a href="/tier-list/" style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--accent); text-decoration: none; padding: var(--sp-2) var(--sp-4); background: rgba(242,104,34,0.08); border: 1px solid rgba(242,104,34,0.2); border-radius: 6px; transition: all 0.2s;">Tier List</a>
       </div>
-    </div>
+    </DbArticle>
 
   </div>
 </BaseLayout>
@@ -306,7 +308,7 @@ const itemLd = {
 </style>
 
 <style>
-  .weapon-rolls { margin-bottom: var(--sp-8); }
+  .weapon-page { max-width: 700px; }
   .weapon-rolls__title {
     font-family: var(--font-heading);
     font-size: var(--text-lg);
@@ -318,6 +320,7 @@ const itemLd = {
   }
   .weapon-rolls__lead { color: var(--ink); line-height: 1.7; font-size: var(--text-sm); margin: 0 0 var(--sp-5); }
   .weapon-rolls__group { margin-bottom: var(--sp-5); }
+  .weapon-rolls__group--last { margin-bottom: var(--sp-8); }
   .weapon-rolls__role {
     font-family: var(--font-mono);
     font-size: var(--text-xs);

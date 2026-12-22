@@ -7,6 +7,7 @@ import gearSets from '../../../data/gear-set-effects.json';
 import armoryGear from '../../../data/armory-gear.json';
 import { slugify, GEAR_SOURCES_RECORDED } from '../../../utils/rolls';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
+import DbArticle from '../../../components/DbArticle.astro';
 import { buildsWearingSet, buildSetLoadouts, fmtDate, entryUpdated } from '../../../utils/db-enrich';
 import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
@@ -150,7 +151,7 @@ const bonuses = [
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Gear Set" />
 
-    <div class="gearset-detail">
+    <DbArticle class="gearset-detail">
       <!-- Header -->
       <div class="gearset-header">
         <div class="gearset-header__top">
@@ -178,7 +179,7 @@ const bonuses = [
 
       <!-- Overview -->
       <div class="gearset-section">
-        <h2 class="gearset-section__title">Overview</h2>
+        <h2 id="overview" class="gearset-section__title">Overview</h2>
         <div class="gearset-prose">
           <p>{overview}</p>
         </div>
@@ -186,7 +187,7 @@ const bonuses = [
 
       <!-- Set Bonuses -->
       <div class="gearset-section">
-        <h2 class="gearset-section__title">Set Bonuses</h2>
+        <h2 id="set-bonuses" class="gearset-section__title">Set Bonuses</h2>
         <div class="gearset-bonuses-grid">
           {bonuses.map((bonus) => (
             <div class="gearset-bonus-card" style={`border-color: ${bonus.border}; background: ${bonus.bg};`}>
@@ -202,7 +203,7 @@ const bonuses = [
 
       <!-- Where it drops -->
       <div class="gearset-section">
-        <h2 class="gearset-section__title">Where It Drops</h2>
+        <h2 id="where-it-drops" class="gearset-section__title">Where It Drops</h2>
         <div class="gearset-prose">
           <p>{dropIntro} {tagTip}</p>
           <p>{farmTip} Our <a href="/guides/division-resurgence-gear-farming-guide/">gear farming guide</a> has the details.</p>
@@ -233,7 +234,7 @@ const bonuses = [
 
       <!-- Builds on the site that wear it -->
       <div class="gearset-section">
-        <h2 class="gearset-section__title">Builds That Run {set.name}</h2>
+        <h2 id="builds" class="gearset-section__title">Builds That Run {set.name}</h2>
         <div class="gearset-prose">
           <p>{usageLine}</p>
         </div>
@@ -258,7 +259,7 @@ const bonuses = [
         <a href="/tier-list/" class="gearset-link">Build Tier List</a>
         <a href="/builder/" class="gearset-link">Build Planner</a>
       </div>
-    </div>
+    </DbArticle>
 
   </div>
 </BaseLayout>

@@ -1,0 +1,37 @@
+---
+// The column of a database page that is long enough for in-article ads, with the side column for the Contents list and
+// the sidebar ads (DESIGN.md, "Ads"). .build-article is where the ad script puts in-article ads: between its direct
+// children, and at the end of an <li> in a long list. So nothing here may wrap the blocks in another box.
+// Contents come from the page's own <h2 id="...">: a section the page leaves out isn't listed either. A list of cards
+// passes its `contents` itself, because there the ids are on the cards. `more` goes after either.
+import ArticleRail from './ArticleRail.astro';
+
+type Heading = { depth: number; slug: string; text: string };
+interface Props {
+  contents?: Heading[];
+  more?: Heading[];
+  class?: string;
+}
+const { contents, more = [], class: className, ...rest } = Astro.props;
+
+const html = await Astro.slots.render('default');
+// The text of a heading, without a count beside it ("Mask 12").
+const plain = (s: string) => s.replace(/<span[^>]*>\d+<\/span>/g, '').replace(/<[^>]+>/g, '').replace(/&quot;|&#34;/g, '"').replace(/&#39;|&#x27;/g, "'")
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const headings: Heading[] = [
+  ...(contents ?? [...html.matchAll(/<h2\b[^>]*?\sid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(([, slug, inner]) => ({ depth: 2, slug, text: plain(inner) }))),
+  ...more,
+];
+---
+
+<div class="build-main post-main db-article">
+  <div class:list={['post-main__col', 'build-article', className]} {...rest}><Fragment set:html={html} /></div>
+  <ArticleRail headings={headings} />
+</div>
+
+<style is:global>
+  /* Links to a card jump there at once instead of gliding (the site's smooth scrolling). These pages are long and full of
+     links to one card: the ads load within a second or two, and a page still gliding then stops short of the card. A glide
+     past dozens of ads also loads them with nobody looking, and the ad script spaces ads wider when few of them are seen. */
+  html:has(.db-article) { scroll-behavior: auto; }
+</style>

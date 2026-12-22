@@ -101,6 +101,7 @@ const sameOdds = new Set(caches.map((c: any) => JSON.stringify([c.tierRates, c.p
   {faqs}
   published="2026-10-24"
   modified={dropRates.checked}
+  contents
 >
   <div class="prose dr-intro">
     <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases and Monetization). It covers <strong>{caches.length} caches and {totalItems} entries</strong>.</p>

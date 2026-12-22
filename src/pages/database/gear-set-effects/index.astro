@@ -1,6 +1,7 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
 import gearSets from '../../../data/gear-set-effects.json';
+import { inRows } from '../../../utils/card-rows';
 import DbIcon from '../../../components/DbIcon.astro';
 import { verifiedPatch } from '../../../data/site-config';
 import { buildSetLoadouts, sectionUpdated } from '../../../utils/db-enrich';
@@ -69,10 +70,11 @@ const itemListLd = {
   jsonLd={itemListLd}
   lastVerified={lastVerified}
   {faqs}
+  contents={gearSets.map((gear) => ({ depth: 2, slug: slugify(gear.name), text: gear.name }))}
 >
-  <div class="db-grid" id="gear-grid">
-    {gearSets.map((gear) => (
-      <a href={`/database/gear-set-effects/${slugify(gear.name)}/`} class="db-card-link">
+  <ul class="db-rows" role="none">
+    {inRows(gearSets).map((row) => <li role="none"><div class="db-grid">{row.map((gear) => (
+      <a id={slugify(gear.name)} href={`/database/gear-set-effects/${slugify(gear.name)}/`} class="db-card-link">
         <article class="db-card">
           <div class="db-card__header gs-head">
             <div class="gs-head__name">
@@ -115,8 +117,8 @@ const itemListLd = {
           </div>
         </article>
       </a>
-    ))}
-  </div>
+    ))}</div></li>)}
+  </ul>
 </DatabaseLayout>
 
 <style>

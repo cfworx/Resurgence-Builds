@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
 import osProtocols from '../../../data/os-protocols.json';
 import { verifiedPatch } from '../../../data/site-config';
@@ -74,6 +75,7 @@ const faqs = [
   lastVerified={lastVerified}
   modified={sectionUpdated('os-protocol')}
   {faqs}
+  contents={osProtocols.map((p: any) => ({ depth: 2, slug: slugify(p.name), text: p.name }))}
 >
   <div class="osdb-tools" role="search" aria-label="Search OS Protocols">
     <label for="osdb-q" class="sr-only">Search OS Protocols by name, talent or stat</label>
@@ -97,13 +99,14 @@ const faqs = [
   </div>
   <p class="osdb-count"><span id="osdb-count" aria-live="polite">{total} protocols</span> · stats at level 1, no talent upgrades</p>
 
-  <ul class="osdb-list" id="osdb-list">
-    {osProtocols.map((p: any, i: number) => {
+  <ul class="db-rows osdb-list" id="osdb-list" role="none">
+    {inRows(osProtocols.map((p: any, i: number) => ({ p, i }))).map((row) => <li role="none"><div class="db-grid">{row.map(({ p, i }) => {
       const slug = slugify(p.name);
       const indexed = isOsProtocolIndexable(p);
       const CardTag = indexed ? 'a' : 'div';
       return (
-      <li
+      <div
+        class="osdb-item"
         id={slug}
         data-type={p.specialization}
         data-rarity={p.rarity}
@@ -130,9 +133,9 @@ const faqs = [
           <p class="osdb-card__talent">{p.talentDescription}</p>
           <span class="osdb-card__foot">{p.val1} {p.attr1} · {p.val2} {p.attr2} · {p.val3} {p.attr3}{p.cooldown && ` · ${p.cooldown.replace(' seconds', 's').replace(' second', 's')} cooldown`}</span>
         </CardTag>
-      </li>
+      </div>
       );
-    })}
+    })}</div></li>)}
   </ul>
   <p class="osdb-empty" id="osdb-empty" hidden>No protocol matches that. Try a single word, like "cover" or "headshot".</p>
 
@@ -217,17 +220,7 @@ const faqs = [
   }
 
   /* Protocol list: one compact card per protocol */
-  .osdb-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--sp-3);
-  }
-  @media (min-width: 45em) { .osdb-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 68.75em) { .osdb-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .osdb-list > li[hidden] { display: none; }
+  .db-rows.osdb-list { --row-gap: var(--sp-3); }
   .osdb-card {
     --rarity: #888;
     display: flex;
@@ -312,6 +305,7 @@ const faqs = [
 </style>
 
 <script>
+  import { showCards, clearFilterForLinks } from '../../../utils/card-rows';
   const q = document.getElementById('osdb-q') as HTMLInputElement | null;
   const type = document.getElementById('osdb-type') as HTMLSelectElement | null;
   const rarity = document.getElementById('osdb-rarity') as HTMLSelectElement | null;
@@ -320,7 +314,7 @@ const faqs = [
   const empty = document.getElementById('osdb-empty');
 
   if (q && type && rarity && list && count && empty) {
-    const items = Array.from(list.children) as HTMLElement[];
+    const items = Array.from(list.querySelectorAll<HTMLElement>('.osdb-item'));
     const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9%.]+/g, ' ').trim();
 
     // Restore a shared search (?find=headshot&type=Firepower&rarity=Superior). Not ?q=, which opens the site search.
@@ -334,14 +328,9 @@ const faqs = [
 
     const apply = () => {
       const words = norm(q.value).split(' ').filter(Boolean);
-      let shown = 0;
-      for (const li of items) {
-        const ok = (type.value === 'all' || li.dataset.type === type.value)
-          && (rarity.value === 'all' || li.dataset.rarity === rarity.value)
-          && words.every((w) => ` ${li.dataset.s || ''}`.includes(` ${w}`)); // each word matches the start of a word
-        li.hidden = !ok;
-        if (ok) shown++;
-      }
+      const shown = showCards(list, items, (item) => (type.value === 'all' || item.dataset.type === type.value)
+        && (rarity.value === 'all' || item.dataset.rarity === rarity.value)
+        && words.every((w) => ` ${item.dataset.s || ''}`.includes(` ${w}`))); // each word matches the start of a word
       count.textContent = shown === items.length ? `${items.length} protocols` : `${shown} of ${items.length} protocols`;
       empty.hidden = shown > 0;
 
@@ -357,6 +346,7 @@ const faqs = [
     q.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(apply, 80); });
     type.addEventListener('change', apply);
     rarity.addEventListener('change', apply);
+    clearFilterForLinks(() => { q.value = ''; type.value = rarity.value = 'all'; apply(); });
     if (q.value || type.value !== 'all' || rarity.value !== 'all') apply();
   }
 </script>

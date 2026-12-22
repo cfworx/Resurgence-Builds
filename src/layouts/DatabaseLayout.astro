@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import SectionTag from '../components/SectionTag.astro';
+import DbArticle from '../components/DbArticle.astro';
 import { DATABASE_UPDATED } from '../data/site-config';
 
 interface Props {
@@ -18,9 +19,12 @@ interface Props {
   modified?: string;
   /** Social/preview image for the hub (defaults to the site logo). */
   ogImage?: string;
+  /** The Contents list of a long page: its cards, or `true` for its own <h2 id="..."> headings. Pages that pass it get the
+   *  article column and the side column, and with them in-article and sidebar ads (DESIGN.md, "Ads"). */
+  contents?: { depth: number; slug: string; text: string }[] | true;
 }
 
-const { title, description, breadcrumbs, heading, subheading, jsonLd, lastVerified, faqs, published, modified, ogImage } = Astro.props;
+const { title, description, breadcrumbs, heading, subheading, jsonLd, lastVerified, faqs, published, modified, ogImage, contents } = Astro.props;
 
 // Auto-generate article metadata for hub pages so they get Article JSON-LD
 const articleMeta = {
@@ -31,12 +35,20 @@ const articleMeta = {
   tags: ['Division Resurgence', 'database', heading.toLowerCase()],
   // No wordCount: it was a fixed 1000 on every hub, and the property is optional.
 };
+
+const faqTitle = 'Frequently Asked Questions';
+const Column = contents ? DbArticle : Fragment;
+const columnProps = contents ? {
+  contents: contents === true ? undefined : contents,
+  more: faqs?.length ? [{ depth: 2, slug: 'faq', text: faqTitle }] : [],
+} : {};
 ---
 
 <BaseLayout {title} {description} {breadcrumbs} {jsonLd} {faqs} {ogImage} article={articleMeta}>
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Database" />
+    <Column {...columnProps}>
     <h1 class="db-heading heading-accent">{heading}</h1>
     {subheading && <p class="db-subheading">{subheading}</p>}
 
@@ -51,7 +63,7 @@ const articleMeta = {
 
     {faqs && faqs.length > 0 && (
       <div class="faq-section" id="faq" style="margin-top: var(--sp-8);">
-        <h2 style="font-family: var(--font-heading); font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--sp-4);">Frequently Asked Questions</h2>
+        <h2 style="font-family: var(--font-heading); font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--sp-4);">{faqTitle}</h2>
         <div class="faq-list" style="display: flex; flex-direction: column; gap: var(--sp-2);">
           {faqs.map(faq => (
             <details class="faq-item">
@@ -62,6 +74,7 @@ const articleMeta = {
         </div>
       </div>
     )}
+    </Column>
 
   </div>
 </BaseLayout>
@@ -143,6 +156,17 @@ const articleMeta = {
 
   @media (min-width: 68.75em) {
     .db-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+
+  /* --- Rows of two cards (utils/card-rows.ts): ads go at the end of a row, inside its <li> --- */
+  .db-rows { --row-gap: var(--sp-5); list-style: none; margin: 0; padding: 0; }
+  .db-rows > li { margin: 0; }
+  .db-rows > li + li { margin-top: var(--row-gap); }
+  .db-rows .db-grid { gap: var(--row-gap); }
+  .db-rows [hidden] { display: none !important; }
+  .db-rows > li > .db-grid ~ * { margin-top: var(--sp-5); } /* the cards are links, so the ad below keeps its distance */
+  @media (min-width: 45em) {
+    .db-rows .db-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
   /* --- Base Card --- */

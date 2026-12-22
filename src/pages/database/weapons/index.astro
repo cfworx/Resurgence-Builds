@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
 import WeaponAttributes from '../../../components/WeaponAttributes.astro';
 import allStandardWeapons from '../../../data/standard-weapons.json';
@@ -53,6 +54,7 @@ const faqs = [
   heading="All Weapons"
   modified={sectionUpdated('weapon')}
   {faqs}
+  contents
 >
   <p style="color:var(--ink-muted);margin-bottom:var(--sp-4);">
     The guns our builds run most are counted in <a href="/guides/division-resurgence-best-weapons/" style="color:var(--accent);text-decoration:underline;text-underline-offset:2px;">best weapons</a>.
@@ -72,10 +74,10 @@ const faqs = [
   </div>
 
   {exoticWeapons && exoticWeapons.length > 0 && (
-    <div class="weapon-category" data-category="exotic" style="margin-bottom: var(--sp-10);">
-      <h2 style="font-family: var(--font-heading); font-size: var(--text-2xl); font-weight: 800; color: #ff5100; margin-bottom: var(--sp-4);">Exotics</h2>
-      <div class="db-grid">
-        {exoticWeapons.map((w: any, i: number) => (
+    <>
+      <h2 id="exotics" style="font-family: var(--font-heading); font-size: var(--text-2xl); font-weight: 800; color: #ff5100; margin-bottom: var(--sp-4);">Exotics</h2>
+      <ul class="db-rows weapon-class" data-category="exotic" role="none">
+        {inRows(exoticWeapons.map((w: any, i: number) => ({ w, i }))).map((row) => <li role="none"><div class="db-grid">{row.map(({ w, i }: any) => (
             <article class="db-card exotic-card">
               <a href={`/database/exotic-weapons/${w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}/`} class="db-card-full-link" aria-label={`View ${w.name} exotic weapon details`}></a>
               {exoticHero(w) && (
@@ -118,16 +120,16 @@ const faqs = [
                 </ul>
               </div>
             </article>
-        ))}
-      </div>
-    </div>
+        ))}</div></li>)}
+      </ul>
+    </>
   )}
 
   {types.map((type: string) => (
-    <div class="weapon-category" data-category={type.toLowerCase()} style="margin-bottom: var(--sp-10);">
-      <h2 style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 800; color: var(--accent); margin-bottom: var(--sp-4);">{type}s</h2>
-      <div class="db-grid">
-        {standardWeapons.filter((w: any) => w.type === type).map((w: any) => {
+    <>
+      <h2 id={`${type.toLowerCase().replace(/\s+/g, '-')}s`} style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 800; color: var(--accent); margin-bottom: var(--sp-4);">{type}s</h2>
+      <ul class="db-rows weapon-class" data-category={type.toLowerCase()} role="none">
+        {inRows(standardWeapons.filter((w: any) => w.type === type)).map((row) => <li role="none"><div class="db-grid">{row.map((w: any) => {
           const slug = w.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
           const hasStats = [w.rpm, w.mag, w.accuracy, w.reloadSpeed, w.stability].some(Boolean);
           const hasTalents = false;
@@ -171,9 +173,9 @@ const faqs = [
               )}
             </article>
           );
-        })}
-      </div>
-    </div>
+        })}</div></li>)}
+      </ul>
+    </>
   ))}
 
   <div class="load-more-wrap" id="load-more-wrap">
@@ -186,76 +188,51 @@ const faqs = [
 </DatabaseLayout>
 
 <script>
+  import { adsForLaterLists, clearFilterForLinks } from '../../../utils/card-rows';
   const filterBar = document.getElementById('weapon-filters');
-  const categories = document.querySelectorAll('.weapon-category');
-  const allCards = document.querySelectorAll('.db-card');
+  const lists = Array.from(document.querySelectorAll<HTMLElement>('.weapon-class')); // one per class, its heading just before it
   const loadMoreBtn = document.getElementById('load-more-weapons');
   const loadMoreWrap = document.getElementById('load-more-wrap');
   const loadMoreCount = document.getElementById('load-more-count');
   const BATCH = 20;
-  let shown = BATCH;
+  const cardsIn = (list: HTMLElement) => list.querySelectorAll('.db-card').length;
+  const total = lists.reduce((n, list) => n + cardsIn(list), 0);
+  let open = 0; // how many classes show without a filter
   let activeFilter = 'all';
+  const adsForNewLists = adsForLaterLists(lists);
 
-  function updateLoadMore() {
-    if (activeFilter !== 'all') {
-      // When filtering by category, show all cards in that category
-      if (loadMoreWrap) (loadMoreWrap as HTMLElement).style.display = 'none';
-      return;
-    }
-    const total = allCards.length;
-    // Hide cards beyond the shown count
-    allCards.forEach((card, i) => {
-      (card as HTMLElement).style.display = i < shown ? '' : 'none';
+  function update() {
+    lists.forEach((list, i) => {
+      const show = activeFilter === 'all' ? i < open : list.dataset.category === activeFilter;
+      list.hidden = !show;
+      (list.previousElementSibling as HTMLElement).hidden = !show;
     });
-    // Also hide empty category headers
-    categories.forEach(cat => {
-      const visibleCards = cat.querySelectorAll('.db-card:not([style*="display: none"])');
-      (cat as HTMLElement).style.display = visibleCards.length > 0 ? '' : 'none';
-    });
-    if (loadMoreWrap) {
-      (loadMoreWrap as HTMLElement).style.display = shown >= total ? 'none' : '';
-    }
-    if (loadMoreCount) {
-      loadMoreCount.textContent = `Showing ${Math.min(shown, total)} of ${total} weapons`;
-    }
+    filterBar?.querySelectorAll<HTMLElement>('.filter-btn').forEach((b) => b.classList.toggle('is-active', b.dataset.filter === activeFilter));
+    const shown = lists.slice(0, open).reduce((n, list) => n + cardsIn(list), 0);
+    if (loadMoreWrap) loadMoreWrap.style.display = activeFilter !== 'all' || shown >= total ? 'none' : '';
+    if (loadMoreCount) loadMoreCount.textContent = `Showing ${shown} of ${total} weapons`;
+    adsForNewLists();
   }
 
-  // Initial hide
-  updateLoadMore();
+  // The next classes, whole ones, until at least BATCH more weapons show.
+  function loadMore() {
+    let added = 0;
+    while (open < lists.length && added < BATCH) added += cardsIn(lists[open++]);
+    update();
+  }
 
-  loadMoreBtn?.addEventListener('click', () => {
-    shown = Math.min(shown + BATCH, allCards.length);
-    updateLoadMore();
+  loadMore();
+  loadMoreBtn?.addEventListener('click', loadMore);
+
+  filterBar?.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLElement>('.filter-btn');
+    if (!btn) return;
+    activeFilter = btn.dataset.filter || 'all';
+    if (activeFilter === 'all') { open = 0; loadMore(); } else update();
   });
 
-  if (filterBar) {
-    filterBar.addEventListener('click', (e) => {
-      const btn = (e.target as HTMLElement).closest('.filter-btn');
-      if (!btn) return;
-
-      const filterId = btn.getAttribute('data-filter') || 'all';
-      activeFilter = filterId;
-
-      filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('is-active'));
-      btn.classList.add('is-active');
-
-      if (filterId === 'all') {
-        // Re-apply load more pagination
-        shown = BATCH;
-        categories.forEach(el => (el as HTMLElement).style.display = '');
-        allCards.forEach(card => (card as HTMLElement).style.display = '');
-        updateLoadMore();
-      } else {
-        // Show all cards in the filtered category, hide others
-        allCards.forEach(card => (card as HTMLElement).style.display = '');
-        categories.forEach(el => {
-          const cat = (el as HTMLElement).getAttribute('data-category');
-          (el as HTMLElement).style.display = (cat === filterId) ? '' : 'none';
-        });
-        if (loadMoreWrap) (loadMoreWrap as HTMLElement).style.display = 'none';
-      }
-    });
-  }
+  // A Contents link to a class that isn't showing opens every class first.
+  clearFilterForLinks(() => { activeFilter = 'all'; open = lists.length; update(); });
 </script>
 
 <style is:global>
@@ -277,6 +254,8 @@ const faqs = [
     inset: 0;
     z-index: 1;
   }
+
+  .db-rows.weapon-class { margin-bottom: var(--sp-10); }
 
   /* Standard weapon tags: class, Armory tier and damage type */
   .weapon-tags { display: flex; gap: var(--sp-2); flex-wrap: wrap; margin-top: var(--sp-2); }

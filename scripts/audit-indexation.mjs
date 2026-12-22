@@ -354,6 +354,18 @@ check('No page has lost its ads', lostAds.length === 0, `${lostAds.length} pages
 lostAds.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
 console.log(`  Pages with ads: ${pagesWithAds} of ${allPages.length} (plus ${noticeOnly} with the script and every ad switched off)`);
 console.log(`  Articles with in-article ads and the side column: ${pagesWithArticleAds - articleNoSideColumn.length} of ${pagesWithArticleAds}`);
+// The long database pages have in-article ads too (DESIGN.md, "Ads"). A list of cards needs its rows for that: the ad
+// script puts ads at the end of an <li> and never inside a grid, so one big grid would lose them without a sign.
+const LONG_DATABASE = /^\/database\/((exotic-weapons|gear-set-effects|skill-mod-combos|weapons)(\/[^/]+)?|(backpack|body-armor|weapon)-talents|drop-rates|gear|os-protocols)\/$/;
+const CARD_LISTS = /^\/database\/(exotic-weapons|gear-set-effects|os-protocols|skill-mod-combos|weapons|(backpack|body-armor|weapon)-talents)\/$/;
+const databaseLostAds = [];
+for (const p of indexablePages.filter((x) => LONG_DATABASE.test(x))) {
+  const html = pageHtmlMap.get(p) || '';
+  if (!/class="[^"]*\bbuild-article\b/.test(html)) databaseLostAds.push(`${p} (no .build-article)`);
+  else if (CARD_LISTS.test(p) && !/<ul class="(db-rows|ti-list)\b/.test(html)) databaseLostAds.push(`${p} (cards not in rows)`);
+}
+check('Long database pages have in-article ads', databaseLostAds.length === 0, `${databaseLostAds.length} long database pages have none`);
+databaseLostAds.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
 
 /* ── 8. Affiliate links ──────────────────────────────────── */
 // Amazon links earn a commission only with our tracking ID, and Amazon's rules come with them: the Associates
