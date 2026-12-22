@@ -63,7 +63,7 @@ No. The Division 2's **Echoes of Central Park** DLC lands **November 3**, and Ma
 
 Loot scales with level. **T2**, the endgame tier, is a level 40 thing: daily quests with an official chance at T2, Elite and Legendary missions, and the level 40 Dark Zone ([gear farming guide](/guides/division-resurgence-gear-farming-guide/)). Also, per his own crew, Joe already had a gold backpack.
 
-Exotics have free routes too: the Dark Zone vendor sells them for **15,000 DZ Credits**, and the **Diamondback** sits on the free track of the current pass. Ubisoft's Help Center says you can't directly buy weapons, gear, abilities or upgrades that give an advantage over players who don't pay ([Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/)).
+Exotics have free routes too: the Dark Zone vendor sells them for **15,000 DZ Credits**, and **Deadlock** sits on the free track of the current Run & Gun pass (at level 25; when Joe recorded, the **Diamondback** was on the free and premium track in Season 2 Phase 2, and its pass is back since December 1, 2026 as Ops 5: Might and Blight with no timer). Ubisoft's Help Center says you can't directly buy weapons, gear, abilities or upgrades that give an advantage over players who don't pay ([Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/)).
 
 ## What 30 Minutes Didn't Get To
 

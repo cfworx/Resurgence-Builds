@@ -11,7 +11,7 @@ shareTitle: "Phase 2 just got extended"
 shareText: "No new phase on the usual six-week clock. Ubisoft says a much bigger update is coming later this year. Here's what we know and what we don't."
 faqs:
   - question: "Is Division Resurgence Season 2 Phase 2 extended?"
-    answer: "Yes. On October 21, 2026 the official @TheDivMobile account posted: 'We have decided to extend Season 2 Phase 2 until we are ready to release a much bigger update later this year.' So the current phase, pass and Diamondback stay put for now."
+    answer: "It was. On October 21, 2026 the official @TheDivMobile account posted: 'We have decided to extend Season 2 Phase 2 until we are ready to release a much bigger update later this year.' That update landed on December 1, 2026 as Winter Blossom, bringing the Run & Gun pass (Deadlock) while keeping the Diamondback's pass available as Ops 5: Might and Blight with no timer."
   - question: "How long will Season 2 Phase 2 last?"
     answer: "Ubisoft didn't give a date, only 'until we are ready to release a much bigger update later this year.' Read literally, that points to something before the end of 2026. It arrived on December 1 as the Winter Blossom update."
   - question: "Is Season 3 delayed?"

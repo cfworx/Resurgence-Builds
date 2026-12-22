@@ -189,13 +189,14 @@ December 12) settled the base numbers, both talent lists (nine each), the profic
   with a +30% extended magazine read 130), but Afflicted Gamer's level 46 T2 copy reads MAG 40 on its inventory card
   (`9RCwrW1yPsA` at 4:53). The site shows only the card's RPM for loadout copies, so nothing on a page depends on it yet.
 - **Unrecorded weapon stats and handling for build swap picks:** magazine sizes for RPD, Black Market RPK-74 E, Black
-  Market AK-74, Custom 416 G3 and M700 Carbon; fire rates for Converted SMG-9 A2, M8A1 and Mk16; RPM, magazine size and
-  in-game handling comparison for Stoner LAMG and StG 44 alongside the Lightweight M4. Pages:
+  Market AK-74, Custom 416 G3 and M700 Carbon; fire rates for Converted SMG-9 A2, M8A1 and Mk16; RPM and magazine size
+  for Stoner LAMG (StG 44 is on file at 600 RPM and 30 rounds); and in-game handling comparison for Stoner LAMG and
+  StG 44 alongside the Lightweight M4. Pages:
   `/builds/perpetual-motion-never-reload-vanguard-commando-build/`,
   `/builds/involuntary-nap-time-bulwark-juggernaut-build/`,
   `/builds/jackpot-striker-drone-tech-operator-build/`,
-  `/builds/lightweight-m4-commando-vanguard-build-tiktokandy/`. Settles it: each weapon's card in the Build-Making
-  Database, plus in-game handling runs for StG 44 and Stoner LAMG.
+  `/builds/lightweight-m4-commando-vanguard-build-tiktokandy/`. Settles it: each missing weapon's card in the
+  Build-Making Database, plus in-game handling runs for StG 44 and Stoner LAMG.
 - **A creator build for Demolitionist Field Grenadier.** Page: `/class/demolitionist/`. Settles it: a creator video or
   submission showing a full Field Grenadier loadout.
 

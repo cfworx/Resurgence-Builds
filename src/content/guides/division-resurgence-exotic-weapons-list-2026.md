@@ -20,7 +20,7 @@ faqs:
   - question: "Is the Scorpio in Division Resurgence the same as the Scorpio in Division 2?"
     answer: "Both are exotic shotguns, but they're different guns. The Division 2's Scorpio uses its own talent, Septic Shock; Resurgence's Scorpio runs Septicemia, which stacks Venom up to 7 times, with Bleed at 1 stack, Confusion at 3, Shock at 6, and bonus damage at 7. Do not carry Division 2 build assumptions over. Different game, different math, same bad decisions at close range."
   - question: "What is the best exotic for a beginner in Division Resurgence?"
-    answer: "The Strawberry Milkshake LMG is still the easiest to use: Anarchy works automatically every time you hit something, no stack management required. The catch was availability, since its pass ended in Season 1. From December 1, Ubisoft says every pass is back with no timers, and its showcase lists the Strawberry Milkshake as the key reward of Ops 2: Ignition. If you want something you can actually get today, the Diamondback is on the current pass's free track, and the Warlord is buyable from the Dark Zone vendor."
+    answer: "The Strawberry Milkshake LMG is still the easiest to use: Anarchy works automatically every time you hit something, no stack management required. Its pass is back since December 1, 2026 as Ops 2: Ignition with no timer. For a guaranteed free-track pass exotic today, Deadlock is at level 25 on the current Run & Gun pass (the Diamondback was on the free and premium track in Season 2 Phase 2 and is back on Ops 5: Might and Blight with no timer), and the Warlord is buyable from the Dark Zone vendor."
   - question: "Can you recalibrate exotic weapons in Division Resurgence?"
     answer: "Partially, as far as we can tell. The unique exotic talent is fixed; the other two talents roll from that exotic's own pool of 18, which each exotic's database page lists. Exotic Weapon Recalibration Booklets and Manuals are the materials for recalibrating the rest of the gun. Season 2 Phase 1 fixed them so they can be looted in the Dark Zone as intended, and they're also in the bottom tier of Exotic Sealed Caches."
 ---
@@ -190,7 +190,7 @@ So the semi-auto mode isn't just a fire-rate switch: every aimed shot carries +3
 "The Diamondback randomly marks an enemy. Hitting that enemy guarantees a Critical Hit but also consumes the mark. After hitting a marked target, all shots fired are guaranteed to be Critical Hits and also grant +10% Skill Critical Hit Chance for 5 seconds. A new enemy is randomly marked afterward and each time you reload."
 
 - **Released:** Season 2 Phase 2, September 16, 2026.
-- **Source:** the **free and premium track** of the current Classified Ops Pass. Ubisoft also added Diamondback rewards to Dark Zone vendors, reward caches, weekly reward pools and exotic mod sources, and the Diamondback Tactical Augmentation Module was a Season 2 Phase 2 event reward.
+- **Source:** the Diamondback was on the **free and premium track** in Season 2 Phase 2, and since December 1, 2026 its pass is back as **Ops 5: Might and Blight** with no timer (the current pass is Run & Gun, with Deadlock). Ubisoft also added Diamondback rewards to Dark Zone vendors, reward caches, weekly reward pools and exotic mod sources, and the Diamondback Tactical Augmentation Module was a Season 2 Phase 2 event reward.
 - **Talent name:** Ubisoft named Agonizing Bite in the [October 14, 2026 patch notes](/patch-notes/october-2026-hotfixes/), while fixing the Build Making Database's weapon talent list, where it had been missing.
 - **Name and class:** the in-game card calls it **Diamondback** (Ubisoft's reward lists say "The Diamondback Cache") and lists it as a **Rifle**. Ubisoft's [Season 2 Phase 2 article](https://news.ubisoft.com/en-us/article/2vmOLuRVDMIMBxG3MZlPQX/the-division-resurgence-season-2-phase-2-is-out-now) calls it an assault rifle in its page summary, but the card says Rifle.
 - **First look:** Brazilian creator Capitão Wasabi unlocked it on camera on September 23 ([video](https://www.youtube.com/watch?v=cwmO9_0k8Fc), Portuguese-language client). His Level 1, T1 copy matched the database: 100 RPM, a 5-round magazine and 1.95k Shredding damage, plus a rolled second talent, "Sincronizado II" (In Sync II in English, as far as we can tell).
@@ -279,7 +279,7 @@ It shifts every patch, and Season 2 shifted a lot: damage type bonus rolls are g
 - **Lady Death** for mobility builds that already move between cover.
 - **Scorpio** for close-range debuff and crowd control.
 - **The Bighorn** for players with good aim who want an AR that rewards headshots.
-- **Diamondback** because it's free on the current pass, and free is a strong stat.
+- **Diamondback** for guaranteed crit windows after hitting a marked target (it was on the free and premium track in Season 2 Phase 2, and its Ops 5: Might and Blight pass is back with no timer; for a guaranteed free-track exotic on the current Run & Gun pass, look at **Deadlock**).
 
 See the [exotics database](/database/exotic-weapons/) for each weapon's full page, the [tier lists](/tier-list/) for where builds stand, and [best weapons](/guides/division-resurgence-best-weapons/) for how many of our builds carry each exotic.
 
