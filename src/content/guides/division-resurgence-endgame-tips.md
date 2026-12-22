@@ -185,7 +185,7 @@ GGReborn's list closes with the one we'd tattoo on every fresh level 40: ask you
 | Tier 2 weapons and gear | Weapon Kill and Main Mission dailies (a chance at level 40) |
 | Upgrade materials | World Event dailies |
 | Exotic mods | Classified Ops Pass, Weekly Quest, Elite Mission Challenge chest, DZ vendor crates |
-| Exotics from earlier seasons | Exotic Sealed Caches; the DZ vendor added the Warlord (Season 1 Phase 2) and the Scorpio (Season 2 Phase 1), so check its current stock |
+| Exotics from earlier seasons | Every old Classified Ops Pass is back since December 1, 2026 with no timers (Ops 1 to Ops 5 for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback; store Pass XP and choose which pass gets it), plus the Dark Zone vendor (Warlord and Scorpio, 15,000 DZ Credits) and [Exotic Sealed Caches](/guides/exotic-sealed-caches/) (the confirmed route for Lady Death, who isn't on a pass) |
 | SHD Keys | Weekly Rewards and Season 2 Phase 2 event rewards |
 
 One creator addition each: TikTokAndy says Elite missions are where he farms T2 guns, and AgentHuntzman runs a Heroic nest again right after he finishes it. Which mission leans toward which gear slot, and every other T2 source we know of, is in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).

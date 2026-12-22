@@ -9,7 +9,7 @@ imageAlt: "A Division agent in a red jacket standing beside a red Exotic sign in
 description: "Every Division Resurgence exotic weapon: talents, verified stats and how to get each, from Lady Death to Deadlock in the Winter Blossom update."
 tags: ["exotic-weapons", "lady-death", "warlord", "strawberry-milkshake", "guide", "scorpio", "diamondback", "bighorn"]
 shareTitle: "Every exotic, one page"
-shareText: "Six live exotics, Deadlock on December 1, every pass back with no timers, and the cheapest way to get each one."
+shareText: "All seven live exotics, every Classified Ops Pass back with no timers, and the cheapest way to get each one."
 faqs:
   - question: "How many exotic weapons are in Division Resurgence?"
     answer: "Seven since December 1, 2026: Lady Death (SMG), Warlord (assault rifle), Strawberry Milkshake (LMG), Scorpio (shotgun), The Bighorn (assault rifle, Season 2 Phase 1), the Diamondback (rifle, Season 2 Phase 2) and Deadlock (SMG, Winter Blossom), which is free at level 25 of the Run & Gun pass."
@@ -28,7 +28,7 @@ faqs:
 Seven exotic weapons are live in Division Resurgence: **Lady Death** (SMG), **Warlord** (assault rifle), **Strawberry Milkshake** (LMG), **Scorpio** (shotgun), **The Bighorn** (assault rifle), **Diamondback** (rifle) and, since the Winter Blossom update on **December 1, 2026**, **Deadlock** (SMG), free at level 25 of the new Run & Gun pass. This page is our single source of truth for every exotic: what it does and how to get it today.
 
 > [!INFO] Update (December 1, 2026)
-> Winter Blossom changes how you get almost every exotic. Ubisoft says "every Pass we have ever released is back in the game" with no timers, and its showcase lists six passes by key reward: Ops 1: First Blood (Warlord), Ops 2: Ignition (Strawberry Milkshake), Ops 3: Prime Assembly (Scorpio), Ops 4: Style and Substance (The Bighorn), Ops 5: Might and Blight (Diamondback) and the new Run & Gun (Deadlock). Lady Death isn't one of them. We'll confirm which track each exotic sits on, and what upgrading an old pass costs, in game. Details in [everything Ubisoft announced](/news/winter-blossom-update-everything-announced/).
+> Winter Blossom changed how you get almost every exotic. Since December 1, 2026 every pass Ubisoft has ever released is back with no timers: Ops 1: First Blood (Warlord), Ops 2: Ignition (Strawberry Milkshake), Ops 3: Prime Assembly (Scorpio), Ops 4: Style and Substance (The Bighorn), Ops 5: Might and Blight (Diamondback) and Ops 6: Run & Gun (Deadlock). Lady Death isn't on a pass. You store Pass XP and choose which pass gets it; progress on older passes was reset, while rewards already claimed stay. Details in [everything Ubisoft announced](/news/winter-blossom-update-everything-announced/).
 
 > [!INFO] Update (October 28, 2026)
 > Every stat table on this page comes from the in-game Build-Making Database: Level 1, T1 base values with no mods, checked on October 28, 2026.
@@ -113,7 +113,7 @@ One of the cleanest debuff designs in the franchise. Every hit stacks a damage-o
 
 It was the free exotic on the **Season 1 Phase 2** Classified Ops Pass (May 2026). Ubisoft has patched it a few times since: Season 1 Phase 3 fixed it showing Piercing instead of Shredding in the Armory and dropping LVL1 talents, with Ubisoft promising an updated copy to everyone who already had one, and Season 2 Phase 1 fixed its debuff being applied on heal. It anchors our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/).
 
-**How to get it now:** its pass is coming back. From December 1, Ubisoft says every pass returns with no timers, and the showcase lists the Strawberry Milkshake as the key reward of **Ops 2: Ignition**. The [Exotic Sealed Caches](/guides/exotic-sealed-caches/) are the other route.
+**How to get it now:** its pass is back since December 1, 2026 with no timer as **Ops 2: Ignition** (store Pass XP and spend it on whichever pass you choose; progress on older passes was reset, while claimed rewards stay). It was on the free track in Season 1 Phase 2, though Ubisoft's screen doesn't show which track older exotics sit on this time. [Exotic Sealed Caches](/guides/exotic-sealed-caches/) are the other route.
 
 [Full Strawberry Milkshake page](/database/exotic-weapons/strawberry-milkshake/)
 
@@ -248,11 +248,11 @@ Pass 2.3 never ran under that name: on October 21 Ubisoft extended Season 2 Phas
 | Exotic | Class | Damage | RPM | Range | Talent theme | Get it today |
 |--------|-------|--------|-----|-------|-------------|--------------|
 | Lady Death | SMG | 299 Blast | 900 | 16m | Movement stacks into weapon damage | Exotic Sealed Caches |
-| Warlord | AR | 324 Blast | 600 | 25m | Damage reduction while firing, delayed return | DZ vendor (15,000 DZ Credits), caches, Ops 1 pass from Dec 1 |
-| Strawberry Milkshake | LMG | 300 Shredding | 550 | 25m | Stacking DoT with kill-transfer | Ops 2 pass from Dec 1, caches |
-| Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3 pass from Dec 1 |
-| The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4 pass from Dec 1, caches |
-| Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Its pass (Ops 5, free and premium track) |
+| Warlord | AR | 324 Blast | 600 | 25m | Damage reduction while firing, delayed return | DZ vendor (15,000 DZ Credits), caches, Ops 1: First Blood pass |
+| Strawberry Milkshake | LMG | 300 Shredding | 550 | 25m | Stacking DoT with kill-transfer | Ops 2: Ignition pass, caches |
+| Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3: Prime Assembly pass |
+| The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4: Style and Substance pass, caches |
+| Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Ops 5: Might and Blight pass, caches |
 | Deadlock | SMG | 242 Piercing (level 1) | 700 | 15m | Incessant Chatter: reloading with enemies within 20m stacks rate of fire for the magazine | Run & Gun pass (free level 25, premium level 5), caches |
 
 ## How to get exotic weapons in Season 2
