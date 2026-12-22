@@ -139,7 +139,7 @@ Who picks Field Medic? People who, in a past life, played a healer in some other
 
 **Builds on the site:**
 - [The Muscular Nurse](/builds/muscular-nurse-combat-medicine-build-nadie/): Nadie's Combat Medicine tank-medic (runs Pummeling Shield, written before its June 26 nerf)
-- [Tactical Pharma Build (RogueMadras)](/builds/tactical-pharma-800k-dps-rank-1-global-build/): RogueMadras's rank 1 global Chemical Trap build
+- [Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/): RogueMadras's rank 1 global Chemical Trap build
 - [Tactical Pharma Season 2](/builds/tactical-pharma-season-2-build-ggreborn/): GGReborn's solo Legendary setup, his OS Protocol test, and TikTokAndy's Dark Zone take
 
 ---

@@ -114,7 +114,7 @@
     ]
   },
   "enhanced-formula": {
-    "usageNotes": "Enhanced Formula is the Tactical Pharma keystone that turns Oxidizing Swarm into both a debuff and a lifeline: swarm hits inflict −12% Damage on enemies for 20 seconds, and killing a debuffed enemy within 20 meters restores Health equal to 8% of your Missing Health over 20 seconds. RogueMadras's Tactical Pharma build wraps its whole loop around this: swarm the room, weaken survivors with the -12% damage debuff, and restore 8% Missing Health on afflicted kills within 20 meters. Note the Missing Health scaling: the lower you are, the harder the heal works, which makes the set feel strongest exactly when fights go wrong. In group play, call your swarm targets, because the −12% damage debuff applies to everything the cloud touches, so aiming it at the enemies shooting your tank is a defensive play disguised as a DPS cooldown.",
+    "usageNotes": "Enhanced Formula is the Tactical Pharma keystone that turns Oxidizing Swarm into both a debuff and a lifeline: swarm hits inflict −12% Damage on enemies for 20 seconds, and killing a debuffed enemy within 20 meters restores Health equal to 8% of your Missing Health over 20 seconds. Note the Missing Health scaling: the lower you are, the harder the heal works, which makes the set feel strongest exactly when fights go wrong. In group play, call your swarm targets, because the −12% damage debuff applies to everything the cloud touches, so aiming it at the enemies shooting your tank is a defensive play disguised as a DPS cooldown.",
     "metaBuilds": [
       {
         "title": "Tactical Pharma Build (RogueMadras)",
