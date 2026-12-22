@@ -240,6 +240,12 @@
 
   closeBtn?.addEventListener('click', closeSearch);
   backdrop?.addEventListener('click', closeSearch);
+  // A result on the page you're already on (a # link) loads nothing new, so nothing else would close the box. A click
+  // that opens another tab leaves the list open for the next one.
+  resultsContainer?.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if ((e.target as HTMLElement).closest('.search-result-item')) closeSearch();
+  });
   
   // Close on Escape key
   document.addEventListener('keydown', (e) => {
