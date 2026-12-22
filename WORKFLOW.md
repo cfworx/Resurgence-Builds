@@ -1,5 +1,8 @@
 # Workflow Guide — Resurgence Builds
 
+> Since December 17, 2026 a change of the site goes live only through a pull request (CLAUDE.md, "Shipping"). Where this
+> file says "push", open the pull request: the editor with `siteops.py pr resurgence`, Claude with `siteops.py claude`.
+
 A plain-English guide for day-to-day content management. No coding experience required beyond basic text editing and Git commands.
 
 ## Prerequisites

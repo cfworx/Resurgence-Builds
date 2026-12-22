@@ -150,8 +150,30 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
   phone and desktop widths.
 - Editing a post never changes its date (`lastUpdated` on builds, `publishDate` and `lastUpdated` elsewhere). The home
   page lists posts by date, and a fix must not push an older post ahead of the new ones.
-- Push to `main` (Cloudflare Pages deploys it) and to `accuracy-pass-2026-10-28`.
+- Nobody pushes a change of the site to `main`. The editor opens a pull request with `siteops.py pr`, Claude with
+  `siteops.py claude`. When Cory merges it, Cloudflare Pages deploys it, and a script updates `accuracy-pass-2026-10-28`.
+  The one exception: `ops.py publish --state-only` saves `automation/state.json` alone, with `[CF-Pages-Skip]`.
 - No em dashes or en dashes in site content.
+
+## Changes by Claude, in T3 Code or in the Claude app (owner, December 22, 2026)
+
+Agents and scripts work on this repo all day. A change that goes around their line breaks something for them. So Claude
+uses this one path, also when Cory does not mention it. It wins over other lines of this file about branches and pushes.
+
+1. An audit or an "improve this" job: show Cory the list of findings first (what is wrong, the proof, the files, the
+   gain; 10 rows at most). Change what he picks.
+2. `python3 ~/OpenBot/Tools/siteops/siteops.py claude start resurgence "<what changes for a reader>"` makes a folder on a
+   `claude/` branch. It prints the rules and the files to leave alone. Work only in that folder.
+3. No reader-facing text. Put each text job, with the proof of each fact, under "## Text for the editor" in the text of
+   the same pull request. The Gemini editor adds the words to that pull request before the review.
+4. `siteops.py claude finish resurgence --body-file <file>`, then `siteops.py claude wait resurgence`. Correct what PR Reviewer
+   names, then finish and wait again, until it says APPROVED. Then tell Cory one line. He merges with `y`.
+
+One open pull request of Claude for this site at a time. Never push to `main`. Never merge.
+
+No shell on Cory's computer (a cloud session of the Claude app): the same rules by hand. Make a branch `claude/<name>`
+from the newest `main`, run the build and the checks of this repo, and open a pull request with the lines `Tested:`,
+`AI files:` and `Pages:` in its text. Scripts find it within 15 minutes. The answer is a comment on the pull request.
 
 ## Who writes the words (owner, December 17, 2026)
 
@@ -168,8 +190,8 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
   2. Run `python3 ~/OpenBot/Tools/siteops/siteops.py ask <site> <brief file>`. Site codes: resurgence, division3,
      sod3, backuppower.
   3. The editor writes the text and opens a pull request. PR Reviewer checks it. Cory merges.
-- When one file needs both a technical fix and new text, finish and commit the technical part first, then send the
-  brief.
+- The text belongs to a change of code or data that Claude makes: no separate brief. It goes under "## Text for the editor"
+  in the same pull request ("Changes by Claude" above), so that the code and its words go live together.
 - Cory can lift this rule for one task by saying so in plain words in that thread.
 
 ## Site rulebook skills (owner, December 18, 2026)
@@ -181,8 +203,9 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
 - The Site Auditor agent audits this site once a month. Its reports are in
   `~/OpenBot/Shared/audits/resurgence/<date>/` (`site-audit.md`, `site-check-report.json`, and `t3-fix-plan.md` after Cory
   approved fixes). For Phase 2, start from that folder and copy it to `audits/<date>/` in this repo, as the skill says.
-- "Who writes the words" still holds. When a skill calls for new or rewritten reader-facing text, send a brief to Gemini
-  with `siteops.py ask` and quote the rule IDs. Claude does the code, templates, config, redirects and guardrails.
+- "Who writes the words" still holds, and Claude does the code, templates, config, redirects and guardrails. When a skill
+  calls for new or rewritten reader-facing text: text that belongs to Claude's change goes under "## Text for the editor" in
+  the same pull request; `siteops.py ask` is only for a text job with no change of code or data. Quote the rule IDs in both.
 - Do not push or deploy without Cory's go-ahead. The guardrail files (`scripts/check-site.mjs`, `scripts/deranking-check.mjs`,
   `site-check.config.json`, `RULES.md`, `GATES.md`, the `package.json` wiring) change only in a T3 Code session with Cory, never in
   an agent pull request.

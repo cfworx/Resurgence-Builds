@@ -1,5 +1,8 @@
 # Daily content automation (playbook)
 
+> Since December 17, 2026 a change of the site goes live only through a pull request (CLAUDE.md, "Shipping"). Where this
+> file says "push", open the pull request: the editor with `siteops.py pr resurgence`, Claude with `siteops.py claude`.
+
 This is the procedure the scheduled **morning run** follows every day. It is written for an AI agent (or a human) starting
 from a fresh clone with no memory of earlier runs. Everything it needs to remember lives in `automation/state.json`.
 The scheduled task is called "Resurgence Builds morning run" and fires at 5:53 AM Pacific (set up again on November 15,
