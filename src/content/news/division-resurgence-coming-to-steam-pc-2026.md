@@ -1,14 +1,14 @@
 ---
-title: "Division Resurgence Coming to Steam"
+title: "Division Resurgence on Steam (Out Aug 5)"
 publishDate: "2026-06-06"
 updatedDate: 2026-10-24
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-coming-to-steam-pc-2026.webp"
 imageAlt: "A Division agent riding a wrecking ball with a Steam logo through a safe house"
-description: "Division Resurgence is coming to Steam in 2026. The PC version is already live on Ubisoft Connect with crossplay. Everything confirmed so far."
+description: "The Division Resurgence launched free on Steam on August 5, 2026, with crossplay. Our June 5 announcement coverage, Steam specs and PC details."
 tags: ["News", "PC", "Steam", "Ubisoft Connect", "Launch", "PC Release", "Crossplay"]
-shareTitle: "Division Resurgence is coming to Steam, and already playable on PC"
-shareText: "Division Resurgence is officially coming to Steam later in 2026. The PC version is already live on Ubisoft Connect with full crossplay and cross-progression. Wishlist it now."
+shareTitle: "Division Resurgence is out on Steam (launched August 5, 2026)"
+shareText: "The Division Resurgence launched free on Steam on August 5, 2026, with crossplay and cross-progression across PC and mobile. Here is our June 5 announcement coverage and Steam specs."
 
 faqs:
   - question: "Is Division Resurgence coming to PC?"

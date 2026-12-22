@@ -16,7 +16,7 @@ faqs:
   - question: "Is Phase 2 the biggest update Division Resurgence has had?"
     answer: "It was the first big one, but later phases went bigger. Phase 2 was one exotic, cosmetics, four events and some economy tweaks. Season 1 Phase 3 (June 24) brought larger balance work (an Applied Demolition buff, a Thermobaric Grenades nerf, specialization damage fixes, better Sealed Cache rates), and Season 2 Phase 1 (August 5) arrived with the Steam launch, a crossplay matchmaking selector and a weapon mod rework. Phase 2 was the warm-up act. We still remember where we were when the Milkshake dropped."
   - question: "Should I start playing Division Resurgence now or wait for Phase 3?"
-    answer: "No need to wait: Phase 3 arrived on June 24 and Season 2 launched on August 5. As of October 2026 the live phase is Season 2 Phase 2, extended until 'a much bigger update later this year'. Starting now is easier than ever, since Season 2 Phase 2 reduced enemy health in the tutorial and the first playthrough of Main Missions 1 to 3 and removed the daily XP cap. Don't be the person who shows up to the next big update in tutorial gear. That person dies first and gets zero loot."
+    answer: "No need to wait: Phase 3 arrived on June 24, Season 2 launched on August 5, and after Ubisoft extended Season 2 Phase 2 on October 21, the Winter Blossom update landed on December 1, 2026. Starting now is easier than ever, since Season 2 Phase 2 reduced enemy health in the tutorial and the first playthrough of Main Missions 1 to 3 and removed the daily XP cap."
 ---
 
 The Phase 2 update for Season 1 went live on May 12. This is the official patch note as published by Ubisoft, organized by category.

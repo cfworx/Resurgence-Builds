@@ -27,8 +27,8 @@ faqs:
 
 This guide sorts what Ubisoft has actually said (patch notes, its drop-rate table, its news posts) from what creators have read off their own screens, and labels which is which.
 
-> [!INFO] Update (October 2026)
-> Rewritten for Season 2 Phase 2. Added the Diamondback module, the Exotic Sealed Cache odds for every exotic TAM, and October readings from TikTokAndy's builds. Ubisoft extended Season 2 Phase 2 on October 21, so these sources are still current.
+> [!INFO] Update
+> Rewritten for Season 2 Phase 2 with the Diamondback module, Exotic Sealed Cache odds and October readings from TikTokAndy's builds, then updated after the [Winter Blossom update](/patch-notes/winter-blossom-update/) (launched December 1, 2026 with no season, phase or version number) added Deadlock and December Armory readings.
 
 ## What a Tactical Augmentation Module does
 
@@ -166,6 +166,7 @@ Clan credits are the slowest but steadiest route, which is why GGReborn put "not
 - [Ubisoft Help Center: Patch Note, 1.1.2.2 Update (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft News: Season 2 Phase 2 is out now (September 16, 2026)](https://news.ubisoft.com/en-us/article/2vmOLuRVDMIMBxG3MZlPQX/the-division-resurgence-season-2-phase-2-is-out-now)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Steam news for The Division Resurgence](https://store.steampowered.com/news/app/3749720): "BIGHORN Special weekend event!" (August 27, 2026), the community challenge reward
 - Our [patch 1.2.1 notes](/patch-notes/patch-1-2-1/) (known issue: a Dark Zone quest's Tactical Augmentation reward)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
