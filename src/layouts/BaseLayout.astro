@@ -24,7 +24,8 @@ export interface Props {
   jsonLd?: Record<string, unknown>;
   faqs?: { question: string; answer: string }[];
   noAds?: boolean;
-  /** Load the ad script with every ad switched off. Only the privacy page: the script adds Mediavine's notice there. */
+  /** With noAds: load the ad script anyway, with every ad switched off. No page uses it since December 5, 2026, when
+   *  the privacy page (where the script adds Mediavine's notice) got ads like the other info pages. */
   adNotice?: boolean;
   noindex?: boolean;
   /** Override robots directive, e.g. "noindex, follow". Implies noindex behavior. */
