@@ -1,10 +1,12 @@
 ---
 // A guide in another language (TRANSLATIONS.md). Same article styles as the English guides, with the page's own
 // language on <html>, hreflang links to every version, interface words from src/data/languages.ts, and a line that
-// says the page is a translation. No comments (they are per English page) and, for now, no ads on these pages.
+// says the page is a translation. No comments (they are per English page). In-article and sidebar ads as on the English
+// guides: .build-article and ArticleRail are where the ad script looks for them (DESIGN.md, "Ads").
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import SectionTag from '../components/SectionTag.astro';
+import ArticleRail from '../components/ArticleRail.astro';
 import { postImage, srcsetAttr, HERO_SIZES } from '../utils/post-images';
 import type { Lang } from '../data/languages';
 import type { Version } from '../utils/translations';
@@ -74,6 +76,8 @@ const others = versions.filter((v) => v.code !== lang.code);
       {others.map((v) => <a href={v.path} hreflang={v.tag} lang={v.tag}>{v.name}</a>)}
     </p>
 
+    <div class="build-main post-main">
+    <div class="post-main__col">
     {featuredImage && (
       <div class="guide-hero content-width">
         <img
@@ -104,7 +108,7 @@ const others = versions.filter((v) => v.code !== lang.code);
       </>
     )}
 
-    <article class="prose content-width">
+    <article class="prose content-width build-article">
       <p class="tr-note">
         {ui.note} <a href={englishPath} hreflang="en" lang="en">{ui.original}</a>
         {stale && <><br />{ui.stale.replace('{date}', fmt(englishUpdated ?? lastUpdated))}</>}
@@ -155,6 +159,9 @@ const others = versions.filter((v) => v.code !== lang.code);
         </section>
       )}
     </article>
+    </div>
+    <ArticleRail headings={tocItems} label={ui.contents} />
+    </div>
   </div>
 </BaseLayout>
 

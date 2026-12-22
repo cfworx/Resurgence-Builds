@@ -323,14 +323,7 @@ const howToLd = howTo ? {
     object-fit: contain;
   }
 
-  /* Article with the side column on wide screens, the same grid as build posts. The side column takes the
-     space that sat empty to the right of the article; 300px is the width of the sidebar ad. */
-  @media (min-width: 72em) {
-    .post-main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--sp-8); align-items: start; }
-    .post-main__col > :first-child { margin-top: 0; }
-    /* the Contents list is in the side column at this width */
-    .post-main__col > .toc { display: none; }
-  }
+  /* The side column on wide screens (.post-main) is in global.css, under "Ads" */
 
   /* links to the translated versions of a guide */
   .guide-langs { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); margin: var(--sp-3) 0 var(--sp-4); font-size: var(--step--1); color: var(--ink-muted); max-width: none; }
