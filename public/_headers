@@ -31,6 +31,17 @@
 /pagefind/*
   Cache-Control: public, max-age=86400
 
+# Scripts and styles kept in public/: the pages ask for them with their content hash as ?v= (src/utils/asset-url.mjs), so a
+# changed file has a new address and a reader's browser can keep its copy for a week. Without these lines Cloudflare sets
+# four hours, then the browser asks again on every visit. A week and not a year: for a moment after a deploy, one Cloudflare
+# location can still answer the new address with the old file, and that has to clear by itself. s-maxage is how long
+# Cloudflare keeps its own copy.
+/js/*
+  Cache-Control: public, max-age=604800, s-maxage=3600
+
+/css/*
+  Cache-Control: public, max-age=604800, s-maxage=3600
+
 # The two site fonts and the planner's Rajdhani never change; a changed font gets a new file name.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable

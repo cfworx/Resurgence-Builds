@@ -7,6 +7,7 @@ import { verifiedPatch } from '../../../data/site-config';
 import { snapshotItems } from '../../../utils/votes';
 import { isOsProtocolIndexable } from '../../../utils/indexability.mjs';
 import '../../../styles/tier-votes.css';
+import { assetUrl } from '../../../utils/asset-url.mjs';
 // All 66 protocols were re-checked in the in-game Build-Making Database on 2026-10-28 (Season 2 Phase 2).
 const lastVerified = verifiedPatch();
 
@@ -171,7 +172,7 @@ const faqs = [
     </ul>
   </div>
 
-<script is:inline src="/js/tier-votes.js?v=2" defer></script>
+<script is:inline src={assetUrl('/js/tier-votes.js')} defer></script>
 </DatabaseLayout>
 
 <style is:global>

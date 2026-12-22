@@ -4,6 +4,7 @@
  * Static from the deploy-time snapshot; public/js/tier-votes.js keeps it live. See VOTES.md.
  */
 import '../styles/tier-votes.css';
+import { assetUrl } from '../utils/asset-url.mjs';
 import { snapshotItems, voteCount, type VoteKind } from '../utils/votes';
 
 interface Props { kind: VoteKind; id: string; href?: string }
@@ -16,4 +17,4 @@ const now = snapshotItems(kind)[id];
   <span class={`tier-chip ${now?.tier ? `tier-chip--${now.tier.toLowerCase()}` : 'tier-chip--none'}`} data-tv-letter>{now?.tier ?? '?'}</span>
   <span data-tv-count>{now ? voteCount(now.n) : 'Unranked: rank it'}</span>
 </a>
-<script is:inline src="/js/tier-votes.js?v=2" defer></script>
+<script is:inline src={assetUrl('/js/tier-votes.js')} defer></script>
