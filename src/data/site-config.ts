@@ -50,6 +50,8 @@ export const GA4_ID = 'G-HWT2GX34EX'; // live since 2026-10-26
  * the visitor's region itself; everywhere else nothing changes. Journey's cookie banner collects the answer and passes
  * it on, but only while "Google Analytics Consent Mode" is on in the Journey dashboard (Journey Settings). With that
  * switch off, consent is never granted and these visitors go missing from the reports.
+ * Pages without the Journey script (noAds, noindex or robots in BaseLayout) have no banner, and consent mode doesn't
+ * remember an answer from another page, so Analytics stays denied there for these regions and their visits are undercounted.
  */
 export const CONSENT_REGIONS = [
   'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
