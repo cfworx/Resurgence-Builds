@@ -3,10 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { GA4_ID } from '../data/site-config';
 ---
 
-<BaseLayout title="Privacy Policy" description="Privacy Policy for Resurgence Builds: how we handle your data, cookies, and third-party advertising." breadcrumbs={[{ name: 'Privacy Policy', url: '/privacy/' }]}>
+<BaseLayout noAds adNotice title="Privacy Policy" description="Privacy Policy for Resurgence Builds: how we handle your data, cookies, and third-party advertising." breadcrumbs={[{ name: 'Privacy Policy', url: '/privacy/' }]}>
   <div class="container section content-width">
     <h1 class="heading-accent">Privacy Policy</h1>
-    <p style="color:var(--ink-muted);">Last updated: December 8, 2026</p>
+    <p style="color:var(--ink-muted);">Last updated: December 21, 2026</p>
     <div class="prose">
       <h2>Introduction</h2>
       <p>Resurgence Builds ("we," "our," or "us") operates the website resurgencebuilds.com. This Privacy Policy explains how we collect, use, and protect your information when you visit our site.</p>
@@ -27,12 +27,13 @@ import { GA4_ID } from '../data/site-config';
           first .entry-content element on the page whose address is the privacy link saved in Journey. */}
       <div class="entry-content"></div>
       <p>If no notice from Mediavine shows above this line, your browser is blocking the ad script, and with it the ads and their cookies. The opt-out tools the notice lists work either way: the <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer">Digital Advertising Alliance's WebChoices tool</a> and the <a href="https://thenai.org/opt-out/" target="_blank" rel="noopener noreferrer">Network Advertising Initiative's opt-out page</a>.</p>
-      <p>Ads don't run on every page. Policy pages like this one, the Build Planner and the shortest database pages carry none.</p>
+      <p>Ads run on our content, tool and info pages, including the Build Planner, database entries and our other policy pages. This page itself shows no ads: it loads the ad script only to display Mediavine's own privacy notice above. Pages kept out of search (the 404 page among them), lists of links (tag archives, the HTML sitemap and the language hubs) and near-empty pages carry no ads.</p>
 
       {GA4_ID && (
         <>
           <h2>Analytics</h2>
-          <p>We use <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer"><strong>Google Analytics</strong></a> to count visits and see which pages are read, so we know what to update. It sets cookies that record pages viewed, time on the site, device type and approximate location. We don't send Google your name or email. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google's opt-out browser add-on</a>.</p>
+          <p>We use <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer"><strong>Google Analytics</strong></a> to count visits and see which pages are read, so we know what to update. It records pages viewed, time on the site, device type and approximate location. We don't send Google your name or email.</p>
+          <p>If you visit from the European Economic Area (including the EU), the United Kingdom or Switzerland, Google Analytics sets no cookies until you accept in Mediavine's cookie banner. Everywhere else (including the United States), it sets cookies on your first page view. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google's opt-out browser add-on</a>.</p>
         </>
       )}
 
@@ -54,7 +55,7 @@ import { GA4_ID } from '../data/site-config';
         <>
           <h3>Analytics Cookies</h3>
           <ul>
-            <li><strong>Google Analytics:</strong> Cookies that tell one visit from another and group page views into sessions, so we can count readers and see which pages they use. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google's opt-out browser add-on</a>.</li>
+            <li><strong>Google Analytics:</strong> Cookies that tell one visit from another and group page views into sessions, so we can count readers and see which pages they use. For visitors in the European Economic Area (including the EU), the United Kingdom and Switzerland, these cookies wait until you accept in Mediavine's cookie banner; everywhere else (including the United States), they are set on the first page view. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google's opt-out browser add-on</a>.</li>
           </ul>
         </>
       )}
