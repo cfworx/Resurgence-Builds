@@ -16,7 +16,7 @@ faqs:
   - question: "What rewards does the Derelict Store event give?"
     answer: "The Steam post doesn't list any. For the Season 1 speedruns, Ubisoft said rewards were handed out by leaderboard ranking; for the September run, it said to finish inside the time limit. Which rules apply this time is on the event screen in game, not in the announcement."
   - question: "Is Season 3 or a new phase out in Division Resurgence?"
-    answer: "No. As of November 16, 2026 the game is still in Season 2 Phase 2, which Ubisoft extended on October 21 'until we are ready to release a much bigger update later this year.' This post announces an event and an item, not a patch, a phase or a date."
+    answer: "When Ubisoft posted this on November 13, 2026, the game was still in the extended Season 2 Phase 2, and this announcement was for an event and an item rather than a patch. The Winter Blossom update launched on December 1, 2026 with no season, phase or version number; Season 3 still has no announced date."
 ---
 
 Ubisoft posted on Steam again. On **Friday, November 13, 2026**, the game's Steam page got its first announcement since October 19, titled "The Baron's Pride & Derelict Store." It's short: two headings, two pictures and two sentences. Here's all of it, plus what we can add from Ubisoft's earlier posts.
@@ -48,7 +48,7 @@ That's the whole description. The post doesn't say what kind of item The Baron's
 
 - **Still Season 2 Phase 2.** Ubisoft [extended the phase](/news/season-2-phase-2-extended/) on October 21 "until we are ready to release a much bigger update later this year." Nothing in this post changes that. (The bigger update arrived on December 1 as [Winter Blossom](/news/winter-blossom-update-everything-announced/).)
 - **The first event on Ubisoft's Steam feed since the extension.** The schedule Ubisoft published for Phase 2 ended with the Exotic SHD Keys login event on October 26 ([the full list](/news/season-2-phase-2-live-diamondback/)). An extended phase with something to do in it beats an extended phase without.
-- **No patch.** No new patch notes on Steam or in Ubisoft's Help Center as of November 16. The current rules are still the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
+- **No patch with this event.** No new patch notes went up on Steam or in Ubisoft's Help Center at the time; the next full patch was the [Winter Blossom update](/patch-notes/winter-blossom-update/) on December 1, 2026.
 
 ## Sources
 
@@ -57,3 +57,4 @@ That's the whole description. The post doesn't say what kind of item The Baron's
 - [Ubisoft News: Play The Division Resurgence Season 1 Phase 2 Today (May 12, 2026)](https://news.ubisoft.com/en-us/article/1ukeTnWBDV4vJfLjei6w4W/play-the-division-resurgence-season-1-phase-2-today-a-new-battle-pass-speed-run-events-dark-zone-quest) (May Derelict Store speedrun and leaderboard rewards)
 - [@TheDivMobile on X: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)
 - [Ubisoft Help Center: Patch Notes](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/539-patch-notes/) (checked November 16, 2026)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

@@ -13,14 +13,14 @@ faqs:
   - question: "Is the Division Resurgence community happy with Phase 2?"
     answer: "Happy is a strong word. 'Cautiously optimistic while still angry about the inventory bug' is more accurate. Phase 2 brought real content (a free exotic LMG, four time-limited events, Warlord in the Dark Zone vendor) but also brought real bugs (disappearing items, connection issues, a Strawberry Milkshake that underwhelmed). The community is in the 'we really want to love this game' phase of the relationship, and every fix that ships helps."
   - question: "Is Division Resurgence dying?"
-    answer: "Not by anything we could see in mid-May: the subreddit was busy, Phase 2 had just added a free exotic and four time-limited events, and the Dark Zone was populated enough that extracting in peace was a fantasy. Nobody outside Ubisoft has real player counts, so treat 'dead game' and 'booming' posts with the same suspicion. October update: since then the game launched on Steam (August 5) and is well into its second season."
+    answer: "Not by anything we could see in mid-May: the subreddit was busy, Phase 2 had just added a free exotic and four time-limited events, and the Dark Zone was populated enough that extracting in peace was a fantasy. Nobody outside Ubisoft has real player counts, so treat 'dead game' and 'booming' posts with the same suspicion. December update: since then the game launched on Steam (August 5), ran through Season 2, and shipped the Winter Blossom update on December 1, 2026."
   - question: "What's the biggest complaint about Division Resurgence right now?"
     answer: "As of mid-May, the disappearing-inventory bug was the biggest, and Ubisoft's May 20 patch fixed the main cause (Season 1 Phase 3 fixed items disappearing again in June). After that, the loudest topics were Dark Zone PvP balance (Bulwark and shotguns), how rare gold OS Protocols felt, and the game not explaining its own mechanics. Season 1 Phase 3 later raised the OS Protocol Sealed Cache's top tier from 0.5% to 2% and cut its guarantee from 90 pulls to 50."
 ---
 
 
-> [!INFO] Update (October 2026)
-> This roundup is a May 17 snapshot, so read it as one. What happened next: the Steam page went live on June 5 and the full PC launch on Steam and Ubisoft Connect arrived on August 5 ([details](/news/steam-release-date-august-5/)), Season 1 Phase 3 landed in late June with another inventory fix and better Sealed Cache odds ([patch notes](/patch-notes/season-1-phase-3-a-new-fire/)), and on October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([details](/news/season-2-phase-2-extended/)).
+> [!INFO] Update (December 2026)
+> This roundup is a May 17 snapshot, so read it as one. What happened next: the Steam page went live on June 5 and the full PC launch on Steam and Ubisoft Connect arrived on August 5 ([details](/news/steam-release-date-august-5/)), Season 1 Phase 3 landed in late June with another inventory fix and better Sealed Cache odds ([patch notes](/patch-notes/season-1-phase-3-a-new-fire/)), on October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([details](/news/season-2-phase-2-extended/)), and the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026.
 
 ## 1. PC has been quietly winning people over
 

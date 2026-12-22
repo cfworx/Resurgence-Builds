@@ -10,8 +10,11 @@ import { isWeaponTalentSlugIndexable } from '../../../utils/indexability.mjs';
 // All 69 talents were re-checked in the in-game Build-Making Database on 2026-10-28 (Season 2 Phase 2).
 const lastVerified = verifiedPatch();
 
+// How many weapons can roll each talent: its Source list, recorded from the game.
+const sourceTalents: Record<string, any> = (talentSources as any).talents;
+
 const title = "Division Resurgence Weapon Talents & Attachments Guide";
-const description = "Every weapon talent in Division Resurgence. Some of these will triple your DPS. Most will make you wonder what Ubisoft was thinking.";
+const description = `All ${weaponTalents.length} Division Resurgence weapon talents: what each one does, plus how many weapons can roll each of the ${Object.keys(sourceTalents).length} standard talents.`;
 const breadcrumbs = [
   { name: 'Weapon Talents', url: '/database/weapon-talents/' }
 ];
@@ -25,8 +28,6 @@ const faqs = [
 function toSlug(name: string) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 }
-// How many weapons can roll each talent: its Source list, recorded from the game.
-const sourceTalents: Record<string, any> = (talentSources as any).talents;
 
 const itemListLd = {
   '@context': 'https://schema.org',

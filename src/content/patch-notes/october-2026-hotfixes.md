@@ -24,8 +24,8 @@ faqs:
 
 Season 2 Phase 2 didn't get a new phase in October, but it did get three rounds of posted fixes. In order: **October 2** fixed revives in No Respawn Zones and flagged a possible **Heavy Weight** change Ubisoft was investigating, **October 6** cleaned up the heart icons that fix left behind, and **October 14** delivered the Heavy Weight nerf plus two smaller fixes. Everything here comes from the developers' and community team's posts on the official subreddit, and the October 14 notes also went out on Ubisoft's official @TheDivMobile account on X.
 
-> [!INFO] Update (October 2026)
-> On October 21 Ubisoft extended Season 2 Phase 2 until "a much bigger update later this year" ([details](/news/season-2-phase-2-extended/)). Our coverage of the revive bug as it happened is [here](/news/revive-bug-no-respawn-zones-fixed/).
+> [!INFO] Update (December 2026)
+> On October 21 Ubisoft extended Season 2 Phase 2 until "a much bigger update later this year" ([details](/news/season-2-phase-2-extended/)). The [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026. Our coverage of the revive bug as it happened is [here](/news/revive-bug-no-respawn-zones-fixed/).
 
 ## October 2: the revive fix
 
@@ -76,3 +76,4 @@ The Build Making Database's weapon talent list included a **"Bullet Hell"** tale
 - [Official subreddit: 14/10/2026 Patch Notes](https://www.reddit.com/r/thedivisionresurgence/comments/1x5t0uj/14102026_patch_notes/)
 - [@TheDivMobile on X: October 14, 2026 server patch](https://x.com/TheDivMobile/status/2110388123712561180)
 - [Ubisoft: The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

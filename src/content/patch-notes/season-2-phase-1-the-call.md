@@ -28,8 +28,8 @@ Season 2 is here, and it arrived the same day the game launched on Steam: **Wedn
 
 Everything below comes from the official patch notes the developers posted on Reddit (mirrored on The Division Wiki) and Ubisoft's Season 2 articles. Where we add our read on what a change means, we say so.
 
-> [!INFO] Update (October 2026)
-> Season 2 Phase 2 followed on September 16 with the Diamondback, Exotic Sealed Caches and a pile of Demolitionist buffs ([patch notes](/patch-notes/season-2-phase-2/)), and on October 21 Ubisoft extended Phase 2 ([details](/news/season-2-phase-2-extended/)).
+> [!INFO] Update (December 2026)
+> Season 2 Phase 2 followed on September 16 with the Diamondback, Exotic Sealed Caches and a pile of Demolitionist buffs ([patch notes](/patch-notes/season-2-phase-2/)), and on October 21 Ubisoft extended Phase 2 ([details](/news/season-2-phase-2-extended/)) until [Winter Blossom](/patch-notes/winter-blossom-update/) launched on December 1, 2026.
 
 ## The short version
 
@@ -195,3 +195,4 @@ The in-game Build-Making Database still showed Ammo Refill's old text (a 29% cha
 - [Ubisoft: The Division Resurgence Season 2 Phase 1 launch trailer (YouTube, uploaded by GamesParade)](https://www.youtube.com/watch?v=LsL2vqPnIac) (its closing card lists Classified Ops Passes 2.1, 2.2 and 2.3, at 2:28)
 - [Ubisoft News: Season 2 Phase 1, limited-time speedrunning events, new Classified Ops Pass, play free on Steam](https://news.ubisoft.com/en-us/article/7MMMG14zd82UNs7zcmOv6t/the-division-resurgence-season-2-phase-1-limitedtime-speedrunning-events-new-classified-ops-pass-play-free-on-steam)
 - [Ubisoft: Now available on Steam](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

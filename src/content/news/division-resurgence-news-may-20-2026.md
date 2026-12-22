@@ -21,7 +21,7 @@ faqs:
 
 Agents, a lot has happened in the last 48 hours. Ubisoft rolled out **Patch 1.2.1** earlier today, the Phase 2 Classified Ops Pass exotic (Strawberry Milkshake) is officially on Ubisoft's "looking into it" list, the subreddit has been loudly documenting disappearing inventory, and Phase 3 is just around the corner. Here's what happened, with zero spin and exactly the right amount of suffering.
 
-> [!INFO] Update (October 2026)
+> [!INFO] Update (December 2026)
 > Patch 1.2.1 never changed the Strawberry Milkshake's numbers, and no straight buff followed: [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) (June 24) fixed it dropping with level 1 talents instead of level 2 and showing as Piercing instead of Shredding (owners were promised an updated copy), and Season 2 Phase 1 fixed its debuff applying on heal. Phase 3 also fixed Outpost Annihilation and brought the Scorpio, on the premium track (free players got its Tactical Augmentation Module). Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) landed on December 1, 2026.
 
 ---

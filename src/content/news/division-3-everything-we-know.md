@@ -1,9 +1,10 @@
 ---
 title: "The Division 3: Everything We Know So Far"
 publishDate: 2026-11-17
+updatedDate: 2026-12-22
 author: "RapidF5"
 tags: ["News", "The Division 3", "Massive Entertainment"]
-description: "Everything confirmed about The Division 3 so far, what is only rumor, and what it means for Resurgence players. Updated November 2026."
+description: "Everything Ubisoft and Massive have confirmed about The Division 3 so far, what is only rumor, and what it means for Resurgence players."
 featuredImage: "/images/news/division-3-everything-we-know-doko-corner-1200.webp"
 imageAlt: "An agent with a flame-painted backpack and a rifle walks past the Doko sign on a snowy New York corner at night in The Division Resurgence, with the title Division 3, everything we know so far"
 shareTitle: "The Division 3: what is real and what is a guess"
@@ -12,7 +13,7 @@ faqs:
   - question: "Is The Division 3 confirmed?"
     answer: "Yes. Ubisoft announced The Division 3 on September 21, 2023, with Massive Entertainment leading it, and executive producer Julian Gerighty said in January 2026 that it is in production. Massive's own project page says the studio is recruiting for it."
   - question: "When does The Division 3 come out?"
-    answer: "Ubisoft has not announced a release date or even a year, as of November 17, 2026. Estimates you see online, such as ComicBook.com's 2027 to 2030 range from June 2026, are guesses, and that article calls itself speculation."
+    answer: "Ubisoft has not announced a release date, a release year or a release window, as of December 22, 2026. Ubisoft's November 19, 2026 first-half 2026-27 earnings release named Assassin's Creed, Far Cry and Ghost Recon as examples of brands with releases in fiscal years 2027-28 and 2028-29, and did not name The Division 3. Estimates you see online, such as ComicBook.com's 2027 to 2030 range from June 2026, are guesses, and that article calls itself speculation."
   - question: "What platforms will The Division 3 be on?"
     answer: "Not announced. Ubisoft and Massive have not named any platform for The Division 3."
   - question: "Is there a Division 3 trailer?"
@@ -21,7 +22,7 @@ faqs:
     answer: "No. The Division Resurgence is a free game for phones and PC, made by Ubisoft Mobile Games and set between The Division and The Division 2. The Division 3 is the next entry in the series, from Massive Entertainment."
 ---
 
-**Checked November 17, 2026.** The Division 3 is real and in production at Massive Entertainment, the studio behind the first two games. Ubisoft has not shown any footage of it, and has not announced a release date, platforms or a setting.
+**Checked December 22, 2026.** The Division 3 is real and in production at Massive Entertainment, the studio behind the first two games. Ubisoft has not shown any footage of it, and has not announced a release date, platforms or a setting.
 
 If you play The Division Resurgence, this is the game that comes next for the series. Here is what Ubisoft and Massive have actually said, and what is only guesswork.
 
@@ -32,6 +33,7 @@ If you play The Division Resurgence, this is the game that comes next for the se
 - **The leadership changed, the game did not stop.** A week later, Gerighty left Ubisoft for Battlefield Studios at EA. Ubisoft said Yannick Banchereau and Mathias Karlson stay on as creative directors for The Division 2 and The Division 3, as Video Games Chronicle reported.
 - **Massive is still hiring for it.** The studio's project page says it is "actively recruiting for the project" and lists open roles in Malmö. It also says Massive "cannot unveil any details about the third entry in the series at this time."
 - **The studio got a bigger name.** On September 30, 2026, Ubisoft put its teams in Montréal, Paris, Sweden and Toronto that work on The Division, Ghost Recon and Splinter Cell under the Massive Entertainment name, led by Christoph Hartmann. Ubisoft's post does not mention The Division 3 by name.
+- **Not named in Ubisoft's fiscal 2027-29 examples.** Ubisoft's November 19, 2026 first-half 2026-27 earnings release named Assassin's Creed, Far Cry and Ghost Recon as examples of brands with releases in fiscal years 2027-28 and 2028-29. The Division 3 is not among them.
 
 ## What job listings suggest
 
@@ -42,7 +44,7 @@ These come from Massive's job ads as reported in June 2026. Ubisoft has not conf
 
 ## What is not announced
 
-| Question | Answer, November 17, 2026 |
+| Question | Answer, December 22, 2026 |
 |---|---|
 | Release date | Not announced, not even a year |
 | Platforms | Not announced |
@@ -71,8 +73,9 @@ We launched a sister site for it: **[Division 3 Builds](https://division3builds.
 - [Ubisoft News: Julian Gerighty appointed executive producer for The Division brand (September 21, 2023)](https://news.ubisoft.com/en-gb/article/18oNmwEFQzGDu0TYVOAcJN/julian-gerighty-appointed-executive-producer-for-the-division-brand)
 - [Windows Central: Ubisoft confirms The Division 3 is in production (January 9, 2026)](https://www.windowscentral.com/gaming/ubisoft-confirms-the-division-3-is-in-production-and-its-shaping-up-to-be-a-monster)
 - [Video Games Chronicle: Julian Gerighty has left Ubisoft for EA (January 16, 2026)](https://www.videogameschronicle.com/news/a-week-after-talking-up-the-division-3-boss-julian-gerighty-has-left-ubisoft-for-ea/)
-- [Massive Entertainment: Tom Clancy's The Division 3 project page](https://www.massive.se/project/tom-clancys-the-division-3/) (checked November 17, 2026)
+- [Massive Entertainment: Tom Clancy's The Division 3 project page](https://www.massive.se/project/tom-clancys-the-division-3/) (checked December 22, 2026)
 - [Ubisoft News: Massive Entertainment, the next chapter begins (September 30, 2026)](https://news.ubisoft.com/en-us/article/FLHpn759e7w0vtE0TKb47/massive-entertainment-the-next-chapter-begins)
+- [Ubisoft press release (GlobeNewswire): Ubisoft reports first-half 2026-27 earnings figures (November 19, 2026)](https://www.globenewswire.com/news-release/2026/11/19/3406965/0/en/ubisoft-reports-first-half-2026-27-earnings-figures.html)
 - [GamingBolt: The Division 3 studio ramps up development with seven new job openings (June 4, 2026)](https://gamingbolt.com/the-division-3-studio-ramps-up-development-with-seven-new-job-openings)
 - [Tech4Gamers: Ubisoft expedites The Division 3 development with new hirings (June 3, 2026)](https://tech4gamers.com/ubisoft-expedites-the-division-3-new-hirings/)
 - [ComicBook.com: New Ubisoft update sheds light on The Division 3 release date (June 5, 2026)](https://comicbook.com/gaming/news/the-division-3-tom-clancys-ubisoft-release-date-update/)
