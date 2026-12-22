@@ -12,7 +12,7 @@ faqs:
   - question: "What is Division 3 Builds?"
     answer: "Division3builds.com is a new site from the team behind Resurgence Builds. It tracks what is known about The Division 3, with a source for every fact and a label for how sure it is: confirmed, reported, not announced or rumor. Builds come when the game has real gear and skills to build with."
   - question: "Are there any Division 3 builds yet?"
-    answer: "No. As of November 16, 2026 Ubisoft has shown no gameplay, gear or skills for The Division 3, so a build posted today would be made up. That is why the new site has a status board instead of a build list for now."
+    answer: "No. As of December 22, 2026 Ubisoft has shown no gameplay, gear or skills for The Division 3, so a build posted today would be made up. That is why the new site has a status board instead of a build list for now."
   - question: "Does Resurgence Builds change?"
     answer: "No. This site stays about The Division Resurgence, with the same builds, tier lists, database and planner. The two sites are separate, and we never mix facts from one game into the other."
   - question: "Is The Division 3 out, or does it have a release date?"

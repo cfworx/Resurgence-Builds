@@ -19,13 +19,13 @@ faqs:
   - question: "What does 'We have a letter for you' mean in Division Resurgence?"
     answer: "Nothing has been explained in text yet. The October 19 post links thedivisionresurgence.com and has a video attached, and that's the whole public record. Ubisoft extended Season 2 Phase 2 two days later but didn't tie the letter to it in text, so we won't either. Pinning red string between tweets is a hobby, not journalism."
   - question: "What events are left in Season 2 Phase 2?"
-    answer: "As of October 19, Ubisoft's Phase 2 schedule lists only the Exotic SHD Keys daily login event, through October 26. Ubisoft extended the phase on October 21. Until then, log in daily and keep your speedrun legs warm."
+    answer: "On October 19, Ubisoft's Phase 2 schedule had only the Exotic SHD Keys daily login event left, through October 26. Ubisoft extended the phase on October 21, and the Winter Blossom update launched on December 1, 2026."
 ---
 
 **Liberty & Justice For All**, the last speedrun on Ubisoft's Season 2 Phase 2 schedule, runs **October 16 to 19**, which makes today the final day on that schedule. Today's Steam post also announced a **Lethal Stinger Lichen** cosmetic draw. On Friday the official X account promoted the **Milky Way** weapon cosmetic with a web store link, and today it posted a teaser that opens with "We have a letter for you!" Here's what we can confirm, and where we can't.
 
-> [!INFO] Update (October 2026)
-> Two days later, on October 21, Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). Ubisoft's text didn't connect the extension to the letter teaser.
+> [!INFO] Update (December 2026)
+> Two days later, on October 21, Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([our coverage](/news/season-2-phase-2-extended/)). The [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026. Ubisoft's text didn't connect the extension to the letter teaser.
 
 ## Liberty & Justice For All: October 16 to 19
 
@@ -71,3 +71,4 @@ After Liberty & Justice, Ubisoft's Phase 2 schedule lists one more event: the **
 - [Ubisoft News: Season 1 Phase 3 events and cosmetic draws](https://news.ubisoft.com/en-us/article/48gDtCz7vtOCbF5JwskUPc/play-the-division-resurgence-year-1-phase-3-today-limitedtime-faction-and-speedrun-events-and-new-battle-pass)
 - [Ubisoft: A New Fire, Season 1 Phase 3 (Lethal Stinger skin for the Scorpio)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/wE8oLT7RqyLCfnCJomXij/a-new-fire-season-1-phase-3)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

@@ -26,8 +26,8 @@ faqs:
 
 Season 2 Phase 2 went live on **Wednesday, September 16, 2026**, with the patch notes posted a day earlier on Steam and in Ubisoft's Help Center. The headliners: the **Diamondback** exotic on the free and premium pass tracks, **Exotic Sealed Caches** that bring back exotics from previous seasons, the biggest **Demolitionist** buff list since launch, no more **daily XP cap**, and a softer start for brand-new agents. Exotic mods also stopped coming pre-installed on exotic weapons, and Dark Zone exotics got 2,500 credits cheaper.
 
-> [!INFO] Update (October 2026)
-> On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year." Here's [what that means](/news/season-2-phase-2-extended/). Our launch-day news post is [here](/news/season-2-phase-2-live-diamondback/).
+> [!INFO] Update (December 2026)
+> On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([what that meant](/news/season-2-phase-2-extended/)). The [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026. Our Season 2 Phase 2 launch-day news post is [here](/news/season-2-phase-2-live-diamondback/).
 
 ## The short version
 
@@ -179,3 +179,4 @@ Full details: [October 2026 hotfixes](/patch-notes/october-2026-hotfixes/).
 - [Ubisoft: Season 2 Phase 2 has begun! (September 16, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/6AHbjOjyQdOayRzdUyQQn8/season-2-phase-2-has-begun)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
 - [@TheDivMobile: Season 2 Phase 2 extension announcement](https://x.com/TheDivMobile/status/2112936959467561123)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

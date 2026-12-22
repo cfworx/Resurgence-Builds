@@ -22,7 +22,7 @@ faqs:
 
 Heads up, agents. The dev team is rolling out a server-side hotfix right now. You may be kicked back to the title screen and need to reconnect over the next few hours. This is the first follow-up patch since Season 1 Phase 3 "A New Fire" went live on June 24, and it lands on a few of the biggest community pain points from the last 48 hours: iOS crashes, server latency, General Chat coming back with its new unlock requirement, and a damage reduction cap that will quietly change how a lot of tanky builds feel, PvP included.
 
-> [!INFO] Update (October 2026)
+> [!INFO] Update (December 2026)
 > Nothing in this hotfix has been reverted in the patch notes since, and none of them mention the promised stats-screen feedback for the 80% cap. Season 2 Phase 1 later cut Bulwark's Shockwave Spike stun from 3.5s to 2s (cooldown 12s to 14s) and raised Lone Wolf floor 14's time thresholds, so stun builds and Lone Wolf routes shifted again. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) landed on December 1, 2026.
 
 ---

@@ -13,19 +13,19 @@ faqs:
   - question: "When did Division Resurgence Season 2 Phase 2 start?"
     answer: "Wednesday, September 16, 2026. Ubisoft posted the patch notes the day before on Steam and in the Help Center, then dropped the 'Victory Favors the Prepared' trailer on launch day."
   - question: "Is the Diamondback free?"
-    answer: "Yes. Ubisoft lists the Diamondback exotic on the free and the premium track of the Season 2 Phase 2 Classified Ops Pass. Its Tactical Augmentation Module was also an event reward this phase."
+    answer: "During Season 2 Phase 2, Ubisoft listed the Diamondback exotic on the free and premium tracks of that Classified Ops Pass, and its Tactical Augmentation Module was an event reward. Since December 1, 2026 (Winter Blossom), every older pass is back with no timer, so the Diamondback is on Ops 5: Might and Blight (Ubisoft's screen doesn't show which track older exotics sit on; the current free-track exotic is Deadlock at level 25 of Run & Gun)."
   - question: "What's on the Season 2 Phase 2 premium pass?"
     answer: "The Football League apparel set and the Milky Way weapon cosmetic, per Ubisoft's article. Plus exotic mods, which Ubisoft added to the pass because exotic weapons stopped shipping with them this phase (the notes don't say which track)."
   - question: "Can I still get old exotics like the Strawberry Milkshake?"
-    answer: "Yes, through the new Exotic Sealed Caches, which Ubisoft added as 'a new way to acquire Exotic Weapons from previous seasons.' Our caches guide has the official odds, and they are exactly as fun as you'd expect a 0.29% drop to be."
+    answer: "Yes. Ubisoft added Exotic Sealed Caches in Season 2 Phase 2 as 'a new way to acquire Exotic Weapons from previous seasons' (0.29% per exotic in our caches guide), and since December 1, 2026 every older Classified Ops Pass is also back with no timer, including Ops 2: Ignition for the Strawberry Milkshake."
   - question: "What events are in Season 2 Phase 2?"
     answer: "Trigger Happy (September 16 to October 13), the 'Challenging' timed event at the Derelict Store (September 18 to 21), an Exotic SHD Keys daily login event (September 16 to October 26), Wall Street Woes (October 2 to 5) and Liberty & Justice For All (October 16 to 19)."
 ---
 
 **Season 2 Phase 2 is live** as of **Wednesday, September 16, 2026**. The new pass headliner is the **Diamondback** exotic, free on the free track. Old exotics are back in circulation through new **Exotic Sealed Caches**, **Demolitionist** got a big buff list, the **daily XP cap is gone**, and brand-new agents get an easier first few missions.
 
-> [!INFO] Update (October 2026)
-> On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year." [Here's what that means](/news/season-2-phase-2-extended/).
+> [!INFO] Update (December 2026)
+> On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([what that meant](/news/season-2-phase-2-extended/)). The [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026 with the Run & Gun pass (Deadlock at level 25 on the free track) and returned every earlier pass with no timer, including Ops 5: Might and Blight for the Diamondback.
 
 ## The new Classified Ops Pass
 
@@ -79,3 +79,6 @@ All of it, with tables: [Season 2 Phase 2 patch notes](/patch-notes/season-2-pha
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Steam: The Division Resurgence news (patch notes and "Victory Favors the Prepared")](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
+- [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
+- [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock at level 25 of the Run & Gun free track)
