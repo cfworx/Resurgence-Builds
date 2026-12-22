@@ -211,6 +211,13 @@ const itemListLd = {
     column-gap: var(--sp-4);
   }
   .gear-card__talents li { margin: 0; break-inside: avoid; }
+  /* Touch screens: links were 20px tall and 23px apart, too close for a thumb. Now 30px rows, and 44px for the jump links.
+     The links stay inline: their padding grows the tap area without moving the text, and commas stay with their link. */
+  @media (pointer: coarse) {
+    .gear-jump a { display: inline-flex; align-items: center; min-height: var(--control); }
+    .gear-card__sets, .gear-card__talents, .gear-table td { line-height: 30px; }
+    .gear-card__name a, .gear-card__sets a, .gear-card__talents a, .gear-table a { padding-block: 5px; }
+  }
   .gear-note { color: var(--ink-muted); font-size: var(--text-sm); line-height: 1.6; max-width: 72ch; }
   .gear-table__fam { display: none; }
 
@@ -225,7 +232,7 @@ const itemListLd = {
     .gear-table tbody th { font-size: var(--text-sm); margin-bottom: 4px; }
     .gear-table__fam { display: inline; }
     .gear-table td::before { content: attr(data-tier) ' '; font-family: var(--font-mono); font-size: var(--text-xs); color: var(--ink-muted); }
-    .gear-card { display: grid; grid-template-columns: 128px 1fr; column-gap: 12px; row-gap: 6px; align-items: start; }
+    .gear-card { display: grid; grid-template-columns: minmax(88px, 128px) minmax(min-content, 1fr); column-gap: 12px; row-gap: 6px; align-items: start; }
     .gear-card :global(.gear-card__img) { grid-column: 1; grid-row: 1 / span 2; }
     .gear-card__name { grid-column: 2; grid-row: 1; margin: 0; }
     .gear-card__meta { grid-column: 2; grid-row: 2; flex-wrap: wrap; }

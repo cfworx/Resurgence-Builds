@@ -219,13 +219,15 @@
   color: var(--ink-muted);
 }
 .tlive__on { display: inline-flex; align-items: center; gap: 6px; color: #4ADE80; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-.tlive__dot { width: 8px; height: 8px; border-radius: 50%; background: #22C55E; animation: tlive-pulse 2s infinite; }
+/* the ring moves with transform and opacity only (global.css, .now-live__dot, says why) */
+.tlive__dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #22C55E; }
+.tlive__dot::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: rgba(34, 197, 94, 0.55); animation: tlive-pulse 2s infinite; }
 .tlive.is-paused .tlive__on { color: var(--ink-muted); }
-.tlive.is-paused .tlive__dot { background: #6B7280; animation: none; }
+.tlive.is-paused .tlive__dot { background: #6B7280; }
+.tlive.is-paused .tlive__dot::after { animation: none; opacity: 0; }
 @keyframes tlive-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
-  70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+  0% { transform: scale(1); opacity: 1; }
+  70%, 100% { transform: scale(3); opacity: 0; }
 }
 
 .tfilters { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-3); }

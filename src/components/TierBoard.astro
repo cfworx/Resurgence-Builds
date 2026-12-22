@@ -6,6 +6,7 @@
  * there (both tier lists since November 26, 2026); otherwise its "Rank it" link goes to the item's vote bar. See VOTES.md.
  */
 import '../styles/tier-votes.css';
+import { assetUrl } from '../utils/asset-url.mjs';
 import { TIERS, TIER_WORDS, compareItems, snapshotItems, voteCount, type VoteKind } from '../utils/votes';
 
 export type BoardItem = {
@@ -89,4 +90,4 @@ const eager = new Set(rows.flatMap((r) => groups[r.key]).slice(0, 6).map((it) =>
     </section>
   ))}
 </div>
-<script is:inline src="/js/tier-votes.js?v=2" defer></script>
+<script is:inline src={assetUrl('/js/tier-votes.js')} defer></script>

@@ -20,4 +20,6 @@ export function srcsetAttr(img?: PostImage): string | undefined {
 // Rendered widths: cards sit in a 1 to 3 column grid (about 360 px wide on desktop); post heroes
 // fill the article column (768 px for news and guides, about 800 px next to the build sidebar).
 export const CARD_SIZES = '(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 45vw, 400px';
+/** The home page's cards on phones: a row with a 7rem (112 px) thumbnail, except the first card of each page. */
+export const ROW_SIZES = '(max-width: 44.99em) 112px, (max-width: 1024px) 45vw, 400px';
 export const HERO_SIZES = '(max-width: 832px) calc(100vw - 32px), 800px';

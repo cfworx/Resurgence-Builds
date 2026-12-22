@@ -157,14 +157,22 @@ body {
   line-height: var(--lh-body);
   overflow-wrap: break-word; /* a long URL or code breaks instead of pushing the page sideways */
   color: var(--ink);
-  background: radial-gradient(circle at 50% 0%, #0a0f17, #04060a 70%);
   background-color: #04060a;
-  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+}
+/* The page's gradient, on a layer of its own that stays put. As a background with "background-attachment: fixed" it made
+   desktop browsers repaint the whole page on every frame of a scroll. */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 0%, #0a0f17, #04060a 70%);
 }
 /* Tactical grid overlay: matches SHD boot screen */
 body::before {
@@ -995,31 +1003,6 @@ html.mobile-nav-open { overflow: hidden; }
   background: color-mix(in srgb, var(--filter-color, var(--accent)) 10%, var(--surface));
 }
 
-/* --- Pagefind UI Overrides --- */
-:root {
-  --pagefind-ui-scale: 1;
-  --pagefind-ui-primary: var(--accent);
-  --pagefind-ui-text: var(--ink);
-  --pagefind-ui-background: var(--surface);
-  --pagefind-ui-border: var(--border);
-  --pagefind-ui-tag: var(--surface-2);
-  --pagefind-ui-border-width: 1px;
-  --pagefind-ui-border-radius: var(--border-radius);
-  --pagefind-ui-image-border-radius: var(--border-radius);
-  --pagefind-ui-image-box-ratio: 3 / 2;
-  --pagefind-ui-font: var(--font-body);
-}
-
-.pagefind-ui__search-input {
-  background: var(--surface) !important;
-  color: var(--ink) !important;
-  min-height: 48px !important;
-}
-
-.pagefind-ui__result-link { color: var(--accent) !important; }
-.pagefind-ui__result-link:hover { color: var(--ink) !important; }
-.pagefind-ui__result-excerpt { color: var(--ink-muted) !important; }
-
 /* --- Prose Content (Markdown body) --- */
 .prose h2 {
   margin-top: var(--sp-12);  /* at least 1.5x the space below: a heading belongs to what follows it */
@@ -1706,7 +1689,9 @@ html.ads-on .tv-toast { bottom: calc(max(20px, env(safe-area-inset-bottom, 0px))
   color: #4ADE80;
   text-shadow: 0 0 10px rgba(74, 222, 128, 0.35);
 }
-/* A glowing dot with a ring that pulses out from it: "this is live". Reduced motion keeps the glow, drops the pulse. */
+/* A glowing dot with a ring that pulses out from it: "this is live". Reduced motion keeps the glow, drops the pulse.
+   Endless animations move opacity and transform only: the graphics layer draws those by itself. An animated box-shadow
+   is redrawn by the page 60 times a second and kept a phone about 30% busy for as long as the page was open. */
 .now-live__dot {
   position: relative;
   flex: none;
@@ -1714,20 +1699,28 @@ html.ads-on .tv-toast { bottom: calc(max(20px, env(safe-area-inset-bottom, 0px))
   height: 10px;
   border-radius: 50%;
   background: #4ADE80;
-  box-shadow: 0 0 5px 1px rgba(74, 222, 128, 0.8), 0 0 12px 3px rgba(74, 222, 128, 0.35);
-  animation: now-live-glow 1.6s ease-in-out infinite;
+  box-shadow: 0 0 4px 1px rgba(74, 222, 128, 0.7), 0 0 10px 2px rgba(74, 222, 128, 0.3);
 }
+.now-live__dot::before,
 .now-live__dot::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: 50%;
+}
+/* the bright end of the glow, faded in and out over the dim one */
+.now-live__dot::before {
+  box-shadow: 0 0 8px 2px rgba(74, 222, 128, 1), 0 0 22px 6px rgba(74, 222, 128, 0.55);
+  opacity: 0.3;
+  animation: now-live-glow 1.6s ease-in-out infinite;
+}
+.now-live__dot::after {
   border: 2px solid rgba(74, 222, 128, 0.75);
   animation: now-live-ring 1.6s ease-out infinite;
 }
 @keyframes now-live-glow {
-  0%, 100% { box-shadow: 0 0 4px 1px rgba(74, 222, 128, 0.7), 0 0 10px 2px rgba(74, 222, 128, 0.3); }
-  50% { box-shadow: 0 0 8px 2px rgba(74, 222, 128, 1), 0 0 22px 6px rgba(74, 222, 128, 0.55); }
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
 @keyframes now-live-ring {
   0% { transform: scale(1); opacity: 0.9; }

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import poisData from '../../data/pois.json';
+import { assetUrl } from '../../utils/asset-url.mjs';
 
 // Bump this when the map is re-checked against the game.
 const MAP_REVIEWED = poisData.checked || '2026-11-20';
@@ -294,14 +295,14 @@ const offMapNames = offMap.filter((o) => o.type === 'Mission instance');
   </section>
 </div>
 
-<link rel="stylesheet" href="/css/leaflet.min.css" />
-<script is:inline src="/js/leaflet.min.js"></script>
+<link rel="stylesheet" href={assetUrl('/css/leaflet.min.css')} />
+<script is:inline src={assetUrl('/js/leaflet.min.js')}></script>
 <script is:inline>
 /*! leaflet-rastercoords - MIT - https://github.com/commenthol/leaflet-rastercoords */
 (function(f){if(typeof define==="function"&&define.amd){define(["leaflet"],f)}else{f(L)}})(function(L){L.RasterCoords=function(map,imgSize,tileSize){this.map=map;this.width=imgSize[0];this.height=imgSize[1];this.tileSize=tileSize||256;this.zoom=this.zoomLevel()};L.RasterCoords.prototype={zoomLevel:function(){return Math.ceil(Math.log(Math.max(this.width,this.height)/this.tileSize)/Math.log(2))},unproject:function(coords){return this.map.unproject(coords,this.zoom)},project:function(coords){return this.map.project(coords,this.zoom)},getMaxBounds:function(){var southWest=this.unproject([0,this.height]);var northEast=this.unproject([this.width,0]);return new L.LatLngBounds(southWest,northEast)},setMaxBounds:function(){var bounds=this.getMaxBounds();this.map.setMaxBounds(bounds)}}});
 </script>
 <script type="application/json" id="map-data" is:inline set:html={dataPayload}></script>
-<script is:inline src="/js/map-engine.js?v=31"></script>
+<script is:inline src={assetUrl('/js/map-engine.js')}></script>
 
 </BaseLayout>
 
