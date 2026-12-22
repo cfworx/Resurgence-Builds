@@ -199,32 +199,35 @@ gtag('config', '${GA4_ID}');
   <script>
     // Wrap all prose/content tables in a scrollable box for phones, and fade the edge that has more to scroll to
     document.addEventListener('DOMContentLoaded', () => {
-      const boxes: HTMLElement[] = [];
-      document.querySelectorAll('.prose table, main table').forEach(table => {
-        let wrapper = table.parentElement as HTMLElement | null;
-        if (!wrapper?.classList.contains('table-scroll')) {
-          wrapper = document.createElement('div');
-          wrapper.className = 'table-scroll';
-          table.parentNode?.insertBefore(wrapper, table);
-          wrapper.appendChild(table);
+      // Read every width first, then write: mixing the two made the browser lay the page out again for each table.
+      const update = (boxes: HTMLElement[]) => boxes
+        .map((box) => ({ box, more: box.scrollWidth - box.clientWidth > 2, left: box.scrollLeft, end: box.scrollWidth - box.clientWidth - 2 }))
+        .forEach(({ box, more, left, end }) => {
+          box.classList.toggle('is-scrollable', more);
+          box.classList.toggle('is-at-start', left <= 2);
+          box.classList.toggle('is-at-end', left >= end);
+          if (more && !box.hasAttribute('tabindex')) {
+            // keyboard users can scroll it too
+            box.setAttribute('tabindex', '0');
+            box.setAttribute('role', 'region');
+            box.setAttribute('aria-label', 'Table, scrolls sideways');
+          }
+        });
+      // The observer reports each box once it has been laid out and whenever its width changes, so nothing is measured
+      // early, and a table in a closed section (the drop rates page has a dozen) waits until the section is opened.
+      const sizes = new ResizeObserver((entries) => update(entries.map((e) => e.target as HTMLElement)));
+      document.querySelectorAll('.prose table, main table').forEach((table) => {
+        let box = table.parentElement as HTMLElement | null;
+        if (!box?.classList.contains('table-scroll')) {
+          box = document.createElement('div');
+          box.className = 'table-scroll';
+          table.parentNode?.insertBefore(box, table);
+          box.appendChild(table);
         }
-        boxes.push(wrapper);
+        const wrapper = box;
+        sizes.observe(wrapper);
+        wrapper.addEventListener('scroll', () => update([wrapper]), { passive: true });
       });
-      const update = (box: HTMLElement) => {
-        const more = box.scrollWidth - box.clientWidth > 2;
-        box.classList.toggle('is-scrollable', more);
-        box.classList.toggle('is-at-start', box.scrollLeft <= 2);
-        box.classList.toggle('is-at-end', box.scrollLeft + box.clientWidth >= box.scrollWidth - 2);
-        if (more && !box.hasAttribute('tabindex')) {
-          // keyboard users can scroll it too
-          box.setAttribute('tabindex', '0');
-          box.setAttribute('role', 'region');
-          box.setAttribute('aria-label', 'Table, scrolls sideways');
-        }
-      };
-      boxes.forEach(box => { update(box); box.addEventListener('scroll', () => update(box), { passive: true }); });
-      let t: number | undefined;
-      window.addEventListener('resize', () => { clearTimeout(t); t = window.setTimeout(() => boxes.forEach(update), 150); });
     });
   </script>
   <script>
