@@ -90,7 +90,7 @@ If a specific Specialization track gives bonus XP for certain activities (skill 
 
 The weekend is a good opportunity to test a build you have been considering. If you have been eyeing one of these, fire it up now and let the grind double as a build evaluation:
 
-- [Tactical Pharma 800k DPS Rank 1 Global build](/builds/tactical-pharma-800k-dps-rank-1-global-build/)
+- [Tactical Pharma Build (RogueMadras)](/builds/tactical-pharma-800k-dps-rank-1-global-build/)
 - [Milkshake Machine LMG build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/)
 - [Jackpot Striker Drone Tech Operator build](/builds/jackpot-striker-drone-tech-operator-build/)
 
