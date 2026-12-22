@@ -8,7 +8,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 const breadcrumbItems = [{ name: 'Editorial Policy', url: '/editorial-policy/' }];
 const title = 'Editorial Policy: How Resurgence Builds Checks Its Facts';
 const description = 'Where every fact on Resurgence Builds comes from: the game itself, official Ubisoft sources or a named creator. How builds, tier lists, news and reviews are checked, how corrections work, and how ads and affiliate links are kept apart from what we write.';
-const UPDATED = '2026-12-21';
+const UPDATED = '2026-12-12';
 const updatedLong = new Date(`${UPDATED}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 
 const faqs = [
@@ -32,10 +32,6 @@ const faqs = [
     question: 'How is the Resurgence Builds database checked?',
     answer: 'Each entry carries a Last verified stamp with the patch it was last read in the game. Most entries were read off the game\'s Build-Making Database and Armory in Season 2 Phase 2 (October 28 and 29, 2026), and the drop rates come from Ubisoft\'s own table. When Ubisoft\'s patch notes change a number after that, the entry is updated from the notes and the change is flagged on it.',
   },
-  {
-    question: 'Does Resurgence Builds use AI?',
-    answer: 'Yes. AI tools check the sources, write the text readers see and build the pages. RapidF5 owns and runs the site, plays the game and decides what gets covered. Every game fact comes from the three sources listed on this page.',
-  },
 ];
 
 const pageLd = {
@@ -56,8 +52,8 @@ const pageLd = {
     <div class="prose">
       <p>
         The one thing this site sells is being right about <em>The Division Resurgence</em>. This page says where our
-        facts come from, how pages are written, how each kind of page is checked, and what happens when we
-        get something wrong. Last revised {updatedLong}.
+        facts come from, how each kind of page is checked, and what happens when we get something wrong. Last
+        revised {updatedLong}.
       </p>
 
       <h2 id="sources">Three sources, in this order</h2>
@@ -70,13 +66,6 @@ const pageLd = {
         When a claim cannot be checked yet, we say less instead of guessing. Mechanics, numbers and names from
         <em>The Division</em> and <em>The Division 2</em> are never used as facts about Resurgence: the games share
         names, not rules.
-      </p>
-
-      <h2 id="how-pages-are-made">How pages are made</h2>
-      <p>
-        Resurgence Builds is an independent fan site, not affiliated with Ubisoft. AI tools check the sources, write
-        the text readers see and build the pages. RapidF5 owns and runs the site, plays the game and decides what gets
-        covered. Every game fact comes from the three sources above.
       </p>
 
       <h2 id="rolls">What can roll on what</h2>
