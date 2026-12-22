@@ -100,7 +100,7 @@ screenshots in phone emulation are misleading).
 
 ## Fonts, filters and card text, November 10, 2026
 
-- Two typefaces: DM Sans for all text (one variable file, `public/fonts/dm-sans.woff2`) and JetBrains Mono
+- Two typefaces: DM Sans for all text (one variable file, `public/fonts/dm-sans-400-700.woff2`) and JetBrains Mono
   for labels. Inter is gone. The Build Planner keeps Rajdhani for its game-style numbers.
 - One filter look everywhere, defined once in `global.css` (`.filter-btn`, `.ab-filter__btn`, `.tfilter`,
   `.ti-sort__btn`, `.ti-filter__btn`): square mono buttons, 44px tall. Set `--filter-color` on a button to
