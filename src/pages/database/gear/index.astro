@@ -68,6 +68,7 @@ const itemListLd = {
   lastVerified={lastVerified}
   {faqs}
   modified="2026-10-29"
+  contents
 >
   <div class="gear-intro">
     <p>A gear piece decides two things before you ever see its stats: which <a href="/database/gear-set-effects/">gear sets</a> it can come with, and, on body armor and backpacks, which talents it can roll. Both are fixed per piece. The Armory shows the sets (two icons on a T0 piece, three on T1, four on T2), and the game's Build-Making Database lists every piece that can carry each set and each talent. Sources: the Armory (October 28, 2026) and the game's Source lists ({GEAR_SOURCES_RECORDED}).</p>
@@ -143,6 +144,7 @@ const itemListLd = {
     border-radius: 6px;
   }
   .gear-jump a:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 72em) { .gear-jump { display: none; } } /* the same links are in the Contents list beside the page */
   .gear-h2 {
     font-family: var(--font-heading);
     font-size: var(--text-xl);
@@ -166,6 +168,7 @@ const itemListLd = {
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: var(--sp-3);
   }
+  @media (min-width: 72em) { .gear-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } } /* beside the side column */
   .gear-card {
     display: flex;
     flex-direction: column;

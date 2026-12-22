@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
 import allExoticWeapons from '../../../data/exotic-weapons.json';
 // Exotics with unverified stat lines (statsVerified: false) are in the planner only, not the database.
@@ -57,12 +58,13 @@ const itemListLd = {
   ogImage={dbImage('exotic-weapons/diamondback', 'hero')?.src}
   lastVerified={lastVerified}
   {faqs}
+  contents={exoticWeapons.map((weapon) => ({ depth: 2, slug: slugify(weapon.name), text: weapon.name }))}
 >
   <p style="color: var(--ink); line-height: 1.7; font-size: var(--text-sm); max-width: var(--measure); margin-bottom: var(--sp-6);"><strong style="color: #F5CC45;">Stat lines</strong> are Level 1, T1 base values with no mods, from the in-game Build-Making Database. Deadlock's come from its blueprint in the Armory (December 12, 2026). Since Season 2 Phase 2, exotics no longer ship with exotic mods pre-installed. How to get each one: <a href="/guides/division-resurgence-exotic-weapons-list-2026/" style="color: var(--accent);">exotic weapons list</a>.</p>
 
-  <div class="db-grid" id="exotics-grid">
-      {exoticWeapons.map((weapon, i) => (
-        <article class="db-card exotic-card">
+  <ul class="db-rows" role="none">
+      {inRows(exoticWeapons.map((weapon, i) => ({ weapon, i }))).map((row) => <li role="none"><div class="db-grid">{row.map(({ weapon, i }) => (
+        <article class="db-card exotic-card" id={slugify(weapon.name)}>
           <a href={`/database/exotic-weapons/${slugify(weapon.name)}/`} class="exotic-card-link" aria-label={`View ${weapon.name} exotic weapon details`}>
             {dbImage(`exotic-weapons/${slugify(weapon.name)}`, 'hero') ? (
               <div class="exotic-card__image exotic-thumb">
@@ -134,8 +136,8 @@ const itemListLd = {
             </div>
           </a>
         </article>
-      ))}
-    </div>
+      ))}</div></li>)}
+  </ul>
 </DatabaseLayout>
 
 <style is:global>

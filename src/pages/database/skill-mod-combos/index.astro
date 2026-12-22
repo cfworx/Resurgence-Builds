@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
 import { fixPlurals } from '../../../utils/seo';
 import skillMods from '../../../data/skill-mod-combos.json';
@@ -71,6 +72,7 @@ const itemListLd = {
   jsonLd={itemListLd}
   lastVerified={lastVerified}
   {faqs}
+  contents={skillMods.map((mod) => ({ depth: 2, slug: toSlug(mod.name), text: mod.name }))}
 >
   <p style="color: var(--ink); line-height: 1.7; font-size: var(--text-sm); max-width: var(--measure); margin-bottom: var(--sp-4);"><strong style="color: #F5CC45;">Rarities.</strong> Every set comes in High-End and Superior, and 21 sets (one per skill) also come in Specialized.</p>
   <p id="tiers" style="color: var(--ink); line-height: 1.7; font-size: var(--text-sm); max-width: var(--measure); margin-bottom: var(--sp-4); scroll-margin-top: 90px;"><strong style="color: #F5CC45;">The numbers are the lowest tier.</strong> Each set's 2-piece shows its full range, but the 3-piece text here is the lowest of its tiers, which is what the in-game database shows. Equipped sets can read more. Ubisoft's own preview gave <a href={skillModHref('heavy-weight')} style="color: var(--accent);">Heavy Weight</a>'s four tiers as 2, 3, 4 and 5% of Max Health, so the top tier is two and a half times the bottom, and creator screens land close to that: Demø2x's Tech Operator sets in his <a href="https://www.youtube.com/watch?v=ufNZIXHoR00" style="color: var(--accent);">October 14 build video</a> read a 12.40% chance on <a href={skillModHref('thermite-charge')} style="color: var(--accent);">Thermite Charge</a> (5% here), +15% on <a href={skillModHref('stabilized-flight')} style="color: var(--accent);">Stabilized Flight</a> (+6%) and +27.20% on <a href={skillModHref('optimized-targeting')} style="color: var(--accent);">Optimized Targeting</a> (+10.80%), in his <a href="https://www.youtube.com/watch?v=qFG1it9DFBA&t=655s" style="color: var(--accent);">Aegis build video</a> an all-gold <a href={skillModHref('teamfight')} style="color: var(--accent);">Teamfight</a> reads 200% (80% here) and a <a href={skillModHref('combat-enhancer')} style="color: var(--accent);">Combat Enhancer</a> with two gold pieces and one purple reads 13.10% (6.60%), and GGReborn's all-gold <a href={skillModHref('tactical-loop')} style="color: var(--accent);">Tactical Loop</a> in his <a href="https://www.youtube.com/watch?v=Lw8_IyC1WJ8" style="color: var(--accent);">November 16 video</a> reads up to 22 stacks (8 here), a little more. TikTokAndy's Commando sets on his <a href="https://www.youtube.com/watch?v=RYtZyN_0P0Y" style="color: var(--accent);">October 27 build card</a> read exactly our text.</p>
@@ -87,8 +89,8 @@ const itemListLd = {
     </div>
   </div>
 
-  <div class="db-grid" id="combos-grid">
-    {skillMods.map((mod) => {
+  <ul class="db-rows" id="combos-list" role="none">
+    {inRows(skillMods).map((row) => <li role="none"><div class="db-grid">{row.map((mod) => {
       const slug = toSlug(mod.name);
       const indexed = isSkillModSlugIndexable(slug);
       const WrapTag = indexed ? 'a' : 'div';
@@ -128,27 +130,23 @@ const itemListLd = {
         </article>
       </WrapTag>
       );
-    })}
-  </div>
+    })}</div></li>)}
+  </ul>
 </DatabaseLayout>
 
 <script>
+  import { showCards, clearFilterForLinks } from '../../../utils/card-rows';
   let currentSpec = 'all';
 
   const filterSpecBar = document.getElementById('filter-spec');
-  const grid = document.getElementById('combos-grid');
+  const list = document.getElementById('combos-list');
 
-  const updateFilters = () => {
-    requestAnimationFrame(() => {
-      grid?.querySelectorAll('.db-card-link').forEach(link => {
-        const el = link as HTMLElement;
-        const matchesSpec = currentSpec === 'all' || el.dataset.spec === currentSpec;
-        el.style.display = matchesSpec ? '' : 'none';
-      });
-    });
-  };
-
-  if (filterSpecBar && grid) {
+  if (filterSpecBar && list) {
+    const cards = Array.from(list.querySelectorAll<HTMLElement>('.db-card-link'));
+    const updateFilters = () => {
+      showCards(list, cards, (card) => currentSpec === 'all' || card.dataset.spec === currentSpec);
+    };
+    clearFilterForLinks(() => filterSpecBar.querySelector<HTMLElement>('[data-filter="all"]')?.click());
     filterSpecBar.addEventListener('click', (e) => {
       const btn = (e.target as HTMLElement).closest('.filter-btn');
       if (!btn) return;

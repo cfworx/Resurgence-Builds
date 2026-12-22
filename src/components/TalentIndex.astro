@@ -78,9 +78,10 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
   </div>
 </div>
 
-<div class="ti-list" id="ti-list">
+{/* One <li> per talent: the ad script puts ads at the end of an <li>, so sorting and filtering move or hide them with it. */}
+<ul class="ti-list" id="ti-list" role="none">
   {entries.map(e => (
-    <article class="ti-entry" id={e.slug} data-name={e.name} data-roles={e.roles.join('|')}>
+    <li role="none"><article class="ti-entry" id={e.slug} data-name={e.name} data-roles={e.roles.join('|')}>
       <h2 class="ti-entry__title">
         <a href={`#${e.slug}`} class="ti-entry__anchor" aria-label={`Link to ${e.name}`}>#</a>
         <DbIcon id={`${section}/${e.slug}`} size={44} alt={`${e.name} ${kind.talent} icon`} />
@@ -125,9 +126,9 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
           </figure>
         </details>
       )}
-    </article>
+    </article></li>
   ))}
-</div>
+</ul>
 
 <style>
   .ti-jumpnav {
@@ -140,6 +141,9 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
     border: 1px solid rgba(255,255,255,0.08);
     border-radius: 8px;
   }
+  @media (min-width: 72em) { .ti-jumpnav { display: none; } } /* the same links are in the Contents list beside the page */
+  .ti-list { list-style: none; margin: 0; padding: 0; }
+  .ti-list > li { margin: 0; }
   .ti-jumpnav__link {
     font-size: var(--text-xs);
     color: var(--ink-muted);
@@ -260,9 +264,11 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
 </style>
 
 <script>
+  import { clearFilterForLinks } from '../utils/card-rows';
   const list = document.getElementById('ti-list');
   if (list) {
     const entries = Array.from(list.querySelectorAll<HTMLElement>('.ti-entry'));
+    const row = (entry: HTMLElement) => entry.parentElement!;
     const sortBtns = document.querySelectorAll<HTMLButtonElement>('.ti-sort__btn');
     const filterBtns = document.querySelectorAll<HTMLButtonElement>('.ti-filter__btn');
     const ROLE_ORDER = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'];
@@ -279,7 +285,7 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
           }
           return (a.dataset.name || '').localeCompare(b.dataset.name || '');
         });
-        sorted.forEach(e => list.appendChild(e));
+        sorted.forEach(e => list.appendChild(row(e)));
       });
     });
 
@@ -289,9 +295,10 @@ const allRoles = ['DPS', 'Skill', 'Tank/Sustain', 'Team', 'Utility'].filter(r =>
         const role = btn.dataset.role;
         entries.forEach(e => {
           const roles = (e.dataset.roles || '').split('|');
-          e.style.display = (role === 'all' || roles.includes(role!)) ? '' : 'none';
+          row(e).style.display = (role === 'all' || roles.includes(role!)) ? '' : 'none';
         });
       });
     });
+    clearFilterForLinks(() => filterBtns[0]?.click()); // the first button is "All"
   }
 </script>
