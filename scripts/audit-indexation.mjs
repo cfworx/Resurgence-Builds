@@ -336,6 +336,22 @@ check('The ad script is on the home page, the privacy page and the Build Planner
 check('Every article with in-article ads has the side column for sidebar ads', articleNoSideColumn.length === 0,
   `${articleNoSideColumn.length} article pages lack .build-main > .lom > .lom__card`);
 articleNoSideColumn.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
+// No page loses its ads (owner, December 21, 2026: don't turn off any ads, revenue is the number one goal). It happens in
+// three ways, and none of them shows in the page's text: noAds keeps the script off, data-blocklist-* switches an ad off,
+// or a page that reads like an article comes from a template without .build-article. Lists of links stay without ads.
+const LINK_LISTS = /^\/(tag\/.+|sitemap|[a-z]{2}(-[a-z]{2})?)\/$/;
+const ARTICLES = /^\/(([a-z]{2}(-[a-z]{2})?\/)?guides|builds|news|patch-notes|reviews|class)\/[^/]+\/$/;
+const lostAds = [];
+for (const p of indexablePages) {
+  const html = pageHtmlMap.get(p) || '';
+  if (/<meta http-equiv="refresh"/i.test(html)) continue;
+  if (html.includes('data-blocklist-')) lostAds.push(`${p} (data-blocklist switches an ad off)`);
+  else if (!html.includes(AD_SCRIPT)) {
+    if (!LINK_LISTS.test(p) && mainWordCount(html) >= MIN_WORDS_FOR_ADS) lostAds.push(`${p} (no ad script: is noAds set?)`);
+  } else if (ARTICLES.test(p) && !/class="[^"]*\bbuild-article\b/.test(html)) lostAds.push(`${p} (no .build-article, so no in-article ads)`);
+}
+check('No page has lost its ads', lostAds.length === 0, `${lostAds.length} pages could carry ads and don't, or not all of them`);
+lostAds.slice(0, 20).forEach(p => console.log(`    ✗ ${p}`));
 console.log(`  Pages with ads: ${pagesWithAds} of ${allPages.length} (plus ${noticeOnly} with the script and every ad switched off)`);
 console.log(`  Articles with in-article ads and the side column: ${pagesWithArticleAds - articleNoSideColumn.length} of ${pagesWithArticleAds}`);
 
