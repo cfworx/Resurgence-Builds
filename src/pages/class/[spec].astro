@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import BuildCard from '../../components/BuildCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
+import ArticleRail from '../../components/ArticleRail.astro';
 import { getCollection } from 'astro:content';
 import { CREATORS, OWN_PAGE_MIN, buildsOf, creditedName } from '../../data/creators';
 
@@ -196,6 +197,20 @@ const bylineOf = (author: string) => {
   return { name, href: creatorPage.get(name) };
 };
 
+// The builds sit in rows of two, each row a block of its own: the ad script puts in-article ads between the direct
+// children of .build-article, never inside a grid (DESIGN.md, "Ads"). In one big grid the first ad would come after the
+// last build.
+const buildRows = builds.flatMap((_, i) => (i % 2 ? [] : [builds.slice(i, i + 2)]));
+// The page's own headings, for the Contents list in the side column
+const sections = [
+  { slug: 'builds', text: `Top ${classData.name} Builds` },
+  { slug: 'talent-overview', text: 'Talent Overview' },
+  { slug: 'talent-breakdown', text: `${classData.name} Talent Breakdown` },
+  { slug: 'why-play', text: `Why Play ${classData.name}?` },
+  { slug: 'how-to-play', text: `How to Play ${classData.name}` },
+  { slug: 'faq', text: 'Frequently Asked Questions' },
+].map((s) => ({ ...s, depth: 2 }));
+
 ---
 
 <BaseLayout
@@ -221,23 +236,24 @@ const bylineOf = (author: string) => {
     <Breadcrumbs items={breadcrumbItems} />
     <SectionTag label="Class Hub" />
     
-    <div>
-      <div style="display: flex; align-items: baseline; gap: var(--sp-3); margin-bottom: var(--sp-2);">
-        <h1 class="heading-accent" style="margin: 0;">Best {classData.name} Builds</h1>
-        <span class="tag tag--accent">{classData.role}</span>
-      </div>
-      
-      <p style="font-size: var(--text-lg); color: var(--ink-muted); max-width: var(--measure); margin-bottom: var(--sp-6); line-height: 1.6;">
-        {classData.description}
-      </p>
+    <div style="display: flex; align-items: baseline; gap: var(--sp-3); margin-bottom: var(--sp-2);">
+      <h1 class="heading-accent" style="margin: 0;">Best {classData.name} Builds</h1>
+      <span class="tag tag--accent">{classData.role}</span>
     </div>
 
+    <div class="build-main post-main">
+    <div class="post-main__col build-article">
+    <p style="font-size: var(--text-lg); color: var(--ink-muted); max-width: var(--measure); margin-bottom: var(--sp-6); line-height: 1.6;">
+      {classData.description}
+    </p>
+
     {/* The builds come first: the page is called "Best <class> Builds", and on a phone they used to start five to six screens down */}
-    <h2 class="heading-accent" style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Top {classData.name} Builds</h2>
+    <h2 class="heading-accent" id="builds" style="font-size: var(--text-xl); margin-bottom: var(--sp-4);">Top {classData.name} Builds</h2>
     
-    {builds.length > 0 ? (
-      <div class="grid grid--3">
-        {builds.map((build) => (
+    {builds.length > 0 ? buildRows.map((row) => (
+      <div class="build-row">
+      <div class="grid grid--2">
+        {row.map((build) => (
           <div style="display: flex; height: 100%;">
             <BuildCard
               title={build.data.title}
@@ -257,7 +273,8 @@ const bylineOf = (author: string) => {
           </div>
         ))}
       </div>
-    ) : (
+      </div>
+    )) : (
       <div style="text-align: center; padding: var(--sp-8) 0; background: rgba(0,0,0,0.1); border-radius: var(--border-radius); border: 1px dashed var(--border);">
         <p style="color: var(--ink-muted);">No builds have been published for this class yet.</p>
       </div>
@@ -276,7 +293,7 @@ const bylineOf = (author: string) => {
             </div>
           ))}
           <div style="background: rgba(0,0,0,0.2); padding: var(--sp-4) var(--sp-4) var(--sp-4) calc(var(--inset) - 1px); border: 1px solid var(--border); border-radius: var(--border-radius);">
-            <h2 style="color: var(--accent); margin-bottom: var(--sp-2); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.05em;">Talent Overview</h2>
+            <h2 id="talent-overview" style="color: var(--accent); margin-bottom: var(--sp-2); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.05em;">Talent Overview</h2>
             <p style="color: var(--ink-muted); margin: 0;">
               {classData.perkOverview}
             </p>
@@ -291,7 +308,7 @@ const bylineOf = (author: string) => {
             </p>
           </div>
           <div style="background: rgba(0,0,0,0.2); padding: var(--sp-4) var(--sp-4) var(--sp-4) calc(var(--inset) - 1px); border: 1px solid var(--border); border-radius: var(--border-radius);">
-            <h2 style="color: var(--accent); margin-bottom: var(--sp-2); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.05em;">Talent Overview</h2>
+            <h2 id="talent-overview" style="color: var(--accent); margin-bottom: var(--sp-2); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.05em;">Talent Overview</h2>
             <p style="color: var(--ink-muted); margin: 0;">
               {classData.perkOverview}
             </p>
@@ -302,14 +319,14 @@ const bylineOf = (author: string) => {
 
     <!-- Signature Talents -->
     <div style="margin-bottom: var(--sp-8); padding: var(--sp-5) var(--sp-5) var(--sp-5) calc(var(--inset) - 1px); background: rgba(0,0,0,0.15); border: 1px solid var(--border); border-radius: var(--border-radius); max-width: 800px;">
-      <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">{classData.name} Talent Breakdown</h2>
+      <h2 id="talent-breakdown" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">{classData.name} Talent Breakdown</h2>
       <p style="color: var(--ink-muted); line-height: 1.75; margin: 0;" set:html={boldStars(classData.signatureTalents)} />
     </div>
 
 
     <!-- Why Play section -->
     <div style="margin-bottom: var(--sp-8); padding: var(--sp-5) var(--sp-5) var(--sp-5) calc(var(--inset) - 1px); background: rgba(0,0,0,0.15); border: 1px solid var(--border); border-radius: var(--border-radius); max-width: 800px;">
-      <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">Why Play {classData.name}?</h2>
+      <h2 id="why-play" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">Why Play {classData.name}?</h2>
       <p style="color: var(--ink-muted); line-height: 1.75; margin: 0 0 var(--sp-3) 0;">
         If you want to <strong style="color: var(--ink);">{classData.role}</strong> in Division Resurgence, this is your pick.
         {classData.signatures
@@ -321,7 +338,7 @@ const bylineOf = (author: string) => {
 
     <!-- How to Play section -->
     <div style="margin-bottom: var(--sp-8); max-width: 800px;">
-      <h2 style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0;">How to Play {classData.name}</h2>
+      <h2 id="how-to-play" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0;">How to Play {classData.name}</h2>
       <ul style="color: var(--ink-muted); line-height: 1.75; padding-left: var(--inset); display: flex; flex-direction: column; gap: var(--sp-3);">
         {classData.howToPlay.map(tip => (
           <li style="max-width: var(--measure);">{tip}</li>
@@ -348,11 +365,15 @@ const bylineOf = (author: string) => {
         ))}
       </div>
     </div>
-
+    </div>
+    <ArticleRail headings={sections} />
+    </div>
   </div>
 </BaseLayout>
 
 <style>
+  /* the space between two rows is the grid's own gap */
+  .build-row { margin-bottom: var(--sp-6); }
   /* related resource links under the class overview: 36px chips, 44px on touch screens */
   .class-res {
     display: inline-flex;

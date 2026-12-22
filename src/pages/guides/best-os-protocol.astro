@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
+import ArticleRail from '../../components/ArticleRail.astro';
 
 const title = "Best OS Protocol Per Class: Build Guide";
 const description = "The best OS Protocol for every class in Division Resurgence for Season 2 Phase 2, with primary and backup picks from creator builds and results.";
@@ -104,6 +105,11 @@ const faqs = [
   { question: "What is the best OS Protocol for Demolitionist?", answer: "For HE Munitions, Surgical Engineering (Engineering, High-End), from our earlier ranking: a 60% chance of +16% Skill Critical Damage on Skill Crits. GGReborn's HE Munitions build (December 8 and 10) runs Collateral Damage instead (Skill Damage also hits enemies within 5 meters for 3000% of your Engineering, 4800% on his copy with three of its five upgrades). Field Grenadier is the Demolitionist's Firepower focus, so it looks at Firepower protocols instead." },
   { question: "What is the best OS Protocol for Tech Operator?", answer: "For an Aegis healer, Recursive Treatment, TikTokAndy's pick on his October Aegis Team Healer build. For skill-crit damage, Brains Over Brawn, the pick on two damage-focused Aegis builds from before Season 2. Offensive Operations drone builds run Rampart (our Jackpot Striker Drone) or Tactical Layering." },
 ];
+
+// The page's own headings, for the Contents list in the side column
+const anchor = (name: string) => name.toLowerCase().replace(/ /g, '-');
+const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })), { slug: 'faq', text: 'Frequently Asked Questions' }]
+  .map((s) => ({ ...s, depth: 2 }));
 ---
 
 <BaseLayout {title} {description} breadcrumbs={breadcrumbs} faqs={faqs}>
@@ -111,17 +117,18 @@ const faqs = [
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Guide" />
     <h1 class="heading-accent">Best OS Protocol Per Class</h1>
+    {/* In-article ads go between the direct children of .build-article, sidebar ads under the Contents list (DESIGN.md, "Ads") */}
+    <div class="build-main post-main">
+    <div class="post-main__col build-article">
     <p style="color:var(--ink-muted);margin-bottom:var(--sp-8);">
       A primary and a backup OS Protocol for every class in Division Resurgence, matched to the Season 2 creator builds. Players rank all 66 on our <a href="/tier-list/os-protocols/" style="color: var(--accent);">OS Protocol tier list</a>.
     </p>
 
 
-    <!-- Class Sections -->
-    <div class="class-sections">
-      {classes.map((cls) => (
+    {classes.map((cls) => (
         <div class="class-section">
           <div class="class-section__header">
-            <h2 class="class-section__name">{cls.name}</h2>
+            <h2 class="class-section__name" id={anchor(cls.name)}>{cls.name}</h2>
             <span class={`tag ${cls.tagClass}`}>{cls.name}</span>
           </div>
 
@@ -149,11 +156,10 @@ const faqs = [
             </div>
           </div>
         </div>
-      ))}
-    </div>
+    ))}
 
     <!-- FAQ Section -->
-    <div class="faq-section" style="margin-top: var(--sp-8);">
+    <div class="faq-section" id="faq" style="margin-top: var(--sp-8);">
       <h2 style="font-family: var(--font-heading); font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--sp-4);">Frequently Asked Questions</h2>
       <div class="faq-list" style="display: flex; flex-direction: column; gap: var(--sp-2);">
         {faqs.map(faq => (
@@ -179,26 +185,22 @@ const faqs = [
         </a>
       </div>
     </div>
+    </div>
+    <ArticleRail headings={sections} />
+    </div>
 
   </div>
 </BaseLayout>
 
 <style>
-  .class-sections {
-    display: flex;
-    flex-direction: column;
-    gap: var(--sp-6);
-  }
-
   .class-section {
     background: linear-gradient(145deg, rgba(30,30,36,0.9) 0%, rgba(20,20,24,0.95) 100%);
     border: 1px solid rgba(255,255,255,0.08);
     border-radius: 12px;
     padding: var(--sp-6);
-    display: flex;
-    flex-direction: column;
-    gap: var(--sp-5);
+    margin-bottom: var(--sp-6); /* a block with a margin, not a flex item with a gap: the ad script skips flex and grid boxes */
   }
+  .class-section > * + * { margin-top: var(--sp-5); }
   @media (max-width: 44.99em) {
     .class-section { padding: var(--sp-4); }
   }

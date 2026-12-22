@@ -132,6 +132,17 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
 - **Not a shop.** Reviews stay out of the home page's Latest feed (they have their own row below it), so builds and news
   stay on top.
 
+## Ads: revenue is the number one goal (owner, December 21, 2026)
+
+- Don't turn off any ads: not on a page (`noAds`, `adNotice`), not one kind of ad on a page (`data-blocklist-...`), and
+  not by renaming or dropping the markup Journey's script looks for (DESIGN.md, "Ads").
+- When an ad covers something of ours, move our element, not the ad (`--ad-bottom` and `--ad-video`).
+- A page that reads like an article has in-article and sidebar ads from the day it goes up: `.build-article` and the side
+  column.
+- The only pages without ads are the ones Google's rules leave no choice about (owner, December 5, 2026): pages kept out
+  of search, lists of links and near-empty pages.
+- The build fails when a page loses its ads (check 7 in `scripts/audit-indexation.mjs`).
+
 ## Shipping
 
 - Build with `npm run build` (it stops on a roll the game doesn't allow), then

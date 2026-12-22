@@ -1,5 +1,5 @@
 ---
-// The column beside a guide, news post or patch note on wide screens. It holds the Contents list, and it is
+// The column beside a guide, news post, patch note or class hub on wide screens. It holds the Contents list, and it is
 // where the ad script (Journey by Mediavine) puts its sidebar ads: Journey's setting for them is
 // ".build-main > .lom > .lom__card", before end, the three names the build pages use. So this column carries
 // the same names in the same nesting. Renaming any of them stops the sidebar ads here.
@@ -7,15 +7,17 @@
 // the list scrolls away: the ".lom:has(...)" rules in global.css switch that, as they do for the loadout card.
 interface Props {
   headings: { depth: number; slug: string; text: string }[];
+  /** The word for "Contents" on a page in another language (src/data/languages.ts) */
+  label?: string;
 }
-const { headings } = Astro.props;
+const { headings, label } = Astro.props;
 ---
 
-<aside class="lom lom--rail" aria-label="Sidebar">
+<aside class="lom lom--rail" aria-label={label ?? 'Sidebar'}>
   <div class="lom__card">
     {headings.length > 0 && (
-      <nav class="lom__panel rail-toc" aria-label="Contents">
-        <p class="rail-toc__title">Contents</p>
+      <nav class="lom__panel rail-toc" aria-label={label ?? 'Contents'}>
+        <p class="rail-toc__title">{label ?? 'Contents'}</p>
         <ul>
           {headings.map((h) => (
             <li class={h.depth > 2 ? 'rail-toc__sub' : undefined}><a href={`#${h.slug}`}>{h.text}</a></li>

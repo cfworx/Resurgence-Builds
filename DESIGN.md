@@ -136,13 +136,15 @@ screenshots in phone emulation are misleading).
   dashboard, byte for byte) goes in `<head>` from `BaseLayout`. Journey is exclusive: no AdSense or other ad
   network code on the site, and the build check fails if any comes back. The old `AdSenseUnit` slots are gone.
 - Journey places the ads itself, from settings on its side that name our markup. Renaming these breaks ads:
-  - in-content ads go inside `.build-article` (build posts; guides and news carry the class for that reason);
+  - in-content ads go inside `.build-article`: build posts, guides and their translations, news, patch notes, reviews,
+    and since December 21, 2026 the class hubs and the Best OS Protocol guide;
   - the sidebar ads go at the end of `.build-main > .lom > .lom__card`, so `.lom__card` is a plain wrapper and
     the visible card is `.lom__panel`. The column is 300px, the width of that ad. Build posts have the loadout
-    card there (`BuildLoadoutMini`); guides, news and patch notes have the Contents list (`ArticleRail`, added
+    card there (`BuildLoadoutMini`); the other pages with `.build-article` have the Contents list (`ArticleRail`, added
     November 15, 2026, in the space that sat empty beside the 48rem article). Sidebar ads only show on screens
     1100px and wider, and our column starts at 72em. The build's ad check (check 7 in
-    `scripts/audit-indexation.mjs`) fails when a page with `.build-article` has no side column;
+    `scripts/audit-indexation.mjs`) fails when a page with `.build-article` has no side column, and when a page that
+    reads like an article has no `.build-article`, has an ad switched off or has no ad script at all;
   - a banner fixed to the bottom of the screen (`#fixed_container_bottom > .adhesion_wrapper`, 90px on desktop
     and 50px on phones when we measured it live) and, at times, a small video player above it
     (`.universalPlayer__bottom`): bottom right on wide screens, bottom left and 300px wide on phones;
@@ -159,16 +161,19 @@ screenshots in phone emulation are misleading).
   300x600 ads down that column under the card, and on a build post it puts about six in-content ads on
   desktop and nine on a phone (a quarter or so of the article's height), after paragraphs, lists, the vote
   box, the comments and the FAQ. That density is Journey's setting, not ours.
-- How the script picks in-content spots (read from its code, version 3.92.3): it walks the direct children of
+- How the script picks in-content spots (read from its code, version 3.92.3, and the same in 3.103.6 on December 21,
+  2026): it walks the direct children of
   `.build-article` and can only put an ad after a child that is `display: block` and not a heading, at least
   two text blocks after the last ad and below the first screen. It goes inside `ul` and `ol` lists (the ad
-  lands at the end of a list item) but never inside a grid or flex box, so card grids stay whole. Spacing is
+  lands at the end of a list item) but never inside a grid or flex box, so card grids stay whole. The class hubs
+  put their build cards in rows of two, each row a plain block, so an ad can follow any row. Spacing is
   its own: about 900px of content between ads until it has viewability numbers for the site, then tighter
   (down to 615px) when ads are seen a lot and wider (1050px) when they are not. So an ad nobody scrolls to
   costs spots elsewhere: more ad boxes is not more money.
-- Journey's rules (its help center): in-content ads are for posts with long-form content, and there is no
-  manual placement. We follow that: the class goes on articles, not on the home page, list pages or the
-  database index. Those pages still get the bottom banner and the video player.
+- Journey's rules (its support team, in its help center): in-content ads are for post pages with long-form content,
+  every template should use the same class for its content, the home page gets the bottom banner and the video
+  player only, and there is no manual placement. We follow that: the class goes on pages that read like
+  articles, not on the home page, list pages or the database index.
 - No ad script at all, on purpose: pages kept out of search, tag archives, the HTML sitemap and the language
   hubs (Google's rules, see above). Since December 5, 2026 the Build Planner and the short database cards carry
   ads too; the planner's score bar, toast and phone status bar sit on `--ad-bottom`, above the banner.
@@ -176,8 +181,8 @@ screenshots in phone emulation are misleading).
   `content_selector` `.build-article`, `sidebar_btf_selector` `.build-main > .lom > .lom__card`, in-content
   density 20% of the article on desktop and 28% on phones, interstitials off on both. No leaderboard, sidebar_atf,
   comments or feed selector is set, so list pages (home, /builds/, /guides/, /news/, /database/) get only the
-  banner and the video player. Feed ads on those pages would be a setting on Journey's side (their card grids are
-  `.grid.grid--3` and `.db-index-grid`); ask Journey support before changing any markup for it.
+  banner and the video player. The script knows feed ads, but Journey's own list of placements has none (help center,
+  read December 21, 2026): in-content, bottom banner, video player, sticky sidebar and recipe cards.
 - One ad unit can be switched off on one page with `data-blocklist-<unit>="1"` on the settings element below
   (units: `adhesion-mobile`, `adhesion-desktop`, `content-mobile`, `content-desktop`, `sidebar-btf`,
   `universal-player-mobile`, `universal-player-desktop`).
