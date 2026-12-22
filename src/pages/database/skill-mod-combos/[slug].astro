@@ -7,6 +7,7 @@ import skillMods from '../../../data/skill-mod-combos.json';
 import smcNotes from '../../../data/skill-mod-combo-notes.json';
 import { isSkillModIndexable, skillModHref } from '../../../utils/indexability.mjs';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
+import DbArticle from '../../../components/DbArticle.astro';
 import { entryUpdated } from '../../../utils/db-enrich';
 import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
@@ -144,7 +145,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Skill Mod" />
 
-    <div class="smc-detail">
+    <DbArticle class="smc-detail">
       <!-- Header -->
       <div class="smc-header">
         <div class="smc-header__top">
@@ -166,7 +167,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
       <!-- Overview (editorial notes only) -->
       {notes && (
       <div class="smc-section">
-        <h2 class="smc-section__title">Overview</h2>
+        <h2 id="overview" class="smc-section__title">Overview</h2>
         <div style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
           <p>{notes.usageNotes}</p>
         </div>
@@ -175,7 +176,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
 
       <!-- Set Bonuses -->
       <div class="smc-section">
-        <h2 class="smc-section__title">Set Bonuses</h2>
+        <h2 id="set-bonuses" class="smc-section__title">Set Bonuses</h2>
 
         <div class="smc-bonus-card smc-bonus-card--2pc">
           <div class="smc-bonus-card__header">
@@ -220,7 +221,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
       <!-- Meta Builds (unique per item, only for pages with editorial notes) -->
       {notes && notes.metaBuilds?.length > 0 && (
         <div class="smc-section">
-          <h2 class="smc-section__title">Meta Builds Running {mod.name}</h2>
+          <h2 id="meta-builds" class="smc-section__title">Meta Builds Running {mod.name}</h2>
           <div class="smc-related-grid">
             {notes.metaBuilds.map((b: any) => (
               <a href={b.url} class="smc-related-card">
@@ -235,7 +236,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
       <!-- Patch History (unique per item) -->
       {notes && notes.patchHistory?.length > 0 && (
         <div class="smc-section">
-          <h2 class="smc-section__title">Patch History</h2>
+          <h2 id="patch-history" class="smc-section__title">Patch History</h2>
           {notes.patchHistory.map((p: any) => (
             <div style="padding: var(--sp-4); background: rgba(0,0,0,0.25); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; margin-bottom: var(--sp-3);">
               <div style="font-family: var(--font-mono); font-size: var(--text-xs); color: var(--accent); margin-bottom: var(--sp-2);">{p.label} · {p.date}</div>
@@ -251,7 +252,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
       <!-- Related Mods -->
       {relatedMods.length > 0 && (
         <div class="smc-section">
-          <h2 class="smc-section__title">Other {mod.specialization} Skill Mods</h2>
+          <h2 id="related-mods" class="smc-section__title">Other {mod.specialization} Skill Mods</h2>
           <div class="smc-related-grid">
             {relatedMods.map((related: any) => (
               <a href={skillModHref(toModSlug(related.name))} class="smc-related-card">
@@ -270,7 +271,7 @@ const toModSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-
         <a href="/database/gear-set-effects/" class="smc-link">Gear Sets</a>
         <a href={`/class/${classHubSlug}/`} class="smc-link">{mod.specialization} Builds</a>
       </div>
-    </div>
+    </DbArticle>
 
   </div>
 </BaseLayout>
