@@ -49,6 +49,8 @@ The in-game Build-Making Database is the source of truth for item stats and tale
    (Ammo Refill still showed its pre-Season 2 text in October 2026), so check differences against the patch notes before
    changing the site.
 4. Re-read the builds and guides that use anything that changed.
+5. Build, and commit `src/data/entry-dates.json` with the data. The build gives every entry whose data changed a new
+   "Page updated" date there (`scripts/entry-dates.mjs`); nobody has to set one.
 
 ## How to Publish Patch Notes
 
@@ -151,7 +153,7 @@ If Giscus (GitHub Discussions-based comments) is added in the future:
 
 ### "Search isn't finding new content"
 
-**Cause:** The Pagefind search index is generated at build time. If you added content and deployed, it should be indexed automatically.
+**Cause:** The site search reads `/api/search.json`, which every build writes (`src/pages/api/search.json.ts`). Posts and database entries get in by themselves. A new kind of page has to be added in that file, and the build's audit (check 10) fails until it is.
 
 **Fix:** If search still doesn't find it, trigger a manual rebuild in Cloudflare Pages (Deployments → Retry deployment on the latest).
 

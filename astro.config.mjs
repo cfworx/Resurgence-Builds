@@ -13,7 +13,10 @@ import rehypeTableCards from './scripts/rehype-table-cards.mjs';
 import rehypePostFigures from './scripts/rehype-post-figures.mjs';
 import rehypeImgSize from 'rehype-img-size';
 import rehypeIndexableDbLinks from './scripts/rehype-indexable-db-links.mjs';
+import { refreshEntryDates } from './scripts/entry-dates.mjs';
 import { getNoindexedDatabasePaths } from './src/utils/indexability.mjs';
+// Database entries whose data changed since the last build get their new "Page updated" date before any page is drawn.
+refreshEntryDates();
 // Stable fallback date. Do NOT use new Date() here — it makes every URL look
 // modified on every deploy and creates noisy sitemap discovery hints.
 // Update manually only when you do a real content-wide revision.
@@ -178,7 +181,7 @@ export default defineConfig({
     },
     rehypePlugins: [
       [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
-      rehypeAffiliateLinks,
+      [rehypeAffiliateLinks, { rel: ['sponsored', 'nofollow', 'noopener'], disclosure: 'As an Amazon Associate I earn from qualifying purchases.' }],
       rehypeCallouts,
       rehypeTableA11y,
       rehypeTableCards,

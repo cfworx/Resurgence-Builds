@@ -341,7 +341,7 @@ console.log(`  Articles with in-article ads and the side column: ${pagesWithArti
 
 /* ── 8. Affiliate links ──────────────────────────────────── */
 // Amazon links earn a commission only with our tracking ID, and Amazon's rules come with them: the Associates
-// sentence on the page, rel="sponsored", and never somebody else's ID (search results and other sites' links
+// sentence on the page, rel="sponsored nofollow", and never somebody else's ID (search results and other sites' links
 // carry theirs, so a pasted link can smuggle one in).
 
 console.log('\n=== 8. Affiliate links ===');
@@ -366,7 +366,7 @@ for (const p of allPages) {
     if (tag !== AMAZON_TAG) { foreignTags.push(`${p} → tag=${tag}`); continue; }
     affiliateLinks++;
     affiliatePages.add(p);
-    if (!/rel="[^"]*sponsored/.test(m[0])) notSponsored.push(`${p} → ${href}`);
+    if (!/rel="[^"]*\bsponsored\b/.test(m[0]) || !/rel="[^"]*\bnofollow\b/.test(m[0])) notSponsored.push(`${p} → ${href}`);
   }
 }
 for (const p of affiliatePages) {
@@ -379,8 +379,8 @@ foreignTags.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 check('Pages with Amazon links carry the Associates sentence', noDisclosure.length === 0,
   `${noDisclosure.length} pages with affiliate links and no "${AMAZON_DISCLOSURE}"`);
 noDisclosure.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
-check('Amazon affiliate links are marked rel="sponsored"', notSponsored.length === 0,
-  `${notSponsored.length} affiliate links without rel="sponsored"`);
+check('Amazon affiliate links are marked rel="sponsored nofollow"', notSponsored.length === 0,
+  `${notSponsored.length} affiliate links without rel="sponsored nofollow"`);
 notSponsored.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Affiliate links: ${affiliateLinks} on ${affiliatePages.size} pages (ID ${AMAZON_TAG || 'not set'})`);
 
@@ -419,6 +419,21 @@ check('Every vote box names an item the vote server accepts', votesRefused.lengt
   `${votesRefused.length} vote boxes the server refuses (see KINDS in lib/votes.mjs)`);
 votesRefused.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Comment boxes: ${commentBoxes} (${commentsRefused.length} refused). Vote boxes: ${voteBoxes} (${votesRefused.length} refused)`);
+
+// ---- 10. Site search coverage ----
+// The search box can only find what src/pages/api/search.json.ts puts in its index. It went up on May 23, 2026, the
+// database entry pages came a week later and nobody added them, so until December 2026 it found nothing for 298 of
+// 384 database names. Posts and database entries get in by themselves; this catches a new kind of page.
+console.log('\n=== 10. Site search coverage ===');
+const searchFile = path.join(dist, 'api', 'search.json');
+const searchable = new Set((fs.existsSync(searchFile) ? JSON.parse(fs.readFileSync(searchFile, 'utf8')) : []).map((e) => e.url.split('#')[0]));
+const SEARCH_SECTIONS = /^\/(builds|guides|news|patch-notes|reviews|class|tier-list|database)\//;
+const notSearchable = allPages.filter((p) => SEARCH_SECTIONS.test(p) && !searchable.has(p)
+  && !/<meta http-equiv="refresh"/i.test(pageHtmlMap.get(p) || ''));
+check('Every post, tool and database page is in the site search', notSearchable.length === 0,
+  `${notSearchable.length} pages the search box can't find: add them in src/pages/api/search.json.ts`);
+notSearchable.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
+console.log(`  Pages the search box can open: ${searchable.size}`);
 
 /* ── Summary ─────────────────────────────────────────────── */
 

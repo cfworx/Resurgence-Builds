@@ -7,8 +7,8 @@ import gearSets from '../../../data/gear-set-effects.json';
 import armoryGear from '../../../data/armory-gear.json';
 import { slugify, GEAR_SOURCES_RECORDED } from '../../../utils/rolls';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
-import { buildsWearingSet, buildSetLoadouts, fmtDate } from '../../../utils/db-enrich';
-import { verifiedPatch, DATABASE_UPDATED } from '../../../data/site-config';
+import { buildsWearingSet, buildSetLoadouts, fmtDate, entryUpdated } from '../../../utils/db-enrich';
+import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
 import DbIcon from '../../../components/DbIcon.astro';
@@ -132,7 +132,7 @@ const setLd = {
   publisher: { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Resurgence Builds' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/database/gear-set-effects/${slug}/`, lastReviewed: set.verifiedInGame || '2026-05-30' },
   datePublished: '2026-05-30',
-  dateModified: DATABASE_UPDATED,
+  dateModified: entryUpdated('gear-set', set.name),
   image: panelImage ? imageObject(panelImage) : { '@type': 'ImageObject', url: `${siteUrl}/images/resurgence-builds-official-logo.png`, width: 1024, height: 1024 },
   inLanguage: 'en-US',
   about: { '@id': `${siteUrl}/#division-resurgence` },

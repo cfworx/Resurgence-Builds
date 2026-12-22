@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { sectionUpdated } from '../../../utils/db-enrich';
 import weaponTalents from '../../../data/weapon-talents.json';
 import DbIcon from '../../../components/DbIcon.astro';
 import { verifiedPatch } from '../../../data/site-config';
@@ -58,7 +59,7 @@ const itemListLd = {
   {title}
   {description}
   {breadcrumbs}
-  modified="2026-10-28"
+  modified={sectionUpdated('weapon-talent')}
   heading="Weapon Talents"
   jsonLd={itemListLd}
   lastVerified={lastVerified}

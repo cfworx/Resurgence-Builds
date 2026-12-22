@@ -7,7 +7,8 @@ import skillMods from '../../../data/skill-mod-combos.json';
 import smcNotes from '../../../data/skill-mod-combo-notes.json';
 import { isSkillModIndexable, skillModHref } from '../../../utils/indexability.mjs';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
-import { verifiedPatch, DATABASE_UPDATED } from '../../../data/site-config';
+import { entryUpdated } from '../../../utils/db-enrich';
+import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
 import DbIcon from '../../../components/DbIcon.astro';
@@ -124,7 +125,7 @@ const modLd = {
   publisher: { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Resurgence Builds' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/database/skill-mod-combos/${slug}/`, lastReviewed: mod.verifiedInGame || '2026-05-30' },
   datePublished: '2026-05-30',
-  dateModified: DATABASE_UPDATED,
+  dateModified: entryUpdated('skill-mod', mod.name),
   image: cardImage ? imageObject(cardImage) : { '@type': 'ImageObject', url: `${siteUrl}/images/resurgence-builds-official-logo.png`, width: 1024, height: 1024 },
   inLanguage: 'en-US',
   about: { '@id': `${siteUrl}/#division-resurgence` },

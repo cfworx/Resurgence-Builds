@@ -30,9 +30,11 @@ export function verifiedPatch(pageVerified?: string): string {
 }
 
 /**
- * Date the database item templates were last edited (drop odds, build links,
- * copy fixes). This is NOT an in-game re-verification: the "Last verified"
- * badge still follows verifiedPatch() above. Bump it when the templates change.
+ * Date for a database section page that has no date of its own (the talent lists).
+ * Entry pages and the other hubs show when their own data last changed, which
+ * the build keeps in src/data/entry-dates.json (scripts/entry-dates.mjs). None of
+ * these is an in-game re-verification: the "Last verified" badge still follows
+ * verifiedPatch() above.
  */
 export const DATABASE_UPDATED = '2026-10-29';
 

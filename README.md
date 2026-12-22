@@ -7,7 +7,7 @@ Independent fan resource for **Tom Clancy's The Division Resurgence** — builds
 - **Framework:** Astro 5.x (static site generation)
 - **Content:** Astro Content Collections with Zod schemas
 - **Styling:** Vanilla CSS with custom properties
-- **Search:** Pagefind (static search index)
+- **Search:** `src/pages/api/search.json.ts` builds the index and `SearchModal.astro` searches it in the browser
 - **Feed:** @astrojs/rss
 - **Sitemap:** @astrojs/sitemap
 - **Hosting:** Cloudflare Pages
