@@ -150,8 +150,9 @@ built on those (`/reviews/`, the controller guide, the gift guide, the books-in-
   phone and desktop widths.
 - Editing a post never changes its date (`lastUpdated` on builds, `publishDate` and `lastUpdated` elsewhere). The home
   page lists posts by date, and a fix must not push an older post ahead of the new ones.
-- Nobody pushes to `main`. The editor opens a pull request with `siteops.py pr`, Claude with `siteops.py claude`. When Cory
-  merges it, Cloudflare Pages deploys it, and a script updates `accuracy-pass-2026-10-28`.
+- Nobody pushes a change of the site to `main`. The editor opens a pull request with `siteops.py pr`, Claude with
+  `siteops.py claude`. When Cory merges it, Cloudflare Pages deploys it, and a script updates `accuracy-pass-2026-10-28`.
+  The one exception: `ops.py publish --state-only` saves `automation/state.json` alone, with `[CF-Pages-Skip]`.
 - No em dashes or en dashes in site content.
 
 ## Changes by Claude, in T3 Code or in the Claude app (owner, December 22, 2026)
@@ -202,8 +203,9 @@ from the newest `main`, run the build and the checks of this repo, and open a pu
 - The Site Auditor agent audits this site once a month. Its reports are in
   `~/OpenBot/Shared/audits/resurgence/<date>/` (`site-audit.md`, `site-check-report.json`, and `t3-fix-plan.md` after Cory
   approved fixes). For Phase 2, start from that folder and copy it to `audits/<date>/` in this repo, as the skill says.
-- "Who writes the words" still holds. When a skill calls for new or rewritten reader-facing text, send a brief to Gemini
-  with `siteops.py ask` and quote the rule IDs. Claude does the code, templates, config, redirects and guardrails.
+- "Who writes the words" still holds, and Claude does the code, templates, config, redirects and guardrails. When a skill
+  calls for new or rewritten reader-facing text: text that belongs to Claude's change goes under "## Text for the editor" in
+  the same pull request; `siteops.py ask` is only for a text job with no change of code or data. Quote the rule IDs in both.
 - Do not push or deploy without Cory's go-ahead. The guardrail files (`scripts/check-site.mjs`, `scripts/deranking-check.mjs`,
   `site-check.config.json`, `RULES.md`, `GATES.md`, the `package.json` wiring) change only in a T3 Code session with Cory, never in
   an agent pull request.
