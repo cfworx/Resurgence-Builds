@@ -1,6 +1,6 @@
 ---
 import { tagLinkHref, tagLabel } from '../utils/tag-href';
-import { postImage, srcsetAttr, CARD_SIZES } from '../utils/post-images';
+import { postImage, srcsetAttr, CARD_SIZES, ROW_SIZES } from '../utils/post-images';
 
 export interface Props {
   title: string;
@@ -22,9 +22,11 @@ export interface Props {
   showTags?: boolean;
   /** true = the home feed's featured card on phones (the script moves the class as filters and pages change) */
   lead?: boolean;
+  /** true = a thumbnail row on phones (the home page), so phones fetch a thumbnail-sized picture; the lead card stays full size */
+  row?: boolean;
 }
 
-const { title, href, date, author, description, type, tags = [], featuredImage, imageAlt, tagLinks = true, eager = false, startHidden = false, showTags = true, lead = false } = Astro.props;
+const { title, href, date, author, description, type, tags = [], featuredImage, imageAlt, tagLinks = true, eager = false, startHidden = false, showTags = true, lead = false, row = false } = Astro.props;
 const img = postImage(featuredImage);
 // Older images without a master (`legacy`) stay cropped to 16:9, as they were before they had copies.
 const wide = img && !img.legacy ? img.width / img.height > 1.95 : false;
@@ -56,7 +58,7 @@ const creator = (author.match(/via\s+([^)]+)\)?\s*$/) || [])[1]?.trim();
         <img
           src={featuredImage}
           srcset={srcsetAttr(img)}
-          sizes={img ? CARD_SIZES : undefined}
+          sizes={img ? (row && !lead ? ROW_SIZES : CARD_SIZES) : undefined}
           alt={imageAlt || `Featured image for ${title}`}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"

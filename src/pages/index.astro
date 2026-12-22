@@ -5,6 +5,7 @@ import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
 import seasonStatus from '../data/season-status.json';
 import { REVIEW_ORDER } from '../utils/reviews';
+import { CARD_SIZES, ROW_SIZES } from '../utils/post-images';
 
 // Fetch all content collections
 const allNews = await getCollection('news');
@@ -234,11 +235,12 @@ const itemListLd = {
       </div>
 
       <!-- Posts Grid: on phones the first card on each page is full size and the rest are thumbnail rows -->
-      <div class="grid grid--3" id="posts-grid">
+      <div class="grid grid--3" id="posts-grid" data-lead-sizes={CARD_SIZES} data-row-sizes={ROW_SIZES}>
         {feed.map((post, i) => (
           <PostCard
             startHidden={i >= 6}
             lead={i === 0}
+            row
             showTags={false}
             title={post.title}
             href={post.href}
@@ -297,6 +299,7 @@ const itemListLd = {
           {gearReviews.map((r) => (
             <PostCard
               showTags={false}
+              row
               title={r!.data.title}
               href={`/reviews/${r!.id}/`}
               date={r!.data.publishDate}
@@ -376,8 +379,13 @@ const itemListLd = {
 
     matchedCards.forEach((card, index) => {
       const shown = index >= startIndex && index < endIndex;
+      const lead = shown && index === startIndex;
+      // the picture's size goes with the layout, set before the card shows so the browser picks the right file first time
+      const img = card.querySelector<HTMLImageElement>('img[srcset]');
+      const sizes = (lead ? grid.dataset.leadSizes : grid.dataset.rowSizes) || '';
+      if (img && sizes && img.sizes !== sizes) img.sizes = sizes;
       card.style.display = shown ? '' : 'none';
-      card.classList.toggle('is-lead', shown && index === startIndex);
+      card.classList.toggle('is-lead', lead);
     });
 
     // Update empty state
