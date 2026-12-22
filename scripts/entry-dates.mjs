@@ -5,7 +5,8 @@
  * Until December 2026 all 334 entries showed one date typed into site-config.ts (October 29), though 68 of them had
  * changed since. So nobody has to remember now: astro.config.mjs runs this at the start of every build, and an entry
  * whose data no longer matches its fingerprint gets the day of the build. Build before you push, as always, and commit
- * the file together with the data. A build with no data changes leaves every date alone.
+ * the file together with the data. A build with no data changes leaves every date alone. Cloudflare can't save the file,
+ * and a day given there would move with every deploy, so its builds only warn and show the dates on file.
  *
  * An entry's data is its record in src/data/, its notes, and the talent lists its page shows. Things that come from
  * elsewhere (the builds that mention it, drop odds, the page template) don't count: they have dates of their own.
@@ -64,6 +65,10 @@ export function refreshEntryDates() {
     entries[key] = [was === print ? date : today, print];
   }
   if (!changed.length && Object.keys(saved.entries).length === Object.keys(entries).length) return;
+  if (process.env.CF_PAGES) {
+    console.warn(`entry-dates: src/data/entry-dates.json is behind the data (${changed.join(', ') || 'entries removed'}). Run npm run build and commit it.`);
+    return;
+  }
   const lines = Object.entries(entries).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`);
   fs.writeFileSync(file, `{\n  "_about": ${JSON.stringify(saved._about)},\n  "entries": {\n${lines.join(',\n')}\n  }\n}\n`);
   console.log(`entry-dates: ${changed.length} database ${changed.length === 1 ? 'entry' : 'entries'} changed, dated ${today}. Commit src/data/entry-dates.json with the data.`);
