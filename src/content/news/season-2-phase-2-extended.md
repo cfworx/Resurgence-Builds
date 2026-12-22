@@ -19,11 +19,11 @@ faqs:
   - question: "Is Division Resurgence shutting down?"
     answer: "No sign of that. Ubisoft framed the extension around a bigger update, and the game kept running events, store offers and cosmetic draws through October. Extending a phase is a scheduling decision, not a funeral."
   - question: "What happens to the Diamondback pass?"
-    answer: "Ubisoft's announcement doesn't mention the pass. The Season 2 Phase 2 Classified Ops Pass, with the Diamondback on its free track, belongs to the phase that got extended, so in our reading you have more time than the usual six weeks, but check the pass timer in game rather than taking our word for it."
+    answer: "Ubisoft's October 21 announcement didn't mention the pass, though it stayed open through the extension. Since December 1, 2026 every Classified Ops Pass is back with no timers, so the Diamondback's pass is available as Ops 5: Might and Blight (progress on older passes was reset, while claimed rewards stay; Ubisoft's screen doesn't show which track older exotics sit on this time)."
 ---
 
 > [!INFO] Now dated
-> On November 24, 2026 Ubisoft announced the date: the Winter Update arrives on December 1, after an Agent Briefing showcase on November 30. [Here's the schedule](/news/winter-update-december-1-agent-briefing/).
+> The update arrived on December 1, 2026 as **Winter Blossom**, after Ubisoft's November 30 Agent Briefing showcase. See [everything in Winter Blossom](/news/winter-blossom-update-everything-announced/) and the [announcement schedule](/news/winter-update-december-1-agent-briefing/).
 
 **Ubisoft has extended Season 2 Phase 2.** On **October 21, 2026**, the official @TheDivMobile account posted: "We have decided to extend Season 2 Phase 2 until we are ready to release a much bigger update later this year." The post came with a video and a nudge to watch the game's social channels for updates. No date for the bigger update, and no Season 2 Phase 3 announcement.
 
@@ -40,23 +40,17 @@ Since April, Resurgence has run on a tight clock. Ubisoft's roadmap promised "fr
 | Season 2 Phase 1 "The Call" | August 5, 2026 |
 | Season 2 Phase 2 | September 16, 2026 |
 
-Six weeks after September 16 would have landed around **October 28**. Instead, Phase 2 keeps running until the "much bigger update."
+Six weeks after September 16 would have landed around **October 28**. Instead, Phase 2 kept running until the [Winter Blossom update](/news/winter-blossom-update-everything-announced/) landed on December 1, 2026.
 
-## What this means right now
+## What the extension meant in October
 
-- **The current pass should stick around.** Ubisoft's post doesn't mention the pass, but the Season 2 Phase 2 Classified Ops Pass, with the **Diamondback** on the free track, belongs to the extended phase. Check the pass timer in game; if it moved, that's more time to finish it and less pressure on your weekends.
-- **The scheduled events wrap up as planned.** Ubisoft's Phase 2 lineup ended with Liberty & Justice For All (October 16 to 19), and the Exotic SHD Keys daily login event runs until **October 26**. Ubisoft hasn't announced new events for the extension yet.
-- **The patch you're on is the patch you're on.** All the Season 2 Phase 2 changes stay in place: the Demolitionist buffs, the Dominating Presence cap, the Exotic Sealed Caches. See the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
+- **The Phase 2 pass stayed open through the extension.** Ubisoft's October 21 post didn't mention the pass, which carried the **Diamondback** on its free and premium tracks during Season 2 Phase 2. Since December 1, 2026 every pass is back with no timers, and the Diamondback is the key reward of **Ops 5: Might and Blight** (progress on older passes was reset, while claimed rewards stay, and Ubisoft's screen doesn't show which track older exotics sit on this time).
+- **The scheduled Phase 2 events wrapped up as planned.** Ubisoft's Phase 2 lineup ended with Liberty & Justice For All (October 16 to 19), and the Exotic SHD Keys daily login event ran through **October 26**.
+- **Season 2 Phase 2's balance changes stayed in place** until Winter Blossom: the Demolitionist buffs, the Dominating Presence cap, and Exotic Sealed Caches. See the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
 
-## What to do while you wait
+## What came next
 
-1. **Finish the Diamondback pass** without rushing.
-2. **Claim the Exotic SHD Keys** before the login event ends on October 26.
-3. **Farm mods** in Hostile Nests, which pay out more mods since Season 2 Phase 2 ([mod farming guide](/guides/how-to-farm-purple-gold-mods/)).
-4. **Patch up your build** for Season 2. Every [build on the site](/builds/) now lists what Season 2 changed.
-5. **Clear your inventory**, because the expansion you want is on Ubisoft's bug reporter as "Planned," not shipped ([details](/news/inventory-expansion-planned/)).
-
-The update arrived on December 1 as Winter Blossom; everything in it is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/).
+The update arrived on December 1, 2026 as **Winter Blossom**, bringing the **Run & Gun** pass (Deadlock), returning every earlier pass with no timers (including the Diamondback's **Ops 5: Might and Blight**), expanding equipment inventory to 300 and mods to 700, and adding the Main Mission Playlist and new Hostile Nests. Everything in it is in our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/) and [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 
 ## Sources
 

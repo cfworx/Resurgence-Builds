@@ -1,5 +1,5 @@
 ---
-title: "Scorpio & Diamondback Coming Soon"
+title: "Scorpio & Diamondback: How Both Arrived"
 publishDate: "2026-05-31"
 updatedDate: 2026-10-24
 author: "RapidF5"
@@ -7,12 +7,12 @@ featuredImage: "/images/news/division-resurgence-scorpio-diamondback-phase-3-lea
 imageAlt: "Division Resurgence Weekly Bounty screenshot showing Scorpio and Diamondback exotic weapons as Key Rewards in a Clinton Riker Compound mission"
 description: "The Scorpio shotgun was confirmed for Phase 3 and a Diamondback leak followed. Here is what we knew in May, and when both exotics actually arrived."
 tags: ["Scorpio", "Diamondback", "Phase 3", "Classified Ops Pass 1.3", "Leak", "Exotics", "News", "Weekly Bounty"]
-shareTitle: "Two new exotics incoming"
-shareText: "Scorpio shotgun confirmed for Phase 3. Diamondback spotted in a Weekly Bounty leak. Share this with your squad so they can prep."
+shareTitle: "Scorpio & Diamondback: how both landed"
+shareText: "What we knew in May 2026, when Scorpio and Diamondback actually shipped, and how to get both now."
 
 faqs:
   - question: "When does the Scorpio come out in Division Resurgence?"
-    answer: "It already did. The Scorpio arrived with Season 1 Phase 3 'A New Fire' (Ubisoft's 'now live' video went up June 23, 2026 and its article June 24, so the community's June 23 guess was close). Ubisoft's article said it 'can be grabbed for free', but in-game the weapon sat at tier 5 of the premium track and the free track carried its Tactical Augmentation Module. Missed it? Season 2 Phase 1 added it to the Dark Zone vendor, and it's in the Exotic Sealed Cache pool since Season 2 Phase 2."
+    answer: "It already did. The Scorpio arrived with Season 1 Phase 3 'A New Fire' (Ubisoft's 'now live' video went up June 23, 2026 and its article June 24, so the community's June 23 guess was close). Ubisoft's article said it 'can be grabbed for free', but in-game the weapon sat at tier 5 of the premium track and the free track carried its Tactical Augmentation Module. Missed it? Since December 1, 2026 its pass is back with no timer as Ops 3: Prime Assembly, the Dark Zone vendor has sold it since Season 2 Phase 1 (15,000 DZ Credits since Season 2 Phase 2), and it's in the Exotic Sealed Cache pool."
   - question: "Is the Diamondback confirmed for Division Resurgence?"
     answer: "Yes, eventually. It skipped Phase 3 and arrived with Season 2 Phase 2 on September 16, 2026, on both the free and premium tracks of that phase's Classified Ops Pass. The patch notes also added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, so the leak that showed it in a weekly reward slot named the right gun, about three and a half months early."
   - question: "What is the best build for the Scorpio shotgun in Division Resurgence?"
@@ -20,13 +20,13 @@ faqs:
   - question: "Are these the same as the Scorpio and Diamondback from Division 2?"
     answer: "They share names, and the Resurgence Scorpio is a shotgun like the Division 2 one, but treat them as separate weapons. The Resurgence Scorpio has its own numbers (Ubisoft: up to 7 stacks of Venom, 2.5 seconds each, with extra bonuses per stack), and Ubisoft's Diamondback announcements don't spell out its weapon class, so check the in-game Armory instead of a Division 2 wiki."
   - question: "How do I get the Diamondback in Division Resurgence?"
-    answer: "Through the Season 2 Phase 2 Classified Ops Pass, where Ubisoft lists it on the free track as well as the premium one, so no wallet required. Its Tactical Augmentation Module was an event reward that phase, the patch notes added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, and it's already in the Exotic Sealed Cache pool. Ubisoft extended Season 2 Phase 2 on October 21, so the phase runs until the next big update."
+    answer: "Since December 1, 2026 its pass is back with no timer as Ops 5: Might and Blight (you store Pass XP and choose which pass gets it; progress on older passes was reset, while claimed rewards stay). It was on the free and premium tracks in Season 2 Phase 2, though Ubisoft's screen doesn't show which track older exotics sit on this time. Season 2 Phase 2 also added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, and it's in the Exotic Sealed Cache pool. Ubisoft extended Season 2 Phase 2 on October 21 before Winter Blossom landed on December 1."
   - question: "What is the best build for the Diamondback in Division Resurgence?"
     answer: "Build around its talent, Agonizing Bite: after you hit the enemy it marks, every shot is a critical hit for 5 seconds and you gain +10% Skill Critical Hit Chance. Its full card and how to get it are in our exotic weapons list."
 ---
 
-> [!INFO] Update (October 2026)
-> Both guns shipped, just not together. The Scorpio arrived with Season 1 Phase 3 on June 24, but the weapon sat at tier 5 of the premium pass track (free players got its Tactical Augmentation Module), and it has been in the Dark Zone vendor since Season 2 Phase 1. The Diamondback skipped Phase 3 and landed in [Season 2 Phase 2](/news/season-2-phase-2-live-diamondback/) on September 16, on the free and premium tracks; how to get both today is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+> [!INFO] Update (December 2026)
+> Both guns shipped, just not together. The Scorpio arrived with Season 1 Phase 3 on June 24, sitting at tier 5 of the premium pass track (free players got its Tactical Augmentation Module), and it has been in the Dark Zone vendor since Season 2 Phase 1 (15,000 DZ Credits since Season 2 Phase 2). The Diamondback skipped Phase 3 and landed in [Season 2 Phase 2](/news/season-2-phase-2-live-diamondback/) on September 16, on the free and premium tracks. Since December 1, 2026 both passes are back with no timers (Ops 3: Prime Assembly for Scorpio, Ops 5: Might and Blight for Diamondback); how to get both today is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## TL;DR
 

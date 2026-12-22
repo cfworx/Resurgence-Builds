@@ -11,7 +11,7 @@ shareTitle: "Demolitionist finally got love"
 shareText: "Seeker Mine cooldown cut, Strong Arm cooldown down to 6 seconds, the daily XP cap is gone and old exotics are back in caches."
 faqs:
   - question: "When did Division Resurgence Season 2 Phase 2 start?"
-    answer: "Wednesday, September 16, 2026. Ubisoft posted the patch notes a day early, on September 15, on Steam and in the official Help Center. On October 21 Ubisoft extended the phase 'until we are ready to release a much bigger update later this year', so it's sticking around longer than the usual six weeks."
+    answer: "Wednesday, September 16, 2026. Ubisoft posted the patch notes a day early, on September 15, on Steam and in the official Help Center. On October 21 Ubisoft extended the phase 'until we are ready to release a much bigger update later this year', and the Winter Blossom update landed on December 1, 2026."
   - question: "What are Exotic Sealed Caches in Division Resurgence?"
     answer: "Ubisoft calls them 'a new way to acquire Exotic Weapons from previous seasons.' The official drop rate table lists each exotic weapon cache at 0.29%, the matching Tactical Augmentation Modules at 1.43% each, and weapon mod selections plus recalibration booklets and manuals in the bottom tier, with the usual Tier S pity at 50. Our Exotic Sealed Caches guide has the full table and the bad news about your odds."
   - question: "Did Demolitionist get buffed in Season 2 Phase 2?"
