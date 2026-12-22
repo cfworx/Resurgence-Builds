@@ -1,17 +1,32 @@
 // Where a tag chip should link.
-// Most tags have a /tag/<slug>/ archive. A few old archives were retired and now 301
+// Most tags have a /tag/<slug>/ archive. Some archives were retired and now 301
 // elsewhere (see public/_redirects and the redirects in astro.config.mjs), so chips for
 // those tags link straight to the destination instead of through a redirect.
 
 import { isTagIndexable } from './indexability.mjs';
 
-const RETIRED_TAG_DESTINATIONS: Record<string, string> = {
+export const RETIRED_TAG_DESTINATIONS: Record<string, string> = {
   general: '/guides/',
   'v1.1.1': '/patch-notes/',
   'v1.1.2': '/patch-notes/',
   'v1.1.2.2': '/patch-notes/',
   'v1.2.0': '/patch-notes/',
   'v1.2.1': '/patch-notes/',
+  // Archives of something that has its own page. They competed with it in Google, so they left the index on December 18,
+  // 2026 while still getting searches; the redirect hands those visitors, and the archive's ranking, to the real page.
+  'demolitionist': '/class/demolitionist/',
+  'vanguard': '/class/vanguard/',
+  'bulwark': '/class/bulwark/',
+  'field-medic': '/class/field-medic/',
+  'tech-operator': '/class/tech-operator/',
+  'lady-death': '/database/exotic-weapons/lady-death/',
+  'warlord': '/database/exotic-weapons/warlord/',
+  'strawberry-milkshake': '/database/exotic-weapons/strawberry-milkshake/',
+  'fire-cycle': '/database/gear-set-effects/fire-cycle/',
+  'jackpot': '/database/gear-set-effects/jackpot/',
+  'pressing-matter': '/database/os-protocols/pressing-matter/',
+  'toymaker': '/database/body-armor-talents/#toymaker',
+  'os-protocol': '/database/os-protocols/',
 };
 
 export function tagSlug(tag: string): string {

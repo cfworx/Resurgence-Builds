@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { sectionUpdated } from '../../../utils/db-enrich';
 import osProtocols from '../../../data/os-protocols.json';
 import { verifiedPatch } from '../../../data/site-config';
 import { snapshotItems } from '../../../utils/votes';
@@ -71,7 +72,7 @@ const faqs = [
   heading="OS Protocols"
   jsonLd={itemListLd}
   lastVerified={lastVerified}
-  modified="2026-10-28"
+  modified={sectionUpdated('os-protocol')}
   {faqs}
 >
   <div class="osdb-tools" role="search" aria-label="Search OS Protocols">

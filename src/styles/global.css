@@ -1283,6 +1283,11 @@ main > .section > :last-child > :last-child { margin-bottom: 0; }
 /* first column on the shared inset (the table has a 1px border) */
 .prose th:first-child,
 .prose td:first-child { padding-left: calc(var(--inset) - 1px); }
+/* A cell's only link gets a finger-sized tap area on touch screens without moving anything: the crate numbers in the
+   safe codes table are one digit wide and 20px tall */
+@media (pointer: coarse) {
+  .prose td > a:only-child { padding: 12px 14px; margin: -12px -14px; }
+}
 
 .prose tbody tr {
   transition: background var(--transition-fast);

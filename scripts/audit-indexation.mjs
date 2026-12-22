@@ -341,7 +341,7 @@ console.log(`  Articles with in-article ads and the side column: ${pagesWithArti
 
 /* ── 8. Affiliate links ──────────────────────────────────── */
 // Amazon links earn a commission only with our tracking ID, and Amazon's rules come with them: the Associates
-// sentence on the page, rel="sponsored", and never somebody else's ID (search results and other sites' links
+// sentence on the page, rel="sponsored nofollow", and never somebody else's ID (search results and other sites' links
 // carry theirs, so a pasted link can smuggle one in).
 
 console.log('\n=== 8. Affiliate links ===');
@@ -366,7 +366,7 @@ for (const p of allPages) {
     if (tag !== AMAZON_TAG) { foreignTags.push(`${p} → tag=${tag}`); continue; }
     affiliateLinks++;
     affiliatePages.add(p);
-    if (!/rel="[^"]*sponsored/.test(m[0])) notSponsored.push(`${p} → ${href}`);
+    if (!/rel="[^"]*\bsponsored\b/.test(m[0]) || !/rel="[^"]*\bnofollow\b/.test(m[0])) notSponsored.push(`${p} → ${href}`);
   }
 }
 for (const p of affiliatePages) {
@@ -379,8 +379,8 @@ foreignTags.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 check('Pages with Amazon links carry the Associates sentence', noDisclosure.length === 0,
   `${noDisclosure.length} pages with affiliate links and no "${AMAZON_DISCLOSURE}"`);
 noDisclosure.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
-check('Amazon affiliate links are marked rel="sponsored"', notSponsored.length === 0,
-  `${notSponsored.length} affiliate links without rel="sponsored"`);
+check('Amazon affiliate links are marked rel="sponsored nofollow"', notSponsored.length === 0,
+  `${notSponsored.length} affiliate links without rel="sponsored nofollow"`);
 notSponsored.slice(0, 20).forEach(x => console.log(`    ✗ ${x}`));
 console.log(`  Affiliate links: ${affiliateLinks} on ${affiliatePages.size} pages (ID ${AMAZON_TAG || 'not set'})`);
 

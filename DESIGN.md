@@ -193,11 +193,11 @@ screenshots in phone emulation are misleading).
 ## Amazon affiliate links, November 15, 2026
 
 - The tracking ID is `resurgencebuilds-20` (`AMAZON_TAG` in `src/data/site-config.ts`). Links are plain product
-  links with `?tag=` on the end; `scripts/rehype-affiliate-links.mjs` marks them `rel="sponsored noopener"`.
-- Amazon's sentence ("As an Amazon Associate I earn from qualifying purchases.") is in the footer of every page
-  and under each block of links. No prices, no shortened links.
+  links with `?tag=` on the end; `scripts/rehype-affiliate-links.mjs` marks them `rel="sponsored nofollow noopener"`.
+- Amazon's sentence ("As an Amazon Associate I earn from qualifying purchases.") is in the footer of every page and,
+  on a page with Amazon links, once before the first of them (CLAUDE.md). No prices, no shortened links.
 - Check 8 in `scripts/audit-indexation.mjs` fails the build on an Amazon link with another ID, a shortened
-  link, a missing sentence or a missing `rel="sponsored"`.
+  link, a missing sentence or a missing `rel="sponsored nofollow"`.
 - First links: the controllers Ubisoft names, in the device, Steam and emulator guides.
 
 
@@ -205,7 +205,7 @@ screenshots in phone emulation are misleading).
 
 - A review (`/reviews/<slug>/`) uses the guide frame (`GuideLayout` with `section` set to Reviews) and starts with the
   product box, `ProductBox.astro`: a line saying we own it, one or two sentences, the facts as a list, "Buy it if" and
-  "Skip it if", then the buttons. The Amazon button is the only filled one; the note under it says it is a paid link.
+  "Skip it if", then the paid-link note and the buttons. The Amazon button is the only filled one.
   No score shows unless the front matter has one (CLAUDE.md says when it may).
 - Photos inside a post are figures with captions (`.shot` in global.css). Portrait pictures are narrower and centred
   (`.shot--tall`); two pictures written on neighboring lines sit side by side (`.shot-row`), which is how a front and a

@@ -1,5 +1,6 @@
 ---
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
+import { sectionUpdated } from '../../../utils/db-enrich';
 import { fixPlurals } from '../../../utils/seo';
 import skillMods from '../../../data/skill-mod-combos.json';
 import DbIcon from '../../../components/DbIcon.astro';
@@ -65,7 +66,7 @@ const itemListLd = {
   {title}
   {description}
   {breadcrumbs}
-  modified="2026-10-28"
+  modified={sectionUpdated('skill-mod')}
   heading="Skill Mod Combos"
   jsonLd={itemListLd}
   lastVerified={lastVerified}

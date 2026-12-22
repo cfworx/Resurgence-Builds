@@ -7,7 +7,8 @@ import RandomizedAttributes from '../../../components/RandomizedAttributes.astro
 import { truncateDesc, metaDescription } from '../../../utils/seo';
 import standardWeapons from '../../../data/standard-weapons.json';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
-import { verifiedPatch, DATABASE_UPDATED } from '../../../data/site-config';
+import { entryUpdated } from '../../../utils/db-enrich';
+import { verifiedPatch } from '../../../data/site-config';
 import GameImage from '../../../components/GameImage.astro';
 import { dbImage, dbImageNames, armoryScreenId, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
 import { publicImageSize } from '../../../utils/image-dims.mjs';
@@ -108,7 +109,7 @@ const weaponLd = {
   publisher: { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Resurgence Builds' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/database/weapons/${slug}/`, lastReviewed: '2026-10-29' },
   datePublished: weapon.pageSince || '2026-05-30',
-  dateModified: DATABASE_UPDATED,
+  dateModified: entryUpdated('weapon', weapon.name),
   image: weapon.image
     ? { '@type': 'ImageObject', url: `${siteUrl}${weapon.image}`, ...(weaponImageSize ?? {}) }
     : armoryImage

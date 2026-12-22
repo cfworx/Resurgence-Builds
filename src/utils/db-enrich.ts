@@ -4,6 +4,8 @@
 import { getCollection } from 'astro:content';
 import dropRates from '../data/drop-rates.json';
 import gearSetData from '../data/gear-set-effects.json';
+import entryDates from '../data/entry-dates.json';
+import { DATABASE_UPDATED } from '../data/site-config';
 
 export type DbKind = 'os-protocol' | 'exotic-weapon' | 'skill-mod' | 'gear-set' | 'weapon-talent' | 'weapon';
 type Item = { tier: string; item: string; amount: string; chance: string };
@@ -15,6 +17,18 @@ export const dropChecked = dropRates.checked as string;
 export const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 export const fmtDate = (iso: string) =>
   new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+const SECTION: Record<DbKind, string> = {
+  'os-protocol': 'os-protocols', 'exotic-weapon': 'exotic-weapons', 'skill-mod': 'skill-mod-combos',
+  'gear-set': 'gear-set-effects', 'weapon-talent': 'weapon-talents', weapon: 'weapons',
+};
+const updatedOn = entryDates.entries as unknown as Record<string, [day: string, fingerprint: string]>;
+/** The day this entry's own data last changed (scripts/entry-dates.mjs keeps the list). */
+export const entryUpdated = (kind: DbKind, name: string): string =>
+  updatedOn[`${SECTION[kind]}/${toSlug(name)}`]?.[0] ?? DATABASE_UPDATED;
+/** The newest of those days in a section: its hub lists the entries, so it changes when they do. */
+export const sectionUpdated = (kind: DbKind): string =>
+  Object.entries(updatedOn).filter(([key]) => key.startsWith(`${SECTION[kind]}/`)).map(([, [day]]) => day).sort().pop() ?? DATABASE_UPDATED;
 
 const TIER_LABEL: Record<string, string> = { S: 'Tier S', A: 'Tier A', B: 'Tier B' };
 const RARITY_PREFIX: Record<string, string> = { HE: 'High-End', Su: 'Superior', Sp: 'Specialized' };

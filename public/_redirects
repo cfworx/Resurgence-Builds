@@ -318,6 +318,35 @@
 /.well-known/ai.txt   /llms.txt  301
 /.well-known/ai.txt/  /llms.txt  301
 
+# Tag archives of something that has its own page (December 21, 2026; the list is RETIRED_TAG_DESTINATIONS in
+# src/utils/tag-href.ts). They left Google's index on December 18 while still getting searches.
+/tag/demolitionist/         /class/demolitionist/  301
+/tag/demolitionist          /class/demolitionist/  301
+/tag/vanguard/              /class/vanguard/  301
+/tag/vanguard               /class/vanguard/  301
+/tag/bulwark/               /class/bulwark/  301
+/tag/bulwark                /class/bulwark/  301
+/tag/field-medic/           /class/field-medic/  301
+/tag/field-medic            /class/field-medic/  301
+/tag/tech-operator/         /class/tech-operator/  301
+/tag/tech-operator          /class/tech-operator/  301
+/tag/lady-death/            /database/exotic-weapons/lady-death/  301
+/tag/lady-death             /database/exotic-weapons/lady-death/  301
+/tag/warlord/               /database/exotic-weapons/warlord/  301
+/tag/warlord                /database/exotic-weapons/warlord/  301
+/tag/strawberry-milkshake/  /database/exotic-weapons/strawberry-milkshake/  301
+/tag/strawberry-milkshake   /database/exotic-weapons/strawberry-milkshake/  301
+/tag/fire-cycle/            /database/gear-set-effects/fire-cycle/  301
+/tag/fire-cycle             /database/gear-set-effects/fire-cycle/  301
+/tag/jackpot/               /database/gear-set-effects/jackpot/  301
+/tag/jackpot                /database/gear-set-effects/jackpot/  301
+/tag/pressing-matter/       /database/os-protocols/pressing-matter/  301
+/tag/pressing-matter        /database/os-protocols/pressing-matter/  301
+/tag/toymaker/              /database/body-armor-talents/#toymaker  301
+/tag/toymaker               /database/body-armor-talents/#toymaker  301
+/tag/os-protocol/           /database/os-protocols/  301
+/tag/os-protocol            /database/os-protocols/  301
+
 # Domain-level rules go last: Cloudflare wants static redirects before dynamic ones (splats), and with these
 # three at the top only the first ~100 rules of this file were being applied.
 # Note (audit, November 16, 2026): Cloudflare Pages does not support domain-level redirects in this file, so
