@@ -1,19 +1,19 @@
 ---
-title: "The Division 2 Redeem Codes: What Is Real and What Is Free (2026)"
+title: "The Division 2 Redeem Codes 2026: Arm Patches and Free Rewards"
 category: "General"
 publishDate: 2026-11-16
 lastUpdated: 2026-11-16
-reviewed: 2026-12-21
+reviewed: 2026-12-23
 tags: ["The Division 2", "Codes", "Twitch Drops", "Cross-Game Rewards"]
-description: "The Division 2 has an official code site but no public list of free codes. Where codes are redeemed, the codes other sites list and whether they hold up, and what a Division 2 player can claim free right now, including the Resurgence rewards."
+description: "13 creator arm patch codes for The Division 2, where to redeem them, and what is free in the game right now, from Twitch Drops to login rewards."
 author: "RapidF5"
 featuredImage: "/images/guides/the-division-2-redeem-codes-billboard-plaza-1200.webp"
 imageAlt: "An agent seen from behind in a snowy New York plaza under a lit billboard and a bare tree, a scene from The Division Resurgence, with the title Division 2 Codes"
-shareTitle: "Division 2 codes, without the filler"
-shareText: "The Division 2 has a real code site and no public code list. Here is what is actually free right now."
+shareTitle: "The Division 2 codes and free rewards"
+shareText: "13 creator arm patch codes for The Division 2, where to redeem them, and what is free right now."
 faqs:
   - question: "Are there any free The Division 2 redeem codes right now?"
-    answer: "Not as a public list, as of December 21, 2026. Ubisoft publishes no list of free codes for The Division 2: codes are handed out with promotions, partner offers, purchases and creator campaigns. The last public code that was widely reported dates from May 2025. What is free right now comes from the Polar Light winter event and its Twitch Drops, the Spearfall Season Pass free track, the Veteran Rewards login event, friend referrals and the cross-game rewards with The Division Resurgence."
+    answer: "Yes, for arm patches. Ubisoft runs Creator Collaborations in The Division 2, and the creators share a patch code on their own channels. Lists from July and October 2026 have 13 of these codes, such as PPR-IME-4T8-ZQ9 for the PurePrime patch. Ubisoft names no end date for them, so the redeem site can refuse an older one."
   - question: "Where do I redeem a code for The Division 2?"
     answer: "On Ubisoft's official code site for the game, redeem.ubisoft.com/thedivision2. Log in with your Ubisoft account, type the code and submit it. Ubisoft says the content is available the next time you start the game. The site covers PC, PlayStation and Xbox."
   - question: "What does a The Division 2 code look like?"
@@ -23,7 +23,14 @@ faqs:
   - question: "How do I get the Resurgence rewards in The Division 2?"
     answer: "Launch both games at least once on the same Ubisoft account, then log in to Ubisoft Connect, open the Rewards section and choose the rewards. Ubisoft lists the Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost for The Division 2."
 sources:
-  - '<a href="https://redeem.ubisoft.com/thedivision2/" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2 code redemption site</a>, read November 16, 2026'
+  - '<a href="https://redeem.ubisoft.com/thedivision2/" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2 code redemption site</a>, read December 23, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/7uzKuy4iB0MtOJfsXAr3TO/tuy8s32-red-moon-unleashed-creator-collaboration-escalation-updates-more" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S3.2] Red Moon Unleashed, Creator Collaboration, Escalation Updates &amp; More</a>, October 13, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/Wd7cKG6DS4JlRFzbrsYfv/tuy8s22-dust-storm-event-creator-collaboration-updates" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S2.2] Dust Storm Event, Creator Collaboration &amp; Updates</a>, July 20, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/1JnECSMl8m8x0sS2gKhTRj/tuy8s11-cherry-blossom-event-creator-collaboration-updates" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S1.1] Cherry Blossom Event, Creator Collaboration &amp; Updates</a>, April 20, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/5dC63l1ZkRGir9Fe5H4nHz/the-division-2-second-creator-collaboration-event" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Second Creator Collaboration Event</a>, December 8, 2025'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/7oURZWwfkQHUHGwd3mX8zB/creator-collab-limitedtime-merch-coming-to-the-division-2" target="_blank" rel="noopener noreferrer">Ubisoft: Creator Collab: Limited-Time Merch Coming to The Division 2</a>, September 22, 2025'
+  - '<a href="https://theprofanedgeek.com/gaming/the-division-2-redeem-codes/" target="_blank" rel="noopener noreferrer">The Profaned Geek: The Division 2 redeem codes</a>, updated October 14, 2026'
+  - '<a href="https://itemlevel.net/how-to-get-all-new-creator-collab-items-arm-patch-codes-in-division-2/" target="_blank" rel="noopener noreferrer">ItemLevel: Creator collab items and arm patch codes in Division 2</a>, updated July 25, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/5ypyDvJjg2dV5jYquXHtty/the-division-2-polar-light-event-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Polar Light Event Twitch Drops</a>, December 17, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md/tuy8s41-polar-light-event-central-park-updates-more" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S4.1] Polar Light Event, Central Park Updates &amp; More</a>, December 15, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3PTrbamgqs4rzoxSJ3bKQd/the-division-2-spearfall" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Spearfall</a>, November 25, 2026'
@@ -36,31 +43,43 @@ sources:
   - '<a href="https://www.sportskeeda.com/mmo/division-2-codes" target="_blank" rel="noopener noreferrer">Sportskeeda: The Division 2 cache codes, Battle for Brooklyn</a>, May 27, 2025'
 ---
 
-> [!INFO]
-> This page is about **The Division 2** on PC, PlayStation and Xbox. For the mobile and PC game this site covers, see [The Division Resurgence codes](/guides/division-resurgence-codes/).
+**Checked December 23, 2026.** 13 redeem codes for The Division 2 are in circulation, each for a free arm patch. They come from Ubisoft's Creator Collaborations, where each creator shares a code on their own channels. Redeem them at [redeem.ubisoft.com/thedivision2](https://redeem.ubisoft.com/thedivision2/).
 
-**Checked December 21, 2026.** The Division 2 has an official code site, but Ubisoft does not publish a list of free codes for it. Codes come attached to promotions, partner offers, purchases and creator campaigns. What you can get free right now comes from the Polar Light winter event and its Twitch Drops, the Spearfall Season Pass free track, Veteran Rewards, referrals and the rewards for also playing The Division Resurgence.
+## The Division 2 redeem codes: creator arm patches
 
-## Where codes are redeemed
+| Code | Arm patch | Creator Collaboration |
+|---|---|---|
+| `PPR-IME-4T8-ZQ9` | PurePrime | October 15 to November 3, 2026 |
+| `ARM-PCH-TD2-NGN` | NGN | July 21 to August 11, 2026 |
+| `ARM-PCH-TD2-CHR` | Charles | July 21 to August 11, 2026 |
+| `ARM-PCH-TD2-FLP` | FilipeRaaamos | July 21 to August 11, 2026 |
+| `OTS-UIC-MAB-PCR` | Otsuichi | April 21 to May 12, 2026 |
+| `REZ-INA-TLB-WFW` | Rezina | April 21 to May 12, 2026 |
+| `MOB-ILM-HSI-IIA` | Mobilmobil | April 21 to May 12, 2026 |
+| `GCR-OCK-K2L-DNW` | GCROCK | December 9, 2025 to January 27, 2026 |
+| `THE-GMG-BRG-ADE` | The Gaming Brigade | December 9, 2025 to January 27, 2026 |
+| `SPL-NTR-SHD-JWO` | Splintershield | December 9, 2025 to January 27, 2026 |
+| `RGE-GLD-ARM-PCH` | RogueGold | September 23 to October 21, 2025 |
+| `DJT-CKL-ERJ-YTB` | DjTickle | September 23 to October 21, 2025 |
+| `NTH-BUT-SKL-ZZZ` | NothingButSkillz | September 23 to October 21, 2025 |
 
-- **The site:** [redeem.ubisoft.com/thedivision2](https://redeem.ubisoft.com/thedivision2/). Log in with your Ubisoft account, type the code and submit it.
+Ubisoft's posts name the creators and the dates, but no codes and no end date for them, so the site can refuse an older code. The codes are from two lists: The Profaned Geek (October 14, 2026) and, for the three July patches, ItemLevel (July 25, 2026).
+
+Two more codes for The Division 2 are on other sites:
+
+- `FPS-SKN-PCP-SXB`: an FPS Day weapon skin. The Profaned Geek lists it as active and names no source.
+- `QXD2-CV0G-DRBA-15UB`: the Battle for Brooklyn cache from May 2025, with 2 Exotic Caches and two material packs. The Profaned Geek lists it as expired.
+
+## How to redeem a code for The Division 2
+
+- **The site:** log in at redeem.ubisoft.com/thedivision2 with your Ubisoft account, type the code and submit it. The address needs the game name: `redeem.ubisoft.com` alone is an error page.
 - **Platforms:** the site lists PC, PlayStation 4 and 5, and Xbox One and Series X.
 - **Format:** Ubisoft's examples are `AAA-BBB-CCC-DDD` and `AAAA-BBBB-CCCC-DDDD`.
 - **Delivery:** "It will be available next time you start the game."
 
-Two addresses that other pages send people to do not exist: `redeem.ubisoft.com` without the game name, and `connect.ubisoft.com/redeem`. Both returned "not found" when we checked.
+These codes are for The Division 2 on PC, PlayStation and Xbox. For the mobile and PC game, see [Division Resurgence redeem codes](/guides/division-resurgence-codes/).
 
-## The codes other sites list
-
-| Code | What it is said to give | Where it comes from | Our read |
-|---|---|---|---|
-| `QXD2-CV0G-DRBA-15UB` | 2 Exotic Caches, a Standard Material Pack, a Specialized Material Pack | Reported for the Battle for Brooklyn launch by Sportskeeda (May 27, 2025) and others | Matches a real promotion: the Battle for Brooklyn Cache is in Ubisoft's reward list. The promotion was in May 2025, so the code may have expired |
-| `GCR-OCK-K2L-DNW` | A creator arm patch | A December 2025 blog post with no Ubisoft source | Not confirmed |
-| `FPS-SKN-PCP-SXB` | A weapon skin | A fan page dated June 2026 that gives no source and links a redeem address that does not exist | Not confirmed |
-
-A page that promises "active codes" for The Division 2 every month is filling space: we found no sign that Ubisoft gives out public codes for this game on any schedule.
-
-## What is free right now
+## What is free in The Division 2 right now
 
 | What | When | What you get | How |
 |---|---|---|---|
@@ -71,7 +90,7 @@ A page that promises "active codes" for The Division 2 every month is filling sp
 | Friend Referral | Ongoing | Cyclops Outfit for the first friend, Esprit de Corps Outfit for the second | Get your link on Ubisoft's [referral site](https://referral.ubisoft.com/the-division-2-referral/); each friend has to play at least 2 hours |
 | Cross-game rewards | Since March 31, 2026, "for a limited time" | Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost | See the next section |
 
-Title Update Y8S4.1 also runs three scheduled multiplier weeks around the winter event: Optimization Surge (double Optimization Material drops) from December 15 to 22, SHD XP Boost (3x SHD XP) from December 22 to 29, and Tech Overdrive (+3 Skill Tiers, +50% Skill Damage, +50% Skill Duration, +25% Skill Health and +25% Skill Haste) from December 29 to January 5. The dates and rewards above come from Ubisoft's own posts, linked under Sources.
+The weekly boost is SHD XP Boost (3x SHD XP) until December 29, then Tech Overdrive (+3 Skill Tiers, +50% Skill Damage, +50% Skill Duration, +25% Skill Health and +25% Skill Haste) until January 5.
 
 ## The rewards for playing both Division games
 
@@ -85,10 +104,9 @@ Ubisoft gives players of each game something in the other. Its conditions: launc
 - **To claim in The Division 2:** log in to Ubisoft Connect (the website, the PC app or the game's main menu), open the Rewards section and choose the rewards.
 - **To claim in Resurgence:** open the Events tab, then "Claim your rewards". The items arrive in your stash by in-game mail, and they stay with the character you claimed them on, so claim on the agent you want them for.
 
-Resurgence is free on iPhone, Android and PC, so the Level 40 boost costs a download and one login. [Where to download it](/guides/division-resurgence-download/), and [what Resurgence players can redeem](/guides/division-resurgence-codes/).
+Resurgence is free on iPhone, Android and PC, so the Level 40 boost costs a download and one login: [where to download it](/guides/division-resurgence-download/).
 
 ## Related guides
 
-- [The Division Resurgence codes](/guides/division-resurgence-codes/): the redeem codes and drops for the mobile and PC game
 - [Is The Division Resurgence crossplay?](/guides/division-resurgence-crossplay/): phone and PC on one account
 - [The Division books in order](/guides/the-division-books-in-order/): the novels and comics set around both games

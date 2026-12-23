@@ -241,7 +241,7 @@ If you have already tried an emulator and it crashed, here is what usually fixes
 - **Windows PC that meets official specs:** Use the native PC client on [Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) or [Ubisoft Connect](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know). No emulator gets you better performance. Setup details are in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
 - **Windows PC below official specs, or just prefer emulators:** **MuMu Player** with the settings above.
 - **Mac (Apple Silicon or Intel):** **BlueStacks 5** was the only working option when we tested. Expect compromises. Consider an iPad with a controller as a parallel option.
-- **Steam Deck or ROG Ally:** Use the native PC client. Early coverage [reported it working on handhelds](https://www.invenglobal.com/articles/21436/the-division-resurgence-expands-to-pc-alongside-mobile), and Ubisoft's Season 2 Phase 2 notes list improved Steam Deck control configuration. Valve's compatibility badge is on the game's Steam page.
+- **Steam Deck or ROG Ally:** Use the native PC client. Early coverage [reported it working on handhelds](https://www.invenglobal.com/articles/21436/the-division-resurgence-expands-to-pc-alongside-mobile), and Ubisoft's Season 2 Phase 2 notes list improved Steam Deck control configuration. Valve hasn't rated the game for Steam Deck (checked December 23, 2026).
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
 import { inRows } from '../../../utils/card-rows';
 import { sectionUpdated } from '../../../utils/db-enrich';
@@ -12,17 +13,29 @@ import { verifiedPatch } from '../../../data/site-config';
 // Deadlock's numbers come from its Armory blueprint (the owner's screenshots, 2026-12-12).
 const lastVerified = verifiedPatch();
 
-const title = "Exotic Weapons: Full List & Stats";
-const description = "Division Resurgence exotic weapons with stats and talents. Each one bends the rules differently. Most are broken. That's the point.";
+const title = `Exotic Weapons in Division Resurgence: Stats for All ${exoticWeapons.length}`;
+const description = `All ${exoticWeapons.length} exotic weapons in The Division Resurgence: Lady Death, Warlord, Scorpio, The Bighorn and more, with damage, RPM, magazine and talent.`;
 const breadcrumbs = [
   { name: 'Exotic Weapons', url: '/database/exotic-weapons/' }
 ];
 
 const slugify = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
+const list = (items: string[]) => new Intl.ListFormat('en-GB').format(items);
+const typeName = (type: string) => (/^[A-Z]+$/.test(type) ? type : type.toLowerCase());
+
+// How many build sheets carry each exotic, most used first
+const builds = await getCollection('builds');
+const used = exoticWeapons
+  .map((w: any) => ({ name: w.name, n: builds.filter((b) => b.data.loadout?.weapons.some((x) => x.name === w.name)).length }))
+  .filter((w) => w.n > 0)
+  .sort((a, b) => b.n - a.n);
+const mostUsed = used.filter((w) => w.n === used[0].n);
+const alsoUsed = used.filter((w) => w.n < used[0].n);
+
 const faqs = [
   { question: "How do you get exotic weapons in Division Resurgence?", answer: "Classified Ops Passes are the main route. Since December 1, 2026 every pass is back with no timers, and you store Pass XP and choose which pass gets it (progress on older passes was reset, while claimed rewards stay): Ops 1: First Blood (Warlord), Ops 2: Ignition (Strawberry Milkshake), Ops 3: Prime Assembly (Scorpio), Ops 4: Style and Substance (The Bighorn), Ops 5: Might and Blight (Diamondback) and Ops 6: Run & Gun (Deadlock). Lady Death isn't on a pass. You can also buy the Warlord and Scorpio from the Dark Zone vendor for 15,000 DZ Credits, or pull any of the seven from Exotic Sealed Caches. Check each exotic's page for its specific routes." },
-  { question: "What is the best exotic weapon in Division Resurgence?", answer: "It shifts with every patch, but the strongest exotics are the ones whose unique talent synergizes with a specific build archetype. An exotic with a mediocre talent on paper can be S-tier if it enables a broken combo with certain gear sets or skills." },
+  { question: "What is the best exotic weapon in Division Resurgence?", answer: `The most used in builds ${mostUsed.length > 1 ? 'are' : 'is'} ${list(mostUsed.map((w) => w.name))}: ${used[0].n} of the ${builds.length} builds on Resurgence Builds carry ${mostUsed.length > 1 ? 'each of them' : 'it'}.${alsoUsed.length ? ` Also in use: ${list(alsoUsed.map((w) => `${w.name} (${w.n})`))}.` : ''} For a first exotic, the Strawberry Milkshake is the simplest: its Anarchy talent works on every hit.` },
   { question: "Can you recalibrate exotic weapons in Division Resurgence?", answer: "Partly. The unique exotic talent is fixed, so you can't reroll the thing that makes the gun special. Exotics do have their own recalibration materials, though: Exotic Weapon Recalibration Manuals and Booklets, which come from weekly rewards, the Dark Zone (their drops there were fixed in Season 2 Phase 1) and Exotic Sealed Caches. Exotic mods can also be swapped off since Season 2 Phase 1. That's the exotic life." },
 ];
 
@@ -60,7 +73,8 @@ const itemListLd = {
   {faqs}
   contents={exoticWeapons.map((weapon) => ({ depth: 2, slug: slugify(weapon.name), text: weapon.name }))}
 >
-  <p style="color: var(--ink); line-height: 1.7; font-size: var(--text-sm); max-width: var(--measure); margin-bottom: var(--sp-6);"><strong style="color: #F5CC45;">Stat lines</strong> are Level 1, T1 base values with no mods, from the in-game Build-Making Database. Deadlock's come from its blueprint in the Armory (December 12, 2026). Since Season 2 Phase 2, exotics no longer ship with exotic mods pre-installed. How to get each one: <a href="/guides/division-resurgence-exotic-weapons-list-2026/" style="color: var(--accent);">exotic weapons list</a>.</p>
+  <p style="color: var(--ink); line-height: 1.7; max-width: var(--measure); margin-bottom: var(--sp-4);">Division Resurgence has {exoticWeapons.length} exotic weapons: {list(exoticWeapons.map((w: any) => `${w.name} (${typeName(w.type)})`))}. Each has its own exotic talent, which can't be rerolled. How to get each one: <a href="/guides/division-resurgence-exotic-weapons-list-2026/" style="color: var(--accent);">exotic weapons list</a>.</p>
+  <p style="color: var(--ink); line-height: 1.7; font-size: var(--text-sm); max-width: var(--measure); margin-bottom: var(--sp-6);"><strong style="color: #F5CC45;">Stat lines</strong> are Level 1, T1 base values with no mods, from the in-game Build-Making Database. Deadlock's come from its blueprint in the Armory (December 12, 2026). Since Season 2 Phase 2, exotics no longer ship with exotic mods pre-installed.</p>
 
   <ul class="db-rows" role="none">
       {inRows(exoticWeapons.map((weapon, i) => ({ weapon, i }))).map((row) => <li role="none"><div class="db-grid">{row.map(({ weapon, i }) => (

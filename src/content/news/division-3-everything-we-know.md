@@ -4,15 +4,15 @@ publishDate: 2026-11-17
 updatedDate: 2026-12-22
 author: "RapidF5"
 tags: ["News", "The Division 3", "Massive Entertainment"]
-description: "Everything Ubisoft and Massive have confirmed about The Division 3 so far, what is only rumor, and what it means for Resurgence players."
+description: "The Division 3 has no release date yet, but it is in production at Massive. See what Ubisoft has confirmed, with sources, and what is still a guess."
 featuredImage: "/images/news/division-3-everything-we-know-doko-corner-1200.webp"
 imageAlt: "An agent with a flame-painted backpack and a rifle walks past the Doko sign on a snowy New York corner at night in The Division Resurgence, with the title Division 3, everything we know so far"
 shareTitle: "The Division 3: what is real and what is a guess"
 shareText: "No date, no platforms, no footage. Here is everything Ubisoft and Massive have actually confirmed about The Division 3."
 faqs:
-  - question: "Is The Division 3 confirmed?"
+  - question: "Will there be a Division 3?"
     answer: "Yes. Ubisoft announced The Division 3 on September 21, 2023, with Massive Entertainment leading it, and executive producer Julian Gerighty said in January 2026 that it is in production. Massive's own project page says the studio is recruiting for it."
-  - question: "When does The Division 3 come out?"
+  - question: "When is The Division 3 coming out?"
     answer: "Ubisoft has not announced a release date, a release year or a release window, as of December 22, 2026. Ubisoft's November 19, 2026 first-half 2026-27 earnings release named Assassin's Creed, Far Cry and Ghost Recon as examples of brands with releases in fiscal years 2027-28 and 2028-29, and did not name The Division 3. Estimates you see online, such as ComicBook.com's 2027 to 2030 range from June 2026, are guesses, and that article calls itself speculation."
   - question: "What platforms will The Division 3 be on?"
     answer: "Not announced. Ubisoft and Massive have not named any platform for The Division 3."
@@ -22,9 +22,9 @@ faqs:
     answer: "No. The Division Resurgence is a free game for phones and PC, made by Ubisoft Mobile Games and set between The Division and The Division 2. The Division 3 is the next entry in the series, from Massive Entertainment."
 ---
 
-**Checked December 22, 2026.** The Division 3 is real and in production at Massive Entertainment, the studio behind the first two games. Ubisoft has not shown any footage of it, and has not announced a release date, platforms or a setting.
+**The Division 3 has no release date yet, as of December 22, 2026.** Ubisoft announced the game in September 2023 and has not named a year for it since. It is in production at Massive Entertainment, the studio behind the first two games. Ubisoft has not shown any footage, and has not announced platforms or a setting.
 
-If you play The Division Resurgence, this is the game that comes next for the series. Here is what Ubisoft and Massive have actually said, and what is only guesswork.
+What still has to happen before launch is on our sister site, on [The Division 3 release date](https://division3builds.com/release-date/).
 
 ## What is confirmed
 

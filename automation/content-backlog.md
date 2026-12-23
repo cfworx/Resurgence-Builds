@@ -8,6 +8,7 @@ Posts the morning run writes when a post is due and Ubisoft had nothing new (AUT
 - `needs: footage`: waits on a recording or a creator video the owner captures. The run lists what to look for in its
   summary.
 - `needs: source`: waits on an official post.
+- `needs: date`: waits for the day in its notes.
 
 Every item must be worth its own page (section 3b, step 4): a question players search for that no page answers on its
 own yet. Link it both ways with the pages named in its notes.
@@ -39,6 +40,11 @@ own yet. Link it both ways with the pages named in its notes.
    across their 52 weapon slots against `src/data/weapon-talents.json` and `src/data/weapon-talent-sources.json` (which
    weapons can roll each talent, rank I vs rank II creator readings, primary vs secondary picks, and exotic talents).
    Link both ways with `/builds/`, `/database/weapon-talents/` and `/guides/division-resurgence-best-weapons/`.
+8. `needs: date` **Holiday Twitch Drops end on December 28** (update, not a new post). From December 29, 2026: in
+   `/guides/division-resurgence-codes/` take the campaign out of the first paragraph, the description, the first FAQ
+   and the "Active Codes" table, delete the section "Twitch Drops: December 1 to 28, 2026" (keep Ubisoft's Help Center
+   steps for linking Twitch in the August section) and set the last row of "Past Rewards & Expired Promotions" to
+   Ended. First look for a new campaign on twitchdrops.app and in Ubisoft's posts.
 
 ## Done
 

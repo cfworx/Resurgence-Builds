@@ -5,7 +5,7 @@ publishDate: 2026-11-15
 lastUpdated: 2026-11-15
 reviewed: 2026-12-11
 tags: ["the-division-books", "lore"]
-description: "Every Tom Clancy's The Division book in order: the novels, both comics, the audio drama and the lore and art books, with where each sits in the story."
+description: "The Division books in order: Hearts on Fire, New York Collapse, Broken Dawn, then Recruited, Compromised and Hunted. All ten, with authors and dates."
 author: "RapidF5"
 featuredImage: "/images/guides/the-division-books-in-order-covers-1200.webp"
 imageAlt: "Six Division books from our shelf: The World of Tom Clancy's The Division, New York Collapse, The Art of Tom Clancy's The Division, Extremis Malis, Remission and Broken Dawn"
@@ -13,7 +13,7 @@ shareTitle: "Ten books, one outbreak, no official order"
 shareText: "Every Division novel, comic and lore book in story order"
 faqs:
   - question: "What order should I read The Division books in?"
-    answer: "There is no official reading order, so we built one from what Ubisoft and the publishers say about each title. By story: Hearts on Fire (audio drama, before the first game), New York Collapse (during New York's collapse), then Extremis Malis, Remission and Broken Dawn (all between the two games, in any order), then the Operation Crossroads trilogy: Recruited, Compromised and Hunted (after The Division 2). The World of Tom Clancy's The Division and The Art of Tom Clancy's The Division are reference books you can read at any point."
+    answer: "In story order: Hearts on Fire (audio drama, before the first game), New York Collapse (during New York's collapse), then Extremis Malis, Remission and Broken Dawn (all between the two games, in any order), then the Operation Crossroads trilogy: Recruited, Compromised and Hunted (after The Division 2). The World of Tom Clancy's The Division and The Art of Tom Clancy's The Division are reference books you can read at any point. No publisher has set an official order; this one follows what Ubisoft and the publishers say about each title."
   - question: "How many Division books are there?"
     answer: "Ten as of December 2026: four novels (Broken Dawn, Recruited, Compromised, Hunted), one illustrated companion book (New York Collapse), two comics (Extremis Malis, Remission), one audio drama (Hearts on Fire), one lore book (The World of Tom Clancy's The Division) and one art book (The Art of Tom Clancy's The Division). A tabletop roleplaying game was crowdfunded on Kickstarter in May and June 2026."
   - question: "Is there a book about The Division Resurgence?"
@@ -32,22 +32,20 @@ sources:
   - '<a href="https://www.ubisoft.com/en-sg/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: The Division Resurgence game page</a>'
 ---
 
-**Checked December 11, 2026.** There are ten Division books and audio titles, and no official reading order. Ubisoft and the publishers do say where most of them sit, so we put those statements together:
+**Checked December 11, 2026.** There are ten Division books and audio titles. In story order:
 
-1. **Hearts on Fire** (audio drama): before the first game
-2. **New York Collapse** (companion book): during New York's collapse
-3. **Extremis Malis**, **Remission** and **Broken Dawn**: between the two games, in any order
-4. **Recruited**, **Compromised**, **Hunted** (the Operation Crossroads trilogy): after The Division 2
+1. **Hearts on Fire** (audio drama by Kc Wayland, 2021): before the first game
+2. **New York Collapse** (survival guide by Alex Irvine, 2016): during New York's collapse
+3. **Extremis Malis** (comic by Christofer Emgård, 2019), **Remission** (graphic novel by JD Morvan, in English since 2021) and **Broken Dawn** (novel by Alex Irvine, 2019): between the two games, in any order
+4. **Recruited** (2022), **Compromised** (2022) and **Hunted** (2024), the Operation Crossroads novels by Thomas Parrott: after The Division 2
 
-**The World of Tom Clancy's The Division** and **The Art of Tom Clancy's The Division** are reference books. Read them whenever you like.
+**The World of Tom Clancy's The Division** (2019) and **The Art of Tom Clancy's The Division** (2016) are reference books you can read at any point. No publisher has set an official order: this one follows what Ubisoft and the publishers say about each title. None of the ten is written by Tom Clancy.
 
-Six of these are on our own shelf, and each of those links to a page with photos of our copy.
+We own six of them, and those link to a page with photos of our copy.
 
 *Amazon links on this page are paid links. As an Amazon Associate I earn from qualifying purchases.*
 
 ## The Division books in story order
-
-This order is ours, assembled from the statements in the last column. No publisher has issued it.
 
 | Order | Title | What it is | When it is set, and who says so |
 |---|---|---|---|
@@ -63,8 +61,6 @@ This order is ours, assembled from the statements in the last column. No publish
 | 6 | Hunted | Novel, Operation Crossroads 3 | Ends the trilogy |
 | Any time | [The World of Tom Clancy's The Division](/reviews/world-of-tom-clancys-the-division-book/) | Lore book | Covers the outbreak through The Division 2 |
 | Any time | [The Art of Tom Clancy's The Division](/reviews/art-of-tom-clancys-the-division-book/) | Art book | Concept art of the first game |
-
-The three "between the games" titles share a place because no publisher sets an order among them.
 
 ## Every title in publication order
 
@@ -106,7 +102,7 @@ So nothing here will spoil the mobile game or explain its missions. What the boo
 Checked November 15, 2026:
 
 - **New York Collapse** appears to be out of print. Copies on AbeBooks were around $100.
-- **Extremis Malis** showed as sold out at one bookseller (Porchlight), and **Remission** as out of stock at one UK distributor (Turnaround), when we checked on November 15, 2026.
+- **Extremis Malis** showed as sold out at one bookseller (Porchlight), and **Remission** as out of stock at one UK distributor (Turnaround).
 - **Broken Dawn** and **The Art of Tom Clancy's The Division** were in stock at Barnes & Noble.
 
 ## The tabletop game
