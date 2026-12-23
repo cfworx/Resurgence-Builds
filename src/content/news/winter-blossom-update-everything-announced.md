@@ -20,7 +20,7 @@ faqs:
   - question: "Can I still get old Classified Ops Pass rewards?"
     answer: "Ubisoft says yes: every pass ever released is back, with no timers. The showcase lists six: First Blood (Warlord), Ignition (Strawberry Milkshake), Prime Assembly (Scorpio), Style and Substance (The Bighorn), Might and Blight (Diamondback) and Run & Gun (Deadlock). Pass XP now sits in your inventory (up to 25,000) and you choose which pass to spend it on. Progress on the old passes was reset, but rewards you already claimed stay yours."
   - question: "How do I get into Horde Experiment?"
-    answer: "Register on Ubisoft's page (register.ubisoft.com/TDR-horde-experiment). The first live test runs December 8 to 23, 2026, for selected players, who get an email and can invite friends who weren't picked. Everyone who registers gets a weapon spray and the Grey Puffer Jacket."
+    answer: "Register on Ubisoft's page (register.ubisoft.com/TDR-horde-experiment). The first live test ran December 8 to 23, 2026, for selected players, who got an email and could invite friends who weren't picked. Ubisoft says it will share a wider release window after the test. Everyone who registers gets a weapon spray and the Grey Puffer Jacket."
 ---
 
 **Ubisoft's Winter Showcase is done, and the Winter Blossom update arrives December 1.** It's the update Ubisoft extended Season 2 Phase 2 for: a new story mission, a Dark Zone without Rogue Agents, the long-awaited **Deadlock** exotic and a complete rework of Classified Ops Passes. Here's everything Ubisoft announced, in its own words where it matters, plus everything its showcase video shows on screen that the written announcement doesn't.
@@ -133,19 +133,19 @@ In the live game the lobby lets you pick **Normal, Hard, Challenging or Heroic**
 
 Aleks Cuk closed the update part with a tease: "With the holidays around the corner, we have a little something festive in the works. Keep an eye out on the clan base. We'll share more very soon." The showcase shows a base hall decked out with lights, a tree and a Santa, but no dates or rewards yet.
 
-## Coming soon: Horde Experiment
+## Horde Experiment
 
-A squad mode where you hold your ground against waves that get tougher as you go, run by "a brand-new adaptive system that never plays out the same way twice." It's still in development, and a small number of players will test it first.
+A squad mode where you hold your ground against waves that get tougher as you go, run by "a brand-new adaptive system that never plays out the same way twice." It's still in development, and a small number of players tested it first.
 
 In the showcase, Alexandre Fugier explains more. Survive a wave and you earn a breather and a supply drop; push far enough and you meet bosses. The system doesn't follow a script: at regular intervals it checks who's under pressure, who's out of ammo and whether your squad is holding together or split across the map, weighs its options like a chess player (a rush, a flank from behind) and picks the move it expects to keep you right on the edge. Its early gameplay footage counts **20 enemy waves** ("Enemy wave 1/20").
 
 ![Early gameplay footage of Horde Experiment in The Division Resurgence from Ubisoft's Winter Showcase: an agent moving between crates and barricades on a fortified plaza, with the objective Enemy wave 1/20 and a countdown timer](/images/news/division-resurgence-winter-blossom-horde-experiment-enemy-wave.webp "Horde Experiment, early gameplay footage from the showcase: wave 1 of 20.")
 
-**December 8 to 23:** the showcase's recap ended on a "December 8" card, and on update day Ubisoft confirmed it: the first Horde Experiment live test runs **December 8 to 23, 2026**, for selected players. Selected players get an email, and they can invite friends who weren't selected. The test gives **no loot or XP**, just a leaderboard, and there's no NDA.
+The first live test ran from **December 8 to 23, 2026**, for selected players, who got an email and could invite friends who weren't selected. It gave **no loot or XP**, just a leaderboard, and there was no NDA. Ubisoft says it will share a wider release window after the test.
 
 Register at Ubisoft's [Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment): everyone who registers gets the **Empty File** weapon spray (the patch notes call it Checker Pattern) and the **Grey Puffer Jacket**, selected or not, and Ubisoft's registration image also shows **200 Phoenix Credits**.
 
-On December 3, Ubisoft posted a Horde Experiment explainer on Steam. The pitch: "endlessly replayable," with "no two runs playing out the same way," and the leaderboard is where you test your steel "against other teams." It starts with a small group, and Ubisoft says it will reach out to new testers from the community as the test goes on. Feedback goes to a dedicated channel on the official Resurgence Discord. So yes, the leaderboard is the loot. We've made peace with it. How to sign up, the test rules and the known issues are in [Horde Experiment: dates, rewards, how to join](/news/horde-experiment-live-test-december-8/).
+On December 3, Ubisoft posted a Horde Experiment explainer on Steam. The pitch: "endlessly replayable," with "no two runs playing out the same way," and the leaderboard is where you test your steel "against other teams." Feedback goes to a dedicated channel on the official Resurgence Discord. So yes, the leaderboard is the loot. We've made peace with it. How to sign up, the test rules and the known issues are in [Horde Experiment: dates, rewards, how to join](/news/horde-experiment-live-test-december-8/).
 
 ## One more tease for early 2027
 
@@ -155,7 +155,7 @@ Before signing off, the showcase gives "one tiny bit of insight into another fun
 
 1. **Pick a pass and spend your Pass XP.** Progress on the old passes was reset, and stored Pass XP caps at 25,000.
 2. **Enjoy the space, then fill it.** The showcase doubles equipment space to 300, which feels huge until Deadlock and the new Dark Zone drops arrive.
-3. **Register for Horde Experiment** now for the free cosmetics.
+3. **Register for Horde Experiment** for the free cosmetics.
 
 The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insurance nerf) are in our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 

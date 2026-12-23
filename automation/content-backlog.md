@@ -14,10 +14,10 @@ own yet. Link it both ways with the pages named in its notes.
 
 ## Open
 
-1. `needs: source` **Horde Experiment first look** (news). After December 8: from Ubisoft's posts and from tester
-   footage the owner captures (no NDA). Map name, wave count, bosses, what supply drops hold, the leaderboard. Update
-   `/news/horde-experiment-live-test-december-8/` for small facts; a new post only for a real first look with in-game
-   pictures.
+1. `needs: source` **Horde Experiment: wider release window** (news). The first live test ran December 8 to 23, 2026.
+   Write when Ubisoft posts the window, results or a second test. In the same change: the lead, box and FAQ of
+   `/news/horde-experiment-live-test-december-8/`, `next` in `src/data/season-status.json`, and the sign-up lines of
+   `/guides/division-resurgence-codes/`. Still open from the test: the map's name and what a supply drop holds.
 2. `needs: footage` **New Hostile Nests: where to find them** (guide). Condemned Subway Station (Heroic), Deserted
    Nightclub (Heroic) and Ravaged Lounge (Challenging), from the Winter Blossom patch notes. Needs a recording or a
    creator video that shows each nest's location on the map. Also add them to the interactive map. Ask the owner for
