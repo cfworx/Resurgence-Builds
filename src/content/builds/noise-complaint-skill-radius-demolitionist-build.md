@@ -141,7 +141,7 @@ Tooltip math: the four bonuses added together, and a circle 1.93 times as wide c
 
 Not fussy about protocols? In GGReborn's October 23 Lone Wolf runs on [his Tactical Pharma build](/builds/tactical-pharma-season-2-build-ggreborn/), Chain Reaction, Collateral Damage, Tactical Persistence and Brains Over Brawn finished within five seconds of each other. Run what you own.
 
-**Getting the mods:** the HE Munitions Cache ([drop rates](/database/drop-rates/): 0.07% per High-End piece, 0.36% per Superior one) and Dark Zone daily quests, which reward Skill Mods since Season 2 Phase 2.
+**Getting the mods:** the HE Munitions Cache ([drop rates](/database/drop-rates/): 0.07% per High-End piece, 0.36% per Superior one) and Dark Zone daily quests, which reward Skill Mods since Season 2 Phase 2. While Dark Zone PvE is up, you can pick one of these sets as its [Targeted Loot](/guides/how-to-farm-purple-gold-mods/#skill-mods-dark-zone-pve-with-targeted-loot).
 
 More Demolitionist: the [class hub](/class/demolitionist/), PVE Enjoyer's [Glass Cannon](/builds/demolitionist-glass-cannon-build-pveenjoyer/) (same vest and pack, Fire Cycle instead) and our Field Grenadier [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/).
 
