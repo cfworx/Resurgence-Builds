@@ -16,7 +16,7 @@ faqs:
   - question: "How much Pass XP can I store?"
     answer: "25,000. Pass XP now sits in your inventory until you spend it on the pass you pick, and Ubisoft says to spend it before you hit the cap, because anything past 25,000 has nowhere to go."
   - question: "When is Horde Experiment?"
-    answer: "A live test from December 8 to 23, 2026, for selected players. Register on Ubisoft's page; selected players get an email, and they can invite friends who weren't selected. It gives no loot or XP, just a leaderboard, and there's no NDA."
+    answer: "The first live test ran from December 8 to 23, 2026, for selected players, who could invite friends who weren't selected. It gave no loot or XP, just a leaderboard, and there was no NDA. Ubisoft says it will share a wider release window after the test."
   - question: "Did Misdirection Insurance get nerfed on shotguns?"
     answer: "Effectively, yes. Ubisoft calls it a fix: shotguns could trigger it when any pellet missed, and now only when all pellets miss. At Double Barrel range that's a lot rarer."
   - question: "Is Deadlock in Exotic Sealed Caches?"
@@ -116,12 +116,12 @@ In game, the Level Up button on a pass shows the cost. On Ops 4: Style and Subst
 
 Survive escalating waves on "an iconic Division map." Per Ubisoft's [Horde explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2591-horde-experiment-all-you-need-to-know/):
 
-- The first live test runs **December 8 to 23, 2026**, for selected players, with more invited as it goes. Selected players get an email at the address they registered with.
-- Players with access can **invite friends who weren't selected**.
-- **No loot and no XP**, just a leaderboard. No XP Boost, and backup, friend and revive requests are refused during a run.
+- The first live test ran from **December 8 to 23, 2026**, for selected players, who got an email at the address they registered with. Ubisoft says it will share a wider release window after the test.
+- Players with access could **invite friends who weren't selected**.
+- **No loot and no XP**, just a leaderboard. No XP Boost, and backup, friend and revive requests were refused during a run.
 - **No NDA:** you can share footage and screenshots.
 
-Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. We'll see which one shows up. More in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/).
+Everyone who registers gets a weapon spray and the **Grey Puffer Jacket**, selected or not. The registration page and the Horde explainer call the spray **Empty File**; the patch notes call it **Checker Pattern**. More in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/).
 
 ### Hostile Nests and Elite Patrols
 

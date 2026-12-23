@@ -62,7 +62,7 @@ Quick answer:
 ---
 
 > [!INFO] Update (December 2026)
-> Still no public redeem codes. The newest freebie is the Horde Experiment sign-up gift (a weapon spray and the Grey Puffer Jacket for everyone who registers), and Backbone's offer page is still up with no end date.
+> Still no public redeem codes. The newest freebie is the Horde Experiment sign-up gift (a weapon spray and the Grey Puffer Jacket for everyone who registers; Ubisoft's sign-up page was still open on December 23), and Backbone's offer page is still up with no end date.
 
 ## Active Codes: December 2026
 
@@ -72,7 +72,7 @@ Quick answer:
 | Backbone collab bundle | Backbone's post still up on December 11, no end date given; confirm in the app | Backbone app → email → redeem page |
 | Twitch Drops | None announced since the August Steam launch campaign | Watch a Drops-enabled Resurgence stream when one is announced |
 | Division 2 cross-game rewards | Listed on Ubisoft's cross-game rewards page | Play Division 2 on the same Ubisoft account, then claim in the Events tab |
-| Horde Experiment sign-up gift | Announced November 30, 2026: every registered player gets the Empty File weapon spray and the Grey Puffer Jacket | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/) |
+| Horde Experiment sign-up gift | Sign-up page still open on December 23, 2026: every registered player gets the Empty File weapon spray and the Grey Puffer Jacket | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/) |
 
 If you only read one section, read the Backbone one below.
 
@@ -252,7 +252,7 @@ No traditional text-entry redeem codes have ever been publicly released for The 
 | Backbone collab | Ericht Chest System, Small Laser Pointer, Maxillan Respirator | From April 24, 2026 | Backbone's post still up on December 11, 2026; no end date given |
 | Steam launch gifts | 5 Regular + 5 Exclusive SHD Keys; FYNC Parade set + 10 + 10 SHD Keys | August 5, 2026 | Granted to all players |
 | Steam launch Twitch Drops | Drops campaign ending in the Red Puffer Jacket | August 2026 | Ended |
-| Horde Experiment sign-up | Empty File weapon spray, Grey Puffer Jacket | Announced November 30, 2026; test runs December 8 to 23 | For everyone who registers |
+| Horde Experiment sign-up | Empty File weapon spray, Grey Puffer Jacket | Announced November 30, 2026; test ran December 8 to 23 | Sign-up page still open on December 23, 2026 |
 
 > [!WARNING]
 > Any website listing "active codes" like "DIVISION2026" or "FREECOINS" is lying. As of December 11, 2026, Ubisoft has not released any public text-entry redemption codes for The Division Resurgence. Don't fall for clickbait.
