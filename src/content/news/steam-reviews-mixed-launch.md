@@ -1,7 +1,7 @@
 ---
 title: "Steam Launch Reviews: What PC Players Said"
 publishDate: 2026-08-09
-updatedDate: 2026-10-24
+updatedDate: 2026-12-23
 author: "RapidF5"
 tags: ["News", "Steam", "PC", "Community", "Season 2"]
 description: "Division Resurgence Steam launch reviews: what PC players liked, what they flagged, and what Ubisoft changed in Season 2 Phase 2."
@@ -13,7 +13,7 @@ faqs:
   - question: "Why does Division Resurgence have Mixed reviews on Steam?"
     answer: "In launch week, PC Gamer's roundup of Steam reviews pointed to login issues, mouse bugs, reward pacing compared with in-game purchases, busy menus, and loot tied to daily completions with diminishing returns. Ubisoft has since removed the daily XP cap and reworked daily quest rewards in Season 2 Phase 2. Our own review would mostly complain about our aim, which no patch can fix."
   - question: "What percentage of Division Resurgence Steam reviews are positive?"
-    answer: "46% when PC Gamer checked on August 9, 2026 (US time), which Steam labels Mixed. As of October 24, 2026, the store page still shows Mixed, with 218 recent reviews and 1,403 English reviews overall."
+    answer: "46% when PC Gamer checked on August 9, 2026 (US time), which Steam labels Mixed. On December 23, 2026, the store page showed Mostly Positive for the last 30 days (78% of 358 reviews) and Mixed overall (50% of 1,600 English reviews)."
   - question: "Is Division Resurgence pay-to-win?"
     answer: "GameJoy Explained points out that Ubisoft says you can't directly buy a weapon, gear piece, ability or upgrade that gives an immediate advantage. GameJoy adds that premium currency and a monthly subscription can speed up progression, which is worth knowing in a game with PvP. GameJoy's summary: free players can access the game, and paying reduces parts of the grind."
   - question: "Is Division Resurgence worth playing on PC?"
@@ -24,8 +24,8 @@ faqs:
 
 **Four days after its August 5 Steam launch, The Division Resurgence sits at Mixed on Steam, with 46% of user reviews positive when PC Gamer checked on August 9 (US time).** PC Gamer's roundup of the negative reviews centers on a short list of specific issues: login trouble, mouse bugs, reward pacing next to the in-game store, busy menus, and daily limits on progression. The positive case is real too: the core Division formula made the trip, progress follows you between phone and PC, and it costs nothing to try. Here are both sides, plus the official routes for getting problems in front of the team.
 
-> [!INFO] Update (October 2026)
-> As of October 24 the Steam page shows Mixed, with 218 recent reviews and 1,403 English reviews overall. Ubisoft has since addressed several of the complaints below: Season 2 Phase 2 (September 16) removed the daily XP cap, reworked daily quest rewards, increased rewards from replaying Main Missions and from Hostile Nests, and reduced enemy health for new players. The full list is at the end of this post and in our [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
+> [!INFO] Update (December 23, 2026)
+> The Steam page now shows Mostly Positive for the last 30 days (78% of 358 reviews) and Mixed overall (50% of 1,600 English reviews). Ubisoft has since addressed several of the complaints below: Season 2 Phase 2 (September 16) removed the daily XP cap, reworked daily quest rewards, increased rewards from replaying Main Missions and from Hostile Nests, and reduced enemy health for new players. The full list is at the end of this post and in our [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
 
 ## The score in context
 
@@ -83,6 +83,6 @@ Ubisoft's follow-up changes that line up with the launch-week feedback:
 - [GameJoy Explained: Only 3 Mins Needed To Decide If You Should Play The Division Resurgence on Steam (August 5, 2026)](https://www.youtube.com/watch?v=mPqzSGmBlS0) (positives, monetization, mobile-first design, verdict)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) (bug reporter, Player Support, login help)
 - [Season 2 Phase 1 patch notes (official developer post on Reddit)](https://www.reddit.com/r/thedivisionresurgence/comments/1ve9ccz/season_2_phase_1_patch_notes/), mirrored on [The Division Wiki](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes) (launch-day PC fixes)
-- [The Division Resurgence on Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) (review counts as of October 24, 2026, for the update)
+- [The Division Resurgence on Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) (review scores read December 23, 2026)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (post-launch changes, for the update)
 - [Official The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) (issue statuses, for the update)

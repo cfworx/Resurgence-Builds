@@ -3,7 +3,7 @@ title: "GameSir G8 Plus Review: Playing The Division Resurgence With It"
 kind: "Controller"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "Hands-on with the GameSir G8 Plus in The Division Resurgence: our own photos, the button prompts the game shows over Bluetooth, how to pair it, what it lacks and who should buy it."
+description: "GameSir G8 Plus review with our own photos: how it pairs, which phones and tablets it fits, what it lacks and what works in The Division Resurgence."
 author: "RapidF5"
 featuredImage: "/images/reviews/gamesir-g8-plus-division-resurgence-running-1200.webp"
 imageAlt: "The Division Resurgence running on a phone held in a black GameSir G8 Plus controller, two agents standing in a snowy New York street at night, the controller's home button lit blue"
@@ -67,7 +67,7 @@ sources:
   - '<a href="https://www.tomsguide.com/best-picks/best-mobile-game-controllers" target="_blank" rel="noopener noreferrer">Tom''s Guide: The best mobile game controllers</a>, updated May 1, 2026'
 ---
 
-**Checked November 15, 2026.** The GameSir G8 Plus works with The Division Resurgence over Bluetooth. It is the controller RapidF5 plays on, and every photo on this page is of his. Ubisoft's own list of supported controllers names PlayStation 5, Xbox and Backbone pads and does not mention GameSir, so this page shows what actually happens when you connect one.
+**Specs checked December 23, 2026.** The GameSir G8 Plus works with The Division Resurgence over Bluetooth. Ubisoft's own list of supported controllers names PlayStation 5, Xbox and Backbone pads, not GameSir. Tom's Guide has the G8 Plus as its best mobile controller overall (May 1, 2026).
 
 ## Does it work with The Division Resurgence?
 
@@ -80,7 +80,7 @@ Two details from that photo are worth knowing before you buy:
 - **The prompts are PlayStation-style.** The game shows L1, R1 and a triangle, while the caps on this pad say A, B, X and Y. They line up by position: L1 and R1 are the LB and RB bumpers, and the triangle is the top face button.
 - **The Home light is blue.** GameSir's FAQ gives each mode a color: yellow for Android, blue for DS4, red for Switch and cyan for G-Touch. Blue is the mode named after the PlayStation 4 pad, which fits the prompts the game chose. We have not tried the other modes in Resurgence yet.
 
-We are not the only ones who got it working. TechRadar's review of the game says its writers tested a GameSir G8+ along with pads from Nacon, SteelSeries and 8BitDo.
+TechRadar's review of the game says its writers tested a GameSir G8+ too, along with pads from Nacon, SteelSeries and 8BitDo.
 
 ## A walk around the pad
 
@@ -108,13 +108,11 @@ Ubisoft says the same thing from the game's side: connect a controller to the ph
 
 ## What it lacks, and what we have not tested
 
-- **No headphone jack and no pass-through charging**, according to Tom's Guide, which still ranks the G8 Plus as its best mobile controller overall. The USB-C port charges the pad, not the phone.
+- **No headphone jack and no pass-through charging**, according to Tom's Guide. The USB-C port charges the pad, not the phone.
 - **It has a battery to keep charged.** GameSir gives the capacity (1000 mAh) but we have not timed how long it lasts in Resurgence.
-- **iPhone.** Ubisoft's May 20, 2026 patch notes list "Issues with gamepad support on iOS" as a known issue, and we have not found a later note saying it was fixed. That applies to any controller, not just this one.
-- **The back buttons in Resurgence.** We have not mapped L4 and R4 for this game yet. GameSir's FAQ talks about its app on Android only.
+- **iPhone.** Ubisoft's May 20, 2026 patch notes list "Issues with gamepad support on iOS" as a known issue. The patch notes since then, September's Season 2 Phase 2 and December's Winter Blossom, don't mention it again. That applies to any controller, not just this one.
+- **The back buttons in Resurgence.** We have not mapped L4 and R4 for this game yet. That is done in GameSir's app, which GameSir's product page lists for iOS and Android.
 - **PC.** We have not used this pad on the PC version.
-
-When we have tested those, this page gets updated.
 
 ## Where it sits against the alternatives
 

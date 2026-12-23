@@ -61,7 +61,7 @@ howTo:
       text: "Set the four digits on the keypad and press the arrow to confirm."
 ---
 
-The Division Resurgence hides locked safes around Manhattan. The game calls them **encrypted crates**, and each one opens with a four-digit code. This page has every code players have found so far, **21 crates**, checked on December 8, 2026 after the Winter Blossom update. (Looking for promo codes to redeem? Those are in our [codes guide](/guides/division-resurgence-codes/).)
+The Division Resurgence hides locked safes around Manhattan. The game calls them **encrypted crates**, and each one opens with a four-digit code. Players have mapped **21 of the 33 crates** so far, checked on December 8, 2026 after the Winter Blossom update. Codes that you type in on Ubisoft's website are something else: see [Division Resurgence redeem codes](/guides/division-resurgence-codes/).
 
 ## All 21 safe codes
 
@@ -272,7 +272,6 @@ The developers put the number of encrypted crates at **33** on their April 2026 
 - [Collectibles: artifacts, audio logs and comms](/guides/division-resurgence-collectibles-guide/)
 - [All 13 SHD crate locations](/guides/division-resurgence-shd-crate-locations/)
 - [All 24 ECHO locations](/guides/division-resurgence-echo-locations/)
-- [Division Resurgence codes](/guides/division-resurgence-codes/)
 - [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/)
 - [Winter Blossom patch notes](/patch-notes/winter-blossom-update/)
 

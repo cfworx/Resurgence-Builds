@@ -34,7 +34,7 @@ faqs:
   - question: "Where can I wishlist Division Resurgence on Steam?"
     answer: "No need anymore: it's out. Same Steam page, store.steampowered.com/app/3749720, just install it. The wishlist push paid off, by the way: Ubisoft said the wishlist goal was reached and gave every player the FYNC Parade Apparel Set plus 10 Exclusive and 10 Regular SHD Keys."
   - question: "Is Division Resurgence coming to consoles like PS5 or Switch 2?"
-    answer: "Still no, as of October 24, 2026. No console version has been announced; the platforms are iOS, Android, and PC through Steam and Ubisoft Connect. Console requests are common in the community replies, but the team has not commented on a console version."
+    answer: "Still no, as of December 23, 2026. No console version has been announced; the platforms are iOS, Android, and PC through Steam and Ubisoft Connect. Console requests are common in the community replies, but the team has not commented on a console version."
   - question: "Will my Ubisoft Connect PC progress carry over to the Steam version?"
     answer: "Yes. Progress is tied to your Ubisoft Connect account, so signing into the same account on Steam picks up where you left off, and Ubisoft's roadmap promised that early access progress would carry over to the full PC launch. No restart, no stat wipe, no tears."
   - question: "How can I follow updates on the PC release?"

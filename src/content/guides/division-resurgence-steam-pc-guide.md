@@ -24,13 +24,10 @@ faqs:
   - question: "What are the PC controls in Division Resurgence?"
     answer: "Mouse and keyboard, with keys you can rebind in the settings. On a new PC account in December 2026 the list read: W, A, S and D to move, Left Mouse Button to fire, Right Mouse Button to aim, Left Shift to sprint, Space for cover, Left Ctrl to climb or vault, R to reload, E for melee, F to interact, 1 for the Signature Ability, 2 and 3 for Combat Skills, G for a grenade, V for a Medical Kit, M for the map, I for the inventory and Tab for the Quick Wheel. The full 36-row list is in the guide."
   - question: "Does Division Resurgence work on Steam Deck?"
-    answer: "It's on Steam now, so there's no more Ubisoft Connect workaround, and Season 2 Phase 2 specifically improved the Steam Deck control configuration. Valve's compatibility badge is on the game's Steam page. Your Deck's fan will have opinions either way."
+    answer: "Valve hasn't rated it: the game's Steam page said 'Unknown' for Steam Deck on December 23, 2026. Ubisoft improved the Steam Deck control configuration in Season 2 Phase 2, and since the Steam launch you no longer need a Ubisoft Connect workaround to install it."
 ---
 
-**Division Resurgence is on Steam.** It launched there on **Wednesday, August 5, 2026**, free to play, alongside the start of Season 2 Phase 1 "The Call." It's also on PC through **Ubisoft Connect**, where it ran in early access from April 28 until that same full launch. This guide covers what you need on PC today: specs, how to bring your phone progress with you, crossplay, controllers, the settings worth changing, and the rough edges.
-
-> [!INFO] Update (October 2026)
-> Rewritten after the launch. Everything that was "coming soon" in our June version is now either confirmed or answered: Steam release date, cross-progression, Steam achievements and trading cards. Launch-week rewards are in our [Steam launch rewards post](/news/steam-launch-rewards-twitch-drops/), and how Steam players reacted is in [our review roundup](/news/steam-reviews-mixed-launch/).
+**The Division Resurgence is on PC, free to play, through Steam and Ubisoft Connect.** It launched on Steam on **August 5, 2026**, after early access on Ubisoft Connect from April 28. You need 64-bit Windows 11, 8 GB of RAM and 30 GB of free space, and integrated graphics meet the minimum. Your phone progress comes with you if you [link it to a Ubisoft Connect account first](#moving-your-mobile-progress-to-pc-read-this-before-you-log-in).
 
 ## Quick answers
 
@@ -46,7 +43,7 @@ faqs:
 | Mouse and keyboard | Yes, with keys you can rebind ([the full list](#pc-controls-every-key-binding)), or a controller |
 | Steam features | Steam Achievements, Steam Trading Cards and Points Shop items |
 | Offline mode | No, it's always online |
-| Console version | Not announced as of October 24, 2026 |
+| Console version | Not announced as of December 23, 2026 |
 
 ## Release date and what launched with it
 
@@ -201,7 +198,7 @@ Everything Ubisoft has said about controllers, on PC and on phones, is in the [c
 
 ## Steam Deck
 
-The Steam release ended the old Ubisoft Connect workaround on Deck (NonSteamLaunchers plus Proton-GE) that the community used in the spring. Ubisoft had the Deck on its radar before launch: in a July 30 developer diary, Ubisoft Singapore said the team was exploring the possibility of making the game Steam Deck compatible ([replayed by Died Again Gaming](https://www.youtube.com/watch?v=UVtGdT0p3Uo)). **Season 2 Phase 2 then improved the Steam Deck control configuration.** Check Valve's compatibility badge on the Steam store page before you buy, er, download.
+**Valve hasn't rated The Division Resurgence for Steam Deck:** its Steam page said "Unknown" on December 23, 2026. In a July 30 developer diary, Ubisoft Singapore said the team was exploring the possibility of making the game Steam Deck compatible ([replayed by Died Again Gaming](https://www.youtube.com/watch?v=UVtGdT0p3Uo)), and Season 2 Phase 2 improved the Steam Deck control configuration. The Steam release also ended the Ubisoft Connect workaround (NonSteamLaunchers plus Proton-GE) that the community used in the spring.
 
 ## Steam achievements, trading cards and Points Shop
 
@@ -213,7 +210,7 @@ Ubisoft runs an official **bug reporter** for Resurgence: you can upvote existin
 
 ## How was the Steam launch received?
 
-Mixed. PC Gamer reported on August 9 that the Steam reviews sat at 46% positive, and as of October 24 the store page shows **Mixed** (218 recent reviews, 1,403 English reviews overall). Common complaints included login issues, mouse bugs and the reward-versus-monetization balance. Ubisoft's Season 2 Phase 2 later removed the daily XP cap, reworked daily quest rewards and made the early game easier for new players. Full roundup: [Steam reviews: what players said](/news/steam-reviews-mixed-launch/).
+Mixed at first, and better lately. PC Gamer reported on August 9 that 46% of the Steam reviews were positive. On December 23 the store page showed **Mostly Positive** for the last 30 days (78% of 358 reviews) and **Mixed** overall (50% of 1,600 English reviews). Common complaints at launch included login issues, mouse bugs and the reward-versus-monetization balance. Ubisoft's Season 2 Phase 2 later removed the daily XP cap, reworked daily quest rewards and made the early game easier for new players. Full roundup: [Steam reviews: what players said](/news/steam-reviews-mixed-launch/).
 
 ## Five-minute quickstart for new PC agents
 
@@ -237,7 +234,7 @@ Yes, as long as both are signed into the same Ubisoft Connect account. Link your
 
 ### Is there a console version?
 
-Not announced as of October 24, 2026. The platforms are iOS, Android, and PC (Steam and Ubisoft Connect).
+Not announced as of December 23, 2026. The platforms are iOS, Android, and PC (Steam and Ubisoft Connect).
 
 ### What languages does the Steam version support?
 
