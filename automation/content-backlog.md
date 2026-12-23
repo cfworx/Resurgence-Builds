@@ -28,19 +28,22 @@ own yet. Link it both ways with the pages named in its notes.
    (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
    attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
    Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
-5. `ready` **Best skill mod combos** (guide). Count which skill mod combos the 26 builds run against
-   `src/data/skill-mod-combos.json`, broken down by specialization and 3/3 activation thresholds. Link both ways with
-   `/builds/` and `/database/skill-mod-combos/`.
-6. `ready` **Classified Ops Pass guide (Winter Blossom)** (guide). Explain the post-Winter Blossom pass revamp from
+5. `ready` **Classified Ops Pass guide (Winter Blossom)** (guide). Explain the post-Winter Blossom pass revamp from
    official Help Center article 2590 and the Winter Blossom patch notes: permanent non-expiring passes, the 25,000
    Pass XP storage cap, free vs premium tracks (Deadlock at free level 25 / premium level 5), and how previous passes
    carry each exotic. Link both ways with `/patch-notes/winter-blossom-update/` and `/guides/division-resurgence-exotic-weapons-list-2026/`.
-7. `ready` **Best OS Protocols in Division Resurgence** (guide). Count which OS Protocols all 26 builds run against
+6. `ready` **Best OS Protocols in Division Resurgence** (guide). Count which OS Protocols all 26 builds run against
    `src/data/os-protocols.json`, broken down by specialization and archetype, alongside player votes from
    `/tier-list/os-protocols/`. Link both ways with `/builds/`, `/database/os-protocols/` and `/tier-list/os-protocols/`.
+7. `ready` **Best weapon talents in Division Resurgence** (guide). Count which weapon talents all 26 build sheets list
+   across their 52 weapon slots against `src/data/weapon-talents.json` and `src/data/weapon-talent-sources.json` (which
+   weapons can roll each talent, rank I vs rank II creator readings, primary vs secondary picks, and exotic talents).
+   Link both ways with `/builds/`, `/database/weapon-talents/` and `/guides/division-resurgence-best-weapons/`.
 
 ## Done
 
+- 2026-12-23: Best skill mod combos (morning run):
+  https://resurgencebuilds.com/guides/division-resurgence-best-skill-mod-combos/
 - 2026-12-21: Best body armor and backpack talents (morning run):
   https://resurgencebuilds.com/guides/division-resurgence-best-body-armor-backpack-talents/
 - 2026-12-19: Best gear sets, what the 26 builds wear (morning run):
