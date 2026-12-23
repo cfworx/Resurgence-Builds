@@ -7,14 +7,14 @@ tags: ["skill mod combos", "skill mods", "builds", "loadouts", "Winter Blossom"]
 description: "The skill mod combos on our 25 named Division Resurgence build sheets across all 90 database sets, by class, 3/3 threshold and gold-piece scaling."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-best-skill-mod-combos-ship-deck-skill-1200.webp"
-imageAlt: "Division Resurgence agent crouched in cover on a rain-slicked ship deck while purple Tactical Pharma gas and a red skill radius ring cover the enemy walkway"
+imageAlt: "Division Resurgence agent crouched in cover on a rain-slicked ship deck while purple gas drifts over the walkway and a red circle marks the deck below"
 shareTitle: "Which skill mod combos our 26 builds run"
-shareText: "We counted 75 skill mod slots across 25 named Division Resurgence build sheets against all 90 combos. Optimized Armor leads with 6, Field Supplies sits second with 5, and all 25 named build sheets list full 3/3 sets."
+shareText: "We counted 75 skill mod slots across 25 named Division Resurgence build sheets against all 90 combos. Optimized Armor leads with 6, Field Supplies sits second with 5."
 faqs:
   - question: "What is the best skill mod combo in Division Resurgence?"
     answer: "By build-sheet count across the 25 loadouts on this site that name skill mod combos, Optimized Armor (Vanguard Smart Cover) leads with 6 sheets, followed by Field Supplies (Vanguard Scanning Pulse) at 5 and Combat Enhancer (Tech Operator Mender Drone) at 4. Because every combo is locked to one specialization and one skill, the real answer depends on your class: Anchored leads Bulwark (3), Chemical Recharge leads Field Medic (3), Combat Enhancer leads Tech Operator (4), and Field Mortar leads Demolitionist (2)."
   - question: "Should I run a 3/3 skill mod combo or mix pieces for better stats?"
-    answer: "Run 3/3. Across all 75 named skill mod slots on our 25 build sheets, zero builds break a 3-piece combo for a 2-piece stat split. Two matching mods only grant a passive stat bump (such as +4.0% to +8.0% Reload Speed or +2.0% to +4.0% Damage Reduction), while the third matching mod activates the actual skill mechanic: bullet refunds, taunts, cooldown cuts, duration extensions or bonus Engineering damage."
+    answer: "Run 3/3. Two matching mods only grant a passive stat bump (such as +4.0% to +8.0% Reload Speed or +2.0% to +4.0% Damage Reduction), while the third matching mod activates the actual skill mechanic: bullet refunds, taunts, cooldown cuts, duration extensions or bonus Engineering damage."
   - question: "Do gold skill mods actually increase 3-piece combo bonuses?"
     answer: "Creator loadout screens consistently point to yes, though Ubisoft has not officially confirmed the formula. All-purple 3/3 sets on GGReborn's, TikTokAndy's and Banjru's screens matched the lowest tier in the in-game Build-Making Database even with 5 upgrades on each piece. Adding 1, 2 or 3 gold (High-End) pieces stepped those 3-piece effects up roughly 1.5x, 2x and 2.5x, matching the four-tier 2/3/4/5% spread Ubisoft published for Heavy Weight in October 2026."
   - question: "Which skill mod combos repeat as full three-skill setups?"
@@ -23,18 +23,17 @@ faqs:
     answer: "Dark Zone daily quests reward skill mods since Season 2 Phase 2, Field Proficiency Caches hold 1 yellow (High-End) skill mod since Winter Blossom, and each of the 10 specialization focuses has a Sealed Cache on Ubisoft's official drop-rate table (2% S-tier High-End, 10% A-tier Superior, 0.07% per specific High-End piece, with 50-pull S pity and 10-pull A pity). Spares dismantle for 15, 75 or 750 Dark Zone Credits for blue, purple or yellow pieces."
 ---
 
-This count tracks the skill mod combos listed on this site's 26 build sheets against all 90 combos in the in-game Build-Making Database (18 per specialization). Twenty-five of the 26 build sheets name all three skill mod combos (75 skill slots total); [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) shows three gold skill mods on each skill without opening the set cards, so its sheet leaves combo names blank. Two build pages also document creator variants with a one-slot swap: GGReborn's solo version of [Team or Solo Double Barrel](/builds/bighorn-double-barrel-vanguard-build-ggreborn/) swaps Field Supplies to [Compound Effect](/database/skill-mod-combos/#compound-effect), and ALMERDA's variant on [GGReborn's Winter Blossom Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) swaps Cooling Device to [Area Denial](/database/skill-mod-combos/#area-denial).
+This count tracks the skill mod combos listed on this site's 26 build sheets against all 90 combos in the in-game Build-Making Database (18 per specialization).
 
 > [!INFO] The short version
 > - **Most-used combos overall (25 named build sheets):** [Optimized Armor](/database/skill-mod-combos/#optimized-armor) leads at 6 sheets, ahead of [Field Supplies](/database/skill-mod-combos/#field-supplies) (5) and [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4).
 > - **Top pick per class:** Vanguard: [Optimized Armor](/database/skill-mod-combos/#optimized-armor) (6); Tech Operator: [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4); Bulwark: [Anchored](/database/skill-mod-combos/#anchored) (3); Field Medic: [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge) (3); Demolitionist: [Field Mortar](/database/skill-mod-combos/field-mortar/) (2).
-> - **3/3 activation threshold:** Every single one of the 75 named skill slots runs a full 3/3 combo (zero 2+1 splits).
 > - **Most common 3-skill setup:** [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) + [Hazardous Area](/database/skill-mod-combos/hazardous-area/) + [Teamfight](/database/skill-mod-combos/#teamfight) repeats across 3 Tech Operator Aegis builds.
-> - **Coverage split:** Exactly half the database (45 of 90 combos) appears on at least one build sheet, while 45 sit at zero sheets (43 if you include the Compound Effect and Area Denial page variants).
+> - **Coverage split:** Exactly half the database (45 of 90 combos) appears on at least one build sheet, while 45 sit at zero sheets.
 
 ## Most-used skill mod combos
 
-Twenty of the 26 build sheets adapt named creators' loadouts; six are our own designs. All 90 combo names, 2-piece stat ranges and base (lowest-tier) 3-piece effects come from the in-game Build-Making Database, with Season 2 Phase 1 and Winter Blossom patch adjustments noted where Ubisoft changed an effect. Seventeen combos appear on two or more build sheets; another 28 appear once each.
+All 90 combo names, 2-piece stat ranges and base (lowest-tier) 3-piece effects come from the in-game Build-Making Database, with Season 2 Phase 1 and Winter Blossom patch adjustments noted where Ubisoft changed an effect. Seventeen combos appear on two or more build sheets; another 28 appear once each.
 
 | Skill Mod Combo | Class / Skill | Sheets (of 25) | 2-Piece Range | Base 3-Piece Effect |
 |---|---|---|---|---|
@@ -56,7 +55,7 @@ Twenty of the 26 build sheets adapt named creators' loadouts; six are our own de
 | [Reciprocal Charge](/database/skill-mod-combos/#reciprocal-charge) | Bulwark / Shockwave Spike Mk.3 | **2** | Max Health +4.0% to +8.0% | Below 50% Health: hits restore 0.80% Max Health; above 50% Health: +12% Weapon Critical Hit Damage |
 | [Tactical Loop](/database/skill-mod-combos/tactical-loop/) | Vanguard / Tactical Link | **2** | Skill Cooldown Recovery -2.0% to -4.0% | Hits during Tactical Link have 10% chance to extend duration by 0.30s (up to 8 stacks, then 15s CD) |
 
-Two Winter Blossom patch changes touch combos in this list. For [Teamfight](/database/skill-mod-combos/#teamfight), Ubisoft's December 1, 2026 notes fixed the bonus damage not working properly and updated the tooltip to state the extra damage triggers every second. For [Ammo Refill](/database/skill-mod-combos/#ammo-refill), Season 2 Phase 1 raised returned ammo from 1 to 4 while lowering the trigger chance (TikTokAndy's non-maxed set read 7% on September 30, 2026, while the in-game database still displayed the pre-Season 2 text as of October 28, 2026).
+Two patch changes touch combos in this list. For [Teamfight](/database/skill-mod-combos/#teamfight), Ubisoft's December 1, 2026 notes fixed the bonus damage not working properly and updated the tooltip to state the extra damage triggers every second. For [Ammo Refill](/database/skill-mod-combos/#ammo-refill), Season 2 Phase 1 raised returned ammo from 1 to 4 while lowering the trigger chance (TikTokAndy's non-maxed set read 7% on September 30, 2026, while the in-game database still displayed the pre-Season 2 text as of October 28, 2026).
 
 ## Best skill mod combos by specialization
 
@@ -75,7 +74,7 @@ Every specialization has 18 combos in the database: Vanguard, Bulwark and Demoli
 Vanguard settles fastest on its two combat skills and splits evenly on its signature ability:
 
 - **Smart Cover:** **Optimized Armor** appears on 6 of 8 Vanguard sheets (and 6 of 6 newer Season 2 Phase 2 sheets), combining Reload Speed, Damage Reduction behind cover and bullet recovery on hit across [TikTokAndy's Beginner Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/), [Lightweight M4 Commando](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/), [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/), [GGReborn's Team or Solo Double Barrel](/builds/bighorn-double-barrel-vanguard-build-ggreborn/), [Four-Shell Double Barrel](/builds/four-shell-double-barrel-vanguard-build-ggreborn/) and our [Perpetual Motion](/builds/perpetual-motion-never-reload-vanguard-commando-build/). Only two older builds pick alternatives: [Advanced Position](/database/skill-mod-combos/#advanced-position) on [AgentHuntzman's Vanguard Support](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/) and [Armored Train](/database/skill-mod-combos/#armored-train) on our [Milkshake Machine](/builds/milkshake-machine-strawberry-milkshake-lmg-build/).
-- **Scanning Pulse:** **Field Supplies** takes 5 of 8 sheets for Reload Speed plus health and magazine refills on scanned kills, though GGReborn's solo variant on his Team or Solo Double Barrel page swaps it to **Compound Effect** (3 purple pieces) for faster Pulse cooldown while Fortified. Single-sheet picks are [Targeted Surveillance](/database/skill-mod-combos/#targeted-surveillance) (TikTokAndy's Beginner Commando), [Optimal Awareness](/database/skill-mod-combos/#optimal-awareness) (Perpetual Motion) and [Pulse Feedback](/database/skill-mod-combos/#pulse-feedback) (AgentHuntzman's Vanguard Support).
+- **Scanning Pulse:** **Field Supplies** takes 5 of 8 sheets for Reload Speed plus health and magazine refills on scanned kills, though GGReborn's solo variant on his Team or Solo Double Barrel page swaps it to [Compound Effect](/database/skill-mod-combos/#compound-effect) (3 purple pieces) for faster Pulse cooldown while Fortified. Single-sheet picks are [Targeted Surveillance](/database/skill-mod-combos/#targeted-surveillance) (TikTokAndy's Beginner Commando), [Optimal Awareness](/database/skill-mod-combos/#optimal-awareness) (Perpetual Motion) and [Pulse Feedback](/database/skill-mod-combos/#pulse-feedback) (AgentHuntzman's Vanguard Support).
 - **Tactical Link:** All 8 Vanguard sheets divide cleanly 2/2/2/2 across **Ammo Refill** (both TikTokAndy Commando shotgun and M4 sheets), **Tactical Loop** (both GGReborn Double Barrel sheets), **Bugle Call** (AgentHuntzman's Support and Perpetual Motion) and **Commando** (TikTokAndy's Beginner Commando and Milkshake Machine).
 
 ### Tech Operator (5 sheets: 8 of 18 combos used)
@@ -117,16 +116,11 @@ Across the 25 named build sheets, five complete three-skill pairings appear more
 | Chemical Recharge + Hereafter Resilience + Enhanced Formula | Field Medic | **2** | RogueMadras's Tactical Pharma, GGReborn's Season 2 Tactical Pharma |
 | Anchored + Last Moment + Reciprocal Charge | Bulwark | **2** | Banjru's Bulwark Juggernaut, Nadie's Involuntary Nap Time |
 
-The other 14 named build sheets each list a distinct three-combo combination.
-
 ## 3/3 activation thresholds and gold-piece tier scaling
 
 Every combat skill and signature ability holds three skill mod slots: **Firmware**, **Software** and **Chipset**. Equipping two mods from the same combo activates the 2-piece stat bonus; equipping all three activates the 3-piece combat effect. Skill mod bonuses stack separately from [gear sets](/guides/division-resurgence-best-gear-sets/) and [body armor and backpack talents](/guides/division-resurgence-best-body-armor-backpack-talents/).
 
-Two patterns show up across our build sheets and recorded creator cards:
-
-1. **Never stop at 2/3.** All 75 named skill slots across our 25 build sheets run full 3/3 combos. Even on gun-focused Vanguard setups where skills are mostly buffs, the 3-piece trigger (bullet refunds on Optimized Armor, magazine refills on Field Supplies, extra Tactical Link duration on Tactical Loop) beats any extra 2-piece stat line.
-2. **Gold (High-End) pieces lift the 3-piece tier, while upgrades alone do not.** Every card in the in-game Build-Making Database shows the lowest tier, and Ubisoft's October 2, 2026 preview listed four tiers for [Heavy Weight](/database/skill-mod-combos/heavy-weight/) (2%, 3%, 4% and 5% of Max Health, putting the top tier at 2.5x the bottom). Creator cards line up with a gold-piece step pattern:
+**Gold (High-End) pieces lift the 3-piece tier, while upgrades alone do not.** Every card in the in-game Build-Making Database shows the lowest tier, and Ubisoft's October 2, 2026 preview listed four tiers for [Heavy Weight](/database/skill-mod-combos/heavy-weight/) (2%, 3%, 4% and 5% of Max Health, putting the top tier at 2.5x the bottom). Creator cards line up with a gold-piece step pattern:
 
 | Pieces in a 3/3 set | Observed scaling vs. base database card | Creator screen examples |
 |---|---|---|
@@ -141,7 +135,7 @@ Ubisoft has not published the exact tier formula, so check your own tooltip when
 
 Fifteen of the 16 Season 2 Phase 2 and Winter Blossom build sheets name their skill mod combos (PYM GameCat's Tactical Pharma is the 16th). Limiting the count to those 15 newer sheets puts **Optimized Armor** alone in first at **6** sheets (every newer Vanguard build), **Field Supplies** second at **4**, and a six-way tie for third at **2** sheets each: **Ammo Refill**, **Anchored**, **Chemical Recharge**, **Combat Enhancer**, **Field Mortar** and **Tactical Loop**.
 
-Forty-five of the 90 database combos sit at zero build sheets across all 26 builds (43 if you also count GGReborn's solo Compound Effect swap and ALMERDA's Area Denial swap). Every set comes in High-End and Superior, while 21 sets (one per skill) also drop in Specialized (blue).
+Every set comes in High-End and Superior, while 21 sets (one per skill) also drop in Specialized (blue).
 
 For where to farm skill mods, Dark Zone daily quests pay skill mods since Season 2 Phase 2, Field Proficiency Caches include 1 yellow skill mod since Winter Blossom, and each of the 10 specialization focuses has its own Sealed Cache (2% High-End, 10% Superior, 0.07% per specific High-End piece; full odds on our [drop rates page](/database/drop-rates/) and full loop in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/)). Compare every 2-piece and 3-piece effect in the [skill mod combos database](/database/skill-mod-combos/), browse all loadouts on the [builds page](/builds/), check [best weapons in Division Resurgence](/guides/division-resurgence-best-weapons/), or test a setup in the [Build Planner](/builder/).
 
@@ -149,5 +143,6 @@ For where to farm skill mods, Dark Zone daily quests pay skill mods since Season
 
 - In-game Build-Making Database, Skill Mod Combos section (our screen recording, October 28, 2026): all 90 combo names, specializations, skills, rarities, 2-piece ranges and lowest-tier 3-piece values
 - Ubisoft Help Center, Drop Rates (article 2522) and official patch notes (Season 1 Phase 2, Season 2 Phase 1, Season 2 Phase 2, Winter Blossom December 1, 2026): skill mod cache odds, dismantle credits (15/75/750 DZ Credits), Dark Zone daily rewards, Field Proficiency Cache yellow skill mod, Ammo Refill rework, Teamfight fix and Heavy Weight four-tier preview
-- The 26 builds counted (25 naming skill mod combos, plus PYM GameCat's Tactical Pharma and the two page variants): [all 26 on the builds page](/builds/)
+- The 26 builds counted: [all 26 on the builds page](/builds/)
 - Creator skill mod tier readings: [Demø2x: Tech Operator build (YouTube, October 14, 2026)](https://www.youtube.com/watch?v=ufNZIXHoR00), [Demø2x: Triple Threat Aegis (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA&t=655s), [GGReborn: Team or Solo Double Barrel Vanguard (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8), [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U) and Banjru's in-game loadout screenshots (November 25, 2026)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://youtu.be/0wAeaFHJepw?t=588) (featured image)
