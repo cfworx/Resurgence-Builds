@@ -18,7 +18,7 @@ faqs:
   - question: "Are the enemies in The Division Resurgence bullet sponges?"
     answer: "At level 10 in blue gear, fights are slow, like in any looter shooter. Elite enemies show a colored bar for the damage type they're weak to (dark blue piercing, light blue shredding, red blast), and builds change the math: creator sheets on our site run from 237k to 727k DPS, and one glass cannon build showed a single 1.78 million hit on a bounty boss."
   - question: "Is The Division 3 still happening?"
-    answer: "Yes. Massive Entertainment said in January 2026 that The Division 3 is in production, and The Division 2 gets its Echoes of Central Park DLC on November 3, 2026. Resurgence runs alongside them on phones and PC."
+    answer: "Yes. Massive Entertainment said in January 2026 that The Division 3 is in production, and The Division 2's Echoes of Central Park DLC launched on November 3, 2026. Resurgence runs alongside them on phones and PC."
 ---
 
 **Angry Joe just called The Division Resurgence mobile game crap.** His crew played about 30 minutes, hit level 10, pulled a pile of blues out of the Dark Zone and told his audience to skip it. Joe has been calling games like he sees them for years, and we respect that. We've also covered this game since April, so we'd like a word. A friendly one. Mostly.
@@ -57,7 +57,7 @@ And yes, you can also play it on your phone in the bathroom. Every dad reading t
 
 ## Did Resurgence Cost Us The Division?
 
-No. The Division 2's **Echoes of Central Park** DLC lands **November 3**, and Massive Entertainment said in January that **The Division 3 is in production**. Resurgence is one more way to play The Division, on the phone in your pocket or the PC on your desk. More Division, not less.
+No. The Division 2's **Echoes of Central Park** DLC launched on **November 3, 2026**, and Massive Entertainment said in January that **The Division 3 is in production**. Resurgence is one more way to play The Division, on the phone in your pocket or the PC on your desk. More Division, not less.
 
 ## Nothing but Blues? That's the Level 10 Loot Table
 
@@ -91,5 +91,6 @@ Joe's first impression is honest, and it's a first impression: 30 minutes, level
 - [Ubisoft Help Center: Classified Ops Pass, how the new system works](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock at level 25 of the Run & Gun free track)
 - [Ubisoft: The Division 2 Echoes of Central Park coming on November 3 (September 24, 2026)](https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/23q5ICm6Mf4PUPuPUUS0uP/the-division-2-echoes-of-central-park-coming-on-november-3)
+- [Ubisoft: TUY8S3.3 Echoes of Central Park Launch, Crossplay Rollout, Conflict Improvements & More (November 2, 2026)](https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/7L8TlD1Hv0XC1prOD8mdte/tuy8s33-echoes-of-central-park-launch-crossplay-rollout-conflict-improvements-more)
 - [MP1st: The Division 3 is in production (January 8, 2026)](https://mp1st.com/news/the-division-3-big-impact-first-division-shaping-up-monster)
 - DPS figures from the creators' own screens, as recorded in our build posts: [Tampishach](/builds/tech-aegis-engineering-build-tampishach/), [LtFoe](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), [TikTokAndy](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).

@@ -27,8 +27,8 @@ Your stat sheet in The Division Resurgence is long, and about half of it sounds 
 
 One warning before you read any build advice on the internet: this is **not** The Division 2. Some names overlap, the math doesn't. Where a number below comes from a creator's screen rather than Ubisoft, we say so.
 
-> [!INFO] Update (October 2026)
-> Updated for Season 2 Phase 2. New sections on how talent ranks and OS Protocol upgrades scale, the Season 2 weapon roll and mod changes, and where to read exact numbers in the game. Ubisoft extended Season 2 Phase 2 on October 21.
+> [!INFO] Update (December 2026)
+> Updated for Season 2 Phase 2 with talent-rank and OS Protocol scaling, weapon roll and mod changes, and where to read exact numbers in game. Ubisoft extended Season 2 Phase 2 on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026 with no season, phase or version number.
 
 ## The three main attributes
 
@@ -238,5 +238,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (Strained, Dominating Presence)
+- [@TheDivMobile: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes) (weapon rolls and mods)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (damage types, the Armory)

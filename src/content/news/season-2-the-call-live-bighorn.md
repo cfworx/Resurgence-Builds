@@ -26,8 +26,8 @@ faqs:
 
 Ubisoft's Season 2 trailer sets the mood: "We all swore an oath. Now we live by it." Very noble. Our oath mostly covers logging in before the dailies reset.
 
-> [!INFO] Update (October 2026)
-> Phase 1 ran until Season 2 Phase 2 started on September 16 ([what's new in Phase 2](/news/season-2-phase-2-live-diamondback/)), and Ubisoft later extended Phase 2 ([details](/news/season-2-phase-2-extended/)).
+> [!INFO] Update (December 2026)
+> Phase 1 ran until Season 2 Phase 2 started on September 16 ([what's new in Phase 2](/news/season-2-phase-2-live-diamondback/)). Ubisoft extended Phase 2 on October 21 ([details](/news/season-2-phase-2-extended/)), and the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026.
 
 ## The new Classified Ops Pass
 
@@ -80,3 +80,5 @@ Ubisoft: "Starting today, The Division Resurgence is available on Steam!" Launch
 - [Ubisoft News: Season 2 Phase 1, limited-time speedrunning events, new Classified Ops Pass, play free on Steam](https://news.ubisoft.com/en-us/article/7MMMG14zd82UNs7zcmOv6t/the-division-resurgence-season-2-phase-1-limitedtime-speedrunning-events-new-classified-ops-pass-play-free-on-steam)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft: The Division Resurgence, Season 2 Phase 1 is now live (YouTube)](https://www.youtube.com/watch?v=QKFopOiTDFY)
+- [@TheDivMobile: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)

@@ -173,7 +173,7 @@ const bonuses = [
             sizes="(max-width: 760px) calc(100vw - 32px), 720px"
             eager
           />
-          <figcaption>{set.name} in the game's Build-Making Database, recorded {CARDS_RECORDED}. The Source list on the right shows the gear pieces that carry the set, by tier.</figcaption>
+          <figcaption>{set.name} in the Build-Making Database, recorded {CARDS_RECORDED}.</figcaption>
         </figure>
       )}
 
@@ -229,7 +229,7 @@ const bonuses = [
             </section>
           ))}
         </div>
-        <p class="gearset-note">Source: the in-game Armory (its Season 1 pages show the sets each gear piece can roll, checked {fmtDate(armoryGear.checked)}) and this set's full Source list in the Build-Making Database (recorded {GEAR_SOURCES_RECORDED}), which list the same pieces, at High-End and Superior.{set.name === 'Captain Cow' || set.name === 'Fearless Warrior' ? ' The list shows two Superior T0 pieces twice: a second "Tay" Protective Pads v2, and "Fearless Hunter\'s Code Gloves", a finished Level 1 copy of the Hunter\'s Code Gloves.' : ''}</p>
+        <p class="gearset-note">Source: in-game Armory ({fmtDate(armoryGear.checked)}) and Build-Making Database Source list ({GEAR_SOURCES_RECORDED}).</p>
       </div>
 
       <!-- Builds on the site that wear it -->
