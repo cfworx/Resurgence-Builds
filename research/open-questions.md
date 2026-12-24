@@ -13,15 +13,23 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
 - **Does the open world find step come back every week at level 40?** hossAIN's level 22 board (December 5) had every
   target at "Unknown location" with two activities each; the level 40 boards of PYM GameCat, AbahKucingT and GGReborn
   already showed every location. Settles it: a level 40 board right after the Sunday reset.
-- **What a Replay pays,** for a regular target and for the Main Target. Settles it: a replay and its end screen.
-- **Does a regular target always drop gear?** PYM GameCat's Trey run (Normal, week of December 6, `3RXfI8D2F9I`) paid
-  2,000 Basic Credits and 1,080 Specialization XP with no Pass XP line, and its end screen held only two Worn Fabric,
-  where his Juggernaut and Frag Man runs that week paid 80 Pass XP and three level 40 items. Settles it: more
-  regular-target end screens, ideally the same target from two accounts.
-- **What the Main Target's claim pays when it isn't Ziegler,** and whether Teardown's claim also carries the gold OS
-  Protocol. PYM GameCat's Teardown video ends on the end screen. Settles it: a Teardown (or any Main Target) claim.
-- **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to Sunday, December 6.
-  Settles it: a countdown with the time it was recorded, or Ubisoft.
+- **What a Replay pays,** for a regular target and for the Main Target. The board lists it after the claim (Banjru,
+  `kLIQNDeEU18`, 0:25 and 6:50): a blue OS Protocol, gold T0 gear and XP 27,175 for a regular target, a purple OS
+  Protocol, gold T0 gear, XP 27,175 and SXP for the Main Target. Settles it: a replay and its end screen.
+- **Why some regular kills pay gear and Pass XP and others nothing but credits and Specialization XP.** Trey
+  (`3RXfI8D2F9I`, the third target of its week) and Gearhead on December 20 (`TVIpX41E7zw`, the first target of its
+  week) paid no gear; PYM GameCat's Juggernaut and Frag Man runs of December 7 and 9 paid 80 Pass XP and three level 40
+  items each. Settles it: more regular-target end screens, ideally the same target from two accounts.
+- **Whether Teardown's claim also carries a gold OS Protocol.** Ziegler's did, and so did Stone Cold's, two times.
+  Settles it: a Teardown claim.
+- **When a claim pays the 80 Pass XP.** Ziegler's (December 3) and the duo's Juggernaut claim had the tile; the claims in
+  `kLIQNDeEU18` and `v_bv8WO4NUQ` had none, both with the Pass at Level 50 Max. Settles it: a claim with a Pass below
+  that level in the same week.
+- **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to five Sundays in a row,
+  November 29 to December 27. In `kLIQNDeEU18` the bounty card (2 d 7 h at 0:30) and the Daily Quests (7 h 32 min at
+  0:09) run out at the same hour. Settles it: a countdown with the time it was recorded, or Ubisoft.
+- **The week of Banjru's Stone Cold video** (`kLIQNDeEU18`; Frag Man, Gearhead and Juggernaut on the board). Settles it:
+  its upload date.
 
 ## Daily quests
 
@@ -55,6 +63,10 @@ they're placed.
 - **The Deserted Nightclub pin on our map.** The December stream `oQcXtZj08OM` shows its card, its boss ('Rhino') and its
   marker just west of the Pennsylvania Plaza label (master `guides/division-resurgence-deserted-nightclub-heroic-nest-map`,
   720 x 480). Settles it: a sharper map capture with the marker, to place the pin.
+- **Who holds the Deserted Nightclub.** The loading screens are no proof: they are lore cards, The Cleaners in
+  `oQcXtZj08OM` and The Rikers in `KnxNtS9Di0c`. Settles it: Ubisoft, or a mission text that names the faction.
+- **Can the chest of a repeat hold gold?** The Deserted Nightclub's held purple mods and no gold on December 19
+  (`Fr4Kgk8kT4g`, 2:55) and on the repeat of December 22 (`KnxNtS9Di0c`, 2:27). Settles it: more repeats of a Heroic nest.
 - **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
   Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
   Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. PYM GameCat's Teardown kill

@@ -1655,6 +1655,26 @@
   "small": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-480.webp",
   "thumb": "/images/guides/division-resurgence-deserted-nightclub-nest-cleared-rewards-thumb.webp"
  },
+ "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-960.webp": {
+  "width": 960,
+  "height": 632,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-800.webp"
+   ],
+   [
+    960,
+    "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-960.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-480.webp",
+  "thumb": "/images/guides/division-resurgence-deserted-nightclub-repeat-chest-thumb.webp"
+ },
  "/images/guides/division-resurgence-device-compatibility-guide-hero.jpg": {
   "width": 1200,
   "height": 630,
@@ -2772,6 +2792,30 @@
   ],
   "small": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-480.webp",
   "thumb": "/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board-thumb.webp"
+ },
+ "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-1200.webp": {
+  "width": 1200,
+  "height": 634,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-480.webp",
+  "thumb": "/images/guides/division-resurgence-weekly-bounties-stone-cold-board-thumb.webp"
  },
  "/images/guides/division-resurgence-weekly-bounties-teardown-main-target-card-1200.webp": {
   "width": 1200,
