@@ -16,7 +16,7 @@ imageAlt: "An agent in a blue bucket hat and red goggles in a Division Resurgenc
 author: "RapidF5"
 shareTitle: "The shotgun infects. The mine spreads it. The turret pays for everything."
 shareText: "A Field Grenadier build nobody runs: Scorpio Bleed, a Contagion Seeker Mine and an Artillery Turret that keeps five weapon buffs on."
-plannerHash: "s=Demolitionist&sc=Field+Grenadier&n=Super+Spreader&ms=gs-6&m1=chc&m2=chd&gs=gs-6&g1=chc&g2=chd&hs=gs-6&h1=chd&h2=wd&cs=gs-5&ct=ba-4&c1=wd&c2=chd&ps=gs-5&pt=bp-12&p1=chd&p2=chc&ks=gs-6&k1=chc&k2=chd&w1e=ew-4&w1tr=T1&w1t=wt-22&w1t2=wt-34&w1b1=chd&w1b2=wd&w2s=sw-13&w2tr=T2&w2t=wt-22&w2t2=wt-6&w2b1=chc&w2b2=chd&os=os-33&sm1=smc-10&sm2=smc-13&sm3=smc-16"
+plannerHash: "s=Demolitionist&sc=Field+Grenadier&n=Super+Spreader&ms=gs-6&m1=chc&m2=chd&gs=gs-6&g1=chc&g2=chd&hs=gs-6&h1=chd&h2=wd&cs=gs-5&ct=ba-4&c1=wd&c2=chd&ps=gs-5&pt=bp-12&p1=chd&p2=chc&ks=gs-6&k1=chc&k2=chd&w1e=ew-4&w1tr=T1&w1t=wt-22&w1t2=wt-34&w1b1=chd&w1b2=wd&w2s=sw-13&w2tr=T2&w2t=wt-6&w2t2=wt-34&w2b1=chc&w2b2=chd&os=os-33&sm1=smc-10&sm2=smc-13&sm3=smc-16"
 faqs:
   - question: "What is the Super Spreader build in Division Resurgence?"
     answer: "Our own Demolitionist Field Grenadier design. The Scorpio exotic shotgun makes whatever it hits bleed (Septicemia), the Explosive Seeker Mine's Contagion mod copies that Bleed onto every enemy within 10 meters, and the Artillery Turret, which counts as a deployed skill and lands Skill Hits all fight, switches on Crossfire, Inspiration, In Sync, Concerted Strike and Prioritized Targets at once. Gear is 4pc Mechanical Enemy plus 2pc Gunny Johnny on the body armor and backpack."
@@ -50,8 +50,8 @@ loadout:
   - role: Secondary
     name: PPSH-41
     talents:
-    - In Sync
     - Backup Protection
+    - Performer
     attrs:
     - Weapon Critical Hit Chance
     - Weapon Critical Hit Damage
