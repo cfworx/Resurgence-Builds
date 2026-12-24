@@ -4,7 +4,7 @@ category: "PvP"
 publishDate: 2026-10-25
 lastUpdated: 2026-10-29T12:00:00Z
 tags: ["Dark Zone", "PvP", "extraction", "Rogue", "Season 2"]
-description: "How the Division Resurgence Dark Zone works in Season 2: 20-minute runs, contamination, extraction and the Smuggler, going Rogue, landmarks, DZ Credits and the vendor."
+description: "How the Division Resurgence Dark Zone works: 20-minute runs, contamination, extraction, the PvE version, Enemy Leader pay, DZ Credits and the vendor."
 featuredImage: "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-1200.webp"
 imageAlt: "An agent studying a hand-drawn New York map marked DZ in The Division Resurgence's Base of Operations, with the title Dark Zone Guide"
 author: "RapidF5"
@@ -19,7 +19,7 @@ faqs:
   - question: "How long is a Dark Zone run in Division Resurgence?"
     answer: "Twenty minutes, with up to 20 agents on the map. Ubisoft's own 2023 preview described it that way ('up to 19 other players' and '20 minutes to find and extract as much loot as you can'), and Dot Esports and AllThings.How report the same for the live game. When the timer runs out, AllThings.How says a short countdown starts and contamination then kills you within about five to seven seconds, so anything still in your backpack at that point is gone unless you extracted it."
   - question: "How do you extract loot from the Dark Zone?"
-    answer: "Two ways. At an extraction zone, fire the flare: AllThings.How says the helicopter arrives about a minute later and you have roughly a minute to hook your contaminated backpack to the rope. The items land in your storage, and Rogue agents can cut the rope to steal them. Or pay the Smuggler, who the game's tutorial calls a Smuggling Ring Operative in one of the Dark Zone's Safe Rooms, to send your loot to storage without a helicopter; AllThings.How says he does that three times a day, for DZ Intel."
+    answer: "Two ways. At an extraction zone, fire the flare: the helicopter arrives 60 seconds later, and you have 60 seconds to hook your contaminated backpack to the rope. The items land in your storage, and Rogue agents can cut the rope to steal them. Or pay the Smuggler, who the game's tutorial calls a Smuggling Ring Operative in one of the Dark Zone's Safe Rooms, to send your loot to storage without a helicopter; AllThings.How says he does that three times a day, for DZ Intel."
   - question: "How do you go Rogue, and how do you clear it?"
     answer: "Press the Go Rogue button next to the timer. Rogue agents can attack anyone, while agents who aren't Rogue can only damage Rogues, so going Rogue makes you everyone's target. If you die while Rogue, AllThings.How says you drop only about 30 to 40% of your loot, three or four items at most, while a normal death drops the whole backpack. To drop the status early, use the hacked terminal in a Safe Room, which AllThings.How says costs DZ Intel."
   - question: "What happens when you die in the Dark Zone?"
@@ -27,7 +27,7 @@ faqs:
   - question: "Can you play the Dark Zone only against mobile players?"
     answer: "Yes. Season 2 Phase 1 added a crossplay matchmaking selector and mobile-only Dark Zone instances, and Season 2 Phase 2 improved Dark Zone matchmaking for mobile and cross-platform groups. TikTokAndy kept crossplay on while he was leveling (early on, he says, you need it just to find players), switched it off at level 40 to play only against other phone players, and turned it back on in October 'just to make it a little bit more challenging.'"
   - question: "What should I farm in the Dark Zone?"
-    answer: "Skill mods first: Dark Zone daily quests reward them since Season 2 Phase 2, and dismantling the spares pays 15, 75 or 750 DZ Credits by rarity. TikTokAndy says reaching the level 40 Dark Zone gave him access to T0, T1 and T2 gear; the Q Building is the spot he most wants to farm, and he goes after an underground boss for gold chips (creator slang for gold skill mods), which he says you find fairly often. Bank the DZ Credits for the vendor's exotics, 15,000 each since Season 2 Phase 2. And since Winter Blossom, exotic mods drop in the Dark Zone too (Ubisoft's odds run from 1% in Contaminated Loot boxes to 10% from landmarks on the top difficulty), with a Random Exotic Mod Cache at the vendor for 500 DZ Credits, up to 5 a week."
+    answer: "Skill mods first: Dark Zone daily quests reward them since Season 2 Phase 2, and Dark Zone PvE lets you target one skill mod set before the run. Dismantling the spares pays 15, 75 or 750 DZ Credits by rarity. TikTokAndy says reaching the level 40 Dark Zone gave him access to T0, T1 and T2 gear; the Q Building is the spot he most wants to farm, and he goes after an underground boss for gold chips (creator slang for gold skill mods), which he says you find fairly often. Bank the DZ Credits for the vendor's exotics, 15,000 each since Season 2 Phase 2. And since Winter Blossom, exotic mods drop in the Dark Zone too (Ubisoft's odds run from 1% in Contaminated Loot boxes to 10% from landmarks on the top difficulty), with a Random Exotic Mod Cache at the vendor for 500 DZ Credits, up to 5 a week."
   - question: "Is there a PvE Dark Zone in Division Resurgence?"
     answer: "Yes. Winter Blossom (December 1, 2026) added Dark Zone PvE for a limited time: the same map, enemies, loot and extraction, but no Rogue agents, so nobody can hunt you or cut your rope. Pick it in the Activities Playlist or on the Dark Zone screen, solo or with a team. Dying to NPCs can still cost you some of the loot you carry, so extract often."
 ---
@@ -40,7 +40,7 @@ Ubisoft calls the Dark Zone a "PvPvE extraction mode": you fight NPCs for loot, 
 - **The loot:** everything you pick up is contaminated until you extract it. It rides in its own bag, and if you're killed, the game's tutorial says "some of the Contaminated Loot you were carrying will be dropped on the ground."
 - **The way out:** a helicopter at an extraction zone, or the **Smuggler** (a Smuggling Ring Operative, in the game's words) in one of the Safe Rooms.
 - **The danger:** NPCs, contamination, and any agent who decides to go **Rogue**. PvP is off until someone does.
-- **Stats are evened out for PvP:** the game's activity list tags the Dark Zone, like Conflict, with "Normalized PVP Attributes". Its Dark Zone card reads PVPVE activity, matchmaking for 20 players, solo or team-based ([TikTokAndy's November 14 video](https://www.youtube.com/watch?v=4GoB017732U&t=1346s); [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) shows the same in Portuguese). That screen doesn't spell out how the stats are evened out, but expect your sheet numbers not to carry over one to one against other agents.
+- **Stats are evened out for PvP:** the game's activity list tags the Dark Zone, like Conflict, with "Normalized PVP Attributes". Its Dark Zone card reads PVPVE activity, matchmaking for 20 players, solo or team-based ([TikTokAndy's November 14 video](https://www.youtube.com/watch?v=4GoB017732U&t=1346s); [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) shows the same in Portuguese). Expect your sheet numbers not to carry over one to one against other agents.
 - **The payoff:** gear, skill mods (creators call them chips, and the gold ones are the prize), and **DZ Credits** for the Dark Zone vendor, which sells exotics.
 
 ---
@@ -59,7 +59,7 @@ Ubisoft calls the Dark Zone a "PvPvE extraction mode": you fight NPCs for loot, 
 
 ## Dark Zone PvE
 
-Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the same map, enemies, loot and extraction, with "no Rogue behavior at all", so nobody can hunt you or cut your rope. Its card in the Activities Playlist reads "PvE activity", matchmaking for 20 players, solo or team-based, and you can also pick it on the Dark Zone screen. To find a group, open the Team Finder: teams headed in list their objective as "PVP>Dark Zone PvE", under the PVP filter. The lobby in GGReborn's December 2 video read level range 40 to 40, with level 40 enemies and a Targeted Loot row. More in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/).
+Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the same map, enemies, loot and extraction, with "no Rogue behavior at all", so nobody can hunt you or cut your rope. Its card in the Activities Playlist reads "PvE activity", matchmaking for 20 players, solo or team-based, and you can also pick it on the Dark Zone screen. To find a group, open the Team Finder: teams headed in list their objective as "PVP>Dark Zone PvE", under the PVP filter. The lobby in GGReborn's December 2 video read level range 40 to 40, with level 40 enemies. More in our [Winter Blossom post](/news/winter-blossom-update-everything-announced/).
 
 What carries over, going by the mode's own tutorial and AgentHuntzman's December 9 guide:
 
@@ -68,6 +68,10 @@ What carries over, going by the mode's own tutorial and AgentHuntzman's December
 - **It isn't risk-free.** AgentHuntzman's point: die to NPCs and you can still lose some of the contaminated loot you carry, so extract in small batches instead of waiting for a full bag.
 
 His farming advice for the mode: go in with one goal (gear, skill mods, DZ Credits or exotic mods), stick to landmarks you can clear consistently, and learn where the landmarks, bosses, Safe Rooms and extraction zones are. It's one map, and not a big one.
+
+### Targeted Loot: pick one skill mod set
+
+The Dark Zone PvE lobby has a **Targeted Loot** slot for one skill mod set, sorted by specialization and skill ([GGReborn at 7:50](https://youtu.be/pwpeBjd0NOk?t=470), [AgentHuntzman at 2:55](https://youtu.be/QhaQLLepLj8?t=175)). It's no guarantee: "You may need to spend some time farming," says GGReborn. PYM GameCat's two solo runs with the same pick took about 18 minutes and gave 19 skill mods. 13 of them belong to a set, and 8 of those are the same one, Corrosive Strike for the Oxidizing Hive. The picker and a farming order are in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#skill-mods-dark-zone-pve-with-targeted-loot).
 
 ### The SHD Special Operation event
 
@@ -102,12 +106,12 @@ Contamination is the Dark Zone's way of saying "hurry up."
 
 ## Extraction: Helicopter or Smuggler
 
-**By helicopter** (steps per AllThings.How):
+**By helicopter** (steps per AllThings.How, timers from [PYM GameCat's December run](https://youtu.be/tG69ELqvxpA?t=583)):
 
 1. Go to an extraction zone. Our [map](/division-resurgence-interactive-map/) marks eight: 36th, 45th, 46th and 47th Street, the Park, and three lettered zones.
-2. Fire the flare. The helicopter arrives about a minute later and drops a rope.
-3. Hook your backpack to the rope within about a minute of its arrival.
-4. A second rope takes you out of the session, if you want to leave. Ignore it and the helicopter leaves, and the zone goes on a short cooldown.
+2. Fire the flare. The helicopter arrives 60 seconds later and drops a rope.
+3. Hook your backpack to the rope. You have 60 seconds.
+4. A second rope takes you out of the session, if you want to leave. You have 20 seconds to climb it. Ignore it and the helicopter leaves, and the zone goes on a short cooldown.
 5. The items land in your storage, and you stay in the run with an empty backpack.
 
 The game's own description of an extraction zone, from its map: "In an Extraction Zone, you can signal the SHD helicopter for extraction. When it arrives, interact with the rope dangling from it to attach your bag of Contaminated Loot and have it extracted. When the Loot Extraction procedure is completed you can use the rope to climb in the Helicopter and leave the DZ." Winter Blossom also fixed teams of more than two not being able to attach all their loot to the rope.
@@ -121,7 +125,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 **Extraction habits that work:**
 
 - **Extract early and often.** TikTokAndy's best team got three extractions out of one 20-minute run, and he calls leaving on the first helicopter "the most counterintuitive thing I've ever seen." Extracting your loot doesn't extract you.
-- **Take the second rope at the end.** AllThings.How says that if you don't extract yourself, you earn less DZ Intel and fewer DZ Credits from the run. So once your last bag is out late in the run, the ride home is worth taking.
+- **Take the second rope at the end.** AllThings.How says that if you don't extract yourself, you earn less DZ Intel and fewer DZ Credits from the run. The ride home paid PYM GameCat 170 DZ Intel and 220 DZ Credits on one solo run, 80 and 180 on [the next](https://youtu.be/tG69ELqvxpA?t=1177). So once your last bag is out late in the run, take it.
 - **Avoid zones next to an active boss.** AllThings.How says players who missed the boss tend to camp nearby extractions.
 - **Turn on the turrets.** Extraction zones have turrets you can activate (AllThings.How lists DZ Intel as their cost), and TikTokAndy flips them on "just in case anybody rolls up on us."
 - **Use the wait, if the lobby is quiet.** Died Again Gaming's routine on his October 25 stream: fire the flare, then clear a nearby landmark while the helicopter is on its way, for a few extra DZ Credits and the occasional purple. He was in a quiet lobby, on a Normal landmark right next to the extraction, by his description. With Rogues around, holding cover at the zone is the safer call.
@@ -131,12 +135,14 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer: after PYM GameCat cleared Q Building (Heroic) in Dark Zone PvE, the tracker read "Landmark cleared, Resets in: 07:54", and the clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer, and it's longer on harder landmarks. In PYM GameCat's Dark Zone PvE runs it started at about [3 minutes](https://youtu.be/tG69ELqvxpA?t=912) at Blockade (Normal) and 8 minutes at Q Building (Heroic). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site
 - **Hard:** Midtown Music, Abandoned Office, Refueling Station
 - **Normal:** The Pit, Arch Plaza, Garden War, Blockade, Korean Shopping Street, The Library
+
+![The Division Resurgence's Dark Zone map: 5 Enemy Leaders, 12 landmarks, 8 extraction zones, 4 Safe Rooms and 13 gates, with contaminated areas in purple](/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones.webp "Skulls: Enemy Leaders. Fists: landmarks. Arrows: extraction zones. Houses: Safe Rooms. Doors: gates. Frame from PYM GameCat's video.")
 
 The tracker in game uses the same labels and counts the waves. In a duo's Dark Zone run from the week of December 6 it read "[Hard] Abandoned Office" and "Refueling Station - Hard", each with "Secure the area - Wave 1/3", and "Arch Plaza - Normal" with "Wave 2/2": three waves on Hard and two on Normal, as AllThings.How says.
 
@@ -148,7 +154,17 @@ The Q Building is the one TikTokAndy keeps coming back to; in his September 19 b
 
 **Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default). When one goes down the game names who did it ("DZ Enemy Leader neutralized by ..."), the tracker switches to "Open DZ Enemy Leader cache", and the chest is labeled **Boss Loot**. It comes back on a timer like a landmark: right after the duo above opened one, the tracker read "Enemy Leader cache claimed, Resets in: 09:55", so about ten minutes.
 
-**The underground.** Not every subway section is open, but TikTokAndy found that a lot of them are. AllThings.How mentions a Juggernaut boss in a contaminated subway that it doesn't think is worth soloing. TikTokAndy farms an underground boss for gold chips (gold skill mods), and warns that he's seen players kill the people farming it from above ground with a signature ability.
+**Which Enemy Leader pays best?** The Heroic one at the 47th Street Extraction Zone. These are the three on [PYM GameCat's route](https://youtu.be/tG69ELqvxpA?t=80) at level 40, kill and cache together:
+
+| Enemy Leader | XP | SXP | DZ Credits | DZ Intel |
+|---|---|---|---|---|
+| 47th Street Extraction Zone (Heroic) | 36,233 | 4,280 | 300 | 360 |
+| Next to the Blockade landmark (Challenging) | 27,175 | 3,240 | 210 | 270 |
+| Near the 45th Street Extraction Zone (Challenging) | 21,136 | 2,520 | 200 | 240 |
+
+The names change from run to run, the spots stay. All 16 gold items of the two runs came from these leaders and their caches. When another player landed the last hit on one, PYM GameCat still got the credits, the intel and [three items](https://youtu.be/tG69ELqvxpA?t=962). Everyone opens the cache for themselves, and it takes about 14 seconds.
+
+**The underground.** TikTokAndy found a lot of the subway sections open. AllThings.How mentions a Juggernaut boss in a contaminated subway that it doesn't think is worth soloing. TikTokAndy farms an underground boss for gold chips (gold skill mods), and warns that he's seen players kill the people farming it from above ground with a signature ability. The Heroic leader at 47th Street can be underground too: on PYM GameCat's first run the fight was in a boiler room [18 meters below the extraction zone](https://youtu.be/tG69ELqvxpA?t=395).
 
 ---
 
@@ -199,11 +215,13 @@ Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/)
 
 **Dark Zone quests:** Dark Zone daily quests reward skill mods since Season 2 Phase 2, which makes the Dark Zone the skill mod farm (more in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/)). Died Again Gaming says the daily guarantees one gold and one purple skill mod, so seven of each a week if you never skip it, and that you don't need loot to finish it: fire the flare, leave once the helicopter gets there, and it counts. Oldfartsgaming's tip for the daily: team up. In his experience a lot of the players you group with are further along than you and carry the run at a high pace, and before you know it you're extracting with decent gear and a daily ticked off. His full routine is in our [endgame tips](/guides/division-resurgence-endgame-tips/). Some Dark Zone missions pay Tactical Augmentations too: patch [1.1.2.2](/patch-notes/patch-1-1-2-2/) fixed the Shotgun Tactical Augmentation reward for the "Ringleaders" mission.
 
+Weekly quests can ask for Dark Zone PvE as well. [PYM GameCat's December list](https://youtu.be/tG69ELqvxpA?t=735) had two: leave by helicopter (10 Weekly Quest Points a step) and extract three pieces of equipment by helicopter (6 a step), three steps each. At 150 points the list pays a purple skill mod reward.
+
 ---
 
 ## PvP: What You'll Run Into
 
-Everything in this section is TikTokAndy's experience from his Rogue runs in late September and October, not our testing.
+From TikTokAndy's Rogue runs in late September and October:
 
 - **Bulwark is the wall.** "Toxic pharma versus bulwark, and bulwark usually comes out on top," is how he sums up the Dark Zone. A properly built Bulwark, he says, is close to unkillable without focus fire.
 - **Tactical Pharma melts people,** even from the floor below them. Our [Tactical Pharma Season 2 build](/builds/tactical-pharma-season-2-build-ggreborn/) page (GGReborn's build) includes TikTokAndy's variant and his Dark Zone take.
@@ -231,6 +249,9 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 
 ## Sources
 
+- In-game, two Dark Zone PvE solo runs: [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA) (the map at 0:10, the Enemy Leaders at 1:20 to 7:42 and 13:42 to 18:58, the extraction timers at 9:43 to 11:50, the weekly quests at 12:15, the landmark timer at 15:12, the ride home at 19:37)
+- [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk?t=470) (Targeted Loot in the Dark Zone PvE lobby at 7:50 to 8:05)
+- [AgentHuntzman: Build Your Agent the Right Way, Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8?t=175) (Targeted Loot at 2:55 to 3:15)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=450s) (the SHD Special Operation's Daily Target and Landmarks tabs at 7:30 to 7:40)
 - [AgentHuntzman: The Dark Zone Explained, The Ultimate PvE Guide (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=ULxlEkIjGog) (Dark Zone PvE at 1:37, the landmark list and Q Building's card at 1:12 to 1:17, exotic mod odds and the vendor cache at 8:03 to 8:48, the extraction zone text at 8:45, the Q Building clear at 8:34)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=1664s) (the Dark Zone run from 27:44: the landmark labels and waves, the Enemy Leader at 30:06 to 30:36 and its cache timer, the 47th Street extraction at 34:04)

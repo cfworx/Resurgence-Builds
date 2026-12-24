@@ -1547,6 +1547,22 @@
   "small": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-480.webp",
   "thumb": "/images/guides/division-resurgence-dark-zone-guide-base-of-operations-map-thumb.webp"
  },
+ "/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones-548.webp": {
+  "width": 548,
+  "height": 748,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones-480.webp"
+   ],
+   [
+    548,
+    "/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones-548.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones-thumb.webp"
+ },
  "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-720.webp": {
   "width": 720,
   "height": 790,
@@ -1562,6 +1578,26 @@
   ],
   "small": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-480.webp",
   "thumb": "/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card-thumb.webp"
+ },
+ "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-1032.webp": {
+  "width": 1032,
+  "height": 818,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-800.webp"
+   ],
+   [
+    1032,
+    "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-1032.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-480.webp",
+  "thumb": "/images/guides/division-resurgence-dark-zone-pve-targeted-loot-skill-mod-sets-thumb.webp"
  },
  "/images/guides/division-resurgence-deadlock-level-20-weapon-attributes-565.webp": {
   "width": 565,
@@ -1921,6 +1957,26 @@
   ],
   "small": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-480.webp",
   "thumb": "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-thumb.webp"
+ },
+ "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-810.webp": {
+  "width": 810,
+  "height": 640,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-800.webp"
+   ],
+   [
+    810,
+    "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-810.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-480.webp",
+  "thumb": "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-thumb.webp"
  },
  "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp": {
   "width": 1200,
