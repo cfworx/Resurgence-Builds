@@ -115,7 +115,7 @@ loadout:
 ---
 **GGReborn opened every card of his Demolitionist on December 10, nine days after Winter Blossom raised the class's skill damage: four pieces of Jackpot, two of Mechanical Expert, Field Mortar on the launcher, Collateral Damage at 4800% Engineering, and a solo Heroic Chinatown Rescue with three modifiers on, finished in 06:53.**
 
-Build by **[GGReborn](/creators/ggreborn/)**. His video has no commentary: it opens the loadout, the three skills, the OS Protocol, both guns, all six gear pieces, the nine skill mods and the Attributes screen, then runs the mission. So this page is what those screens show, checked against the game's Build-Making Database. Two days earlier he ran the same skills, guns and OS Protocol with Fire Cycle in place of Mechanical Expert; that version is [further down](#his-december-8-version-fire-cycle).
+Build by **[GGReborn](/creators/ggreborn/)**. The December 10 video has no commentary: it opens the loadout, the three skills, the OS Protocol, both guns, all six gear pieces, the nine skill mods and the Attributes screen, then runs the mission. Its numbers here are the ones on those screens, checked against the game's Build-Making Database. Two days earlier he ran the same skills, guns and OS Protocol with Fire Cycle in place of Mechanical Expert; that version is [further down](#his-december-8-version-fire-cycle).
 
 ## Why This One, Why Now
 
@@ -128,6 +128,49 @@ On December 1 the [Winter Blossom patch](/patch-notes/winter-blossom-update/) ra
 | Explosive Seeker Mine | 2,281 | 6,845 | +200% |
 
 HE Munitions' Cluster Grenades also went from 15% to 40% of base grenade damage. Those are the three skills on his bar, and his skill cards carry the new numbers: Base Damage 3,546 on the launcher, 1,048 on the turret and 6,845 on the mine.
+
+## Damage or Duration: GGReborn's Two Setups
+
+**For bigger hits, add two Fire Cycle to the four Jackpot. To keep the Artillery Turret out longer, add two Mechanical Expert.** GGReborn compares both in a [spoken guide](https://youtu.be/pwpeBjd0NOk) (YouTube, December 2026):
+
+| | Damage | Duration |
+|---|---|---|
+| Sets | 4 Jackpot, 2 Fire Cycle | 4 Jackpot, 2 Mechanical Expert |
+| Talents | Glass Cannon on the body armor | Deep Focus II on the body armor, Brainstorm II on the backpack |
+| M32A1 Grenade Launcher | [Airburst](/database/skill-mod-combos/#airburst) | Field Mortar |
+| Artillery Turret | Cooling System | Cooling System |
+| Explosive Seeker Mine | Cooling Device or [Applied Demolitions](/database/skill-mod-combos/applied-demolitions/) | Area Denial |
+| OS Protocol | Rampart | Pressing Matter, for its Skill Cooldown Recovery |
+| Rolls | Skill Critical Chance, Skill Critical Damage, Skill Multi-Shot Chance | The same three, plus Skill Duration on some pieces |
+
+The December 10 loadout is the duration setup with three differences: Deep Focus is rank I, the mine runs Cooling Device and the OS Protocol is Collateral Damage.
+
+In the spoken guide GGReborn wears the damage setup, at 26.26k Power Score, 2.19k Engineering and a sheet DPS between 1.04m and 1.24m. It's close to the [Rampart variant](#his-rampart-vs-collateral-damage-variant) further down: Airburst replaces Concentrated Fire, and Fire Cycle sits on the backpack and holster, as on [December 8](#his-december-8-version-fire-cycle).
+
+![GGReborn's damage setup in The Division Resurgence: gold, purple and gold skill mods on the launcher, a level 50 Rampart, four Jackpot pieces, Fire Cycle on two](/images/builds/division-resurgence-demolitionist-damage-setup-rampart-airburst-loadout-screen.webp "The damage setup: Jackpot on four pieces, Fire Cycle on the backpack and holster. Frame from GGReborn's video.")
+
+The damage parts, from the cards in the video:
+
+- **Airburst** (two gold, one purple): a launcher hit grants +12% Skill Critical Damage until the next launcher hit.
+- **Rampart** at level 50: +36.00% Skill Critical Chance. While you stand still it also stacks +5% Damage, up to 6 times, and moving resets the stacks.
+- **Glass Cannon:** +20% Damage at rank I and +28% at rank II, both for -10% Damage Reduction.
+- **Applied Demolitions:** a mine hit grants +3.20% Skill Critical Damage for 20 seconds, up to 3 stacks.
+
+No Rampart yet? GGReborn's other option is the blue **[Brains Over Brawn](/database/os-protocols/brains-over-brawn/)**, which gives +21.60% Skill Critical Chance at level 50.
+
+### What to Farm First
+
+Start with purple skill mods and leave the gold ones for later, GGReborn says. Where each part comes from:
+
+- **Purple skill mods:** pick one set as Targeted Loot in [Dark Zone PvE](/guides/how-to-farm-purple-gold-mods/#skill-mods-dark-zone-pve-with-targeted-loot). It's no guarantee, GGReborn warns, so plan for more than one run.
+- **Gear:** target the slot you're missing in the Main Mission Playlist, on the highest difficulty you clear comfortably.
+- **Rolls and mods:** fill the stat you're short on. Once Skill Critical Chance is high enough, the next slots go to Skill Critical Damage or Skill Multi-Shot Chance.
+- **Gold skill mods:** the Heroic Enemy Leader and the Heroic Q Building in the Dark Zone are GGReborn's two spots.
+
+GGReborn rates four more sets worth farming:
+
+- **Launcher:** [Concentrated Fire](/database/skill-mod-combos/#concentrated-fire). Five hits in 3 seconds grant +14.40% Skill Intensity for 15 seconds.
+- **Turret:** [Area Suppression](/database/skill-mod-combos/#area-suppression) (up to +10% Skill Critical Damage), [Optimized](/database/skill-mod-combos/#optimized) (+8% Rate of Fire, up to 6 seconds longer) or [Frag Grenades](/database/skill-mod-combos/#frag-grenades) (up to +5% Skill Multi-Shot Chance).
 
 ## His Numbers
 
@@ -276,7 +319,7 @@ A day later GGReborn posted a second Legendary Water is Life duo with another De
 
 ## His Rampart vs. Collateral Damage Variant
 
-In another no-commentary build showcase ([Did I Find THE BEST Demolitionist Build?](https://youtu.be/HXw72y6Fqp8)), GGReborn opens a separate four-piece Jackpot and two-piece Fire Cycle setup built around **Glass Cannon** and **Minion Training II**, then swaps between two level 50 OS Protocols on the stat screen: **[Rampart](/database/os-protocols/rampart/)** (+36.00% Skill Critical Chance, Power Score 2,467) and **[Collateral Damage](/database/os-protocols/collateral-damage/)** (+45.00% Engineering and 4800% Engineering blast, Power Score 3,367).
+In another build video without commentary ([Did I Find THE BEST Demolitionist Build?](https://youtu.be/HXw72y6Fqp8)), GGReborn opens a separate four-piece Jackpot and two-piece Fire Cycle setup built around **Glass Cannon** and **Minion Training II**, then swaps between two level 50 OS Protocols on the stat screen: **[Rampart](/database/os-protocols/rampart/)** (+36.00% Skill Critical Chance, Power Score 2,467) and **[Collateral Damage](/database/os-protocols/collateral-damage/)** (+45.00% Engineering and 4800% Engineering blast, Power Score 3,367).
 
 It carries the same two level 50 T2 guns as his December 10 setup (Lightweight M4 with In Sync and Revitalize at TAM 4/5; First Wave Vector 45 ACP with [Torrential Downpour](/database/weapon-talents/torrential-downpour/) II for +31.50% Engineering for 12 seconds and Rapid Charge at TAM 3/5) and the same **Cooling System** 3/3 and **Cooling Device** 3/3 combos on the Artillery Turret and Explosive Seeker Mine, while swapping the M32A1 Grenade Launcher to **Concentrated Fire** 3/3 (+14.40% Skill Intensity for 15 seconds after 5 launcher hits in 3 seconds).
 
@@ -330,7 +373,7 @@ ALMERDA's stat sheet in his run reads **27.40k Power Score**, **2.02k Engineerin
 - **No First Wave Vector 45 ACP:** the Modified USC, MP40, AUG A3 Para XS, MPX and the plain Vector 45 ACP all roll Torrential Downpour and Rapid Charge. So do the Police M4, Enhanced ACR-E and Mk16 if you'd rather carry an assault rifle, and the PKM and UMAX100 among LMGs.
 - **A Tier 2 chest:** Ops Armor is the Tier 2 Mechanical Expert body armor, and it rolls Deep Focus too. The Tier 2 Mechanical Expert gloves are the "Neptune" Protection Gloves he already wears; the Tier 1 pair is the "Digits" Finger Stabilizer.
 - **Brainstorm on a Jackpot backpack:** the Mountain Hiking Pack (T2) and the Demeter Quick-Stash (T0) roll it. The Tier 1 Jackpot backpack, the Ziba Low Profile Pack, can't.
-- **Fire Cycle instead of Mechanical Expert:** his December 8 version above. It's Tier 2 only; until an AMP24 or a Jaivardhan Thigh Rig drops with it, two pieces of [Boom-Shakalaka](/database/gear-set-effects/boom-shakalaka/) give -6.0% Skill Cooldown Recovery, and that set starts at Tier 0: the RUSH72 Backpack and the Armorer's Security Holster roll it.
+- **Fire Cycle instead of Mechanical Expert:** his December 8 version above. It's Tier 2 only; until an AMP24 or a Jaivardhan Thigh Rig drops with it, two pieces of [Boom-Shakalaka](/database/gear-set-effects/boom-shakalaka/) give -6.0% Skill Cooldown Recovery, and that set starts at Tier 0: the RUSH72 Backpack and the Armorer's Security Holster roll it. GGReborn names it for cooldown too, and prefers Mechanical Expert for duration ([1:34](https://youtu.be/pwpeBjd0NOk?t=94)).
 - **Want more radius:** our own [Noise Complaint](/builds/noise-complaint-skill-radius-demolitionist-build/) stacks both Skill Radius sets on the same skills.
 
 The Open in Build Planner button at the top loads his December 10 gear, sets, talents and rolls into the [Build Planner](/builder/).
@@ -339,6 +382,7 @@ The Open in Build Planner button at the top loads his December 10 gear, sets, ta
 
 - [ALMERDA: BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0 (YouTube)](https://youtu.be/zJfuz5jUvUE?t=780), the Pressing Matter variant: Take The Castle Elite Mission Challenge lobby at [0:05](https://youtu.be/zJfuz5jUvUE?t=5), loadout overview at [13:00](https://youtu.be/zJfuz5jUvUE?t=780), Attributes panel from [13:05](https://youtu.be/zJfuz5jUvUE?t=785) to [13:15](https://youtu.be/zJfuz5jUvUE?t=795), Field Mortar at [13:25](https://youtu.be/zJfuz5jUvUE?t=805), Area Denial at [13:40](https://youtu.be/zJfuz5jUvUE?t=820), Pressing Matter at [13:50](https://youtu.be/zJfuz5jUvUE?t=830), weapons at [13:55](https://youtu.be/zJfuz5jUvUE?t=835) and [14:05](https://youtu.be/zJfuz5jUvUE?t=845), and gear pieces from [14:20](https://youtu.be/zJfuz5jUvUE?t=860) to [14:45](https://youtu.be/zJfuz5jUvUE?t=885).
 - [GGReborn: Did I Find THE BEST Demolitionist Build? (YouTube)](https://youtu.be/HXw72y6Fqp8), the Rampart vs. Collateral Damage variant: Rampart card at [0:40](https://youtu.be/HXw72y6Fqp8?t=40), Collateral Damage at [0:45](https://youtu.be/HXw72y6Fqp8?t=45), weapons from [2:25](https://youtu.be/HXw72y6Fqp8?t=145), Torrential Downpour II at [3:05](https://youtu.be/HXw72y6Fqp8?t=185), Minion Training II on the AMP24 at [4:25](https://youtu.be/HXw72y6Fqp8?t=265), and the two stat screens at [5:45](https://youtu.be/HXw72y6Fqp8?t=345) and [6:05](https://youtu.be/HXw72y6Fqp8?t=365).
+- [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide! (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk), the damage and duration setups: sets at [0:52](https://youtu.be/pwpeBjd0NOk?t=52), skill mods from [2:42](https://youtu.be/pwpeBjd0NOk?t=162), OS Protocols from [6:35](https://youtu.be/pwpeBjd0NOk?t=395), farming from [7:41](https://youtu.be/pwpeBjd0NOk?t=461), gold skill mods at [10:01](https://youtu.be/pwpeBjd0NOk?t=601) and the duration setup at [10:52](https://youtu.be/pwpeBjd0NOk?t=652).
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), read frame by frame from the video file. Loadout at 0:05, skills at 0:10 to 0:50, the OS Protocol at 0:58, the M4 at 1:02 and the Vector at 1:20, gear at 1:40 to 3:10, skill mods at 3:12 to 3:33, Attributes at 3:38, the Playlist lobby at 3:54 and the end screen at 11:10.
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), the Fire Cycle version: loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
 - [GGReborn: DEMOLITIONIST Duo Legendary (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=GPaqzlyVOyk), the second Water is Life run: his HUD at 2:01 and the end screen at 11:31.
