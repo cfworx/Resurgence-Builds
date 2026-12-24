@@ -4,15 +4,15 @@ category: "General"
 publishDate: 2026-12-23
 lastUpdated: 2026-12-23T16:30:00Z
 tags: ["skill mod combos", "skill mods", "builds", "loadouts", "Winter Blossom"]
-description: "The skill mod combos on our 25 named Division Resurgence build sheets across all 90 database sets, by class, 3/3 threshold and gold-piece scaling."
+description: "Skill mod combos ranked by how many of our Division Resurgence builds run them: all 90 sets by class, 3/3 thresholds and gold-piece scaling."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-best-skill-mod-combos-ship-deck-skill-1200.webp"
 imageAlt: "Division Resurgence agent crouched in cover on a rain-slicked ship deck while purple gas drifts over the walkway and a red circle marks the deck below"
 shareTitle: "Which skill mod combos our 26 builds run"
-shareText: "We counted 75 skill mod slots across 25 named Division Resurgence build sheets against all 90 combos. Optimized Armor leads with 6, Field Supplies sits second with 5."
+shareText: "We counted 78 skill mod slots across 26 Division Resurgence build sheets against all 90 combos. Optimized Armor leads with 6, Field Supplies sits second with 5."
 faqs:
   - question: "What is the best skill mod combo in Division Resurgence?"
-    answer: "By build-sheet count across the 25 loadouts on this site that name skill mod combos, Optimized Armor (Vanguard Smart Cover) leads with 6 sheets, followed by Field Supplies (Vanguard Scanning Pulse) at 5 and Combat Enhancer (Tech Operator Mender Drone) at 4. Because every combo is locked to one specialization and one skill, the real answer depends on your class: Anchored leads Bulwark (3), Chemical Recharge leads Field Medic (3), Combat Enhancer leads Tech Operator (4), and Field Mortar leads Demolitionist (2)."
+    answer: "By build-sheet count across the 26 loadouts on this site, Optimized Armor (Vanguard Smart Cover) leads with 6 sheets, followed by Field Supplies (Vanguard Scanning Pulse) at 5 and Combat Enhancer (Tech Operator Mender Drone) at 4. Because every combo is locked to one specialization and one skill, the real answer depends on your class: Anchored leads Bulwark (3), Chemical Recharge, Enhanced Formula and Hereafter Resilience tie for Field Medic (3 each), Combat Enhancer leads Tech Operator (4), and Field Mortar leads Demolitionist (2)."
   - question: "Should I run a 3/3 skill mod combo or mix pieces for better stats?"
     answer: "Run 3/3. Two matching mods only grant a passive stat bump (such as +4.0% to +8.0% Reload Speed or +2.0% to +4.0% Damage Reduction), while the third matching mod activates the actual skill mechanic: bullet refunds, taunts, cooldown cuts, duration extensions or bonus Engineering damage."
   - question: "Do gold skill mods actually increase 3-piece combo bonuses?"
@@ -23,33 +23,33 @@ faqs:
     answer: "Dark Zone daily quests reward skill mods since Season 2 Phase 2, Field Proficiency Caches hold 1 yellow (High-End) skill mod since Winter Blossom, and each of the 10 specialization focuses has a Sealed Cache on Ubisoft's official drop-rate table (2% S-tier High-End, 10% A-tier Superior, 0.07% per specific High-End piece, with 50-pull S pity and 10-pull A pity). Spares dismantle for 15, 75 or 750 Dark Zone Credits for blue, purple or yellow pieces."
 ---
 
-This count tracks the skill mod combos listed on this site's 26 build sheets against all 90 combos in the in-game Build-Making Database (18 per specialization).
+As of December 23, 2026, the 26 build sheets on this site fill 78 skill mod slots with 46 of the 90 combos in the in-game Build-Making Database (18 per specialization).
 
 > [!INFO] The short version
-> - **Most-used combos overall (25 named build sheets):** [Optimized Armor](/database/skill-mod-combos/#optimized-armor) leads at 6 sheets, ahead of [Field Supplies](/database/skill-mod-combos/#field-supplies) (5) and [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4).
-> - **Top pick per class:** Vanguard: [Optimized Armor](/database/skill-mod-combos/#optimized-armor) (6); Tech Operator: [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4); Bulwark: [Anchored](/database/skill-mod-combos/#anchored) (3); Field Medic: [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge) (3); Demolitionist: [Field Mortar](/database/skill-mod-combos/field-mortar/) (2).
+> - **Most-used combos overall (26 build sheets):** [Optimized Armor](/database/skill-mod-combos/#optimized-armor) leads at 6 sheets, ahead of [Field Supplies](/database/skill-mod-combos/#field-supplies) (5) and [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4).
+> - **Top pick per class:** Vanguard: [Optimized Armor](/database/skill-mod-combos/#optimized-armor) (6); Tech Operator: [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4); Bulwark: [Anchored](/database/skill-mod-combos/#anchored) (3); Field Medic: [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge), [Enhanced Formula](/database/skill-mod-combos/enhanced-formula/) and [Hereafter Resilience](/database/skill-mod-combos/#hereafter-resilience) (3 each); Demolitionist: [Field Mortar](/database/skill-mod-combos/field-mortar/) (2).
 > - **Most common 3-skill setup:** [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) + [Hazardous Area](/database/skill-mod-combos/hazardous-area/) + [Teamfight](/database/skill-mod-combos/#teamfight) repeats across 3 Tech Operator Aegis builds.
-> - **Coverage split:** Exactly half the database (45 of 90 combos) appears on at least one build sheet, while 45 sit at zero sheets.
+> - **Coverage split:** 46 of the 90 combos appear on at least one build sheet, 44 on none.
 
 ## Most-used skill mod combos
 
-All 90 combo names, 2-piece stat ranges and base (lowest-tier) 3-piece effects come from the in-game Build-Making Database, with Season 2 Phase 1 and Winter Blossom patch adjustments noted where Ubisoft changed an effect. Seventeen combos appear on two or more build sheets; another 28 appear once each.
+All 90 combo names, 2-piece stat ranges and base (lowest-tier) 3-piece effects come from the in-game Build-Making Database, with Season 2 Phase 1 and Winter Blossom patch adjustments noted where Ubisoft changed an effect. Seventeen combos appear on two or more build sheets; another 29 appear once each.
 
-| Skill Mod Combo | Class / Skill | Sheets (of 25) | 2-Piece Range | Base 3-Piece Effect |
+| Skill Mod Combo | Class / Skill | Sheets (of 26) | 2-Piece Range | Base 3-Piece Effect |
 |---|---|---|---|---|
 | [Optimized Armor](/database/skill-mod-combos/#optimized-armor) | Vanguard / Smart Cover | **6** | Reload Speed +4.0% to +8.0% | Behind Smart Cover: +3.20% Damage Reduction; hits have 4.80% chance to restore 1 bullet |
 | [Field Supplies](/database/skill-mod-combos/#field-supplies) | Vanguard / Scanning Pulse | **5** | Reload Speed +4.0% to +8.0% | Kills or assists on scanned enemies restore 6% lost Health and refill 6.40% Magazine |
 | [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) | Tech Operator / Mender Drone | **4** | Engineering +3.0% to +6.0% | Mender Drone healing grants bonus damage equal to 6.60% Engineering for 20s (up to 3 stacks) |
 | [Anchored](/database/skill-mod-combos/#anchored) | Bulwark / Breach Combo | **3** | Weapon Damage +2.0% to +4.0% | Breach Combo hits restore Shield Health and Health equal to 4.20% Max Health |
 | [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge) | Field Medic / Chemical Trap | **3** | Damage Reduction +2.0% to +4.0% | Applying Corrosive with Chemical Trap has 50% chance to restore 4 Signature Ability Charge (0.50s CD) |
+| [Enhanced Formula](/database/skill-mod-combos/enhanced-formula/) | Field Medic / Oxidizing Swarm | **3** | Skill Critical Damage +4.0% to +8.0% | Hits inflict -12% Damage for 20s; killing an affected enemy within 20m restores 8% Missing Health for 20s |
 | [Hazardous Area](/database/skill-mod-combos/hazardous-area/) | Tech Operator / Defender Drone | **3** | Engineering +3.0% to +6.0% | Defender Drone deals damage to enemies inside its radius every second |
+| [Hereafter Resilience](/database/skill-mod-combos/#hereafter-resilience) | Field Medic / Oxidizing Hive | **3** | Skill Intensity +2.0% to +4.0% | Deploy trades 25% current Health for 35.00% Max Health Extra Health and +5% Armor (20s); backpack mode fires Micro Corrosive Drones within 15m every 1.60s |
 | [Teamfight](/database/skill-mod-combos/#teamfight) | Tech Operator / First-Aid Firefly | **3** | Engineering +3.0% to +6.0% | Hits deal bonus damage equal to 80% Engineering for 8s after deploy, shared with targeted ally |
 | [Ammo Refill](/database/skill-mod-combos/#ammo-refill) | Vanguard / Tactical Link | **2** | Reload Speed +4.0% to +8.0% | First 6s of Tactical Link: 7% chance per shot to recover 4 ammo; kills reset duration |
 | [Bugle Call](/database/skill-mod-combos/bugle-call/) | Vanguard / Tactical Link | **2** | Damage Reduction +2.0% to +4.0% | Deploying Tactical Link grants +14.40% Rate of Fire, Damage Reduction and Movement Speed for 15s |
 | [Commando](/database/skill-mod-combos/commando/) | Vanguard / Tactical Link | **2** | Armor +4.7% to +9.3% | Kills or assists during Tactical Link grant +10.20% Weapon Critical Hit Chance for 10s |
-| [Enhanced Formula](/database/skill-mod-combos/enhanced-formula/) | Field Medic / Oxidizing Swarm | **2** | Skill Critical Damage +4.0% to +8.0% | Hits inflict -12% Damage for 20s; killing an affected enemy within 20m restores 8% Missing Health for 20s |
 | [Field Mortar](/database/skill-mod-combos/field-mortar/) | Demolitionist / M32A1 Grenade Launcher | **2** | Armor +4.7% to +9.3% | +9.60% Weapon Damage to hit enemies for 20s and +2s Artillery Turret duration |
-| [Hereafter Resilience](/database/skill-mod-combos/#hereafter-resilience) | Field Medic / Oxidizing Hive | **2** | Skill Intensity +2.0% to +4.0% | Deploy trades 25% current Health for 35.00% Max Health Extra Health and +5% Armor (20s); backpack mode fires Micro Corrosive Drones within 15m every 1.60s |
 | [Last Moment](/database/skill-mod-combos/#last-moment) | Bulwark / Phalanx Shield | **2** | Skill Health +4.0% to +8.0% | Reaching 10% Phalanx Shield Health restores 15% Max Shield Health (30s CD) |
 | [Provocateur](/database/skill-mod-combos/#provocateur) | Bulwark / Phalanx Shield | **2** | Weapon Damage +2.0% to +4.0% | Deploying Phalanx Shield makes enemies within 20m focus you; +3.20% Damage Reduction per targeting enemy for 10s (up to 5 stacks, 20s CD) |
 | [Reciprocal Charge](/database/skill-mod-combos/#reciprocal-charge) | Bulwark / Shockwave Spike Mk.3 | **2** | Max Health +4.0% to +8.0% | Below 50% Health: hits restore 0.80% Max Health; above 50% Health: +12% Weapon Critical Hit Damage |
@@ -61,13 +61,13 @@ Two patch changes touch combos in this list. For [Teamfight](/database/skill-mod
 
 Every specialization has 18 combos in the database: Vanguard, Bulwark and Demolitionist each split 18 combos across 3 skills (6 combos per skill), while Field Medic and Tech Operator split 18 combos across 6 skills (3 combos per skill).
 
-| Specialization | Named sheets | Combos used (of 18) | Most-used combo(s) |
+| Specialization | Sheets | Combos used (of 18) | Most-used combo(s) |
 |---|---|---|---|
-| Vanguard | 8 of 8 | 11 | [Optimized Armor](/database/skill-mod-combos/#optimized-armor) (6), [Field Supplies](/database/skill-mod-combos/#field-supplies) (5) |
-| Tech Operator | 5 of 5 | 8 | [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4), [Hazardous Area](/database/skill-mod-combos/hazardous-area/) (3), [Teamfight](/database/skill-mod-combos/#teamfight) (3) |
-| Field Medic | 4 of 5 | 8 | [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge) (3), [Enhanced Formula](/database/skill-mod-combos/enhanced-formula/) (2), [Hereafter Resilience](/database/skill-mod-combos/#hereafter-resilience) (2) |
-| Bulwark | 4 of 4 | 7 | [Anchored](/database/skill-mod-combos/#anchored) (3), [Last Moment](/database/skill-mod-combos/#last-moment) (2), [Provocateur](/database/skill-mod-combos/#provocateur) (2), [Reciprocal Charge](/database/skill-mod-combos/#reciprocal-charge) (2) |
-| Demolitionist | 4 of 4 | 11 | [Field Mortar](/database/skill-mod-combos/field-mortar/) (2); 10 other combos at 1 each |
+| Vanguard | 8 | 11 | [Optimized Armor](/database/skill-mod-combos/#optimized-armor) (6), [Field Supplies](/database/skill-mod-combos/#field-supplies) (5) |
+| Tech Operator | 5 | 8 | [Combat Enhancer](/database/skill-mod-combos/#combat-enhancer) (4), [Hazardous Area](/database/skill-mod-combos/hazardous-area/) (3), [Teamfight](/database/skill-mod-combos/#teamfight) (3) |
+| Field Medic | 5 | 9 | [Chemical Recharge](/database/skill-mod-combos/#chemical-recharge) (3), [Enhanced Formula](/database/skill-mod-combos/enhanced-formula/) (3), [Hereafter Resilience](/database/skill-mod-combos/#hereafter-resilience) (3) |
+| Bulwark | 4 | 7 | [Anchored](/database/skill-mod-combos/#anchored) (3), [Last Moment](/database/skill-mod-combos/#last-moment) (2), [Provocateur](/database/skill-mod-combos/#provocateur) (2), [Reciprocal Charge](/database/skill-mod-combos/#reciprocal-charge) (2) |
+| Demolitionist | 4 | 11 | [Field Mortar](/database/skill-mod-combos/field-mortar/) (2); 10 other combos at 1 each |
 
 ### Vanguard (8 sheets: 11 of 18 combos used)
 
@@ -83,9 +83,11 @@ Tech Operator has the sharpest consensus on the site. Four of the five Tech Oper
 
 The fourth Aegis build, [TikTokAndy's Aegis Team Healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/), keeps **Combat Enhancer** and swaps the other two slots to [Magnetic Recharge](/database/skill-mod-combos/#magnetic-recharge) and [Reinforced Support](/database/skill-mod-combos/#reinforced-support) for team healing and faster Signature Ability uptime. The lone Offensive Operations build, our [Jackpot Striker Drone](/builds/jackpot-striker-drone-tech-operator-build/), runs [Thermite Charge](/database/skill-mod-combos/#thermite-charge), [Stabilized Flight](/database/skill-mod-combos/#stabilized-flight) and [Optimized Targeting](/database/skill-mod-combos/optimized-targeting/).
 
-### Field Medic (4 named sheets of 5: 8 of 18 combos used)
+### Field Medic (5 sheets: 9 of 18 combos used)
 
-Three of the four named Field Medic sheets play Tactical Pharma, and all three slot **Chemical Recharge** on Chemical Trap to feed Signature Ability charge off Corrosive stacks. [RogueMadras's Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) and [GGReborn's Season 2 Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) share the exact triplet **Chemical Recharge + Hereafter Resilience + Enhanced Formula**, while our [Malpractice Tactical Pharma](/builds/malpractice-no-heal-tactical-pharma-support-build/) pairs **Chemical Recharge** with [Generative Formula](/database/skill-mod-combos/#generative-formula) and [Augmented Range](/database/skill-mod-combos/#augmented-range) for long-range debuffing and faster Swarm cycling.
+Four of the five Field Medic sheets play Tactical Pharma, and three of them slot **Chemical Recharge** on Chemical Trap to feed Signature Ability charge off Corrosive stacks. [RogueMadras's Tactical Pharma](/builds/tactical-pharma-800k-dps-rank-1-global-build/) and [GGReborn's Season 2 Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) share the exact triplet **Chemical Recharge + Hereafter Resilience + Enhanced Formula**, while our [Malpractice Tactical Pharma](/builds/malpractice-no-heal-tactical-pharma-support-build/) pairs **Chemical Recharge** with [Generative Formula](/database/skill-mod-combos/#generative-formula) and [Augmented Range](/database/skill-mod-combos/#augmented-range) for long-range debuffing and faster Swarm cycling.
+
+[PYM GameCat's Jackpot Crit build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) keeps Hereafter Resilience and Enhanced Formula and puts [Fly Trap](/database/skill-mod-combos/#fly-trap) on the trap. With three gold pieces each hit on an enemy inside it applies 4 stacks of Corrosive, each headshot 12 ([1:52](https://youtu.be/CdNpjzdaO3U?t=112)).
 
 The sole Combat Medicine sheet, [Nadie's Muscular Nurse](/builds/muscular-nurse-combat-medicine-build-nadie/), runs [Auto Trauma Treatment](/database/skill-mod-combos/#auto-trauma-treatment) (Support Station auto-revive), [Buddy Treatment](/database/skill-mod-combos/#buddy-treatment) (Healing Hive) and [Emergency Measures](/database/skill-mod-combos/#emergency-measures) (Healing Swarm).
 
@@ -106,12 +108,12 @@ Demolitionist spreads wider than any other class: 11 distinct combos fill its 12
 
 ## Repeated full 3-skill combo setups
 
-Across the 25 named build sheets, five complete three-skill pairings appear more than once:
+Across the 26 build sheets, five complete three-skill setups appear more than once:
 
 | 3-Skill Combo Setup | Class | Sheets | Builds |
 |---|---|---|---|
 | Combat Enhancer + Hazardous Area + Teamfight | Tech Operator | **3** | LtFoe's Double Agent, Tampishach's Tech Aegis, Demø2x's Triple Threat Aegis |
-| Optimized Armor + Field Supplies + Tactical Loop | Vanguard | **2** | GGReborn's Team or Solo Double Barrel, GGReborn's Four-Shell Double Barrel |
+| Optimized Armor + Field Supplies + Tactical Loop | Vanguard | **2** | GGReborn's Team or Solo Double Barrel (team setup), GGReborn's Four-Shell Double Barrel |
 | Optimized Armor + Field Supplies + Ammo Refill | Vanguard | **2** | TikTokAndy's Lightweight M4 Commando, TikTokAndy's Misdirection Double Barrel |
 | Chemical Recharge + Hereafter Resilience + Enhanced Formula | Field Medic | **2** | RogueMadras's Tactical Pharma, GGReborn's Season 2 Tactical Pharma |
 | Anchored + Last Moment + Reciprocal Charge | Bulwark | **2** | Banjru's Bulwark Juggernaut, Nadie's Involuntary Nap Time |
@@ -124,16 +126,18 @@ Every combat skill and signature ability holds three skill mod slots: **Firmware
 
 | Pieces in a 3/3 set | Observed scaling vs. base database card | Creator screen examples |
 |---|---|---|
-| 0 gold, 3 purple | 1.0x (matches base card and bottom of 2pc range) | GGReborn's Optimized Armor, Field Supplies and Cooling System; TikTokAndy's Provocateur and Anchored; Banjru's Last Moment and Anchored (all with 5 upgrades on each purple piece) |
+| 0 gold, 3 purple | 1.0x (matches base card and bottom of 2pc range) | GGReborn's Optimized Armor, Field Supplies and Cooling System; TikTokAndy's Provocateur and Anchored; Banjru's Last Moment and Anchored (all with 5 upgrades on each purple piece); the [Cooling Device](https://youtu.be/pwpeBjd0NOk?t=325) in GGReborn's farming guide (10% cooldown cut, +4.0% Skill Health) |
 | 1 gold, 2 purple | About 1.5x (middle of 2pc range) | GGReborn's Optimized Armor (+4.80% DR vs. +3.20%, +6.0% Reload Speed) and Cooling Device (15% cooldown cut vs. 10%, +6.0% Skill Health), each lifted by one un-upgraded gold piece |
-| 2 gold, 1 purple | About 2.0x (top of 2pc range) | TikTokAndy's Camp Fire (+28% Armor vs. +14%, +6.4% Skill Duration); GGReborn's Field Mortar (+19.20% Weapon Damage and +4s Turret vs. +9.60% and +2s, +9.3% Armor); Demø2x's Combat Enhancer (13.10% Engineering vs. 6.60%, +6.0% Engineering); GGReborn's Oct 31 Tactical Loop (16 stacks vs. 8) |
-| 3 gold, 0 purple | About 2.5x (top of 2pc range) | Demø2x's Teamfight (200% Engineering vs. 80%) and Oct 14 Striker Drone sets (Thermite Charge 12.40% vs. 5%, Stabilized Flight +15% vs. +6%, Optimized Targeting +27.20% vs. +10.80%); GGReborn's Nov 16 Tactical Loop (22 stacks vs. 8); Banjru's Reciprocal Charge (+8.0% Max Health) |
+| 2 gold, 1 purple | About 2.0x (top of 2pc range) | TikTokAndy's Camp Fire (+28% Armor vs. +14%, +6.4% Skill Duration); GGReborn's Field Mortar (+19.20% Weapon Damage and +4s Turret vs. +9.60% and +2s, +9.3% Armor); Demø2x's Combat Enhancer (13.10% Engineering vs. 6.60%, +6.0% Engineering); GGReborn's Oct 31 Tactical Loop (16 stacks vs. 8) and [Airburst](https://youtu.be/pwpeBjd0NOk?t=160) (+12% Skill Critical Damage vs. +6%, +9.3% Armor) |
+| 3 gold, 0 purple | About 2.5x (top of 2pc range) | Demø2x's Teamfight (200% Engineering vs. 80%) and Oct 14 Striker Drone sets (Thermite Charge 12.40% vs. 5%, Stabilized Flight +15% vs. +6%, Optimized Targeting +27.20% vs. +10.80%); GGReborn's Nov 16 Tactical Loop (22 stacks vs. 8); Banjru's Reciprocal Charge (+8.0% Max Health); PYM GameCat's [Hereafter Resilience](https://youtu.be/CdNpjzdaO3U?t=102) (12.70% Armor vs. 5%, drones every 0.60s vs. 1.60s, +4.0% Skill Intensity) |
+
+Stack counts can climb faster: PYM GameCat's Fly Trap with three gold pieces applies 4 stacks of Corrosive per hit and 12 per headshot, against 1 and 4 on the base card.
 
 Ubisoft has not published the exact tier formula, so check your own tooltip when swapping pieces. Sub-stats still matter too: GGReborn kept purple Software and Chipset pieces in his Optimized Armor set on his November 16 card because their rolled attributes beat his gold drops.
 
 ## The current patch
 
-Fifteen of the 16 Season 2 Phase 2 and Winter Blossom build sheets name their skill mod combos (PYM GameCat's Tactical Pharma is the 16th). Limiting the count to those 15 newer sheets puts **Optimized Armor** alone in first at **6** sheets (every newer Vanguard build), **Field Supplies** second at **4**, and a six-way tie for third at **2** sheets each: **Ammo Refill**, **Anchored**, **Chemical Recharge**, **Combat Enhancer**, **Field Mortar** and **Tactical Loop**.
+On the 16 build sheets from Season 2 Phase 2 and Winter Blossom, **Optimized Armor** is alone in first at **6** (every newer Vanguard build), **Field Supplies** second at **4**, and eight combos tie for third at **2** each: **Ammo Refill**, **Anchored**, **Chemical Recharge**, **Combat Enhancer**, **Enhanced Formula**, **Field Mortar**, **Hereafter Resilience** and **Tactical Loop**.
 
 Every set comes in High-End and Superior, while 21 sets (one per skill) also drop in Specialized (blue).
 
@@ -143,6 +147,6 @@ For where to farm skill mods, Dark Zone daily quests pay skill mods since Season
 
 - In-game Build-Making Database, Skill Mod Combos section (our screen recording, October 28, 2026): all 90 combo names, specializations, skills, rarities, 2-piece ranges and lowest-tier 3-piece values
 - Ubisoft Help Center, Drop Rates (article 2522) and official patch notes (Season 1 Phase 2, Season 2 Phase 1, Season 2 Phase 2, Winter Blossom December 1, 2026): skill mod cache odds, dismantle credits (15/75/750 DZ Credits), Dark Zone daily rewards, Field Proficiency Cache yellow skill mod, Ammo Refill rework, Teamfight fix and Heavy Weight four-tier preview
-- The 26 builds counted: [all 26 on the builds page](/builds/)
-- Creator skill mod tier readings: [Demø2x: Tech Operator build (YouTube, October 14, 2026)](https://www.youtube.com/watch?v=ufNZIXHoR00), [Demø2x: Triple Threat Aegis (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA&t=655s), [GGReborn: Team or Solo Double Barrel Vanguard (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8), [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U) and Banjru's in-game loadout screenshots (November 25, 2026)
+- The 26 builds counted: [builds page](/builds/)
+- Creator skill mod tier readings: [Demø2x: Tech Operator build (YouTube, October 14, 2026)](https://www.youtube.com/watch?v=ufNZIXHoR00), [Demø2x: Triple Threat Aegis (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA&t=655s), [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8), [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U), [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U?t=102) (1:42 and 1:52), [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide! (YouTube)](https://youtu.be/pwpeBjd0NOk) (2:40 and 5:25) and Banjru's in-game loadout screenshots (November 25, 2026)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://youtu.be/0wAeaFHJepw?t=588) (featured image)
