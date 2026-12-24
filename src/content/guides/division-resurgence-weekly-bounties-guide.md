@@ -151,7 +151,7 @@ The kill paid **4,000 Basic Credits**, twice a regular target's, with 1,080 Spec
 
 These are level 40 numbers. On hossAIN's level 22 board the gear tiles were purple, and his team's Trey kill paid level 23 items.
 
-OS Protocols are what creators farm here. AgentHuntzman said in April that he runs the bounties for blue and purple protocols with a chance of gold. PvEEnjoyer says a day or two of them got him several copies of the purple [Pressing Matter](/builds/demolitionist-glass-cannon-build-pveenjoyer/), and iFozzy names them as the source of the blue [Brains Over Brawn](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/). A gold such as [Pummeling Shield](/builds/muscular-nurse-combat-medicine-build-nadie/) is the Main Target's job, and that gold is a random one, so the one you want can take a while. Every protocol's stats are in our [OS Protocols database](/database/os-protocols/).
+OS Protocols are what creators farm here. AgentHuntzman said in April that he runs the bounties for blue and purple protocols with a chance of gold. PVE Enjoyer says a day or two of them got him several copies of the purple [Pressing Matter](/builds/demolitionist-glass-cannon-build-pveenjoyer/), and LtFoe names them as the source of the blue [Brains Over Brawn](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/). A gold such as [Pummeling Shield](/builds/muscular-nurse-combat-medicine-build-nadie/) is the Main Target's job, and that gold is a random one, so the one you want can take a while. Every protocol's stats are in our [OS Protocols database](/database/os-protocols/).
 
 ## Solo or co-op
 

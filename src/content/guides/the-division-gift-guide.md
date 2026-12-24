@@ -15,7 +15,7 @@ faqs:
   - question: "What is a good gift for someone who plays The Division Resurgence?"
     answer: "A phone controller is the gift they will use most: Ubisoft says the game supports PlayStation 5, Xbox and Backbone controllers, and we play on a GameSir G8 Plus over Bluetooth. For a fan of the world, The World of Tom Clancy's The Division is the lore book that explains the series. For a reader, the novel Broken Dawn is inexpensive and still sold new."
   - question: "Is there official Division Resurgence merchandise?"
-    answer: "Not for Resurgence alone, as of December 11, 2026. The official Ubisoft Gear Shop sells a The Division range with the SHD phoenix crest: a mug, a mouse pad, a beanie, hats, T-shirts, a sweatshirt, hoodies and a hockey jersey. The shop's footer names Snow Commerce as the seller of all its merchandise."
+    answer: "Not for Resurgence alone, as of December 11, 2026. The official Ubisoft Gear Shop sells The Division merchandise with the SHD phoenix crest: a mug, a mouse pad, a beanie, hats, T-shirts, a sweatshirt, hoodies and a hockey jersey. The shop's footer names Snow Commerce as the seller of all its merchandise."
   - question: "Which controller should I buy as a gift if I do not know their phone?"
     answer: "Pick a Bluetooth one, because it does not depend on the phone's charging port. The GameSir G8 Plus is Bluetooth and its maker lists both iPhone and Android. A PS5 or Xbox controller also connects to both by Bluetooth. Plug-in pads such as the Backbone One come in USB-C and Lightning versions, so you need to know the phone."
   - question: "Which Division book makes the best gift?"

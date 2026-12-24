@@ -224,7 +224,7 @@ Fully close and reopen the game. Then check **Event Center → Rewards Claim**. 
 One-use-per-account. If it's been claimed on this Ubisoft account on any character, ever, it's spent.
 
 **"It went to the wrong character."**
-There is no fix. Rewards lock at claim time. Always be on your main first.
+There's no fix. Rewards go to the first character you log into after you claim them, and they can't be moved ([Ubisoft](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2482-how-do-i-claim-rewards-on-a-specific-character/?p=all)). Log into your main first.
 
 **"I never got the item from a past purchase."**
 Different issue. Open the in-game **Support** button, file a ticket with your transaction ID. Ubisoft was actively resolving these through the [Patch 1.2.1](/patch-notes/patch-1-2-1/) rollout.
