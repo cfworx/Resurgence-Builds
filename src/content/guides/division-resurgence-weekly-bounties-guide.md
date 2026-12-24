@@ -22,7 +22,7 @@ faqs:
   - question: "How do I find Weekly Bounty targets?"
     answer: "If a target reads Unknown location, its card lists two open world activities to finish first. On hossAIN's board, Frag Man wanted 2 Supply Runs and 2 Outpost Restorations and Trey 2 Supply Runs and 2 Arms Deal Disruptions. When the second activity was done, a Target Updated banner came up and the target's location and a Hunt button appeared."
   - question: "What do Weekly Bounties reward?"
-    answer: "In PYM GameCat's December runs, a Normal target paid 2,000 Basic Credits and 1,080 Specialization XP on the kill, and the Juggernaut and Frag Man runs added 80 Pass XP, three level 40 Tier 0 items, a green OS Protocol, Algorithm Data and crafting materials. The Main Target is on Hard and paid 4,000 Basic Credits on the kill. The claim on the board is the big one: in AbahKucingT's and Banjru's videos, three Main Target claims paid three different gold OS Protocols (Explosive Round, Surgical Engineering and Explosive Charge), each with 10,000 credits, a gold T1 item and three purple T1 items."
+    answer: "In PYM GameCat's December runs, a Normal target paid 2,000 Basic Credits and 1,080 Specialization XP on the kill, and most kills added three level 40 items, a green OS Protocol, Algorithm Data and crafting materials. The Main Target is on Hard and paid 4,000 Basic Credits on the kill. The claim on the board is the big one: in AbahKucingT's and Banjru's videos, three Main Target claims paid three different gold OS Protocols (Explosive Round, Surgical Engineering and Explosive Charge), each with 10,000 credits, a gold T1 item and three purple T1 items."
   - question: "When do Weekly Bounties reset?"
     answer: "On Sundays, according to AgentHuntzman, and the cards agree: their 'Target resets in' countdowns pointed to five Sundays in a row, from November 29 to December 27, 2026."
   - question: "Can you do Weekly Bounties solo?"
@@ -37,7 +37,7 @@ faqs:
 > - **Where:** the Weekly Bounties tab, next to Map and Missions.
 > - **The loop:** find a target (open world activities can come first), hunt it, then claim its reward on the board. Every kill counts toward the Main Target.
 > - **Main Target:** at 3/3, press Reveal. Stone Cold, Ziegler and Teardown were all on Hard.
-> - **A Normal target paid:** 2,000 Basic Credits and 1,080 Specialization XP on the kill in December. Some kills added 80 Pass XP, three level 40 items, a green OS Protocol and materials, others nothing more.
+> - **A Normal target paid:** 2,000 Basic Credits and 1,080 Specialization XP on the kill in December. Most kills added three level 40 items, a green OS Protocol and materials.
 > - **The Main Target paid:** 4,000 Basic Credits on the kill, and on the claim a gold OS Protocol, 10,000 credits, a gold T1 item and three purple ones.
 > - **Bring:** the damage type the card lists under Enemy Armor Weakness Type. It can change from week to week.
 
@@ -95,6 +95,7 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 | November 29 to December 6 | Ziegler (Main Target) | Spring Blossom Greenhouse | Shredding |
 | November 22 to 29 | Fredrick "Gearhead" Montano | Wall Street Woes | Blast, Piercing |
 | November 22 to 29 | Stone Cold (Main Target) | New York | Piercing |
+| November 8 to 15 | Stone Cold (Main Target) | New York | Piercing, Shredding |
 
 The same target in the same place can change from one week to the next: Gearhead went from Blast and Shredding to Blast and Piercing on December 20, and Ziegler from Shredding alone to Blast and Piercing in two weeks. Read the card again every week before you pick your guns.
 
@@ -137,9 +138,9 @@ After the kill, go back to the board: the Main Target reads ELIMINATED with a **
 
 | Claim | Gold OS Protocol | Gold T1 item | Purple items |
 |---|---|---|---|
-| [Stone Cold](https://youtu.be/v_bv8WO4NUQ?t=346), week to November 29 (AbahKucingT) | [Explosive Round](/database/os-protocols/explosive-round/): Firepower +22.50% | Rifle | T1 body armor, backpack and knee pads |
+| [Stone Cold](https://youtu.be/v_bv8WO4NUQ?t=346), week to November 29 (AbahKucingT) | [Explosive Round](/database/os-protocols/explosive-round/): Firepower +22.50% | RU12SG shotgun | T1 body armor, backpack and knee pads |
 | [Ziegler](https://youtu.be/6XuYKLji07Y?t=216), week to December 6 (AbahKucingT) | [Surgical Engineering](/database/os-protocols/surgical-engineering/): Skill Intensity +15.00% | Rifle | T1 mask, gloves and shotgun, a [Cornered Animal](/database/os-protocols/cornered-animal/) OS Protocol |
-| [Stone Cold](https://youtu.be/kLIQNDeEU18?t=390) (Banjru) | [Explosive Charge](/database/os-protocols/explosive-charge/): Engineering +22.50% | Mask | Three T1 guns, a [Trench Fighter](/database/os-protocols/trench-fighter/) OS Protocol |
+| [Stone Cold](https://youtu.be/kLIQNDeEU18?t=390), week to November 15 (Banjru) | [Explosive Charge](/database/os-protocols/explosive-charge/): Engineering +22.50% | Mask | Three T1 guns, a [Trench Fighter](/database/os-protocols/trench-fighter/) OS Protocol |
 
 Each claim also paid **300 of the purple biohazard currency, 10,000 credits** and +18,116 on the Field Proficiency bar. Ziegler's added 80 Pass XP.
 
@@ -151,7 +152,7 @@ The Main Target also ticks a weekly quest: "Eliminate the Main Target in Weekly 
 
 ### Stone Cold in New York
 
-Stone Cold was the Main Target on AbahKucingT's board in the week that ended November 29, and on Banjru's. The card read **New York** and **Hard** both times, with **Piercing** alone on AbahKucingT's and **Piercing and Shredding** on Banjru's.
+Stone Cold was the Main Target on AbahKucingT's board in the week that ended November 29, and on Banjru's in the week to November 15. The card read **New York** and **Hard** both times, with **Piercing** alone on AbahKucingT's and **Piercing and Shredding** on Banjru's.
 
 ![The Weekly Bounties board in The Division Resurgence: three targets marked ELIMINATED with Replay buttons, among them Fredrick "Gearhead" Montano (Wall Street Woes) and Frag Man (Clinton-Rikers Compound), and the Main Target at 3/3 revealed as Stone Cold in New York, in a blue hood and a respirator, with four reward tiles and a Hunt button](/images/guides/division-resurgence-weekly-bounties-stone-cold-board.webp "The Main Target in the week that ended November 29. Frame from AbahKucingT's video.")
 
@@ -180,8 +181,8 @@ The kill paid **4,000 Basic Credits**, twice a regular target's, with 1,080 Spec
 | | Regular target | Main Target |
 |---|---|---|
 | On the board | Possible Rewards: a blue and a green OS Protocol tile and a gold Tier 0 gear piece | Rewards: a purple, a gold and a blue OS Protocol tile and a gold gear piece |
-| On the kill | 2,000 Basic Credits and 1,080 Specialization XP in December (3,240 in November), plus 80 Pass XP on Juggernaut and Frag Man | 4,000 Basic Credits, with 1,080 Specialization XP (Teardown) or 3,240 (Stone Cold) |
-| Drops and end screen | Three level 40 items, a green OS Protocol, Algorithm Data and materials on three of PYM GameCat's runs; no gear on Trey's and on Gearhead's of December 20 | A blue OS Protocol and gear, on Teardown's kill and on both of Stone Cold's |
+| On the kill | 2,000 Basic Credits and 1,080 Specialization XP in December (3,240 in November), plus 80 Pass XP on December 7 and 9 | 4,000 Basic Credits, with 1,080 Specialization XP (Teardown) or 3,240 (Stone Cold) |
+| Drops and end screen | Three level 40 items, a green OS Protocol, Algorithm Data and materials on seven of PYM GameCat's nine runs | A blue OS Protocol and gear, on Teardown's kill and on both of Stone Cold's |
 | The claim | 150 of the purple biohazard currency, 5,000 credits, Tier 0 gear and green or blue items, OS Protocols among them | 300 of the purple biohazard currency, 10,000 credits, a gold OS Protocol, a gold T1 item, three purple T1 items |
 | Field Proficiency | About 18,600 to 18,800 per run, 18,116 per claim | 18,726 (Teardown), 19,586 and 19,706 (Stone Cold), 18,116 per claim |
 | Weekly Quests | Kill quests such as "Assist in killing 15 enemy personnel with Blast Damage in Weekly Bounties on any difficulty" | "Eliminate the Main Target in Weekly Bounties 1 time(s)" (40 points) |
@@ -209,7 +210,7 @@ Once a reward is claimed, the row gets a **Replay** button and a new list. A reg
 - **November 29 to December 6** (AbahKucingT's and hossAIN's): Frag Man, Trey and Gearhead, with **Ziegler**.
 - **November 22 to 29** (AbahKucingT's and PYM GameCat's): Trey, Gearhead and Frag Man, with **Stone Cold** (New York).
 - **On or before November 20** (GGReborn's): Trey, Juggernaut and Frag Man, with **Teardown**.
-- **Banjru's board:** Frag Man, Gearhead and Juggernaut, with **Stone Cold**.
+- **November 8 to 15** (Banjru's): Frag Man, Gearhead and Juggernaut, with **Stone Cold**.
 
 The cast is small: these boards show four regular targets (Trey, Gearhead, Frag Man and Juggernaut) and three Main Targets (Teardown, Ziegler and Stone Cold), in changing combinations. AgentHuntzman says the reset comes on Sundays, and the countdowns on the cards pointed to five Sundays in a row, November 29 to December 27.
 
@@ -220,7 +221,7 @@ The cast is small: these boards show four regular targets (Trey, Gearhead, Frag 
 - [PYM GameCat: Weekly Boss #3 & #4, Paredes & Ziegler, Tactical Pharma Build (YouTube, December 17, 2026)](https://www.youtube.com/watch?v=Evg-AoCVdNs) (Juggernaut's card at 0:00, the board at 3:20, Ziegler's card at 3:25, the end screen at 5:40)
 - [PYM GameCat: Weekly Boss #2, Frag Man, Tactical Pharma Build (YouTube, December 15, 2026)](https://www.youtube.com/watch?v=oLYWcKNnSZQ) (the card at 0:00)
 - [PYM GameCat: Weekly Boss #1, Fredrick Montano, Tactical Pharma Build (YouTube, December 13, 2026)](https://www.youtube.com/watch?v=1kqjvFW9M98) (the card at 0:00)
-- [Banjru: How To Get Gold OS Protocol In The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=kLIQNDeEU18) (Juggernaut's claim at 0:20, Stone Cold's card at 0:30, the No Respawn Zone warning at 4:45, the end screen at 5:55, the Main Target claim at 6:30, the two OS Protocols at 6:35 and 6:40, the board after the claim at 6:50)
+- [Banjru: How To Get Gold OS Protocol In The Division Resurgence (YouTube, November 13, 2026)](https://www.youtube.com/watch?v=kLIQNDeEU18) (Juggernaut's claim at 0:20, Stone Cold's card at 0:30, the No Respawn Zone warning at 4:45, the end screen at 5:55, the Main Target claim at 6:30, the two OS Protocols at 6:35 and 6:40, the board after the claim at 6:50)
 - [AbahKucingT: That weekly bounty, Week 48 2026 (YouTube, November 26, 2026)](https://www.youtube.com/watch?v=v_bv8WO4NUQ) (Frag Man's claim at 0:06, the board at 0:09, Stone Cold's card at 0:11, the kill at 5:02, the end screen at 5:21, the Main Target claim at 5:46 to 5:50, Explosive Round at 5:55)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5170s) (a duo's Juggernaut run from 1:26:10, the board and the claim at 1:30:41 to 1:30:46)
 - [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown, Tactical Layering (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I) (Trey's card at 0:00, the Trey kill at 1:50 and its end screen at 1:55, the board and Reveal at 2:06 to 2:08, Teardown's card at 2:10, the No Respawn Zone warning at 3:33, the Teardown kill and drops at 3:59 to 4:06, the end screen at 4:07)
@@ -228,7 +229,7 @@ The cast is small: these boards show four regular targets (Trey, Gearhead, Frag 
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1, Take down Juggernaut (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs) (the Target Instance card at 0:00, the kill rewards at 2:52, the end screen at 2:58)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (Gearhead: the card at 0:00, the drops at 2:24 to 2:36, the end screen at 2:42)
 - [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the board and Reveal at 0:03, Ziegler's card at 0:07, the Team Finder at 3:18, the Weekly Quests tab at 3:30, the Main Target claim at 3:36 to 3:48)
-- [hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=xuGL_ecvZo0) (the hidden board at 6:07, Trey revealed at 19:26, Trey's card with Piercing and Shredding at 20:36, the World Level prompt at 20:56, the end screen at 32:52)
+- hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026; removed by uploader): the hidden board at 6:07, Trey revealed at 19:26, Trey's card with Piercing and Shredding at 20:36, the World Level prompt at 20:56, the end screen at 32:52
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=459s) (the Weekly Bounties tab and Teardown's board at 7:39)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY) (the weekly gold OS Protocol)
 - [Died Again Gaming: How to Farm, New Agent Guide to Level Up Fast (YouTube, June 4, 2026)](https://www.youtube.com/watch?v=OLJPNceH_jo) (re-running the fourth boss)

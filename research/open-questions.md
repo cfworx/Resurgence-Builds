@@ -19,7 +19,10 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
 - **Why some regular kills pay gear and Pass XP and others nothing but credits and Specialization XP.** Trey
   (`3RXfI8D2F9I`, the third target of its week) and Gearhead on December 20 (`TVIpX41E7zw`, the first target of its
   week) paid no gear; PYM GameCat's Juggernaut and Frag Man runs of December 7 and 9 paid 80 Pass XP and three level 40
-  items each. Settles it: more regular-target end screens, ideally the same target from two accounts.
+  items each; Gearhead on December 13 (`1kqjvFW9M98`), Frag Man on December 15 (`oLYWcKNnSZQ`), Juggernaut on December
+  17 (`Evg-AoCVdNs`) and Trey on December 22 (`SBQWaNz54a0`, with a blue Steadfast on top) paid three level 40 items
+  and a green OS Protocol with no Pass XP. Settles it: more regular-target end screens, ideally the same target from
+  two accounts.
 - **Whether Teardown's claim also carries a gold OS Protocol.** Ziegler's did, and so did Stone Cold's, two times.
   Settles it: a Teardown claim.
 - **When a claim pays the 80 Pass XP.** Ziegler's (December 3) and the duo's Juggernaut claim had the tile; the claims in
@@ -28,8 +31,6 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
 - **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to five Sundays in a row,
   November 29 to December 27. In `kLIQNDeEU18` the bounty card (2 d 7 h at 0:30) and the Daily Quests (7 h 32 min at
   0:09) run out at the same hour. Settles it: a countdown with the time it was recorded, or Ubisoft.
-- **The week of Banjru's Stone Cold video** (`kLIQNDeEU18`; Frag Man, Gearhead and Juggernaut on the board). Settles it:
-  its upload date.
 
 ## Daily quests
 
