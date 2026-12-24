@@ -102,7 +102,22 @@
     "name": "M8A1",
     "type": "Assault Rifle",
     "armoryTier": "T1",
-    "dmgType": "Blast"
+    "dmgType": "Blast",
+    "rpm": "750",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "Armory details and a Level 50 T2 copy",
+      "sources": [
+        {
+          "label": "GGReborn's",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=205s"
+        },
+        {
+          "label": "Milton Marcelo's",
+          "url": "https://www.youtube.com/watch?v=FxK_uikHUqs&t=1110s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-37",
@@ -527,7 +542,18 @@
     "type": "SMG",
     "armoryTier": "T2",
     "dmgType": "Blast",
-    "pageSince": "2026-10-29"
+    "pageSince": "2026-10-29",
+    "rpm": "725",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "Armory weapon details",
+      "sources": [
+        {
+          "label": "GGReborn's",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=155s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-50",
@@ -854,7 +880,22 @@
     "aliases": [
       "Winchester 1886"
     ],
-    "pageSince": "2026-10-29"
+    "pageSince": "2026-10-29",
+    "rpm": "100",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "a Level 40 T1 copy and a Level 50 T2 copy",
+      "sources": [
+        {
+          "label": "PYM GameCat's",
+          "url": "https://www.youtube.com/watch?v=CPQR-xbnIaU&t=380s"
+        },
+        {
+          "label": "Milton Marcelo's",
+          "url": "https://www.youtube.com/watch?v=FxK_uikHUqs&t=1070s"
+        }
+      ]
+    }
   },
   {
     "id": "sw-84",

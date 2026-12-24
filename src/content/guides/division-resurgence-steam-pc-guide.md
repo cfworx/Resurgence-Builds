@@ -24,7 +24,7 @@ faqs:
   - question: "What are the PC controls in Division Resurgence?"
     answer: "Mouse and keyboard, with keys you can rebind in the settings. On a new PC account in December 2026 the list read: W, A, S and D to move, Left Mouse Button to fire, Right Mouse Button to aim, Left Shift to sprint, Space for cover, Left Ctrl to climb or vault, R to reload, E for melee, F to interact, 1 for the Signature Ability, 2 and 3 for Combat Skills, G for a grenade, V for a Medical Kit, M for the map, I for the inventory and Tab for the Quick Wheel. The full 36-row list is in the guide."
   - question: "Does Division Resurgence work on Steam Deck?"
-    answer: "Valve hasn't rated it: the game's Steam page said 'Unknown' for Steam Deck on December 23, 2026. Ubisoft improved the Steam Deck control configuration in Season 2 Phase 2, and since the Steam launch you no longer need a Ubisoft Connect workaround to install it."
+    answer: "Valve hasn't rated it: the game's Steam page said 'Unknown' for Steam Deck on December 23, 2026. Ubisoft improved the Steam Deck control configuration in Season 2 Phase 2 and ships an official Steam Input layout, and creator tests on Steam Deck OLED run the Steam version at 60 FPS locked or 71 to 91 FPS uncapped on Very High at 1280x800 with Proton Experimental."
 ---
 
 **The Division Resurgence is on PC, free to play, through Steam and Ubisoft Connect.** It launched on Steam on **August 5, 2026**, after early access on Ubisoft Connect from April 28. You need 64-bit Windows 11, 8 GB of RAM and 30 GB of free space, and integrated graphics meet the minimum. Your phone progress comes with you if you [link it to a Ubisoft Connect account first](#moving-your-mobile-progress-to-pc-read-this-before-you-log-in).
@@ -127,6 +127,7 @@ The short version, with what does and does not carry over, is on our [crossplay 
 
 Most of these arrived with Season 2 Phase 1, alongside the full PC launch:
 
+- **Graphics presets and caps.** The PC Graphics Settings screen offers four presets (**Low, Medium, High and Very High**), four framerate caps (**30, 45, 60 and Unlimited**), **VSync**, **Dynamic Resolution**, **Shadow Quality** (Low, Medium, High), **VFX Quality** (Low, Medium, High, Very High), **Bloom**, **Anti-Aliasing**, **Volumetric Lighting** and **Shoulder Aim Depth of Field** ([Deck Wizard at 2:05](https://youtu.be/QeoTIBFg3Cg?t=125)).
 - **Field of view slider.** Turn it up. Your neck will thank you.
 - **Borderless and Windowed** display modes (their missing labels were fixed) and a **Resolution selector**.
 - **Steam language settings** are now respected by the game.
@@ -186,7 +187,7 @@ What the same video shows about changing them:
 - **A key holds one action at a time.** Enter/Exit Cover, which had Space, dropped to "None" the moment Space went to Climb/Vault. He gave cover Left Ctrl, and the key hints on the HUD swapped to match. If you move a key, check the action you took it from.
 - **The Quick Wheel is hold and release.** Hold Tab, point at a slot and let go; the wheel's own hint reads "Tab: Release to confirm".
 
-The gear icon's **Quick Settings** tab has the options that change how the game handles: Entering Cover (Manual or Auto), ADS View (Third Person, First Person or Mixed), Aim Assist (On or Off), Vaulting options (Full Auto, Semi-Auto or Manual) and Auto-climb (Yes or No). On that new account they read Manual, Mixed, On, Manual and No. What each one does is in our [settings guide](/guides/division-resurgence-best-mobile-settings/); it was written from the phone version, and these options carry the same names there.
+The gear icon's **Quick Settings** tab has the options that change how the game handles: Entering Cover (Manual or Auto, plus a greyed-out Custom option), ADS View (Third Person, First Person or Mixed), Aim Assist (On or Off), Vaulting options (Full Auto, Semi-Auto or Manual) and Auto-climb (Yes or No). On that new account they read Manual, Mixed, On, Manual and No. What each one does is in our [settings guide](/guides/division-resurgence-best-mobile-settings/); it was written from the phone version, and these options carry the same names there.
 
 ## Controllers, mouse and keyboard
 
@@ -199,6 +200,12 @@ Everything Ubisoft has said about controllers, on PC and on phones, is in the [c
 ## Steam Deck
 
 **Valve hasn't rated The Division Resurgence for Steam Deck:** its Steam page said "Unknown" on December 23, 2026. In a July 30 developer diary, Ubisoft Singapore said the team was exploring the possibility of making the game Steam Deck compatible ([replayed by Died Again Gaming](https://www.youtube.com/watch?v=UVtGdT0p3Uo)), and Season 2 Phase 2 improved the Steam Deck control configuration. The Steam release also ended the Ubisoft Connect workaround (NonSteamLaunchers plus Proton-GE) that the community used in the spring.
+
+Hands-on creator benchmarks on **Steam Deck OLED** show the Steam version running cleanly on **1280x800 Fullscreen** with the **Very High** preset (Shadow Quality Medium, VFX Quality High, Bloom On, Anti-Aliasing Off, Volumetric Lighting Off, Dynamic Resolution On):
+
+- **Setup:** [FreddysGamingBenchmarks](https://youtu.be/-qzxldsiPL8?t=14) (SteamOS 3.9, 17.54 GB installed) forced **Proton Experimental** with no launch options, launched through the Ubisoft Connect client and used Ubisoft's **"Official Layout for The Division Resurgence - Gamepad with Mouse Trackpad"** Steam Input profile.
+- **60 FPS capped:** [Deck Wizard](https://youtu.be/QeoTIBFg3Cg?t=125) (VSync On, 60 FPS cap) held a locked **60 FPS** through Wall Street Woes and the NYSE fight at **16.0 to 20.4 W** total draw (7.7 GiB RAM, 2.6 to 2.8 GiB VRAM), with one brief dip to 56 FPS during a cutscene transition. In an earlier handheld OLED clip on the docks it held **90 FPS** at **17.6 to 21.4 W**.
+- **90 Hz uncapped:** [FreddysGamingBenchmarks](https://youtu.be/-qzxldsiPL8?t=200) (VSync Off, Unlimited framerate, 90 Hz refresh) ran **71 to 91 FPS** across Chinatown Rescue street firefights at **20.1 to 23.0 W** (8.2 to 9.0 GiB RAM, 2.2 to 2.8 GiB VRAM), dipping to **48 FPS** on heavy mission-end effects.
 
 ## Steam achievements, trading cards and Points Shop
 
@@ -262,3 +269,5 @@ Steam lists 11 supported languages, with full audio in English. French, Italian,
 - [Ubisoft official PC info page (April 2026)](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know)
 - [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: Quick Settings at 4:53, the Controller Mapping tab at 5:04, the Keyboard + mouse Mapping tab from 5:06)
 - Ubisoft's July 30 developer diary, as replayed in [Died Again Gaming: The Big Horn Is Coming, Steam Launch Update, Twitch Drops (YouTube, July 30, 2026)](https://www.youtube.com/watch?v=UVtGdT0p3Uo) (Steam Deck)
+- [Deck Wizard: The Division Resurgence Steam Deck Performance, NEW Steam Version Tested (YouTube)](https://youtu.be/QeoTIBFg3Cg) (handheld 90 FPS from 0:05, PC Graphics Settings from 2:05, 60 FPS capped gameplay from 2:25)
+- [FreddysGamingBenchmarks: The Division Resurgence on Steam Deck OLED with Steam OS 3.9 (YouTube)](https://youtu.be/-qzxldsiPL8) (Proton Experimental, 17.54 GB install and Ubisoft's Official Layout at 0:14 to 0:20, Quick Settings at 2:10, uncapped 90 Hz Chinatown Rescue benchmark from 3:20)

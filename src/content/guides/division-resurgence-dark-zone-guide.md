@@ -127,7 +127,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 - **Extract early and often.** TikTokAndy's best team got three extractions out of one 20-minute run, and he calls leaving on the first helicopter "the most counterintuitive thing I've ever seen." Extracting your loot doesn't extract you.
 - **Take the second rope at the end.** AllThings.How says that if you don't extract yourself, you earn less DZ Intel and fewer DZ Credits from the run. The ride home paid PYM GameCat 170 DZ Intel and 220 DZ Credits on one solo run, 80 and 180 on [the next](https://youtu.be/tG69ELqvxpA?t=1177). So once your last bag is out late in the run, take it.
 - **Avoid zones next to an active boss.** AllThings.How says players who missed the boss tend to camp nearby extractions.
-- **Turn on the turrets.** Extraction zones have turrets you can activate (AllThings.How lists DZ Intel as their cost), and TikTokAndy flips them on "just in case anybody rolls up on us."
+- **Turn on the turrets.** Extraction zones and Challenging landmarks have Sentry Turrets you can activate for **50 DZ Intel** ([AbahKucingT at 9:15](https://youtu.be/Yv1RcxjOjJY?t=555)), and TikTokAndy flips them on "just in case anybody rolls up on us."
 - **Use the wait, if the lobby is quiet.** Died Again Gaming's routine on his October 25 stream: fire the flare, then clear a nearby landmark while the helicopter is on its way, for a few extra DZ Credits and the occasional purple. He was in a quiet lobby, on a Normal landmark right next to the extraction, by his description. With Rogues around, holding cover at the zone is the safer call.
 - **Watch what you pick up on your way out.** On the same stream he picked up an item by accident just as he went for the rope, and it cost him the ride: he says the game won't let you extract yourself while you're carrying contaminated gear. Once your last bag is on the rope, the shiny thing on the floor stays on the floor.
 
@@ -135,7 +135,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer, and it's longer on harder landmarks. In PYM GameCat's Dark Zone PvE runs it started at about [3 minutes](https://youtu.be/tG69ELqvxpA?t=912) at Blockade (Normal) and 8 minutes at Q Building (Heroic). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights with a heavily armored mini-boss in the last wave, and they reactivate on a timer after a clear. On the in-game tracker, Normal runs **2 waves** (about a 3-minute reset), Hard runs **3 waves**, and Challenging and Heroic both run **5 waves** (`Wave 5/5` at Construction Site and Kalkesse Sports Store on Challenging with a 6-minute reset in [AbahKucingT's Week 49 run](https://youtu.be/Yv1RcxjOjJY?t=345), and `Wave 5/5` at Q Building on Heroic with an 8-minute reset in [PYM GameCat's run](https://youtu.be/CPQR-xbnIaU?t=985)). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site
@@ -198,7 +198,7 @@ The vendor adds a steadier route: a **Random Exotic Mod Cache** for **500 DZ Cre
 
 ## DZ Credits, DZ Intel and the Vendor
 
-**DZ Credits**, per AllThings.How, come from killing NPCs, bosses, landmarks, looting and the small containers on the streets near landmarks, and you keep what you gathered even if you die. There's a weekly cap, and dismantling extracted skill mods adds credits on top of it. Since [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/), dismantling a skill mod pays **15, 75 or 750 DZ Credits** for blue, purple or gold. Died Again Gaming says the "extracted" part matters: in his experience, breaking skill mods down inside the Dark Zone doesn't pay out.
+**DZ Credits**, per AllThings.How, come from killing NPCs, bosses, landmarks, looting and the small containers on the streets near landmarks, and you keep what you gathered even if you die. The Dark Zone PvE lobby shows weekly caps of **10,000 DZ Credits** and **20,000 DZ Intel** ([PYM GameCat at 0:05](https://youtu.be/CPQR-xbnIaU?t=5)), and dismantling extracted skill mods adds credits on top of it. Since [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/), dismantling a skill mod pays **15, 75 or 750 DZ Credits** for blue, purple or gold. Died Again Gaming says the "extracted" part matters: in his experience, breaking skill mods down inside the Dark Zone doesn't pay out.
 
 **DZ Intel** is spent inside the Dark Zone: on extraction turrets, the Smuggler and the hacked terminal (AllThings.How). The game's own loading tip draws the same line: "Dark Zone Intel can be used for purchasing services in the Dark Zone. Dark Zone Credits can be used to buy items from Dark Zone Vendors."
 
@@ -250,6 +250,8 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 ## Sources
 
 - In-game, two Dark Zone PvE solo runs: [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA) (the map at 0:10, the Enemy Leaders at 1:20 to 7:42 and 13:42 to 18:58, the extraction timers at 9:43 to 11:50, the weekly quests at 12:15, the landmark timer at 15:12, the ride home at 19:37)
+- [PYM GameCat: Dark Zone PvE High-End Mods Farming (Solo), Tactical Pharma Build (YouTube, December 2026)](https://youtu.be/CPQR-xbnIaU) (weekly caps of 20,000 DZ Intel and 10,000 DZ Credits in the lobby at 0:05, Q Building Heroic `Wave 5/5` at 16:25)
+- [AbahKucingT: Checking out PvE Dark Zone, Week 49 2026 (YouTube, December 2026)](https://youtu.be/Yv1RcxjOjJY) (Construction Site and Kalkesse Sports Store Challenging `Wave 5/5` and 6-minute resets at 3:20, 5:45 and 11:15; Sentry Turret 50 DZ Intel prompt at 9:15)
 - [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk?t=470) (Targeted Loot in the Dark Zone PvE lobby at 7:50 to 8:05)
 - [AgentHuntzman: Build Your Agent the Right Way, Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8?t=175) (Targeted Loot at 2:55 to 3:15)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=450s) (the SHD Special Operation's Daily Target and Landmarks tabs at 7:30 to 7:40)
