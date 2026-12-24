@@ -2198,6 +2198,26 @@
   "small": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-480.webp",
   "thumb": "/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity-thumb.webp"
  },
+ "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-990.webp": {
+  "width": 990,
+  "height": 505,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-800.webp"
+   ],
+   [
+    990,
+    "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-990.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-480.webp",
+  "thumb": "/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations-thumb.webp"
+ },
  "/images/guides/division-resurgence-pc-emulator-comparison-hero.jpg": {
   "width": 1200,
   "height": 630,

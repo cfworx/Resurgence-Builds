@@ -295,11 +295,23 @@ PerfectGame's end screen paid nine level 40 T2 pieces, seven gold (gloves, a mas
 
 Chloë Aguilar needs into the Freemen's broadcast mainframe, and you clear the way. In the story it is the Main Mission at **Pennsylvania Plaza**: its card says Chloë, "a comms expert at the Base of Operations, has suggested securing a radio station to use as a communications base station", and the first steps run through the Base of Operations (talk to Navarro, then to Faye Lau) before you head out. [GGReborn's four-player Legendary run](https://www.youtube.com/watch?v=m6RW59IND00) and a [duo's Challenging run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2140s) in the same December stream as above show the same three steps:
 
-1. **Enter the radio station:** climb onto the rooftop and work across toward the station, securing the area on the way. On Legendary the game first waits for the other agents.
-2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstation before the upload finishes.
+1. **Enter the radio station:** climb onto the rooftop and work across toward the station, securing the area on the way. On Legendary the game first waits for the other agents. Before the station come three fuse boxes on the roof: shoot them to turn the power off ([4:30](https://youtu.be/SXRubXSBnMU?t=270) of PYM GameCat's solo Legendary run).
+2. **Secure the radio station:** take the elevator to the broadcast control room and neutralize **Tony "Spark Plug" Barr**. Partway through the fight the tracker adds "Prevent the Freemen virus from uploading to the broadcast mainframe", with a percentage that climbs, and "Destroy WorkStation": break the workstations before the upload finishes. PYM GameCat had three of them between the theater seats, two at the start and a third at 11%, and broke the last one at 31%, 39 seconds in ([9:38](https://youtu.be/SXRubXSBnMU?t=578)).
 3. **Give Chloe access to the mainframe:** reach the broadcast mainframe. After a short cutscene "Mission Completed" comes up, with "Exit the building" still on the tracker.
 
-TikTokAndy's four-player Legendary run took 17:23, the duo's Challenging run 11:57 for 210 Pass XP, and PYM GameCat cleared it solo on Heroic in **08:03** on the Mission Completed screen with his [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/) ([video](https://youtu.be/IC3jkyO9uJM?t=490)). What the Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
+![On The Radio in The Division Resurgence: the tracker lists three Destroy WorkStation lines, the virus upload at 15% and Tony Barr's two-layer armor bar](/images/guides/division-resurgence-on-the-radio-legendary-virus-upload-three-workstations.webp "Three workstations up during the virus upload, on Legendary. Frame from PYM GameCat's video.")
+
+**On Legendary, bring Blast and Shredding for Barr.** In PYM GameCat's run Barr carries two armor layers, Blast on top and Shredding under it. The lower layer stayed full under Blast fire and began to fall four seconds after a Shredding SMG went into the second slot, swapped in the middle of the fight ([9:18](https://youtu.be/SXRubXSBnMU?t=558)). Barr fell 20 seconds after the second layer broke. The lobby had warned: "Lack of Shredding Damage".
+
+| Run | Difficulty and team | Time |
+|---|---|---|
+| [GGReborn, November 12](https://www.youtube.com/watch?v=m6RW59IND00&t=693s) | Legendary, four players | 11:47 |
+| [PYM GameCat, December](https://youtu.be/SXRubXSBnMU?t=748) | Legendary, solo at 28.8k Power Score | 12:19 |
+| [TikTokAndy, November 14](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) | Legendary, four players | 17:23 |
+| [PYM GameCat, Main Mission Playlist](https://youtu.be/IC3jkyO9uJM?t=490) | Heroic, solo | 08:03 |
+| [A duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2888s) | Challenging, two players | 11:57 |
+
+Both solo runs use PYM GameCat's [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/). The Legendary solo run paid nine level 40 T2 pieces: eight High-End (two SMGs, an assault rifle, an LMG, knee pads, gloves, a holster and a body armor) and one Superior shotgun. The duo's Challenging run paid 210 Pass XP. What the other Legendary runs paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#where-to-farm-t2-level-40).
 
 ### Lone Wolf Challenge
 
@@ -312,7 +324,7 @@ TikTokAndy's four-player Legendary run took 17:23, the duo's Challenging run 11:
 
 ### Heroic Hostile Nests and the Dark Zone
 
-The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/). For the Dark Zone (20-minute runs, contamination, extraction and Rogues), read our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) before you go in with anything you'd mind losing.
+The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/). For skill mods there is a second farm: the limited-time Dark Zone PvE, where the lobby's Targeted Loot slot takes the one set you want. For the Dark Zone (20-minute runs, contamination, extraction and Rogues), read our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) before you go in with anything you'd mind losing.
 
 ## Our post-40 routine
 
@@ -378,3 +390,4 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Victory Pao: The Division Resurgence 2026-12-13 Solo Legendary Water is Life (YouTube, December 13, 2026)](https://youtu.be/rPHgt7hjerw) (Water is Life challenge card at [0:05](https://youtu.be/rPHgt7hjerw?t=5), on-screen clock from 8:10:03 to 8:27:28 AM; Traditional Chinese client)
 - [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
 - [PYM GameCat: Heroic Solo (3 Modifiers) Main Mission Playlist, Tactical Pharma Build (YouTube)](https://youtu.be/IC3jkyO9uJM) (On The Radio Heroic result screen at [8:10](https://youtu.be/IC3jkyO9uJM?t=490): 08:03)
+- [PYM GameCat: Legendary Solo, On The Radio, Tactical Pharma (YouTube, December 2026)](https://youtu.be/SXRubXSBnMU) (the lobby at 0:00, the fuse boxes at 4:30, the boss from 8:45, the weapon swap at 9:18, the workstations from 9:38, the end screen at 12:28)
