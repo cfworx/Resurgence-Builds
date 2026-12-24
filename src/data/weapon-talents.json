@@ -158,7 +158,13 @@
     "id": "wt-20",
     "name": "Fully Charged",
     "description": "Reloading an empty magazine grants +7.50% Engineering for 12 seconds, up to 3 stacks.",
-    "verifiedInGame": "2026-10-28"
+    "verifiedInGame": "2026-10-28",
+    "upgradedName": "Fully Charged II",
+    "upgradedDescription": "Reloading an empty magazine grants +10.50% Engineering for 12 seconds, up to 3 stacks.",
+    "upgradedSource": {
+      "label": "RogueMadras's Lightweight M4 card (YouTube, 0:50)",
+      "url": "https://www.youtube.com/watch?v=KgHchn_ZA-c&t=50s"
+    }
   },
   {
     "id": "wt-21",

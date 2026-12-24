@@ -146,7 +146,7 @@ Plus sorting for weapons, gear and mods, filters for weapons and gear, and [new 
 - The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track: 15 Phoenix Credits at 20 points, a Regular SHD Key at 40, an Exclusive SHD Key at 60, an **Exotic SHD Key** at 100 and the Advanced Santa Hat at 120 ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=132s)). GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
 - The Clan Base is decorated for the holidays, and its time of day is no longer stuck on daytime.
 
-Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. More routes to an exotic are in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't list the pool, and [ZinedammzyRamzy's December 2 store screen](https://youtu.be/7ypRPR8uOeE?t=725) shows a random pull from all seven exotics, Deadlock included. More routes to an exotic are in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## Bug fixes
 
@@ -180,3 +180,4 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 - [Ubisoft: Run & Gun trailer frame, from the Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (the Level Up cost on Ops 4: Style and Substance at 1:31:06 to 1:31:18)
 - [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo) (the Operations notice at 0:12, the Dark Zone event's points track at 2:12)
+- [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://youtu.be/7ypRPR8uOeE?t=725) (the 7-exotic pool inside the 1,200 Encrypted Data Exotic Weapon Cache at 12:05)
