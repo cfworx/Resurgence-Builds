@@ -143,7 +143,7 @@ HE Munitions' Cluster Grenades also went from 15% to 40% of base grenade damage.
 | OS Protocol | Rampart | Pressing Matter, for its Skill Cooldown Recovery |
 | Rolls | Skill Critical Chance, Skill Critical Damage, Skill Multi-Shot Chance | The same three, plus Skill Duration on some pieces |
 
-The December 10 loadout is the duration setup with three differences: Deep Focus is rank I, the mine runs Cooling Device and the OS Protocol is Collateral Damage.
+The December 10 loadout is close to the duration setup: Deep Focus is rank I, the mine runs Cooling Device, the OS Protocol is Collateral Damage and no gear piece rolls Skill Duration.
 
 In the spoken guide GGReborn wears the damage setup, at 26.26k Power Score, 2.19k Engineering and a sheet DPS between 1.04m and 1.24m. It's close to the [Rampart variant](#his-rampart-vs-collateral-damage-variant) further down: Airburst replaces Concentrated Fire, and Fire Cycle sits on the backpack and holster, as on [December 8](#his-december-8-version-fire-cycle).
 
@@ -334,7 +334,7 @@ His six gear pieces in that video:
 | Holster | Jags Sidearm Mount | Jackpot | Engineering gear module | |
 | Knee Pads | Urban Warfare Kneepads | Jackpot | Skill Intensity +3.89%, Skill Multi-Shot +3.83% | |
 
-On his AMP24 card, **Minion Training II** reads +50% Skill Critical Hit Damage for 12 seconds on Skill Critical Hit Kills (our [backpack talents database](/database/backpack-talents/#minion-training) lists the rank I value of +36%). Swapping only the OS Protocol changes two numbers on his stat screen while leaving Armor (8,870), Health (134,660), Skill Critical Damage (184.22%), Skill Multi-Shot Chance (34.21%), Skill Intensity (34.42%), Skill Radius (28.25%), Skill Duration (26.75%), Skill Cooldown Recovery (-3.04%) and Signature Ability Charge Efficiency (14.22%) untouched:
+On his AMP24 card, **Minion Training II** reads +50% Skill Critical Hit Damage for 12 seconds on Skill Critical Hit Kills (our [backpack talents database](/database/backpack-talents/#minion-training) lists the rank I value of +36%). Swapping only the OS Protocol moves Power Score, sheet DPS and Skill Critical Chance on his stat screen while leaving Armor (8,870), Health (134,660), Skill Critical Damage (184.22%), Skill Multi-Shot Chance (34.21%), Skill Intensity (34.42%), Skill Radius (28.25%), Skill Duration (26.75%), Skill Cooldown Recovery (-3.04%) and Signature Ability Charge Efficiency (14.22%) untouched:
 
 | Stat screen line | With Rampart (level 50) | With Collateral Damage (level 50) |
 |---|---|---|
@@ -347,7 +347,7 @@ Those DPS figures are the in-game stat sheet readout, not a timed mission compar
 
 ## ALMERDA's Pressing Matter Variant
 
-In [BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0](https://youtu.be/zJfuz5jUvUE?t=780), **ALMERDA** runs the same four-piece Jackpot and two-piece Mechanical Expert core (putting Mechanical Expert on the backpack and gloves, with Deep Focus on the body armor and Brainstorm on the backpack) and solos the Elite Mission Challenge version of Take The Castle (19.2k recommended Power) at 27.40k Power Score in his run. Three swaps separate his setup from GGReborn's December 10 list:
+In [BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0](https://youtu.be/zJfuz5jUvUE?t=780), **ALMERDA** runs the same four-piece Jackpot and two-piece Mechanical Expert core (putting Mechanical Expert on the backpack and gloves, with Deep Focus on the body armor and Brainstorm on the backpack) and solos the Elite Mission Challenge version of Take The Castle (19.2k recommended Power) at 27.40k Power Score in his run. ALMERDA's swaps against GGReborn's December 10 list:
 
 - **OS Protocol:** **[Pressing Matter](/database/os-protocols/pressing-matter/)** (level 50 Superior, 5-star: +24.00% Skill Intensity, +358 Engineering, +286 Skill Damage, +9,402 Health and +20% Skill Cooldown Recovery) instead of Collateral Damage, trading the burst proc for Skill Intensity and cooldown recovery.
 - **Explosive Seeker Mine combo:** **[Area Denial](/database/skill-mod-combos/area-denial/)** (3/3) in place of Cooling Device. Area Denial adds Explosive Seeker Mine Radius and extends active Artillery Turret duration on Seeker Mine hits, stacking with Field Mortar's turret duration bonus on the M32A1 Grenade Launcher.
