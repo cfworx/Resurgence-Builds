@@ -155,14 +155,14 @@ Want one particular skill mod set? Farm it in **Dark Zone PvE** while the mode i
 
 GGReborn's order ([from 10:01](https://youtu.be/pwpeBjd0NOk?t=601)):
 
-1. **Purple first.** Three purple pieces already switch on the full set. The Artillery Turret and Explosive Seeker Mine sets on GGReborn's own loadout are all purple.
+1. **Purple first.** Three purple pieces already switch on the 3-piece bonus. On GGReborn's loadout in this video, the Artillery Turret and Explosive Seeker Mine sets are all purple.
 2. **Gold later,** from the Heroic Enemy Leader at the 47th Street Extraction Zone and the Heroic Q Building. GGReborn calls them a "better opportunity" for gold.
 
 What to expect? PYM GameCat's [two solo runs](https://youtu.be/tG69ELqvxpA) took about 18 minutes, from one Enemy Leader to the next, with the same Targeted Loot pick. They gave 19 skill mods. 13 of them belong to a set, and 8 of those 13 are the same one, Corrosive Strike for the Oxidizing Hive. One of the 19 was gold, and it came from the Heroic leader.
 
 ![A Heroic Enemy Leader's loot in The Division Resurgence: a gold Healing Hive skill mod and two gold backpacks, with +150 DZ Credits and +180 DZ Intel](/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod.webp "The one gold skill mod of both runs, Offensive Defense for the Healing Hive. Frame from PYM GameCat's video.")
 
-What each leader pays, and a map with all five, is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#landmarks-leaders-and-bosses). What each set does is in the [skill mod combos guide](/guides/division-resurgence-best-skill-mod-combos/).
+What three of the leaders pay, and a map with all five, is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#landmarks-leaders-and-bosses). What each set does is in the [skill mod combos guide](/guides/division-resurgence-best-skill-mod-combos/).
 
 ## Exotic mods are their own farm
 

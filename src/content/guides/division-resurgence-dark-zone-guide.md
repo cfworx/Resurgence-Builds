@@ -135,7 +135,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer, and it's longer on harder landmarks. In PYM GameCat's Dark Zone PvE runs it started at about [3 minutes](https://youtu.be/tG69ELqvxpA?t=912) at Blockade (Normal), [5 minutes](https://youtu.be/tG69ELqvxpA?t=995) at Refueling Station (Hard) and 8 minutes at Q Building (Heroic). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights. AllThings.How lists Normal at two waves, Hard at three and Challenging at four, with a heavily armored mini-boss in the last one, and says landmarks reactivate on a timer after a clear. The game shows that timer, and it's longer on harder landmarks. In PYM GameCat's Dark Zone PvE runs it started at about [3 minutes](https://youtu.be/tG69ELqvxpA?t=912) at Blockade (Normal) and 8 minutes at Q Building (Heroic). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site
@@ -160,7 +160,7 @@ The Q Building is the one TikTokAndy keeps coming back to; in his September 19 b
 |---|---|---|---|---|
 | 47th Street Extraction Zone (Heroic) | 36,233 | 4,280 | 300 | 360 |
 | Next to the Blockade landmark (Challenging) | 27,175 | 3,240 | 210 | 270 |
-| Near the 45th Street Extraction Zone (Challenging) | 21,336 | 2,520 | 200 | 240 |
+| Near the 45th Street Extraction Zone (Challenging) | 21,136 | 2,520 | 200 | 240 |
 
 The names change from run to run, the spots stay. All 16 gold items of the two runs came from these leaders and their caches. When another player landed the last hit on one, PYM GameCat still got the credits, the intel and [three items](https://youtu.be/tG69ELqvxpA?t=962). Everyone opens the cache for themselves, and it takes about 14 seconds.
 
@@ -249,7 +249,7 @@ For the tanky side of that meta, see our [Bulwark Breacher](/builds/bulwark-brea
 
 ## Sources
 
-- In-game, two Dark Zone PvE solo runs: [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA) (the map at 0:10, the Enemy Leaders at 1:20 to 7:42 and 13:42 to 18:58, the extraction timers at 9:43 to 11:50, the weekly quests at 12:15, the landmark timers at 15:12 and 16:35, the ride home at 19:37)
+- In-game, two Dark Zone PvE solo runs: [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA) (the map at 0:10, the Enemy Leaders at 1:20 to 7:42 and 13:42 to 18:58, the extraction timers at 9:43 to 11:50, the weekly quests at 12:15, the landmark timer at 15:12, the ride home at 19:37)
 - [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk?t=470) (Targeted Loot in the Dark Zone PvE lobby at 7:50 to 8:05)
 - [AgentHuntzman: Build Your Agent the Right Way, Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8?t=175) (Targeted Loot at 2:55 to 3:15)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=450s) (the SHD Special Operation's Daily Target and Landmarks tabs at 7:30 to 7:40)
