@@ -119,7 +119,7 @@ If you do not yet have a working weapon-damage chassis to test the Diamondback w
 
 ## What to Watch For Next
 
-The next thing to watch for is the official Phase 3 trailer (Phase 2's "now live" video went up on launch day, so don't count on much warning). If Ubisoft drops a Phase 3 trailer in mid-June and the Diamondback shows up alongside the Scorpio in the marketing reel, the leak is fully validated and we will publish a full preview the same day. If the trailer drops with just the Scorpio and no Diamondback footage, the rifle is either getting held for a later phase or the leak was a build artifact that never shipped. Either way, we will be watching.
+The next thing to watch for is the official Phase 3 trailer (Phase 2's "now live" video went up on launch day, so don't count on much warning). If Ubisoft drops a Phase 3 trailer in mid-June and the Diamondback shows up alongside the Scorpio in the marketing reel, the leak is fully validated. If the trailer drops with just the Scorpio and no Diamondback footage, the rifle is either getting held for a later phase or the leak was a build artifact that never shipped.
 
 *October footnote: Phase 3 shipped with the Scorpio and no Diamondback, which turned up in Season 2 Phase 2 instead. Held for a later phase it was.*
 

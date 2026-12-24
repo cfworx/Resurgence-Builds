@@ -74,7 +74,7 @@ const classes = [
       name: 'Rampart',
       spec: 'Engineering',
       slug: 'rampart',
-      explanation: 'GGReborn wears Rampart in his December farming guide and calls it one of the strongest for the class: +5% Damage while you stand still, up to 6 stacks, and moving resets it. When he swapped the two on one build, his stat screen read 86.93% Skill Critical Chance with Rampart and 50.93% with Collateral Damage. For cooldowns, Pressing Matter: +10% Skill Cooldown Recovery. Our Super Spreader build, a Field Grenadier with a Scorpio, runs Concerted Strike: +8% Damage from Skill Hits within 20 meters, up to 3 stacks.'
+      explanation: 'GGReborn wears Rampart in his <a href="https://youtu.be/pwpeBjd0NOk?t=395" target="_blank" rel="noopener noreferrer">December farming guide</a> and calls it one of the strongest for the class: +5% Damage while you stand still, up to 6 stacks, and moving resets it. When he swapped the two on one build, his stat screen read 86.93% Skill Critical Chance with Rampart and 50.93% with Collateral Damage. For cooldowns, Pressing Matter: +10% Skill Cooldown Recovery. Our Super Spreader build, a Field Grenadier with a Scorpio, runs Concerted Strike: +8% Damage from Skill Hits within 20 meters, up to 3 stacks.'
     }
   },
   {
@@ -140,7 +140,7 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
                 <a href={`/database/os-protocols/#${cls.primary.slug}`}>{cls.primary.name}</a>
                 <span class="protocol-pick__spec">{cls.primary.spec}</span>
               </h3>
-              <p class="protocol-pick__explanation">{cls.primary.explanation}</p>
+              <p class="protocol-pick__explanation" set:html={cls.primary.explanation} />
             </div>
           </div>
 
@@ -152,7 +152,7 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
                 <a href={`/database/os-protocols/#${cls.backup.slug}`}>{cls.backup.name}</a>
                 <span class="protocol-pick__spec">{cls.backup.spec}</span>
               </h3>
-              <p class="protocol-pick__explanation">{cls.backup.explanation}</p>
+              <p class="protocol-pick__explanation" set:html={cls.backup.explanation} />
             </div>
           </div>
         </div>
