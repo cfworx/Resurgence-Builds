@@ -222,7 +222,7 @@ These come from AgentHuntzman's May video on endgame mistakes and GGReborn's Sep
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (Focuses, damage types, the Armory)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
-- [Ubisoft Help Center: Clan section](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/540-clan/?p=all)
+- [Ubisoft Help Center: Gameplay & Social Features](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/550-gameplay-social-features/?p=all)
 - [Ubisoft press release via Game Developer: The Division Resurgence is now available on PC via Ubisoft Connect and Steam (August 5, 2026)](https://www.gamedeveloper.com/press-release/tom-clancy-s-the-division-resurgence-is-now-available-on-pc-via-ubisoft-connect-and-steam)
 - [Steam: The Division Resurgence news (official announcements)](https://store.steampowered.com/news/app/3749720)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s) (the Packages screen at 12:48)

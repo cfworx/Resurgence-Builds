@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-05-24
 lastUpdated: 2026-10-28T12:00:00Z
 tags: ["damage-types", "piercing", "shredding", "blast", "mechanics", "beginner", "warlord", "lady-death", "color-bar"]
-description: "The colored bar above elite enemies tells you their damage weakness. Dark blue = piercing, light blue = shredding, red = blast. Here's the full breakdown."
+description: "The colored bar above elite enemies tells you their damage weakness. Dark blue = piercing, light blue = shredding, red = blast."
 author: "RapidF5"
 featuredImage: "/images/division-resurgence-damage-types-color-bar.png"
 imageAlt: "Division Resurgence damage type weakness color bars above enemy health showing dark blue piercing, light blue shredding, and red blast indicators"
@@ -67,7 +67,7 @@ Here is the part that should be in the tutorial but isn't:
 
 | Color Above Health Bar | Enemy is Weak To | Bring | Example Weapons |
 |---|---|---|---|
-| Dark blue | Piercing | A Piercing-type weapon | Scorpio (Piercing exotic shotgun), Classic AK-47, Vector 45 ACP, P90, PPSH-41, DSR-1 |
+| Dark blue | Piercing | A Piercing-type weapon | Scorpio, Deadlock (Piercing exotics), Classic AK-47, Vector 45 ACP, P90, PPSH-41, DSR-1 |
 | Light blue | Shredding | A Shredding-type weapon | Strawberry Milkshake, The Bighorn, Diamondback (Shredding exotics), NEGEV, M249, ACR, MP40 |
 | Red | Blast | A Blast-type weapon | Warlord, Lady Death (Blast exotics), Lightweight M4, Police M4, Classic M60, M700 |
 
@@ -89,7 +89,7 @@ These aren't cosmetic labels. As far as community testing can tell, each type ro
 
 **Shredding.** The sustained pressure tool. Shredding scales well against enemies with thick HP pools but lighter armor. Light blue bar = strip them with continuous fire. LMGs and high-RPM weapons love this damage type because shredding rewards holding the trigger, not one-tap bursts. If your play style is "hold left click and pray," shredding is your damage type.
 
-**Blast.** The raw HP demolition tool. Red bar = bring the boom. Warlord, Lady Death, any other Blast-type weapon, anything that detonates. Blast deals the biggest single-instance damage spikes in the game. It was also the most common exotic damage type when we wrote this (two of the first three exotics), which is why half the player base thinks Blast is the best type. It's not the best type. It's just the type that shipped on the guns everyone wanted.
+**Blast.** The raw HP demolition tool. Red bar = bring the boom. Warlord, Lady Death, any other Blast-type weapon, anything that detonates. Two of the first three exotics were Blast, but Blast is not the best type, only the best against red bars. Of the seven exotics in the game now, three are Shredding, two are Piercing and two are Blast.
 
 Here is the important part:
 
@@ -109,7 +109,7 @@ Check the weapon in the **Armory**. That's where Ubisoft's patch notes say the d
 
 That shortcut was always a trap, because a weapon could roll a damage-type bonus that didn't match its own type. The Police M4 shows how muddled it got: spring community testing said it dealt Shredding while copies rolled Weapon Blast Damage, and the Armory now lists it as a Blast weapon (our recording, October 28, 2026). Ubisoft confirmed the problem in the Season 2 Phase 1 notes (a mismatched bonus "didn't bring any benefits"), then removed all damage-type bonuses from the weapon attribute pool in favor of All Weapon Damage or All Skill Damage. New weapons won't roll them. The notes don't spell out what happened to rolls already sitting on old weapons, so if one of yours still shows a mismatched type bonus, treat it as dead weight.
 
-**Exotics are locked to one damage type.** Warlord = Blast. Lady Death = Blast. Strawberry Milkshake = Shredding. Scorpio = Piercing. The Bighorn = Shredding. You cannot reroll any of them. The two Blast exotics shine against red-bar enemies and tax you against everything else. Strawberry Milkshake has the opposite profile, strong against light-blue-bar enemies. The Diamondback is Shredding too, so it pairs with light-blue-bar enemies like the Milkshake. Details in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+**Exotics are locked to one damage type.** Warlord and Lady Death are Blast. Strawberry Milkshake, The Bighorn and Diamondback are Shredding. Scorpio and Deadlock are Piercing. You cannot reroll any of them. The two Blast exotics shine against red-bar enemies and tax you against everything else. The three Shredding ones do the same with light blue bars, the two Piercing ones with dark blue bars. Details in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ---
 
@@ -186,7 +186,7 @@ This is where the dual-type loadout stops being optional and starts being the pr
 - [AgentHuntzman, SHD Manual: How Progression ACTUALLY Works](https://www.youtube.com/watch?v=Mt3E4A0l0Zk), May 22, 2026. Primary on-camera confirmation of the color-to-damage-type mapping.
 - Community testing via [r/thedivisionresurgence](https://reddit.com/r/thedivisionresurgence). Warlord and Lady Death attribute breakdowns from u/TOPolyak, u/TheeLoo, and u/TF_Doomer_HK.
 - Internal Resurgence Builds testing on damage types, weapon attribute panels, and exotic damage-type locking.
-- In-game Build-Making Database, Exotic Weapon section (our screen recording, October 28, 2026): each exotic's damage type
+- In-game Build-Making Database, Exotic Weapon section (our screen recording, October 28, 2026): each exotic's damage type. Deadlock's is from its blueprint in the Armory (our screenshots, December 12, 2026)
 - In-game Armory (our screen recording, October 28, 2026): the damage type icon next to every standard weapon's name
 - [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/): removal of damage-type bonus attributes from weapons and weapon mods.
 - Ubisoft Help Center patch notes for [Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Strawberry Milkshake listed as Shredding in the Armory) and [Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (Armory damage-type display fixes).

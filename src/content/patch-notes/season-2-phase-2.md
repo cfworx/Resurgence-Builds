@@ -50,7 +50,7 @@ Ubisoft's article lists a 50-tier pass with a free and a paid track. Rewards inc
 - **Football League** apparel set (premium track)
 - **Milky Way** weapon cosmetic (premium track)
 
-Ubisoft's notes add the Diamondback "to the Armory" without spelling out its weapon class, and we're not going to guess and drag a different Division game's Diamondback into this. Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) tracks what's confirmed about it.
+The Diamondback is a rifle that deals Shredding damage. Its talent and every way to get it are in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ### Exotic Sealed Caches and exotic mods
 

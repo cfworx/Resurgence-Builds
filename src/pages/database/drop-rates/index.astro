@@ -53,7 +53,7 @@ const breadcrumbs = [
 const faqs = [
   {
     question: 'Does Ubisoft publish Division Resurgence drop rates?',
-    answer: `Yes. Ubisoft's Help Center has a "Drop rates" article under Purchases and Monetization with the odds for every sealed cache, tier by tier and item by item. This page is that table, organized and searchable. We last checked it on ${checkedLabel}.`
+    answer: `Yes. Ubisoft's Help Center has a "Drop rates" article under Purchases & Rewards with the odds for every sealed cache, tier by tier and item by item: ${caches.length} caches and ${totalItems} entries as of ${checkedLabel}.`
   },
   {
     question: 'What are the odds of a Tier S item from a sealed cache?',
@@ -104,7 +104,7 @@ const sameOdds = new Set(caches.map((c: any) => JSON.stringify([c.tierRates, c.p
   contents
 >
   <div class="prose dr-intro">
-    <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases and Monetization). It covers <strong>{caches.length} caches and {totalItems} entries</strong>.</p>
+    <p>This is the closest thing to a live in-game loot database that Ubisoft publishes for The Division Resurgence: the <strong>official drop rates for every sealed cache</strong>, from the Help Center's <a href={dropRates.source} target="_blank" rel="noopener noreferrer">Drop rates article</a> (Purchases &amp; Rewards). It covers <strong>{caches.length} caches and {totalItems} entries</strong>.</p>
     <p>Ubisoft's article showed "Last Updated: {dropRates.sourceAgeShown}" on {checkedLabel}, so the table dates from around early September 2026. It already includes the Season 2 Phase 2 Exotic Cache, and the Winter Blossom update of December 1 didn't change it.</p>
   </div>
 

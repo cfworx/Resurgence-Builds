@@ -91,7 +91,8 @@ Ubisoft says this shouldn't delete your account or guest progress, but warns the
 
 ## Sources
 
-- [Ubisoft Help Center: Accounts, progression and cross play](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/535-accounts-progression-and-cross-play-1774374417/?p=all) (guest accounts, cross-progression, playing with friends, iOS sign-in)
-- [Ubisoft Help Center: Character, loot and servers](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/536-character-loot-and-servers/?p=all) (changing servers, transfers, claiming rewards)
+- [Ubisoft Help Center: Accounts & Progression](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/535-accounts-progression/?p=all) (guest accounts, cross-progression, iOS sign-in, changing servers, transfers)
+- [Ubisoft Help Center: Can I play with friends on other platforms?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2470-can-i-play-with-friends-on-other-platforms/)
+- [Ubisoft Help Center: How do I claim rewards on a specific character?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2482-how-do-i-claim-rewards-on-a-specific-character/?p=all)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)

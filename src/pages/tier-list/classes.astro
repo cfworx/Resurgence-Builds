@@ -47,15 +47,13 @@ const itemListLd = {
 
 const faqs = [
   { question: 'What is the best class in The Division Resurgence?',
-    answer: `Vanguard. It is the only specialization that all ${LISTS.length} published class tier lists we could read put in S tier, and it is our pick too: Scanning Pulse shows enemies through walls, its mobility skills are the best in the game, and both its damage and support builds were top-tier when we tested them. The other classes each own a job: Field Medic heals, Bulwark tanks, Demolitionist does explosive damage and Tech Operator fights with drones.` },
+    answer: `Vanguard. It is the only specialization that all ${LISTS.length} published class tier lists we compare put in S tier, and it is our pick too. Its three skills lift the whole squad (Weapon Damage from Smart Cover, extra damage to enemies marked by Scanning Pulse, Rate of Fire from Tactical Link), and TikTokAndy soloed Precious Cargo on Legendary with a Commando on October 6, 2026. The other classes each own a job: Field Medic heals, Bulwark tanks, Demolitionist does explosive damage and Tech Operator fights with drones.` },
   { question: `What is the Division Resurgence class tier list for ${CURRENT_PATCH_PLAIN}?`,
     answer: `Averaging the ${LISTS.length} published tier lists, as checked on ${checkedLong}: S tier is ${sentence(byTier('S'))}. A tier is ${sentence(byTier('A'))}.${byTier('B').length ? ` B tier is ${sentence(byTier('B'))}.` : ''} ${sentence(unranked)} has no tier because none of those lists ranks it. All of them were last updated before the Season 2 Phase 2 balance patch of September 16, 2026 and the Winter Blossom update of December 1.` },
   { question: 'Why is Tech Operator not ranked?',
     answer: 'None of the four published class tier lists includes it. Three do not mention Tech Operator at all, and Destructoid\'s says the Tech class was yet to be assessed. Tech Operator builds are on our build tier list, where players rank them.' },
   { question: 'Is Demolitionist better after the Season 2 Phase 2 and Winter Blossom patches?',
     answer: 'Its kit was buffed twice. Ubisoft\'s Season 2 Phase 2 patch notes (September 16, 2026) list a pass over the Demolitionist skill tree, for example the Explosive Seeker Mine cooldown going from 18 seconds to 14, and the Winter Blossom notes (December 1, 2026) raise its skill damage: the Seeker Mine\'s level 40 hit went from 2,281 to 6,845. All four published tier lists were last updated before both patches, so none of them reflects either.' },
-  { question: 'How is this tier list made?',
-    answer: 'Each published list gives a class a tier. We turn tiers into points (S 5, A 4, B 3), average them across the lists that rank the class, and use the same cut-offs as our player-voted lists: 4.5 and up is S, 3.5 and up is A, 2.5 and up is B. Every list is linked with its date so you can check it. Under each class we also show the builds our readers have ranked highest.' },
 ];
 ---
 
@@ -73,8 +71,8 @@ const faqs = [
       <a href="/tier-list/os-protocols/">OS Protocols</a>
     </nav>
     <p class="tl-lede ctl-lede">
-      <strong>Checked {checkedLong}.</strong> {sentence(byTier('S'))} is the one class in S tier: every published tier list puts it there, and it is our pick too.
-      {sentence(byTier('A'))} land in A. {sentence(unranked)} has no tier yet, because no published list ranks it.
+      <strong>Checked {checkedLong}.</strong> {sentence(byTier('S'))} is the one class in S tier: all {LISTS.length} published lists put it there, and it is our pick too.
+      {sentence(byTier('A'))} land in A. {sentence(unranked)} has no tier yet, because none of them ranks it.
     </p>
 
     <div class="ctl-wrap">
@@ -106,7 +104,7 @@ const faqs = [
 
     <section class="ctl-sec" aria-labelledby="ctl-builds">
       <h2 id="ctl-builds">The builds players rank highest, class by class</h2>
-      <p>From the <a href="/tier-list/">build tier list</a>, which had {voteCount(Object.values(snap).reduce((n, s) => n + s.n, 0))} when this page was built.</p>
+      <p>From the <a href="/tier-list/">build tier list</a>.</p>
       <div class="ctl-grid">
         {rows.map((r) => (
           <div class="ctl-card">
@@ -145,7 +143,7 @@ const faqs = [
         </table>
       </div>
       <ul>
-        <li><strong>They are all older than the current patch.</strong> The newest was updated on August 17, 2026. Season 2 Phase 2 arrived on September 16 with a balance pass, including buffs across the Demolitionist skill tree. Our <a href="/patch-notes/">patch notes</a> have the details.</li>
+        <li><strong>They are all older than the current patch.</strong> The newest was updated on August 17, 2026. <a href="/patch-notes/season-2-phase-2/">Season 2 Phase 2</a> buffed the Demolitionist skill tree on September 16, and the <a href="/patch-notes/winter-blossom-update/">Winter Blossom update</a> raised Demolitionist skill damage on December 1.</li>
         <li><strong>None of them ranks Tech Operator.</strong> That is a gap in the lists, not a verdict on the class.</li>
         <li><strong>They only agree on Vanguard.</strong> Demolitionist is S on two lists, A on one and B on another.</li>
       </ul>

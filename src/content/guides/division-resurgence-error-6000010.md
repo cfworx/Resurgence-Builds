@@ -174,6 +174,7 @@ It's probably not you.
 - June 23-24, 2026 (Season 1 Phase 3), plus a server hotfix on June 26
 - August 5, 2026 (Season 2 Phase 1 and the Steam launch)
 - September 16, 2026 (Season 2 Phase 2)
+- December 1, 2026 ([Winter Blossom update](/patch-notes/winter-blossom-update/), maintenance from 10 AM CET for several hours)
 
 For unscheduled outages, it's the same drill. Check social, wait, retry every 15 to 30 minutes. Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) is also worth a look to see whether a connection issue is already known.
 

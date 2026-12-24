@@ -3,6 +3,7 @@ title: "Exotic Sealed Caches: Drop Rates and Odds"
 category: "Endgame"
 publishDate: 2026-10-24
 lastUpdated: 2026-10-24T12:00:00Z
+reviewed: 2026-12-23
 tags: ["Exotic", "Season 2", "Sealed Caches", "Drop Rates"]
 description: "Division Resurgence Exotic Sealed Caches explained: official drop rates, pity timers, every item inside, and how many caches one exotic really takes."
 imageAlt: "The Division Resurgence Armory's exotic weapons page: Lady Death, Warlord, Scorpio, Diamondback, The Bighorn and the Strawberry Milkshake"
@@ -23,9 +24,9 @@ faqs:
     answer: "Depends what you want out of them. Ninety-eight percent of the time you get a TAM, a mod selection or recalibration material, which is useful if you already own the exotics. If you only want one specific weapon, check the cheaper routes first: the Dark Zone vendor sells exotics for 15,000 DZ Credits since Season 2 Phase 2, and since December 1 every Classified Ops Pass is back, with Deadlock free at level 25 of Run & Gun."
 ---
 
-**Exotic Sealed Caches** arrived with Season 2 Phase 2 on September 16, 2026, when Ubisoft described them as "a new way to acquire Exotic Weapons from previous seasons." Since December 1, 2026 every old Classified Ops Pass is back with no timers (so the passes are the direct route for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback, and Run & Gun carries Deadlock), which makes these caches the confirmed route for Lady Death, who isn't on a pass, and a lottery for the rest. This page shows you the numbers before you scratch the ticket.
+**Exotic Sealed Caches** arrived with Season 2 Phase 2 on September 16, 2026, when Ubisoft described them as "a new way to acquire Exotic Weapons from previous seasons." Since December 1, 2026 every old Classified Ops Pass is back with no timers (so the passes are the direct route for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback, and Run & Gun carries Deadlock), which makes these caches the confirmed route for Lady Death, who isn't on a pass, and a lottery for the rest.
 
-Everything below comes from Ubisoft's official **Drop rates** article in the Help Center (Purchases and Monetization section), the closest thing to a live in-game loot database that Ubisoft publishes. The table we read was last updated around September 9, 2026.
+The odds come from Ubisoft's official **Drop rates** article in the Help Center (Purchases & Rewards section), the closest thing to a live in-game loot database that Ubisoft publishes. The table was last updated around September 9, 2026.
 
 ## The odds at a glance
 
@@ -47,7 +48,7 @@ These tier rates and pity timers are identical to every other sealed cache in th
 - Scorpio Cache
 - The Bighorn Cache
 - The Diamondback Cache
-- **Deadlock Cache** (more on this mystery below)
+- **Deadlock Cache**
 
 Ubisoft writes the newer two as "The Bighorn" and "The Diamondback," so we do too in this table. Want to know what each gun actually does before you gamble for it? Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) has what's confirmed about each one.
 
@@ -80,8 +81,7 @@ Deadlock arrived with the Winter Blossom update on December 1 as the exotic of t
 
 ## How do you get Exotic Sealed Caches?
 
-- **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Ubisoft's Season 2 Phase 2 article also listed an Exotic SHD Keys daily login event from September 16 to October 26.
-- Season 2 Phase 1 added **SHD Keys and Exclusive SHD Keys to Weekly Rewards**, and Phase 2 event rewards include Regular and Exclusive SHD Keys.
+- **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Winter Blossom put a new Exotic Sealed Cache Deal with these keys in the store ([patch notes](/patch-notes/winter-blossom-update/)).
 - **Phoenix Credits.** In Afflicted Gamer's December 1 video, the Exotic Sealed Cache screen offers one cache for an Exotic SHD Key or **10 caches for 1,600 Phoenix Credits**, and shows the pity counter: "1 A Tier item is guaranteed after 10 openings."
 
 ## Cheaper routes to an exotic
@@ -107,4 +107,4 @@ Exotic Sealed Caches are good news for collectors and a long shot for people cha
 - [Ubisoft: The Division Resurgence Season 2 Phase 1 launch trailer (YouTube, uploaded by GamesParade)](https://www.youtube.com/watch?v=LsL2vqPnIac) (its closing card lists Classified Ops Passes 2.1, 2.2 and 2.3, at 2:28)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Ubisoft News: Season 2 Phase 2 is out now](https://news.ubisoft.com/en-us/article/2vmOLuRVDMIMBxG3MZlPQX/the-division-resurgence-season-2-phase-2-is-out-now)
-- [GameJoy Explained: Should you play The Division Resurgence on Steam? (YouTube)](https://www.youtube.com/watch?v=mPqzSGmBlS0)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Deadlock in the Sealed Cache pool, the Exotic Sealed Cache Deal)

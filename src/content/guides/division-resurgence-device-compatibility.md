@@ -81,7 +81,7 @@ A few things worth knowing if you are on iOS:
 
 - Apple devices run the game through the **Metal graphics API only**, while Android can use Vulkan or OpenGL. That is a real engine-level limitation, not a setting you can change.
 - The iOS controller UI broke in the late April update, and Ubisoft's 1.2.1 notes (May 20) listed iOS gamepad support as under investigation. Later patches improved controller navigation. Workarounds are in our [error codes guide](/guides/division-resurgence-error-codes/), and Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) is the place to check current status.
-- The audio bug where iOS players get no game sound is tied to your physical silent switch and your input audio device. Toggle the side switch and unplug Bluetooth earbuds before launching if you hit it.
+- No game sound? Ubisoft's [help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2493-why-is-there-no-sound-audio-on-my-ios-device/) says it may be silent mode. Turn it off with the side switch or, on a device without one, in the Control Center.
 
 ---
 

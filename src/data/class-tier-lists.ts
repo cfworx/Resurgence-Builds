@@ -13,15 +13,15 @@ export type ClassEntry = { id: string; name: string; role: string; ours?: boolea
 // Role lines as on the class pages (src/pages/class/[spec].astro).
 export const CLASSES: ClassEntry[] = [
   { id: 'vanguard', name: 'Vanguard', role: 'DPS / Team Utility', ours: true,
-    read: 'Our pick. Scanning Pulse shows enemies through walls, its mobility skills are the best in the game, and both its damage and support builds were top-tier when we tested them, even after Season 2 Phase 1 cut the Commando talent Target Acquisition.' },
+    read: 'Our pick. Its three skills lift the whole squad (Weapon Damage from Smart Cover, extra damage to enemies marked by Scanning Pulse, Rate of Fire from Tactical Link), and TikTokAndy soloed Precious Cargo on Legendary with a Commando on October 6, 2026, after Season 2 Phase 1 had cut the Commando talent Target Acquisition.' },
   { id: 'demolitionist', name: 'Demolitionist', role: 'AoE DPS / Explosive Specialist',
-    read: 'The class for explosions. Season 2 Phase 2 buffed a long list of its skill-tree nodes on September 16, 2026, and Winter Blossom raised its skill damage on December 1 (the Seeker Mine\'s level 40 hit went from 2,281 to 6,845), both after every list below was last updated.' },
+    read: 'The class for explosions. Season 2 Phase 2 buffed a long list of its skill-tree nodes on September 16, 2026, and Winter Blossom raised its skill damage on December 1 (the Seeker Mine\'s level 40 hit went from 2,281 to 6,845), both after the last update of all four lists.' },
   { id: 'field-medic', name: 'Field Medic', role: 'Healer / Support',
-    read: 'The healer and support class. Its Tactical Pharma focus swaps some of that for Corrosion, a debuff that makes enemies take more damage.' },
+    read: 'The healer and support class. Its Tactical Pharma focus swaps the healing for corrosive swarms, hives and traps, and GGReborn and PYM GameCat have both soloed Legendary missions with it.' },
   { id: 'bulwark', name: 'Bulwark', role: 'Tank / Frontline',
-    read: 'The frontline tank. Its crowd control was trimmed in 2026: the Pummeling Shield OS Protocol and Shockwave Spike both lost stun time.' },
+    read: 'The frontline tank. Its crowd control was trimmed in 2026: the Pummeling Shield OS Protocol and Shockwave Spike both lost stun time. In October TikTokAndy still called it the class that usually comes out on top in the Dark Zone.' },
   { id: 'tech-operator', name: 'Tech Operator', role: 'Skill DPS / Utility',
-    read: 'The gadget class, built around drones. No published tier list ranks it, so it has no tier here yet.' },
+    read: 'The gadget class, built around drones. None of the four published lists ranks it, so it has no tier here yet.' },
 ];
 
 export type PublishedList = { site: string; url: string; dated: string; note?: string; tiers: Record<string, Tier> };
