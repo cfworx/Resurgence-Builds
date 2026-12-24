@@ -1133,6 +1133,26 @@
   "small": "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-480.webp",
   "thumb": "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-thumb.webp"
  },
+ "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-1064.webp": {
+  "width": 1064,
+  "height": 634,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-800.webp"
+   ],
+   [
+    1064,
+    "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-1064.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-480.webp",
+  "thumb": "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-thumb.webp"
+ },
  "/images/guides/division-resurgence-ayn-thor-handheld-667.webp": {
   "width": 667,
   "height": 720,
@@ -2001,6 +2021,50 @@
   ],
   "small": "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-480.webp",
   "thumb": "/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod-thumb.webp"
+ },
+ "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-1200.webp": {
+  "width": 1200,
+  "height": 639,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-480.webp",
+  "thumb": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-thumb.webp"
+ },
+ "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-1035.webp": {
+  "width": 1035,
+  "height": 810,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-800.webp"
+   ],
+   [
+    1035,
+    "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-1035.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-480.webp",
+  "thumb": "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-thumb.webp"
  },
  "/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown-1200.webp": {
   "width": 1200,

@@ -13,7 +13,7 @@ shareTitle: "Stop spending Phoenix Credits like it's Black Friday"
 shareText: "Where free Phoenix Credits come from in Division Resurgence, what a Sealed Cache really costs, and the one rule that keeps your stash from vanishing."
 faqs:
   - question: "How do you get Phoenix Credits for free in Division Resurgence?"
-    answer: "Missions, daily and weekly quests, commendations and events all pay some out. Encrypted crates alone are worth 65 through their commendations, and Ubisoft has handed out bigger lumps as compensation, like the 750 every player got with patch 1.2.1. Ubisoft's sign-up image for the Horde Experiment shows 200 more, and the sign-up page was still open on December 23, 2026. It adds up slower than your wishlist, but it adds up."
+    answer: "Missions, daily and weekly quests, commendations, Armory Proficiency Levels and events all pay some out. The Armory's 100 levels hold 3,060 between them, encrypted crates are worth 65 through their commendations, and Ubisoft has handed out bigger lumps as compensation, like the 750 every player got with patch 1.2.1. Ubisoft's sign-up image for the Horde Experiment shows 200 more, and the sign-up page was still open on December 23, 2026. It adds up slower than your wishlist, but it adds up."
   - question: "What are Phoenix Credits used for?"
     answer: "Sealed Caches, the Exotic SHD Keys that open Exotic Sealed Caches, and creating a clan, which Ubisoft's Help Center lists at 300 Phoenix Credits. Classified Ops Pass upgrades take Premium Credits instead, the store's real-money currency. Treat Phoenix Credits like the good snacks."
   - question: "How many Phoenix Credits does a Sealed Cache cost?"
@@ -27,7 +27,7 @@ faqs:
 **Phoenix Credits** are the currency behind The Division Resurgence's Sealed Caches: the number with the bird icon at the top of the store that every new agent spends way too fast. You earn a steady trickle just by playing. Don't mix them up with **Premium Credits**, the store's real-money currency, which is what Classified Ops Pass upgrades cost.
 
 > [!INFO] Quick answers
-> Phoenix Credits are earned from **missions, dailies, weeklies, commendations and events**. They buy **Sealed Caches, Exotic SHD Keys and clans** (300 to create one, per the Help Center). Pass upgrades cost **Premium Credits**, a separate real-money currency. They **don't transfer** between characters, and purchases stay on their **server**.
+> Phoenix Credits are earned from **missions, dailies, weeklies, commendations, Armory levels and events**. They buy **Sealed Caches, Exotic SHD Keys and clans** (300 to create one, per the Help Center). Pass upgrades cost **Premium Credits**, a separate real-money currency. They **don't transfer** between characters, and purchases stay on their **server**.
 
 ## Where free Phoenix Credits come from
 
@@ -35,6 +35,7 @@ faqs:
 |---|---|---|
 | Main and side missions, daily and weekly quests, events | A steady trickle: **15** per daily quest, and **60** for Winter Blossom's main mission | [Dotesports](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits); the game's daily quest and mission screens ([Ambushed walkthrough](/guides/division-resurgence-ambushed-mission-walkthrough/)) |
 | Commendations | Varies; the encrypted crate set alone pays **65** | Community thread, see our [safe codes guide](/guides/division-resurgence-safe-codes/) |
+| Armory Proficiency Levels | **20 to 50** on 81 of the 100 levels, **3,060** in all | [Weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/) |
 | Encrypted crates themselves | Some crates drop Phoenix Credits as loot | [Safe codes guide](/guides/division-resurgence-safe-codes/) |
 | Horde Experiment sign-up | **200** on Ubisoft's registration image; the page was still open on December 23, 2026 | [Horde Experiment post](/news/horde-experiment-live-test-december-8/) |
 | Compensation | **750** to every player with patch 1.2.1 in May 2026 | [Patch 1.2.1 notes](/patch-notes/patch-1-2-1/) |
@@ -51,7 +52,7 @@ The store shows both at the top of the screen, and they aren't the same thing:
 
 | Currency | Icon | How you get it | What it pays for |
 |---|---|---|---|
-| Phoenix Credits | A bird | Playing (missions, quests, commendations, events), plus the Warden Field Supplies pack | Sealed Caches, Exotic SHD Keys, creating a clan |
+| Phoenix Credits | A bird | Playing (missions, quests, commendations, Armory levels, events), plus the Warden Field Supplies pack | Sealed Caches, Exotic SHD Keys, creating a clan |
 | Premium Credits | A cog-shaped badge | Bought with real money in the store's Premium Credits tab | Classified Ops Pass upgrades (600 for a premium track), skin packs |
 
 Passes are bought with Premium Credits ([patch notes](/patch-notes/winter-blossom-update/)), and the full price list for one is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/#what-the-premium-track-costs).
@@ -115,3 +116,4 @@ What that means in practice: caches can hold gear, so spending can buy more roll
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Dotesports: How to get and use Phoenix Credits in The Division Resurgence (Edward Strazd, August 2026)](https://dotesports.com/mobile/guides/the-division-resurgence-phoenix-credits)
 - [GGReborn: Why Your Division Resurgence Gear Build Is Failing You (YouTube, September 29, 2026)](https://www.youtube.com/watch?v=wFqepeXdCTs)
+- [GGReborn: How To Increase Weapon Proficiency (YouTube)](https://www.youtube.com/watch?v=RLycRfnUVtU&t=654s) (the Armory's reward list, levels 1 to 100, from 10:54)

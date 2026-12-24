@@ -112,7 +112,7 @@ Deadlock now has its own page in our database, with both talent lists: [Deadlock
 
 You can open Deadlock's blueprint in the Armory before you own one ("Blueprint unlocks when acquiring a copy of this item."), and it shows the whole road ahead:
 
-- **Proficiency, levels 1 to 4:** "Upgrade any Deadlock 1 time(s)" (+5% Accuracy), then help take down 30 enemies with it (+10% Vertical Stability), 30 within 15 meters (+10% Horizontal Stability) and 50 while moving (+5% Reload Speed). The kill tasks add "Enemies can't be 5 levels lower than you", and each level also adds a point to the Armory's own proficiency level.
+- **Proficiency, levels 1 to 4:** "Upgrade any Deadlock 1 time(s)" (+5% Accuracy), then help take down 30 enemies with it (+10% Vertical Stability), 30 within 15 meters (+10% Horizontal Stability) and 50 while moving (+5% Reload Speed). The kill tasks add "Enemies can't be 5 levels lower than you", and each level also adds a point to your [Armory Proficiency Level](/guides/division-resurgence-weapon-proficiency-guide/).
 - **T2:** the Power Tier Enhancement tab raises its base Piercing Damage from 242 to 290 and each of Firepower, Toughness and Engineering from 42 to 50. The price is max proficiency on six Power Tier 2 weapons plus one **Exotic Weapon Enhancement Kit**: "Upgrade material used to Enhance an Exotic Weapon to the current highest Power Tier possible, which scales its Attributes to their maximum potential."
 - **Tactical Augmentation:** six module stages. The first takes one Deadlock Tactical Augmentation Module and "Increases Magazine Size by 45% and Horizontal Stability by 40%".
 
