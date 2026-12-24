@@ -16,7 +16,7 @@ faqs:
   - question: "Is The Division Resurgence only a mobile game?"
     answer: "No. It launched on iOS and Android on March 31, 2026, opened PC early access on Ubisoft Connect on April 28, and launched on Steam and Ubisoft Connect on August 5, 2026. On PC you play with mouse and keyboard or a controller, with cross-play and cross-progression with mobile through your Ubisoft Connect account."
   - question: "Are the enemies in The Division Resurgence bullet sponges?"
-    answer: "At level 10 in blue gear, fights are slow, like in any looter shooter. Elite enemies show a colored bar for the damage type they're weak to (dark blue piercing, light blue shredding, red blast), and builds change the math: creator sheets on our site run from 237k to 727k DPS, and one glass cannon build showed a single 1.78 million hit on a bounty boss."
+    answer: "At level 10 in blue gear, fights are slow, like in any looter shooter. Elite enemies show a colored bar for the damage type they're weak to (blue piercing, green shredding, orange blast), and builds change the math: creator sheets on our site run from 237k to 727k DPS, and one glass cannon build showed a single 1.78 million hit on a bounty boss."
   - question: "Is The Division 3 still happening?"
     answer: "Yes. Massive Entertainment said in January 2026 that The Division 3 is in production, and The Division 2's Echoes of Central Park DLC launched on November 3, 2026. Resurgence runs alongside them on phones and PC."
 ---
@@ -40,7 +40,7 @@ Joe's crew spent a good chunk of the video waiting on enemies to fall over. At l
 
 What changes the math:
 
-- **Read the colored bar.** Elite enemies show the damage type they're weak to: dark blue for piercing, light blue for shredding, red for blast. Match it and they drop faster ([damage types guide](/guides/damage-types-color-bar-weakness-guide/)).
+- **Read the colored bar.** Elite enemies show the damage type they're weak to: blue for Piercing, green for Shredding, orange for Blast. Match it and they drop faster ([damage types guide](/guides/damage-types-color-bar-weakness-guide/)).
 - **Build for it.** Creator sheets on our site run from **237k DPS** ([Tampishach's Tech Aegis](/builds/tech-aegis-engineering-build-tampishach/)) to **727k** ([LtFoe's Double Agent glass cannon](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/)), and LtFoe's screens show a single **1.78 million** hit on a bounty boss.
 
 And the health bar Joe was looking for? It's the orange bar floating next to your agent.

@@ -194,7 +194,7 @@ So when you compare two protocols, compare them at the same level and upgrade st
 
 ## Damage types, briefly
 
-Weapons deal **Blast, Shredding or Piercing** damage, and enemies with colored armor bars are weak to one of them. Ubisoft's 2023 preview describes the colored bars and says they matter in higher-level encounters; AgentHuntzman's color key is dark blue for Piercing, light blue for Shredding and red for Blast. Carry two weapons of different types. The full chart is in our [damage types guide](/guides/damage-types-color-bar-weakness-guide/).
+Weapons deal **Blast, Shredding or Piercing** damage, and enemies with colored armor bars are weak to one of them. Ubisoft's 2023 preview describes the colored bars and says they matter in higher-level encounters. Since the Winter Blossom update, orange is weak to Blast, green to Shredding and blue to Piercing. Carry two weapons of different types. The full chart is in our [damage types guide](/guides/damage-types-color-bar-weakness-guide/).
 
 ## Gear tiers, item level and mods
 
@@ -217,7 +217,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [AgentHuntzman: Best Scout Build (YouTube, April 26, 2026)](https://www.youtube.com/watch?v=b1ZjnGeeRKI) (Pressing Matter at level 50)
 - [AgentHuntzman: How to start your build (YouTube, April 12, 2026)](https://www.youtube.com/watch?v=phHiYGujrRQ)
 - [AgentHuntzman: Gear Farming Made EASY (YouTube, June 3, 2026)](https://www.youtube.com/watch?v=m5a01nBqv_U)
-- [AgentHuntzman: SHD Manual, How Progression ACTUALLY Works (YouTube, May 22, 2026)](https://www.youtube.com/watch?v=Mt3E4A0l0Zk) (damage type color key)
+- [AgentHuntzman: SHD Manual, How Progression ACTUALLY Works (YouTube, May 22, 2026)](https://www.youtube.com/watch?v=Mt3E4A0l0Zk) (the three damage types)
 - [TikTokAndy: My First Time In The Level 40 Dark Zone (YouTube, September 16, 2026)](https://www.youtube.com/watch?v=lBIQT-SeBZg) (Slaughter Fortitude II and Ammo Supply II tooltips, at 15:40 and 13:30)
 - [TikTokAndy: SOLO Heroic Chinatown (YouTube, September 24, 2026)](https://www.youtube.com/watch?v=6dGaisNKCyE) (multi-shot)
 - [TikTokAndy: Best "Automatic" Double Barrel Shotgun Build (YouTube, September 30, 2026)](https://www.youtube.com/watch?v=ITIJB2nj3zg)
