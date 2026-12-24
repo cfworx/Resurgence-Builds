@@ -3,14 +3,14 @@ title: "Run & Gun Pass Rewards: All 50 Levels"
 publishDate: 2026-12-02
 author: "RapidF5"
 tags: ["News", "Classified Ops", "Deadlock", "Winter Blossom"]
-description: "Every Division Resurgence Run & Gun pass reward, free and premium, levels 1 to 50: where Deadlock and its parts unlock, and what premium costs."
+description: "Division Resurgence's Run & Gun pass rewards, free and premium, levels 1 to 50: where Deadlock and its parts unlock, and what premium costs."
 featuredImage: "/images/news/division-resurgence-run-and-gun-pass-levels-1-5-1200.webp"
 imageAlt: "The Ops 6 Run and Gun pass screen in The Division Resurgence: two agents in silver hooded Jogging Enthusiast jackets, one holding the Deadlock SMG, beside levels 1 to 5 of the free and premium tracks, with Deadlock as the premium reward at level 5"
 shareTitle: "Deadlock is free at level 25"
-shareText: "All 100 Run & Gun pass rewards, read off the game screen: where Deadlock and every part unlock, and what the premium track costs."
+shareText: "Run & Gun's rewards at all 50 levels, read off the game screen: where Deadlock and every part unlock, and what the premium track costs."
 faqs:
   - question: "At what level do you get Deadlock on the Run & Gun pass?"
-    answer: "Level 25 on the free track, or level 5 on the premium track, where it comes with Modified Optics. On the free track its Magazine follows at 27, the Muzzle at 32, the Barrel at 37, a Tactical Augmentation Module at 40, the Grip at 42 and a second Tactical Augmentation Module at 50."
+    answer: "Level 25 on the free track, or level 5 on the premium track, where it comes with Modified Optics. On the free track its Magazine follows at 27, the Muzzle at 32, the Barrel at 37, a Tactical Augmentation Module at 40, the Grip at 42 and a second Tactical Augmentation Module at 50. The premium track has the other four parts by level 7."
   - question: "Can you get Deadlock without paying?"
     answer: "Yes. It's the free track's level 25 reward, and its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules are free too. Ubisoft's pass explainer says there's no deadline to reach tier 50, so there's no rush."
   - question: "How much does the Run & Gun premium track cost?"
@@ -21,7 +21,7 @@ faqs:
     answer: "50, with a free and a premium reward at every level. You spend stored Pass XP on the pass you choose, and Ubisoft says there's no deadline to reach tier 50."
 ---
 
-**Afflicted Gamer clicked through all 50 levels of Classified Ops: Run & Gun** in his review on update day, and the game names each reward when you select it. So we read every one off his screen: a free and a premium reward at each level, 100 in all. Here's the whole track, where Deadlock and each of its parts unlock, and what the premium track costs.
+**Afflicted Gamer clicked through all 50 levels of Classified Ops: Run & Gun** in his review on update day, and the game names each reward when you select it. So we read a free and a premium reward at each level off his screen. Here's the whole track, where Deadlock and each of its parts unlock, and what the premium track costs.
 
 > [!INFO] Quick answers
 > **Deadlock** unlocks at **level 25 of the free track** or **level 5 of the premium track**. It's an **SMG** with Piercing Damage and 700 RPM. Its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules are on the free track too. The premium track costs **600 Premium Credits**.
@@ -33,12 +33,12 @@ faqs:
 | Deadlock | Level 25 | Level 5, with Modified Optics |
 | Deadlock Magazine | Level 27 | Level 6 |
 | Deadlock Grip | Level 42 | Level 7 |
-| Deadlock Muzzle | Level 32 | Not on this track |
-| Deadlock Barrel | Level 37 | Not on this track |
+| Deadlock Muzzle | Level 32 | By level 7 |
+| Deadlock Barrel | Level 37 | By level 7 |
 | Modified Optics | Level 47 | Level 5, with Deadlock |
 | Deadlock Tactical Augmentation Module | Levels 40 and 50 | Levels 35 and 50 |
 
-The free track gets you the gun at 25 and its Magazine, Muzzle, Barrel and Grip by 42. The premium track hands it over at level 5 with the Magazine and Grip in the next two levels, which matters if you'd rather play with it than grind toward it. Deadlock's first module stage "Increases Magazine Size by 45% and Horizontal Stability by 40%" (its Armory screen on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s)); how the stages work is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
+The free track gets you the gun at 25 and its Magazine, Muzzle, Barrel and Grip by 42. The premium track hands it over at level 5 and adds the Magazine, Grip, Muzzle and Barrel in the next two levels, which matters if you'd rather play with it than grind toward it. Deadlock's first module stage "Increases Magazine Size by 45% and Horizontal Stability by 40%" (its Armory screen on [PapiKimchi's December 10 stream](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s)); how the stages work is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 
 ## Deadlock is an SMG
 
@@ -60,7 +60,7 @@ The same video shows what two of the pass mods do. The **Deadlock Grip** (Underb
 
 Afflicted Gamer's mission video on December 1 scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
-## Every reward, level by level
+## The rewards, level by level
 
 The free reward is everyone's. The premium reward is the second one at each level, unlocked with the Premium track. Deadlock items are in bold.
 
@@ -71,10 +71,10 @@ The free reward is everyone's. The premium reward is the second one at each leve
 | 3 | 2,500 Basic Credits | 50 Encrypted Data |
 | 4 | Electronics Alpha Components x2 | Electronics Alpha Components |
 | 5 | Regular SHD Key | **Deadlock**, with Modified Optics |
-| 6 | Hive (Assault Rifle skin) | **Deadlock Magazine** |
-| 7 | 2,500 Basic Credits | **Deadlock Grip** |
+| 6 | Hive (Assault Rifle skin) | **Deadlock Magazine** and a second Deadlock part |
+| 7 | 2,500 Basic Credits | **Deadlock Grip** and a second Deadlock part |
 | 8 | 2,500 Basic Credits | Exclusive SHD Key |
-| 9 | Electronics Beta Components x2 | Electronics Beta Components |
+| 9 | Electronics Beta Components x2 | Electronics Beta Components, Electronics Gamma Components |
 | 10 | Exclusive SHD Key | Stickers Galore - G36-C |
 | 11 | Hive (Shotgun skin) | 7,500 Basic Credits |
 | 12 | 2,500 Basic Credits | Electronics Alpha Components |
@@ -120,7 +120,7 @@ The free reward is everyone's. The premium reward is the second one at each leve
 ## What's on each track
 
 - **Free:** Deadlock and all its parts, six **Hive** weapon skins (SMG at 2, assault rifle at 6, shotgun at 11, rifle at 16, LMG at 21, marksman rifle at 26), 75,000 Basic Credits, 5 Regular and 2 Exclusive SHD Keys, 100 Encrypted Data and 18 electronics components.
-- **Premium:** the **Jogging Enthusiast** apparel set at level 1, Deadlock at 5 with its Magazine and Grip right behind it, two more Tactical Augmentation Modules, six **Stickers Galore** weapon skins (G36-C at 10, MG5 at 15, ACS-12 at 20, AUG A3 Para XS at 30, Surplus SVD at 40, DSR-1 at 45), another 75,000 Basic Credits, 4 Regular and 10 Exclusive SHD Keys (five of them at level 25), 150 Encrypted Data and 17 electronics components.
+- **Premium:** the **Jogging Enthusiast** apparel set at level 1, Deadlock at 5 with its Magazine, Muzzle, Barrel and Grip in the next two levels, two more Tactical Augmentation Modules, six **Stickers Galore** weapon skins (G36-C at 10, MG5 at 15, ACS-12 at 20, AUG A3 Para XS at 30, Surplus SVD at 40, DSR-1 at 45), another 75,000 Basic Credits, 4 Regular and 10 Exclusive SHD Keys (five of them at level 25), 150 Encrypted Data and 18 electronics components.
 
 The Exotic SHD Keys that open [Exotic Sealed Caches](/guides/exotic-sealed-caches/) aren't on this pass. Deadlock's Porcelain Dreams exotic skin isn't either: Ubisoft's pass video marks it Cosmetic Draw.
 
@@ -155,11 +155,13 @@ Our two cents: the free track is generous where it counts. A whole exotic, every
 
 1. **Spend Pass XP on purpose.** Since Winter Blossom you store Pass XP (up to 25,000) and choose which pass gets it. On an older pass, Ops 4: Style and Substance, each level cost **1,000 Pass XP** in a December stream: three levels took a stored 3,200 down to 200, and the Level Up screen has a + button to buy several at once. Run & Gun prices its levels the same way: at level 27 its bar reads 27,000 / 50,000 on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) in the week of December 6, so all 50 levels take 50,000 Pass XP. The details are in the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/).
 2. **Free players: aim for 25 and 42.** Level 25 is the gun, and the Grip at 42 finishes its free parts. Your SHD Keys pile up along the way.
-3. **Check the old passes too.** Every Classified Ops Pass is back with no timers, so an exotic you missed may be one pass away. Our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/) lists each pass's key reward.
+3. **Check the old passes too.** Every Classified Ops Pass is back with no timers, so an exotic you missed may be one pass away. The Warlord (Ops 1: First Blood) and the Strawberry Milkshake (Ops 2: Ignition) sit where Deadlock does: level 25 on the free track, level 5 on the premium track. Our [Winter Blossom roundup](/news/winter-blossom-update-everything-announced/) lists each pass's key reward.
 
 ## Sources
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the track from 1:32 to 6:31, the Upgrade Pass screen at 6:36, the Premium Credits packs at 7:20)
+- [ZinedammzyRamzy: The Division Resurgence, Neues Update, Was ist neu? (YouTube; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=902s) (the second item at premium levels 5, 6, 7 and 9, at 15:02; the Warlord at level 25 of Ops 1, at 14:21)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s) (the Ops 1 and Ops 2 tracks at 2:27 to 2:46)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) (Run & Gun at level 27 with 27,000 / 50,000 at 6:40)
 - [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6384s) (Deadlock's first Tactical Augmentation stage at 1:46:24)

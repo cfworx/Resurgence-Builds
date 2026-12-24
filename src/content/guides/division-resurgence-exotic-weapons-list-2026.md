@@ -17,11 +17,11 @@ faqs:
   - question: "When is the next exotic weapon coming to Division Resurgence?"
     answer: "Ubisoft hasn't announced the next one. The newest is Deadlock, an SMG that arrived with the Winter Blossom update on December 1, 2026: level 25 on the free track of the Run & Gun pass, level 5 on the premium track. Its talent is Incessant Chatter: reloading grants Rate of Fire for each enemy within 20 meters, up to 5 stacks, until the magazine is empty."
   - question: "Can I get the Warlord if I missed it?"
-    answer: "Yes. The Dark Zone vendor has sold the Warlord since Season 1 Phase 2, at 15,000 DZ Credits since Season 2 Phase 2 (down from 17,500). Its launch-season pass is also back with no timer since December 1, 2026, as Ops 1: First Blood, and it's in the Exotic Sealed Cache pool. Fair warning: 15,000 DZ Credits is a lot of Dark Zone time."
+    answer: "Yes. The Dark Zone vendor has sold the Warlord since Season 1 Phase 2, at 15,000 DZ Credits since Season 2 Phase 2 (down from 17,500). Its launch-season pass is also back with no timer since December 1, 2026, as Ops 1: First Blood, with the gun at level 25 on the free track and level 5 on the premium track. It's in the Exotic Sealed Cache pool too. Fair warning: 15,000 DZ Credits is a lot of Dark Zone time."
   - question: "Is the Scorpio in Division Resurgence the same as the Scorpio in Division 2?"
     answer: "Both are exotic shotguns, but they're different guns. The Division 2's Scorpio uses its own talent, Septic Shock; Resurgence's Scorpio runs Septicemia, which stacks Venom up to 7 times, with Bleed at 1 stack, Confusion at 3, Shock at 6, and bonus damage at 7. Do not carry Division 2 build assumptions over. Different game, different math, same bad decisions at close range."
   - question: "What is the best exotic for a beginner in Division Resurgence?"
-    answer: "The Strawberry Milkshake LMG is still the easiest to use: Anarchy works automatically every time you hit something, no stack management required. Its pass is back since December 1, 2026 as Ops 2: Ignition with no timer. Deadlock is free at level 25 of the Run & Gun pass, and the Warlord is buyable from the Dark Zone vendor."
+    answer: "The Strawberry Milkshake LMG is still the easiest to use: Anarchy works automatically every time you hit something, no stack management required. Its pass is back since December 1, 2026 as Ops 2: Ignition with no timer, and the gun is free at level 25. So are Deadlock on the Run & Gun pass and the Warlord on Ops 1: First Blood. The Dark Zone vendor sells the Warlord too."
   - question: "Can you recalibrate exotic weapons in Division Resurgence?"
     answer: "Partly. The unique exotic talent is fixed. The game's Recalibrate list offers the two attribute bonuses and the two rolled talents, which come from that exotic's own pool of 18, and you pick one of them per copy. The materials are Exotic Weapon Recalibration Booklets and Manuals: they drop in the Dark Zone, sit in the bottom tier of Exotic Sealed Caches and can be in the Main Mission Playlist's two daily caches."
 ---
@@ -85,7 +85,7 @@ The Skill Damage clause is what lets it flex into hybrid builds. Deploying a ski
 
 Warlord is the brawler exotic, straight out of a gamer-dad fever dream: hold the trigger and you take 25% less damage. Stop firing and you eat 60% of what you dodged as delayed damage, plus you get +10% Skill Damage for 10 seconds. Aggressive players sustain through fights by never letting go of the trigger, then bank the Skill Damage buff for a turret or drone follow-up. The 25m optimal range keeps it useful almost everywhere in PvE.
 
-**How to get it now:** the **Dark Zone vendor** has sold it since Season 1 Phase 2. Since Season 2 Phase 2 the vendor price for an exotic is **15,000 DZ Credits** (down from 17,500, because exotics stopped shipping with mods). It's also in the Exotic Sealed Cache pool, and since December 1, 2026 its launch-season pass is back with no timer as **Ops 1: First Blood**.
+**How to get it now:** the **Dark Zone vendor** has sold it since Season 1 Phase 2. Since Season 2 Phase 2 the vendor price for an exotic is **15,000 DZ Credits** (down from 17,500, because exotics stopped shipping with mods). It's also in the Exotic Sealed Cache pool. Since December 1, 2026 its launch-season pass is back with no timer as **Ops 1: First Blood**. The gun is the **level 25** reward on the free track ([ZinedammzyRamzy's screen](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s)) and the level 5 reward on the premium track ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s)).
 
 [Full Warlord page](/database/exotic-weapons/warlord/)
 
@@ -110,7 +110,7 @@ One of the cleanest debuff designs in the franchise. Every hit stacks a damage-o
 
 It was the free exotic on the **Season 1 Phase 2** Classified Ops Pass (May 2026). Ubisoft has patched it a few times since: Season 1 Phase 3 fixed it showing Piercing instead of Shredding in the Armory and dropping LVL1 talents, with Ubisoft promising an updated copy to everyone who already had one, and Season 2 Phase 1 fixed its debuff being applied on heal. It anchors our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/).
 
-**How to get it now:** its pass is back since December 1, 2026 with no timer as **Ops 2: Ignition** (store Pass XP and spend it on whichever pass you choose; progress on older passes was reset, while claimed rewards stay). It was on the free track in Season 1 Phase 2. [Exotic Sealed Caches](/guides/exotic-sealed-caches/) are the other route.
+**How to get it now:** its pass is back since December 1, 2026 with no timer as **Ops 2: Ignition** (store Pass XP and spend it on whichever pass you choose; progress on older passes was reset, while claimed rewards stay). The gun is **free at level 25** and the level 5 reward on the premium track ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=157s)). [Exotic Sealed Caches](/guides/exotic-sealed-caches/) are the other route.
 
 [Full Strawberry Milkshake page](/database/exotic-weapons/strawberry-milkshake/)
 
@@ -233,8 +233,8 @@ That's up to +20% fire rate for a whole magazine, and kills stretch it. The numb
 | Exotic | Class | Damage | RPM | Range | Talent theme | Get it today |
 |--------|-------|--------|-----|-------|-------------|--------------|
 | Lady Death | SMG | 299 Blast | 900 | 16m | Movement stacks into weapon damage | Exotic Sealed Caches |
-| Warlord | AR | 324 Blast | 600 | 25m | Damage reduction while firing, delayed return | DZ vendor (15,000 DZ Credits), caches, Ops 1: First Blood pass |
-| Strawberry Milkshake | LMG | 300 Shredding | 550 | 25m | Stacking DoT with kill-transfer | Ops 2: Ignition pass, caches |
+| Warlord | AR | 324 Blast | 600 | 25m | Damage reduction while firing, delayed return | DZ vendor (15,000 DZ Credits), caches, Ops 1: First Blood pass (free level 25, premium level 5) |
+| Strawberry Milkshake | LMG | 300 Shredding | 550 | 25m | Stacking DoT with kill-transfer | Ops 2: Ignition pass (free level 25, premium level 5), caches |
 | Scorpio | Shotgun | 1.68k Piercing | 130 | 16m | Venom debuff ladder | DZ vendor (15,000 DZ Credits), caches, Ops 3: Prime Assembly pass |
 | The Bighorn | AR | 216 Shredding | 800 | 23m | Big Game Hunter: aimed semi-auto shots deal +300% Weapon Damage, headshots stack Headshot Damage | Ops 4: Style and Substance pass, caches |
 | Diamondback | Rifle | 1.95k Shredding | 100 | 31m | Agonizing Bite: hit the marked enemy, then every shot crits for 5 seconds | Ops 5: Might and Blight pass, caches |
@@ -242,7 +242,7 @@ That's up to +20% fire rate for a whole magazine, and kills stretch it. The numb
 
 ## How to get exotic weapons
 
-1. **Classified Ops Passes.** Each of the six passes has its own exotic, and since December 1, 2026 all six are open with no timers: you store Pass XP and choose which pass gets it. Strawberry Milkshake, The Bighorn, the Diamondback and Deadlock launched on the free track, the Scorpio on premium tier 5.
+1. **Classified Ops Passes.** Each of the six passes has its own exotic, and since December 1, 2026 all six are open with no timers: you store Pass XP and choose which pass gets it. The Warlord, the Strawberry Milkshake and Deadlock are free at level 25 of theirs, or at level 5 of the premium track. The Bighorn and the Diamondback launched on the free track too, the Scorpio on premium tier 5.
 2. **The Dark Zone vendor.** Warlord since Season 1 Phase 2, Scorpio since Season 2 Phase 1, plus Diamondback-related rewards since Season 2 Phase 2. Exotic price: 15,000 DZ Credits since Season 2 Phase 2.
 3. **Exotic Sealed Caches.** Added in Season 2 Phase 2 "as a new way to acquire Exotic Weapons from previous seasons." Read the [odds](/guides/exotic-sealed-caches/) first: about 220 caches on average for one specific exotic, by our math.
 4. **The Encrypted Data store.** Since Winter Blossom it sells an Exotic Weapon Cache with a guaranteed exotic weapon for 1,200 Encrypted Data, per the [patch notes](/patch-notes/winter-blossom-update/). How to earn the 1,200 is in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/).
@@ -288,6 +288,8 @@ See the [exotics database](/database/exotic-weapons/) for each weapon's full pag
 - [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s) (Deadlock's blueprint, talent lists and first Tactical Augmentation stage at 1:45:56 to 1:46:24, the Recalibrate list at 1:46:42 to 1:47:12)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the Deadlock Grip and Modified Optics at 0:18 to 0:21)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's inventory card at 0:46, the Run & Gun track from 1:32)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s) (the Ops 1: First Blood track at 2:27, the Ops 2: Ignition track at 2:37 to 2:46)
+- [ZinedammzyRamzy: The Division Resurgence, Neues Update, Was ist neu? (YouTube; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (the Warlord at level 25 of Ops 1, at 14:21)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24 and weapon attributes at 0:26, on his level 20 copy)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (the Operations screen with every pass and its key reward, at 7:00 and 7:06)

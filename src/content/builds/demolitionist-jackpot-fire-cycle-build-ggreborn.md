@@ -194,7 +194,7 @@ Our read on the pair: a 1200 RPM SMG gets to 10 hits fast, which keeps Torrentia
 
 ## OS Protocol and Skills
 
-**[Collateral Damage](/database/os-protocols/collateral-damage/)**, level 50 with 3 of its 5 talent upgrades: Engineering +45.00%, plus Engineering +447, Skill Damage +358 and Health +11,753. Its talent at that rank: "When dealing Skill Damage, also deal damage equal to 4800% Engineering to enemies within 5 meters of the target." Cooldown 10 seconds. The talent starts at 3000% and each upgrade adds 600%, so at his 3.06k Engineering one proc is about 147,000 on paper, before crits or anything else multiplies it.
+**[Collateral Damage](/database/os-protocols/collateral-damage/)**, level 50 with 3 of its 5 talent upgrades: Engineering +45.00%, plus Engineering +447, Skill Damage +358 and Health +11,753. Its talent at that rank: "When dealing Skill Damage, also deal damage equal to 4800% Engineering to enemies within 5 meters of the target." Cooldown 10 seconds. The talent starts at 3000% and each upgrade adds 600%, so at his 3.06k Engineering one proc is about 147,000 on paper. The hit isn't split between enemies: on [GGReborn's Tactical Pharma](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=617s) one proc of a base copy hit five of them for 82,080 each.
 
 | Skill | His card | Skill mods |
 |---|---|---|

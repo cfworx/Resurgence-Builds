@@ -14,7 +14,7 @@ faqs:
   - question: "What is Encrypted Data in The Division Resurgence?"
     answer: "A special currency. The game's own tooltip calls it a currency \"used to purchase items in the Decryption Store\" and adds that duplicate items from Sealed Caches are turned into Encrypted Data. In other words, it's the game's way of saying sorry for your ninth copy of the same thing."
   - question: "How do you get Encrypted Data fast?"
-    answer: "Since Winter Blossom, the steadiest source is the Main Mission Playlist: each of its two daily chests holds 25 Encrypted Data. On top of that, dismantling an exotic weapon gives 420, Tactical Augmentation Modules dismantle into it, Sealed Caches can drop 5 to 100 at a time, and the Run & Gun pass has 100 on the free track and 150 on premium."
+    answer: "Since Winter Blossom, the steadiest source is the Main Mission Playlist: each of its two daily chests holds 25 Encrypted Data. On top of that, dismantling an exotic weapon gives 420, Tactical Augmentation Modules dismantle into it, Sealed Caches can drop 5 to 100 at a time, and the Run & Gun pass has 100 on the free track and 150 on premium. Ops 1, 2 and 5 of the older passes have 50 at level 3 of their premium tracks."
   - question: "What should I buy with Encrypted Data?"
     answer: "The Encrypted Store sells an Exotic Weapon Cache with a guaranteed exotic for 1,200, an Exotic Weapon TAM Selection Cache for 1,200, Weapon modules for 900, Gear modules for 1,200, and crafting materials with monthly limits. If you're chasing one exotic, a guaranteed one for 1,200 beats an average of about 220 Exotic Sealed Caches. Your wallet and your blood pressure agree."
   - question: "How long does it take to save 1,200 Encrypted Data?"
@@ -50,6 +50,7 @@ It has its own slot in the store's currency bar, beside Phoenix Credits and Prem
 | **OS Protocol Cache** | 100 (3.14%) | Ubisoft's drop rates table (official) |
 | **The ten gear and specialization caches** | 100 (6.77% each) | Ubisoft's drop rates table (official) |
 | **Run & Gun pass** | **100** free, **150** premium | The pass track's tooltips (Afflicted Gamer, December 1) |
+| **Older passes (Ops 1, 2 and 5)** | **50** each, at level 3 of the premium track | [RogueMadras's screens](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s), December |
 | **Limited-time events** | Listed among event rewards | Season 2 Phase 2 announcement (official) |
 
 ### Main Mission Playlist: the daily drip
@@ -78,7 +79,7 @@ Those percentages are per cache opened. Add the duplicate conversion from the to
 
 ### The pass and events
 
-The Run & Gun pass has **50 Encrypted Data at level 3** on the premium track and **100 at level 49** on both tracks: 100 free, 150 premium in total ([every level](/news/run-and-gun-pass-rewards/)). Ubisoft also listed Encrypted Data among the Season 2 Phase 2 event rewards, next to the Diamondback module, SHD Keys and Electronic components, so limited-time events are worth a look when they come around.
+The Run & Gun pass has **50 Encrypted Data at level 3** on the premium track and **100 at level 49** on both tracks: 100 free, 150 premium in total ([every level](/news/run-and-gun-pass-rewards/)). The older passes Ops 1: First Blood, Ops 2: Ignition and Ops 5: Might and Blight have the same 50 at level 3 of their premium tracks. Ubisoft also listed Encrypted Data among the Season 2 Phase 2 event rewards, next to the Diamondback module, SHD Keys and Electronic components, so limited-time events are worth a look when they come around.
 
 ## What the Encrypted Store sells
 
@@ -123,5 +124,6 @@ Encrypted Data rewards routine more than grind. Two Playlist runs a day is the b
 - [Ubisoft: Season 2 Phase 2 has begun! (September 16, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/6AHbjOjyQdOayRzdUyQQn8/season-2-phase-2-has-begun) (event rewards)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=90s) (the Daily Rewards panel and the Encrypted Data tooltip at 1:00 to 2:10, the Encrypted Store at 18:40)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (the pass track, and the store's currency bar at 7:20)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s) (level 3 of the premium tracks of Ops 1, 2 and 5 at 2:27, 2:37 and 2:49)
 - [Died Again Gaming: THE NEW SCORPIO META | Classified Ops Pass (YouTube, June 24, 2026)](https://www.youtube.com/watch?v=7gCYlURiDhc) (the Exotic TAM Selection Cache)
 - [GGReborn (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=466s) (a gear module's Find list at 7:46 to 8:43)

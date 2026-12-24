@@ -86,7 +86,7 @@ export const attrGuide: Record<string, AttrInfo> = {
   },
   'Skill Critical Chance': {
     overview: 'Skill Critical Chance (Skill CHC) determines how often your skills land critical hits. Artillery Turrets, Striker Drones, Seeker Mines: when they crit, they deal amplified damage and trigger anything that procs on skill crits. This is the Engineering equivalent of Weapon CHC.',
-    whyItMatters: 'Skill crit builds live and die by this stat. A turret with 50% Skill Crit Chance lands twice as many crits as one with 25%, and protocols like Surgical Engineering and sets like Cooling Device only fire on skill crits. Jackpot gear set\'s identity revolves around it, and Tampishach\'s 237k DPS Tech Aegis build sat at 53% Skill Crit Chance.',
+    whyItMatters: 'Skill crit builds live and die by this stat. A turret with 50% Skill Crit Chance lands twice as many crits as one with 25%, and protocols like Surgical Engineering and sets like Cooling Device only fire on skill crits. Jackpot gear set\'s identity revolves around it, and Tampishach\'s 237k DPS Tech Aegis build sat at 53% Skill Crit Chance. GGReborn\'s target for a Tactical Pharma is about 72 to 80% once Skill Critical Damage is above 200%.',
     howToGet: 'Creators roll it on masks and knee pads (TikTokAndy\'s Tactical Pharma gear), and gear mods gained skill crit rolls in Season 2 Phase 1. Jackpot\'s 3-piece adds +10.8%, Optimized Targeting grants it during Drone Overload, and OS Protocols like Brains Over Brawn, Rampart and Chain Reaction use it as their main stat.',
     bestBuilds: 'Tactical Pharma and Tech Operator skill crit builds with Jackpot 4pc, Demolitionist skill crit builds, any Engineering-stacking loadout. If your skills do the damage, Skill CHC is your most important stat.',
   },
@@ -142,13 +142,13 @@ export const attrGuide: Record<string, AttrInfo> = {
     overview: 'Skill Piercing Damage boosted skill hits of the Piercing damage type, the type blue armor is weak to. Season 2 Phase 1 retired it from weapon rolls along with the other damage-type bonuses.',
     whyItMatters: 'Like every damage-type roll, it only helped skills of the matching type, so Ubisoft replaced it with All Skill Damage, which covers every skill hit.',
     howToGet: 'Season 2 Phase 1 removed it from the weapon bonus attribute pool (All Skill Damage replaced it) and from newly dropped weapon mods; mods you already own keep their rolls.',
-    bestBuilds: 'Only skill builds whose damage is Piercing ever benefited. Check your skills\' damage type before you value an old roll.',
+    bestBuilds: 'Only Piercing skill hits ever benefited. In GGReborn\'s Tactical Pharma videos the type came from the gun, not the skill, so an old roll needs a Piercing gun.',
   },
   'Skill Shredding Damage': {
     overview: 'Skill Shredding Damage boosted skill hits of the Shredding damage type, the type green armor is weak to. Season 2 Phase 1 retired it from weapon rolls along with the other damage-type bonuses.',
     whyItMatters: 'Like every damage-type roll, it only helped skills of the matching type, so Ubisoft replaced it with All Skill Damage, which covers every skill hit.',
     howToGet: 'Season 2 Phase 1 removed it from the weapon bonus attribute pool (All Skill Damage replaced it) and from newly dropped weapon mods; mods you already own keep their rolls.',
-    bestBuilds: 'Only skill builds whose damage is Shredding ever benefited. For new gear, All Skill Damage does the same job without the fine print.',
+    bestBuilds: 'Only Shredding skill hits ever benefited. In GGReborn\'s Tactical Pharma videos the type came from the gun, not the skill, so an old roll needs a Shredding gun. For new gear, chase All Skill Damage instead.',
   },
   'Received Healing': {
     overview: 'Received Healing (Incoming Healing) increases the healing you receive from skills, talents and allied healers. In a game where not dying is half the battle, this stat turns every heal into a bigger heal. Simple, effective, and massively underrated.',

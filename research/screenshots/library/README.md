@@ -247,3 +247,27 @@ the subtitle line and the Skip button cropped off.
 | `liberty-island-kelly-interrogates-pete-reilly.webp` | `jEaExLmkw_M` 3:12 | Kelly in her DEA POLICE vest standing over Pete Reilly, a hooded man in a leather jacket, pistol in hand, a mast and bare trees against a pink sky (1618 x 900). | |
 | `liberty-island-agent-kelly-pistol-dea-vest.webp` | `jEaExLmkw_M` 3:25 | Kelly pointing her pistol down at someone off screen, "I'll ask again: Where are the hostages?" (subtitle cropped, 1618 x 900). The same frame, cut tighter, is the master `division-resurgence-ambushed-kelly-liberty-island-interrogation.webp`. | Ambushed walkthrough (story section) |
 | `liberty-island-doc-oneill-kelly-lab.webp` | `jEaExLmkw_M` 6:26 | Doc Sean O'Neill in a white coat and argyle sweater between Kelly and the agent in a lab on Liberty Island (1618 x 900). | |
+
+## roguemadras-2026-12/
+
+From RogueMadras's `TDH3imYJkYo` (Now It's TIME to Farm In The Division Resurgence New Update; mobile client in English,
+recorded December 1 or 2, 2026). 1920 x 864 with a black bar on each side, cropped off here. Menu screens with no name on
+them.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `dark-zone-event-points-track.webp` | `TDH3imYJkYo` 2:12 | The Events Center's Dark Zone SHD Special Operation on the Daily Target tab: a daily login, one helicopter extraction and one landmark for 1, 2 and 2 points, 41 days 18 hours left, and the points track at 20, 40, 60, 100 and 120 with the Santa hat last (1815 x 864). | |
+| `ops-2-ignition-free-level-25-exotic.webp` | `TDH3imYJkYo` 2:42 | Ops 2 - Ignition from level 20 to 26: the exotic LMG on the free track at level 25, 5 Exclusive SHD Keys below it on the premium track. A small grey touch dot sits on premium 26 (1816 x 864). | |
+| `elite-challenge-weekly-rewards-two-clears.webp` | `TDH3imYJkYo` 1:02 | About Weekly Rewards, "Completing 2 Legendary Challenges grant the following rewards": 10,500 Basic Credits, two T2 pieces, three exotic items and two stacks of purple materials (1815 x 864). | |
+| `field-proficiency-cache-six-rewards.webp` | `TDH3imYJkYo` 4:12 | The Obtained screen of one Field Proficiency Cache: a gold skill mod, two gold T1 pieces, a gold weapon mod, a gold magazine and 5 green carbon fiber (1814 x 864). | |
+
+## ggreborn-tactical-pharma-2026-12/
+
+From two GGReborn videos on Tactical Pharma: `ke1hPFTdUec` (5 Mistakes Almost Every Tactical Pharma Player Makes) and
+`Q92ubR8ab_w` (How Does Collateral Damage Work With This Build?). Both were recorded before December 1, 2026, when
+armor weak to Shredding was still light blue. The letterbox, the creator's logo and the team list are cropped off.
+
+| File | Time | What it shows | Used on |
+|---|---|---|---|
+| `skill-hits-piercing-mark-on-blue-armor-none-on-red-armor.webp` | `ke1hPFTdUec` 13:22 | Ken Ito's room in Take The Castle: the same skill hits read 59,223 and 7,765 with the Piercing arrow on blue armor, 19,741 and 2,588 with no mark on red armor (1780 x 860). | |
+| `collateral-damage-hits-five-enemies-82080-each.webp` | `Q92ubR8ab_w` 10:17 | One Collateral Damage proc in Water is Life: 82,080 on five enemies at once (806 x 378). | |

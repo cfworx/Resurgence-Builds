@@ -64,7 +64,7 @@ The pass rewards Ubisoft lists:
 - **Stickers Galore** weapon cosmetic
 - **Hive** weapon cosmetic
 
-In the live game Deadlock is an **SMG** with Piercing Damage: Afflicted Gamer's level 20 copy reads 700 RPM and a 60-round magazine. All 100 rewards on the pass, and where each Deadlock part unlocks, are in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/), and the gun is on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+In the live game Deadlock is an **SMG** with Piercing Damage: Afflicted Gamer's level 20 copy reads 700 RPM and a 60-round magazine. The rewards at all 50 levels, and where each Deadlock part unlocks, are in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/), and the gun is on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ### Time-limited cosmetics (Cosmetic Draw)
 
@@ -98,7 +98,7 @@ The showcase shows the new **Operations** screen with all six passes ("6 to be s
 
 ![The Operations screen in The Division Resurgence from Ubisoft's Winter Showcase: Operations Completed 00 with 6 to be started, the Run and Gun pass with Deadlock as its key reward, Ops 5 Might and Blight with the Diamondback and Ops 4 Style and Substance with The Bighorn, each with an Upgrade and Unlock Premium track button](/images/news/division-resurgence-winter-blossom-operations-six-passes.webp "The new Operations screen: Run & Gun next to the older passes, each with its exotic as the key reward.")
 
-So Warlord, Strawberry Milkshake, Scorpio, The Bighorn and the Diamondback are all back on the menu through their passes. The screen doesn't say which track each exotic sits on this time (the Scorpio was a premium reward the first time around), and every pass has its own "Upgrade and Unlock Premium track" button.
+So Warlord, Strawberry Milkshake, Scorpio, The Bighorn and the Diamondback are all back on the menu through their passes. In the live game the Warlord and the Strawberry Milkshake sit where Deadlock does, at level 25 of the free track and level 5 of the premium track ([the old passes on RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s), [Ops 1 at level 25](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s)). The Scorpio was a premium reward the first time around, and every pass has its own "Upgrade and Unlock Premium track" button.
 
 On the upgrade screen Ubisoft showed for an older pass, the Premium track costs **600**, and a bundle that also completes 10 pass levels instantly and adds "an exclusive reward" costs **1,200**, marked 60% off 3,000. The patch notes say Premium and Elite Passes are bought with **Premium Credits**, and the live game's Run & Gun upgrade screen shows the same two offers, 600 and 1,200, with the Premium Credits icon ([what that costs](/news/run-and-gun-pass-rewards/#what-the-premium-track-costs)).
 
@@ -106,7 +106,7 @@ Ubisoft's pass explainer, posted on update day, answers the rest:
 
 - **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
 - **You can store up to 25,000 Pass XP.** Spend it before you reach the cap.
-- A **premium track you bought** stays unlocked on that pass. **Elite Passes** you bought are not applied to the revised passes.
+- A **premium track you bought** stays unlocked on that pass. **Elite Passes** are less clear: Ubisoft's explainer leaves them off the revised passes, but the game's own pop-up says Premium and Elite Passes you owned "have been restored" ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=12s)). Check your pass list if you bought one.
 - You spend Pass XP on **one pass at a time**, and switching keeps the progress you made on each.
 
 ## Quality of life (Agent Care Protocol)
@@ -169,6 +169,8 @@ The balance changes (a much stronger Demolitionist, a shotgun Misdirection Insur
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (Dark Zone PvE screens at 4:03, the Operations screen at 7:00, inventory at 7:37, Main Mission Playlist at 9:03, Elite Patrols at 9:20, Horde Experiment from 10:00, the December 8 card at 12:03)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the Dark Zone PvE introduction and lobby at 1:00, the Main Mission Playlist lobby at 3:38, Targeted Loot at 4:14)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's Incessant Chatter talent at 0:24, the Ambushed lobby at 12:48)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo) (the Operations notice at 0:12, the Ops 1 and Ops 2 tracks at 2:27 to 2:46)
+- [ZinedammzyRamzy: The Division Resurgence, Neues Update, Was ist neu? (YouTube; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (the Warlord at level 25 of Ops 1, at 14:21)
 - [Ubisoft: New Classified Ops Pass (YouTube)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (Deadlock's talent at 0:26, the Cosmetic Draw items from 1:18)
 - [Ubisoft: Winter Blossom Story Update (YouTube)](https://www.youtube.com/watch?v=81-y8IMr2ms), [Dark Zone PvE Mode (YouTube)](https://www.youtube.com/watch?v=iqXmPX6zWgg)
 - [Ubisoft: Winter Blossom Launch Trailer (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=wVaSFYLMjU0)

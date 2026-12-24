@@ -139,6 +139,7 @@ The best evidence is the game's own recalibration preview, which lists a weapon'
 | Still Alive | 30% of missing Health | 42% (TikTokAndy) | 1.4x |
 | Torrential Downpour | +22.50% Engineering | +31.50% (TikTokAndy; Demø2x's Modified USC and GGReborn's First Wave Vector 45 ACP read the same) | 1.4x |
 | Unhinged | +18% Weapon Damage | +25% (Banjru's First Wave Vector 45 ACP, November 25; the -10% Stability and Accuracy stay) | about 1.4x |
+| Steady Hands | +15% Weapon Damage from the hip | +21% (GGReborn's Lady Death; the +20% Stability stays) | 1.4x |
 | Spec-Ops | +20% Rate of Fire, +5% Incoming Healing | +28%, +7% (Banjru's Scorpio, November 25) | 1.4x |
 | Sentinel Aura | (600 x Toughness)% Health | (840 x Toughness)% (Banjru's Scorpio, November 25; the 5 second cooldown stays) | 1.4x |
 | Emergency Retreat (body armor) | +37.50% Damage Reduction near enemies | +52.50% (both ranks on Smakt's Ops Armor recalibration preview; the +10% Movement Speed stays) | 1.4x |
@@ -173,6 +174,7 @@ OS Protocols grow two ways, and Ubisoft's own patch notes show the pattern for o
 - **Close Quarters Menace** on screen: GGReborn's level 50 card shows four of five upgrade diamonds and +27% on a 15% base, four steps of 3 (his October 31 video). SannoNYC's level 50 copy, with all five diamonds lit, reads +30%: the fifth step is 3 as well, and a fully upgraded talent lands on exactly double ([his Vanguard build video](https://www.youtube.com/watch?v=RVgOTMB4B8o)).
 - **Collateral Damage** on screen: [Demø2x's level 50 copy](https://www.youtube.com/watch?v=qFG1it9DFBA&t=680s), with one of five upgrade diamonds, reads 3600% Engineering on a 3000% base, and [GGReborn's](https://www.youtube.com/watch?v=i85WYzmiTuw&t=385s), with three, reads 4800%: steps of 600.
 - **Blitz Tactics** on screen: TikTokAndy's level 50 card shows three of five upgrade diamonds and +19.20% Incoming Healing on a 12% base, plus 12.80% Max Health on an 8% base, three steps each (his November 14 video). A teammate's copy in the same run, at two of five, reads +16.80%.
+- **Ambusher, Chain Reaction and Brains Over Brawn** on screen: [GGReborn's level 50 cards](https://www.youtube.com/watch?v=ke1hPFTdUec&t=200s) read +31.50% Engineering at two of five on a 22.50% base, +15% Skill Intensity at five of five on 7.50%, and 48% Engineering at five of five on 24%.
 
 **Levels (up to 50).** Creator readings say a protocol's percentage main stat doubles by level 50, and the on-screen ones in between fit a simple ladder: **+10% of the base every 5 levels**. That's our reading of the screenshots below, not a rule Ubisoft has published:
 
@@ -189,6 +191,8 @@ OS Protocols grow two ways, and Ubisoft's own patch notes show the pattern for o
 | Relentless Assault | +30% Skill Critical Damage | 60% at level 50 (on screen) | 2x | GGReborn |
 | Tactical Persistence | +24% Skill Critical Damage | 48% at level 50 (on screen) | 2x | GGReborn |
 | Brains Over Brawn | +10.80% Skill Critical Chance | 21.60% at level 50 (on screen) | 2x | GGReborn |
+| Ambusher | +12% Skill Intensity | 24% at level 50 (on screen) | 2x | GGReborn |
+| Chain Reaction | +14.40% Skill Critical Chance | 28.80% at level 50 (on screen) | 2x | GGReborn |
 
 The flat attributes climb much faster than the percentage: the same level 42 Recursive Treatment shows +285 Engineering against the +77 in our level 1 data, about 3.7 times, and AgentHuntzman's level 50 Pressing Matter shows +358 Engineering, about 4.6 times. GGReborn's level 50 protocols land on the same 4.6: Close Quarters Menace shows +358 Firepower (+77 here) and Assault Charge +447 (+97), and TikTokAndy's level 50 Blitz Tactics reads +358 Toughness, +286 All Weapon Damage and +9,402 Health, the same three numbers as GGReborn's Close Quarters Menace. His level 50 Brains Over Brawn, a Specialized protocol, reads +268, +215 and +7,052 against +58, +46 and +1,532 at level 1, so the 4.6 holds at every rarity we've seen.
 
@@ -239,6 +243,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) (the Attributes screen at 28:39, the recalibration preview at 49:50, his glove mods at 59:29)
 - [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (the Double Barrel's TAM at 3:29, the Attributes screen at 5:59)
 - [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U?t=125) (the Attributes screen at 2:05, gear and mods from 0:16 to 2:50)
+- GGReborn (YouTube): [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=200s) (Brains Over Brawn at 3:20, Ambusher at 5:20, Chain Reaction at 7:34) and [How To Increase Weapon Proficiency](https://www.youtube.com/watch?v=RLycRfnUVtU&t=362s) (Steady Hands II at 6:02)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)

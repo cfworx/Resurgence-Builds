@@ -25,7 +25,7 @@ faqs:
   - question: "How do you see a mission's armor weakness before you start?"
     answer: "Open its card. Mission Replay on Heroic lists Armor Weakness with one or two damage type icons, and a Weekly Bounty target lists Enemy Armor Weakness Type. Both change over time, so check the card before each run."
   - question: "How do you switch damage types in Division Resurgence?"
-    answer: "Swap guns. Every gun has one damage type, shown as an icon next to its name in the Armory: the Warlord deals Blast, the FAMAS Shredding and the Deadlock Piercing. Carry two guns of different types and switch when the armor color does."
+    answer: "Swap guns. Every gun has one damage type, shown as an icon next to its name in the Armory: the Warlord deals Blast, the FAMAS Shredding and the Deadlock Piercing. Carry two guns of different types and switch when the armor color does. Skill hits followed the gun too in GGReborn's Tactical Pharma videos: Shredding with the Modified USC, Piercing with the First Wave Vector 45 ACP."
   - question: "What's the best weapon loadout for covering all damage types?"
     answer: "Match your two guns to the mission's card. If it lists two types, carry one gun of each. Elite Mission Challenges have all three, so split the types across the team, or keep a gun of the third type in your backpack and swap it in, as PYM GameCat did in the middle of the Tony Barr fight on Legendary."
   - question: "Why does my Warlord feel weak in some missions?"
@@ -45,6 +45,7 @@ The segments are the enemy's armor, and their color is the damage type that armo
 | Blue | **Piercing** | Blue arrow | Dark blue |
 
 - **The icon confirms the match.** A hit of the right type on armor has the type's icon next to its number. A hit of another type still does damage, but its number has no icon: [GGReborn's Legendary run of Take The Castle](https://youtu.be/k0JVEizSjD0?t=45) has both on screen at once.
+- **On skill hits, the right type is worth three times the wrong one.** That held in two of GGReborn's Tactical Pharma videos from before Winter Blossom. One corrosion tick read 11,977 on the right color, 3,992 on the wrong one and 7,984 on an enemy without armor ([11:42](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=702s)). The type came from the gun, not the skill: Shredding with the Modified USC, Piercing with the First Wave Vector 45 ACP ([8:14](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=494s)).
 - **The health line has its own colors.** It's red, purple or gold, and none of them is a damage type.
 - **No segments, no weakness.** The enemies in [PYM GameCat's Heroic run of the Deserted Nightclub nest](https://youtu.be/KnxNtS9Di0c) have only the health line, and no hit on them shows an icon.
 - **A boss can wear two colors.** On Legendary, Tony "Spark Plug" Barr has orange armor over green. PYM GameCat took most of the orange layer off with Blast, then swapped in a Shredding SMG for the green one ([9:18](https://youtu.be/SXRubXSBnMU?t=558)).
@@ -110,6 +111,7 @@ Give either one a partner of another type: the **FAMAS** for Shredding, the **Bl
 - PYM GameCat, Take The Castle on Heroic with modifiers (YouTube, December 2026): [weak to Blast](https://www.youtube.com/watch?v=Z_zpKblQ4Mk) (the card at 0:18) and [weak to Piercing](https://www.youtube.com/watch?v=3TJUxhiu9fU) (blue armor and the arrow icon at 0:55)
 - [PYM GameCat: Heroic Solo, Deserted Nightclub, Tactical Pharma (YouTube, December 22, 2026)](https://www.youtube.com/watch?v=KnxNtS9Di0c) (enemies with a health line only)
 - [GGReborn: SOLO VANGUARD LEGENDARY Is Still INSANE! (YouTube, December 2026)](https://www.youtube.com/watch?v=k0JVEizSjD0) (the orange burst on Blast hits and the bare numbers on blue armor at 0:45)
+- GGReborn, two Tactical Pharma videos from before Winter Blossom (YouTube): [How Does Collateral Damage Work With This Build?](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=702s) (the corrosion ticks at 11:42 to 11:44, the Piercing hits at 8:14 to 8:18) and [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=802s) (hits with and without the Piercing arrow at 13:22)
 - [DAGclip: Demolitionist Makes Liberty Island EASY (YouTube, December 2026)](https://www.youtube.com/watch?v=5X_bdi5cRdM) (green armor and the claw marks in the Jax fight)
 - [AbahKucingT: Checking out PvE Dark Zone, Week 49 2026 (YouTube)](https://www.youtube.com/watch?v=Yv1RcxjOjJY) (Yu's and Pug's orange armor)
 - [Sergey Savchenko: the Ambushed card with Enemy Info (YouTube, December 2026)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=910s) and his Elite Mission Challenge card at [5:38](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=338s)

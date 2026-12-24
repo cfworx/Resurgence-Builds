@@ -12,7 +12,7 @@ faqs:
   - question: "When was the Winter Blossom maintenance?"
     answer: "December 1, 2026, starting at 10 AM CET (9 AM UTC, 1 AM Pacific) and lasting 'several hours,' per Ubisoft's patch notes. The update is on iOS, Android and PC (Steam and Ubisoft Connect)."
   - question: "Did my Classified Ops Pass progress carry over?"
-    answer: "No. Ubisoft's Help Center says progress on previous passes was reset with Winter Blossom, but rewards you already claimed stay in your inventory. A premium track you bought stays unlocked on that pass. Elite Passes you bought are not applied to the revised passes. Your tier 37 is now a fond memory."
+    answer: "No. Ubisoft's Help Center says progress on previous passes was reset with Winter Blossom, but rewards you already claimed stay in your inventory. A premium track you bought stays unlocked on that pass. On Elite Passes the two official texts differ: the Help Center says they are not applied to the revised passes, while the notice in the game says 'Premium & Elite Passes that you previously owned have been restored.' Your tier 37 is now a fond memory."
   - question: "How much Pass XP can I store?"
     answer: "25,000. Pass XP now sits in your inventory until you spend it on the pass you pick, and Ubisoft says to spend it before you hit the cap, because anything past 25,000 has nowhere to go."
   - question: "When is Horde Experiment?"
@@ -107,7 +107,7 @@ Every reward on the new pass, free and premium, is in our [Run & Gun pass reward
 
 - **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
 - **You can store up to 25,000 Pass XP.** Spend it before you hit the cap.
-- A **premium track** you bought stays unlocked on that pass. **Elite Passes** you bought are not applied to the revised passes.
+- A **premium track** you bought stays unlocked on that pass. On **Elite Passes** Ubisoft's texts differ: the explainer says they are not applied to the revised passes, while [the notice in the game](https://www.youtube.com/watch?v=TDH3imYJkYo&t=12s) says "Premium & Elite Passes that you previously owned have been restored."
 - You spend Pass XP on one pass at a time.
 
 In game, the Level Up button on a pass shows the cost. On Ops 4: Style and Substance in a duo's December stream, each level cost 1,000 Pass XP (three levels took a stored 3,200 down to 200), with a + button to buy several levels at once.
@@ -143,7 +143,7 @@ Plus sorting for weapons, gear and mods, filters for weapons and gear, and [new 
 - **Deadlock**, its mods and its Tactical Augmentation Module are in the [Exotic Sealed Cache](/guides/exotic-sealed-caches/) pool.
 - An **Exotic Weapon Cache** with a guaranteed exotic weapon in the Encrypted Data store, for **1,200 Encrypted Data**.
 - A new **Exotic Sealed Cache Deal** with Exotic SHD Keys, reworked offers, and Christmas items in the Ubisoft Secondary Store.
-- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track with rewards at 20, 40, 60, 100 and 120 points. GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
+- The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track: 15 Phoenix Credits at 20 points, a Regular SHD Key at 40, an Exclusive SHD Key at 60, an **Exotic SHD Key** at 100 and the Advanced Santa Hat at 120 ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=132s)). GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
 - The Clan Base is decorated for the holidays, and its time of day is no longer stuck on daytime.
 
 Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. More routes to an exotic are in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
@@ -179,3 +179,4 @@ Ubisoft lists 13 known issues, all in Horde Experiment: an off-center camera in 
 - [Steam: The Classified Ops Pass, your way (Ubisoft, December 1, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: Run & Gun trailer frame, from the Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=5466s) (the Level Up cost on Ops 4: Style and Substance at 1:31:06 to 1:31:18)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo) (the Operations notice at 0:12, the Dark Zone event's points track at 2:12)

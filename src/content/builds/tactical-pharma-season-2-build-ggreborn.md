@@ -23,7 +23,7 @@ faqs:
   - question: "Is Tactical Pharma good in PvP and the Dark Zone?"
     answer: "TikTokAndy took his version rogue, solo, into the crossplay team Dark Zone and says it melts real players faster than NPCs, rating it probably the best PvP build other than Bulwark. His caveats: a properly built Bulwark shrugs it off, Dark Zone fights in his experience mostly come down to Tactical Pharma versus Bulwark with Bulwark usually on top, and he personally finds it less fun than gun builds. He also has reservations about PvP balance at the moment. Whether you enjoy being the person everyone in the Dark Zone is hunting is between you and your clan chat."
   - question: "How much Skill Crit Chance does Tactical Pharma need?"
-    answer: "The creators don't agree, which is how you know it's a real question. GGReborn sits around 69% and wants to come down to 55 or 60% so he can push Skill Crit Damage and Skill Multi-Shot higher. TikTokAndy, at 55%, thinks the build gets good around 75%. GGReborn then ran 65.87%, 71.19% and 76.73% setups through Lone Wolf on October 22, told viewers to watch the damage numbers rather than the clock, and didn't name a winner, so we won't either."
+    answer: "The creators don't agree, which is how you know it's a real question. On October 16 GGReborn sat around 69% and wanted 55 or 60%, to push Skill Crit Damage and Skill Multi-Shot higher. In GGReborn's video on five Tactical Pharma mistakes the target is about 72 to 80% once Skill Crit Damage is above 200%, with the rest in Skill Intensity or Skill Multi-Shot Chance. TikTokAndy, at 55%, thinks the build gets good around 75%. GGReborn also ran 65.87%, 71.19% and 76.73% setups through Lone Wolf on October 22 and didn't name a winner, so we won't either."
   - question: "Is Glass Cannon worth it on Tactical Pharma?"
     answer: "GGReborn runs it; our database lists the base version as +20% Damage in exchange for -10% Damage Reduction. TikTokAndy's chest has Toymaker II, the only good chest talent he could get, and he still calls it one of the squishiest builds he's ever made, which is why he rolled Damage Reduction onto several of his chips. If you wear Glass Cannon, wear it behind cover and a long way from anyone carrying a shotgun."
   - question: "I'm running the older May Tactical Pharma build. What should I change?"
@@ -127,7 +127,7 @@ Base values from the in-game Build-Making Database. His ranked-up copies read hi
 
 ## His Numbers
 
-<div class="stat-tiles"><div class="stat-tile"><p class="stat-tile__big">854k</p><p class="stat-tile__label">DPS on his loadout screen, October 16</p></div><div class="stat-tile"><p class="stat-tile__big">24.97k</p><p class="stat-tile__label">Power Score, everything at Level 50</p></div><div class="stat-tile"><p class="stat-tile__big">~69%</p><p class="stat-tile__label">Skill Crit Chance. He&#x27;d rather run 55 to 60% and push Skill Crit Damage</p></div></div>
+<div class="stat-tiles"><div class="stat-tile"><p class="stat-tile__big">854k</p><p class="stat-tile__label">DPS on his loadout screen, October 16</p></div><div class="stat-tile"><p class="stat-tile__big">24.97k</p><p class="stat-tile__label">Power Score, everything at Level 50</p></div><div class="stat-tile"><p class="stat-tile__big">~69%</p><p class="stat-tile__label">Skill Crit Chance on October 16. GGReborn&#x27;s video on five mistakes says 72 to 80%</p></div></div>
 
 ## His Later Loadout
 
@@ -139,11 +139,22 @@ In a later video, "How to MELT Elite Enemies with Tactical Pharma!", GGReborn ru
 
 The video has no commentary, so that's what his screens show.
 
+## The Collateral Damage Version
+
+In "How Does Collateral Damage Work With This Build?", GGReborn runs the build with Collateral Damage and a Modified USC, and a team of four clears **Water is Life on Legendary in 11:21** ([15:08](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=908s)). The video is from before Winter Blossom.
+
+- **Gear:** Jackpot on the Protective Tactical Mask, the Chatzatz Chest (Glass Cannon), the "Kote" Hand Guards and the Urban Warfare Kneepads; Fire Cycle on the AMP24 backpack (Minion Training II) and the Jaivardhan Thigh Rig.
+- **Guns:** a Modified USC with Torrential Downpour II and Sentinel Aura II, and the First Wave Vector 45 ACP with Torrential Downpour and Fully Charged.
+- **Sheet:** 25.17k Power Score, 848.32k DPS, Engineering 2.66k, 51.13% Skill Crit Chance, 173.07% Skill Crit Damage, 38.61% Multi-Shot, 44.89% Skill Intensity, 12,112 Armor and 122,631 Health.
+- **What the protocol does:** skill damage splashes within 5 m, and the splash isn't split between enemies. At [10:17](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=617s) five of them take 82,080 each.
+
 ## Four OS Protocols, Five Seconds Apart
 
 <div class="stat-tiles"><div class="stat-tile"><p class="stat-tile__big">807 s</p><p class="stat-tile__label">Chain Reaction: kills stack Skill Intensity</p></div><div class="stat-tile"><p class="stat-tile__big">804 s</p><p class="stat-tile__label">Tactical Persistence: Skill Hits can stack Skill Intensity</p></div><div class="stat-tile"><p class="stat-tile__big">804 s</p><p class="stat-tile__label">Collateral Damage: Skill Damage splashes within 5 m</p></div><div class="stat-tile"><p class="stat-tile__big">802 s</p><p class="stat-tile__label">Brains Over Brawn, his pick</p></div></div>
 
 Seconds left in his October 23 Lone Wolf runs, stats kept as close as he could. No winner crowned. Run what you own: Brains Over Brawn drops at 3.14% per item from the OS Protocol Cache, [Chain Reaction](/database/os-protocols/chain-reaction/) and [Tactical Persistence](/database/os-protocols/tactical-persistence/) at 0.40%, [Collateral Damage](/database/os-protocols/collateral-damage/) at 0.13%.
+
+GGReborn's video on [five Tactical Pharma mistakes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=122s) puts three protocols on the same level 50 gear. The sheet reads 55.21% Skill Crit Chance with [Ambusher](/database/os-protocols/ambusher/) (two of five upgrades), 76.81% with Brains Over Brawn and 84.01% with Chain Reaction (both five of five). Ambusher pays in Skill Intensity instead: +24%. GGReborn's rule: at about 50 to 55% Skill Crit Chance, wear a protocol that raises it.
 
 ## Rampart on Liberty and Justice for All
 
@@ -178,6 +189,7 @@ He runs 55% Skill Crit Chance and 200% Skill Crit Damage and wants more Engineer
 - GGReborn's follow-ups: [three stat setups](https://www.youtube.com/watch?v=f1q44KbdS6g) (October 22), [four OS Protocols](https://www.youtube.com/watch?v=Kz9YlTUl_1s) (October 23), [Chain Reaction gameplay](https://www.youtube.com/watch?v=yR7YWOzqVlA) (October 24), [Meditation II](https://www.youtube.com/watch?v=AUfSHF6gYjg) (October 28).
 - [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s), for "Rampart on Liberty and Justice for All": the results screen at 12:14, his HUD from 0:30.
 - [GGReborn: How to MELT Elite Enemies with Tactical Pharma! (YouTube)](https://www.youtube.com/watch?v=cG0RNbQo75M&t=499s), for "His Later Loadout": loadout at 8:19, the Vector and Modified USC at 8:22 to 8:30, the comparison at 11:07, Wall Street Woes Legendary 14:11 at 15:00.
+- GGReborn, two videos from before Winter Blossom: [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=115s) (the Skill Crit Chance target at 1:55, the three OS Protocol sheets at 2:02, 2:27 and 7:39, the rule at 3:55) and [How Does Collateral Damage Work With This Build?](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=154s) (loadout at 2:34, the five hits at 10:17, the result at 15:08).
 - TikTokAndy: [Tactical Pharma and Dark Zone](https://www.youtube.com/watch?v=f20v8_cv9Ls) (October 15), [solo vs. squads montage](https://www.youtube.com/watch?v=lbk6aUoOtds) (October 22).
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).
 - [Ubisoft's drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/), and [ours](/database/drop-rates/). Patch notes: [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/).

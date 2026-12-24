@@ -462,6 +462,11 @@
     "description": "Hip firing grants +20% Stability and +15% Weapon Damage.",
     "verifiedInGame": "2026-10-28",
     "upgradedName": "Steady Hands II",
+    "upgradedDescription": "Hip firing grants +20% Stability and +21% Weapon Damage.",
+    "upgradedSource": {
+      "label": "GGReborn's Lady Death card (YouTube, 6:02)",
+      "url": "https://www.youtube.com/watch?v=RLycRfnUVtU&t=362s"
+    },
     "icon": "/images/ui/talents/steady-hands.webp"
   },
   {
