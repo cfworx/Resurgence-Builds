@@ -61,6 +61,8 @@ A Signature Ability weapon counts as its own thing. In [GGReborn's Demolitionist
 
 **Gear talents don't show on it.** [GGReborn's December 10 Attributes screen](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) adds up to the last decimal without them. Skill Radius reads 19.07%: Jackpot's 12% plus 7.07% from one of his skill mods, with no -10% from the Deep Focus on his body armor. Skill Duration reads 21.28%: Mechanical Expert's 9.6%, plus 4.73% and 3.75% from two skill mods and 3.2% from the receiver on the Vector in his hands, with no +28% from Deep Focus and no +20% from the Brainstorm on his backpack. So the sheet undersells a build that leans on body armor and backpack talents, and it hides their penalties too, like Deep Focus's -10% Skill Radius.
 
+**Skill crit starts at 5% chance and 50% damage.** Three sheets add up to it. [TikTokAndy's Bulwark](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) reads 5.00% Skill Critical Chance and 54.16% Skill Critical Damage, and one glove mod brings the 4.16%. [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) reads 17.00% and 50.00%, and 12% of the chance comes from the first [TAM](/guides/tactical-augmentation-modules-guide/) stage of the Double Barrel. [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#where-the-crit-comes-from) reads 91.06% and 184.98%, and its gear, mods and set bonuses add up to 86.06% and 134.98%.
+
 By what they do, the stats fall into three groups:
 
 | Group | What's in it | Who should live here |
@@ -234,6 +236,9 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [SannoNYC: The Division Resurgence Vanguard Build 2026 (YouTube)](https://www.youtube.com/watch?v=0c6ZAYPDsEE) (the same build later, with its full skill attributes at 0:25)
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (Health with each gun and with the M32A1 launcher in hand, at 0:01, 2:31 and 2:41)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) (the Attributes screen at 3:38, with his gear, skill mod and weapon cards from 1:02 to 3:33)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) (the Attributes screen at 28:39, the recalibration preview at 49:50, his glove mods at 59:29)
+- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (the Double Barrel's TAM at 3:29, the Attributes screen at 5:59)
+- [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U?t=125) (the Attributes screen at 2:05, gear and mods from 0:16 to 2:50)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)
 - [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5144s) (his Ops Armor recalibration preview at 1:25:44, with both talent ranks and their chances)

@@ -123,11 +123,15 @@
       {
         "title": "Tactical Pharma Season 2 (GGReborn)",
         "url": "/builds/tactical-pharma-season-2-build-ggreborn/"
+      },
+      {
+        "title": "Tactical Pharma Jackpot Crit Build (PYM GameCat)",
+        "url": "/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/"
       }
     ]
   },
   "armor-strengthening": {
-    "usageNotes": "Armor Strengthening grants a flat +32% Armor while you're within 20 meters of your Chemical Trap, a zone-control tank set that says 'this room is mine.' The catch for months was that the proximity check was bugged and the bonus often simply didn't apply; Phase 3 finally fixed the detection, so the set now does what the tooltip promises. It's a Tactical Pharma set, since the Chemical Trap is a Tactical Pharma skill, and none of our published builds runs it right now: both of our Tactical Pharma builds put Chemical Recharge on the trap instead. Placement discipline is everything: the trap defines a 20-meter circle you have to fight inside, so drop it at the choke point you intend to hold, not reactively at your feet after the push has already started.",
+    "usageNotes": "Armor Strengthening grants a flat +32% Armor while you're within 20 meters of your Chemical Trap, a zone-control tank set that says 'this room is mine.' The catch for months was that the proximity check was bugged and the bonus often simply didn't apply; Phase 3 finally fixed the detection, so the set now does what the tooltip promises. It's a Tactical Pharma set, since the Chemical Trap is a Tactical Pharma skill, and none of our published builds runs it right now: three of our four Tactical Pharma builds put Chemical Recharge on the trap instead, and the fourth uses Fly Trap. Placement discipline is everything: the trap defines a 20-meter circle you have to fight inside, so drop it at the choke point you intend to hold, not reactively at your feet after the push has already started.",
     "metaBuilds": [],
     "patchHistory": [
       {
