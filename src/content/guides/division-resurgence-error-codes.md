@@ -249,7 +249,7 @@ Some "errors" are just Ubisoft taking the servers down on purpose. Confirmed mai
 - **September 16, 2026** Season 2 Phase 2
 - **December 1, 2026** at 10 AM CET, several hours, for the [Winter Blossom update](/patch-notes/winter-blossom-update/)
 
-The one-minute version of this check is on our [server status page](/guides/division-resurgence-server-status/). Before you reset your router, check the official [@TheDivMobile](https://x.com/TheDivMobile) X account, the [Resurgence Discord](https://www.ubisoft.com/en-us/game/the-division/resurgence), and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues). If a maintenance is in progress, no fix on your end will change anything. Make a sandwich and check back in an hour.
+The one-minute version of this check is on our [server status page](/guides/division-resurgence-server-status/). Before you reset your router, check the official [@TheDivMobile](https://x.com/TheDivMobile) X account, the [Resurgence Discord](https://discord.gg/vDPvEU69jw), and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues). If a maintenance is in progress, no fix on your end will change anything. Make a sandwich and check back in an hour.
 
 ---
 
