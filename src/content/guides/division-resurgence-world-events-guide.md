@@ -81,6 +81,7 @@ So the 11th Supply Run of the day is charity work. Count to 10, then go do somet
 Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked daily quest rewards, and **World Event quests reward Upgrade Materials**. The quest names a world event and asks you to finish one:
 
 - On hossAIN's level 22 agent (December 5): "Arms Deal Disruption", complete 1 event, for **7,620 XP, 1,820 SXP and 240 Pass XP** plus a rewards item.
+- On AgentHuntzman's level 24 agent (December): one **Outpost Restoration** for **8,055 XP, 1,820 SXP and 240 Pass XP**, plus a rewards item.
 - On Afflicted Gamer's Daily Quests screen (December 1): an Arms Deal Disruption daily worth **20,381 XP, 3,640 SXP and 240 Pass XP**, the same as his other dailies that day.
 - On PYM GameCat's level 40 tab in the week of December 6: three world event dailies at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all four at the same 20,381 XP, 3,640 SXP and 240 Pass XP.
 
@@ -112,6 +113,7 @@ Our take: world events are the filler between the things on a timer. Nest on coo
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/) (Electronics Components in the sealed caches); our [drop rates table](/database/drop-rates/)
 - [hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=xuGL_ecvZo0) (the Daily Quests tab at 6:03, the hidden board at 6:07, the Supply Run and its rewards at 16:36, Trey revealed at 18:55)
 - [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=124s) (the level 40 Daily Quests tab at 2:04; the picture is a frame from it)
+- [AgentHuntzman: Build Your Agent the Right Way! Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8) (the Daily Quests tab of a level 24 agent at 1:45)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=4744s) (Arms Deal Disruption and Hostage Rescue objectives, 1:19:04 to 1:26:04)
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (the tracked Outpost Restoration at 5:38 to 11:45, the Daily Quests screen at 25:32)
 - [AbahKucingT: Explosive weekly bounty, Week 49 2026 (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=6XuYKLji07Y) (the Team Finder objectives at 3:16)
