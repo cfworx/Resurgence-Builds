@@ -101,7 +101,7 @@ Both listed as **Ubisoft** on the Steam page.
 ### Genre and Features
 
 - **Genres listed:** Action, Adventure, Free To Play
-- **Features listed:** Single-player, Multi-player
+- **Features listed:** Single-player, Multi-player, MMO, PvP, Online PvP, Co-op, Online Co-op, Cross-Platform Multiplayer, Steam Achievements, Steam Trading Cards, In-App Purchases
 
 ### Supported Languages
 
@@ -159,7 +159,7 @@ On Windows the native client replaces BlueStacks and Google Play Games Beta: no 
 
 **It widens the player base.** With full crossplay between PC and mobile, Steam players join the same shared pool. That helps matchmaking, Dark Zones, Conflicts queues and Hostile Nest runs. Anyone who has waited five minutes for a Conflicts match at off-peak hours understands why this matters.
 
-**It validates the title's longevity.** Going from mobile and Ubisoft Connect to also being on Steam is the kind of investment that signals the team is in this for the long haul. Pair that with the [Season 1, 2, 3 roadmap](/news/season-1-2-3-roadmap/) and the recently published [public Trello board](/news/division-resurgence-known-issues-trello-board-breakdown/) and you can see a team committed to communication and content cadence.
+**It validates the title's longevity.** Going from mobile and Ubisoft Connect to also being on Steam is the kind of investment that signals the team is in this for the long haul. Pair that with the [Season 1, 2, 3 roadmap](/news/season-1-2-3-roadmap/) and Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) (which replaced the old [public Trello board](/news/division-resurgence-known-issues-trello-board-breakdown/)) and you can see a team committed to communication and content cadence.
 
 ## Fan Response: What the Community Is Saying
 

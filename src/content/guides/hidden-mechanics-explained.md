@@ -44,7 +44,7 @@ This is the long-form follow-up to every player who has ever typed "is my build 
 
 The answer is almost never "your gear is bad." The answer is that the game ships with at least seven systems that quietly decide whether you feel powerful or feel useless, and the in-game tooltips don't mention any of them. Not one. It's like buying a car that comes with an engine manual written entirely in emoji.
 
-We're pulling this together from community testing, our own build sessions, and hundreds of hours of endgame play. Several of these mechanics are also the subject of AgentHuntzman's guide videos from April and May 2026, which go into more depth than the in-game tooltips, so we credit him wherever his examples shaped ours. Every claim is cited at the bottom. Where we're confident, we say so. Where the community is still testing, we hedge.
+This guide pulls together community testing and AgentHuntzman's April and May 2026 guide videos, which go into more depth than the in-game tooltips. Where the community is still testing a mechanic, we say so.
 
 The seven mechanics, ranked by how much they'll change your game:
 

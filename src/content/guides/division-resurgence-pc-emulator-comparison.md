@@ -21,11 +21,11 @@ faqs:
   - question: "Does Division Resurgence work on Mac?"
     answer: "There is no native Mac client. The only working option is the BlueStacks Android emulator, and community testing rates it as not playable with very low FPS. iPad with a controller is a more reliable Apple-platform path."
   - question: "Which emulator runs Division Resurgence best?"
-    answer: "For Windows: MuMu Player. For Mac: BlueStacks (only working option when we tested). For backup on Windows: LDPlayer 9. And if your Windows PC meets the official specs, the best emulator is no emulator: the native client is free on Steam and Ubisoft Connect."
+    answer: "For Windows: MuMu Player. For Mac: BlueStacks (the only working option reported in community threads). For backup on Windows: LDPlayer 9. And if your Windows PC meets the official specs, the best emulator is no emulator: the native client is free on Steam and Ubisoft Connect."
   - question: "Are emulators allowed by Ubisoft?"
     answer: "Yes. The official Ubisoft Mobile Help Center FAQ confirms emulator use is allowed, with the caveat that Ubisoft cannot guarantee performance or provide support for emulator-specific issues."
   - question: "Why is 60 FPS limited to Medium graphics in emulators?"
-    answer: "In our spring testing, the game's own framerate setting locked the graphics ceiling: Standard framerate (30 FPS) unlocked Very High graphics, while Medium or High framerate (45 or 60 FPS) limited you to Medium graphics. That's a game-level restriction, not an emulator limitation. Ubisoft has since expanded graphics settings on some high-end devices (Season 1 Phase 2), so your emulated phone profile may see different options now. The game giveth, the game taketh away."
+    answer: "In spring 2026 creator testing, the game's own framerate setting locked the graphics ceiling: Standard framerate (30 FPS) unlocked Very High graphics, while Medium or High framerate (45 or 60 FPS) limited you to Medium graphics. That's a game-level restriction, not an emulator limitation. Ubisoft has since expanded graphics settings on some high-end devices (Season 1 Phase 2), so your emulated phone profile may see different options now. The game giveth, the game taketh away."
   - question: "Can I cross-progress between emulator and native PC?"
     answer: "Yes. As long as you sign in with the same Ubisoft Connect account, all progress carries across mobile, emulator, and the native PC client on Steam or Ubisoft Connect. Cross-play also works on the same regional server."
   - question: "What about Parallels or CrossOver on Mac?"
@@ -33,7 +33,7 @@ faqs:
 ---
 
 > [!INFO] Update (October 2026)
-> The full PC launch happened on August 5, 2026: the game is now free on Steam as well as Ubisoft Connect, with full cross-play and cross-progression through your Ubisoft Connect account. For a Windows PC that meets the specs, that makes an emulator mostly unnecessary (see our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/)). This comparison still matters for Macs and below-spec PCs; the emulator settings below are from our spring testing and haven't been re-run on the current build.
+> The full PC launch happened on August 5, 2026: the game is now free on Steam as well as Ubisoft Connect, with full cross-play and cross-progression through your Ubisoft Connect account. For a Windows PC that meets the specs, that makes an emulator mostly unnecessary (see our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/)). This comparison still matters for Macs and below-spec PCs; the emulator settings are from spring 2026 creator and community reports.
 
 Ubisoft launched the [official PC version of The Division Resurgence in early access on April 28, 2026](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know) through Ubisoft Connect, followed by the full launch on Steam and Ubisoft Connect on August 5, and for most Windows players this is now the path of least resistance. **Mac users are a different story.** The Ubisoft Connect PC client is Windows-only. So is the recommended hardware list.
 
@@ -98,7 +98,7 @@ This is built from community testing, the Skycoach setup documentation, the [MuM
 | **Stability** | Best of the three | Crash-prone on this title | Stable with right device profile |
 | **In-game graphics ceiling** | Very High at 30 FPS, or Medium at 60 FPS | Very High at 30 FPS, or Medium at 60 FPS | Same ceiling, all emulators hit this wall |
 
-The "Very High at 30 vs Medium at 60" tradeoff is enforced **by the game itself**, not by the emulators. In our spring testing, the in-game framerate setting locked the graphics ceiling. Going Standard (30) unlocked Very High graphics and High resolution. Going Medium (45) or High (60) limited you to Medium graphics and Standard resolution, and there was no way to combine highest graphics and 60 FPS on stock builds. Season 1 Phase 2 expanded graphics settings on some high-end devices, so your emulated profile may see different options now.
+The "Very High at 30 vs Medium at 60" tradeoff is enforced **by the game itself**, not by the emulators. In spring 2026 creator testing, the in-game framerate setting locked the graphics ceiling. Going Standard (30) unlocked Very High graphics and High resolution. Going Medium (45) or High (60) limited you to Medium graphics and Standard resolution, and there was no way to combine highest graphics and 60 FPS on stock builds. Season 1 Phase 2 expanded graphics settings on some high-end devices, so your emulated profile may see different options now.
 
 ---
 
@@ -240,7 +240,7 @@ If you have already tried an emulator and it crashed, here is what usually fixes
 
 - **Windows PC that meets official specs:** Use the native PC client on [Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) or [Ubisoft Connect](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know). No emulator gets you better performance. Setup details are in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
 - **Windows PC below official specs, or just prefer emulators:** **MuMu Player** with the settings above.
-- **Mac (Apple Silicon or Intel):** **BlueStacks 5** was the only working option when we tested. Expect compromises. Consider an iPad with a controller as a parallel option.
+- **Mac (Apple Silicon or Intel):** **BlueStacks 5** is the only working option reported in community threads. Expect compromises. Consider an iPad with a controller as a parallel option.
 - **Steam Deck or ROG Ally:** Use the native PC client. Early coverage [reported it working on handhelds](https://www.invenglobal.com/articles/21436/the-division-resurgence-expands-to-pc-alongside-mobile), and Ubisoft's Season 2 Phase 2 notes list improved Steam Deck control configuration. Valve hasn't rated the game for Steam Deck (checked December 23, 2026).
 
 ---

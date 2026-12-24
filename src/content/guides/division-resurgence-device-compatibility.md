@@ -159,7 +159,7 @@ Officially supported, confirmed by Ubisoft:
 
 - **PlayStation 5 (DualSense) controllers** on iOS and Android. ([Ubisoft news](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update))
 - **Xbox controllers** on iOS and Android.
-- **Backbone controllers** on iOS and Android. There is even a [Backbone partnership reward set](/guides/division-resurgence-codes/) you can claim if you connect one.
+- **Backbone controllers** on iOS and Android. There is even a [Backbone partnership reward set](/guides/division-resurgence-codes/) you can claim in the Backbone app.
 - **Mouse and keyboard** on PC, and on Android per an earlier patch.
 - **Steam Deck controls** got a configuration pass in Season 2 Phase 2, alongside better controller navigation and Android back-button behavior.
 
