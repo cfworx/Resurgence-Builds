@@ -16,7 +16,7 @@ faqs:
     answer: "Yes, for arm patches. Ubisoft runs Creator Collaborations in The Division 2, and the creators share a patch code on their own channels. Lists from July and October 2026 have 13 of these codes, such as PPR-IME-4T8-ZQ9 for the PurePrime patch. Ubisoft names no end date for them, so the redeem site can refuse an older one."
   - question: "Where do I redeem a code for The Division 2?"
     answer: "On Ubisoft's official code site for the game, redeem.ubisoft.com/thedivision2. Log in with your Ubisoft account, type the code and submit it. Ubisoft says the content is available the next time you start the game. The site covers PC, PlayStation and Xbox."
-  - question: "What does a The Division 2 code look like?"
+  - question: "What does a Division 2 code look like?"
     answer: "Ubisoft's code site gives two formats: AAA-BBB-CCC-DDD (four groups of three characters) and AAAA-BBBB-CCCC-DDDD (four groups of four)."
   - question: "Do The Division 2 codes work in The Division Resurgence?"
     answer: "No. They are separate games with separate code sites. What links them is Ubisoft's cross-game rewards: playing both games on the same Ubisoft account unlocks cosmetics and a Level 40 boost in The Division 2, and a pack and two cosmetics in Resurgence."
