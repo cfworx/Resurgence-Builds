@@ -16,7 +16,7 @@ faqs:
   - question: "Is Power Score useless in Division Resurgence?"
     answer: "Not useless, but extremely misleading. Power Score goes up with higher-tier gear and bigger raw stat totals regardless of whether those stats are any good for your build. A T1 Mechanical Expert mask with perfect Engineering and Skill CDR rolls will outperform a T2 random mask with Toughness core and Weapon Damage secondary in every measurable way. Power Score tells you your gear is new. It does not tell you your gear is good. Check your character stats screen instead; that's where the truth lives."
   - question: "Should I stack all Engineering or all Firepower on my build?"
-    answer: "Pick ONE and go all in. The absolute worst thing you can do is split 50/50. In our testing, a build with 1,700 Engineering and 400 Firepower is dramatically stronger than a build with 1,050 of each, because (as far as community testing can tell) the damage formula multiplies your core stat at several stages. Splitting dilutes every multiplier. If you're a DPS build, go Firepower. If you're a support or skill build, go Engineering. If you're a tank, go Toughness. There is no such thing as a 'balanced' endgame build. There are only focused builds and weak ones."
+    answer: "Pick ONE and go all in. The absolute worst thing you can do is split 50/50. A skill build with 1,700 Engineering and 400 Firepower beats one with 1,050 of each, because (as far as community testing can tell) the damage formula multiplies your core stat at several stages, and a split stat is smaller at each one. If you're a DPS build, go Firepower. If you're a support or skill build, go Engineering. If you're a tank, go Toughness. There is no such thing as a 'balanced' endgame build. There are only focused builds and weak ones."
   - question: "Why do I keep dying in Legendary missions?"
     answer: "90% of the time it's positioning, not toughness. You're peeking too long, standing in the open, or fighting from angles that expose you to four enemies at once. Move to cover that only exposes you to one or two enemies at a time. Use Smart Cover. Let enemies come to your kill zone instead of running into theirs. The other 10% of the time, yes, your armor is too low. Run Socialite on Body Armor. Destiny players had ten years to learn this. You get one paragraph."
   - question: "Does RPM actually matter more than damage per bullet?"
@@ -158,13 +158,13 @@ The math gets worse the more multipliers your build has. A support build with fi
 
 AgentHuntzman put it simply in his May 6 video on why builds feel weak: builds in this game "don't reward balance. They reward focus." Even support builds commit.
 
-**The rule:** Pick ONE core stat and max it on every gear piece. Use your Body Armor talent (Socialite for armor, Glass Cannon for damage) to cover survivability. Use weapon talents to cover whatever your core stat doesn't. Let set bonuses fill the gaps.
+**The rule:** Pick ONE core stat and max it on every gear piece. Let your Body Armor talent cover the other side: Socialite for armor, Glass Cannon for damage. Use weapon talents to cover whatever your core stat doesn't. Let set bonuses fill the gaps.
 
 **A shortcut for sorting drops,** from Oldfartsgaming's October 11 endgame video: offensive builds look for the red icon, tanky builds the blue one, and an Engineering build like his Demolitionist looks for Engineering. Once the core stat matches, check the set and the secondary stats before you spend a single purple material on it.
 
 **But the core stat isn't the whole build.** AgentHuntzman's May 27 follow-up ("Main Stats Are LYING To You") makes the point the rule above can hide: Engineering won't carry a skill build without Skill Damage, Skill Crit Chance, Skill Crit Damage or Healing Intensity behind it, and Firepower won't carry a gun build without Weapon Damage and crits. His rule of thumb for weapon Vanguards: get to at least 50% Weapon Critical Hit Chance before you pour everything into Critical Hit Damage, because huge crit damage at 1% crit chance lands once every hundred shots. And for tanks, health alone isn't enough: with low armor, he says, you still die fast. His tip for checking all of it: the attributes list on your character screen shows every stat and buff you actually have.
 
-A build with 1,700 Engineering and 400 Firepower will always outperform a build with 1,050 of each. Always. The focused build doesn't just hit harder per stat point. It multiplies harder per stat point. And in a game built on multipliers, that's everything.
+That's why a skill build with 1,700 Engineering and 400 Firepower beats one with 1,050 of each. The focused build doesn't just hit harder per stat point. It multiplies harder per stat point. And in a game built on multipliers, that's everything.
 
 ---
 
@@ -178,7 +178,7 @@ AgentHuntzman calls this choosing "comfort over impact," and he admits he's done
 
 **The uncomfortable truth:** If you're dying in Legendary, it's almost always positioning. You're peeking too long. You're standing in the open. You're fighting from an angle that exposes you to four enemies instead of one. Swapping a damage stat for a health stat doesn't fix bad positioning. It just lets you survive bad positioning slightly longer before dying anyway.
 
-The fix: Use your Body Armor talent for survivability (per its tooltip when we wrote this, Socialite gives +36% armor for free just by being near enemies, which you already are). Keep every other slot focused on damage or utility. If you're still dying after that, read Mechanic 4 again.
+The fix: use your Body Armor talent for survivability. Socialite gives +36% Armor while an enemy is within 20 meters, which is most of a fight. Keep every other slot focused on damage or utility. If you're still dying after that, read Mechanic 4 again.
 
 ---
 

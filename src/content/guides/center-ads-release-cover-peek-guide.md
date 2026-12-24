@@ -140,19 +140,17 @@ You will miss a lot on the first day. That's fine. The settings are the actual u
 
 Center-ADS Release is weapon-agnostic in theory, but in practice the payoff scales hard with damage-per-shot. You only get one or two bullets per peek, so make them count.
 
-- **Bolt-action snipers and DMRs** are the perfect home for this tech. One shot, one peek, one kill. Look for weapons with the **Cover Shooter** talent (per the tooltip when we wrote this: cover crits grant +16% CHD up to 3 stacks at an 80% proc rate) and pair with the **Cover Shooter Gold Firepower OS** for a +15% Weapon Damage baseline.
+- **Bolt-action snipers and DMRs** are the perfect home for this tech. One shot, one peek, one kill. Pair them with the gold [Cover Shooter](/database/os-protocols/cover-shooter/) OS Protocol: +15% Weapon Damage, and critical hits behind cover have an 80% chance of granting +16% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks.
 - **High-damage ARs** like the Warlord work if you can discipline yourself to fire two- to three-round bursts instead of holding the trigger. The peek is too short for sustained fire anyway. Trigger discipline is the real endgame boss. The **Bighorn** (Season 2 Phase 1's exotic AR) looks made for this on paper: Ubisoft says it switches to semi-auto when you aim down sights and stacks a damage bonus with every headshot.
-- **Shotguns** are the wildcard. Double Barrel in particular benefits because the entire payload lands in the release window, but only at close-to-mid range, which means you're picking your cover spots carefully.
+- **Shotguns** are the wildcard. Double Barrel in particular benefits because the entire payload lands in the release window, but only at close-to-mid range, which means you're picking your cover spots carefully. [TikTokAndy's Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) runs one with Cover Shooter.
 
 Avoid full-auto LMGs and SMGs for this specifically. Their DPS is in sustained fire, and sustained fire is what Center-ADS Release explicitly avoids. If you're holding the trigger down, you're not peeking. You're posing.
-
-**Want a full sniper build that makes the most of this tech?** We planned a dedicated Cover-Shooter Sniper build around this exact technique. It hasn't shipped yet, so for now the [builds index](/builds/) is what we've got.
 
 ---
 
 ## Why This Works (The Boring Frame-Data Part)
 
-If you stayed for the boring part, respect. Ubisoft has never published how its netcode handles any of this, so what follows is our working theory from testing, not gospel. Here's the short version:
+If you stayed for the boring part, respect. This is our working theory, not gospel. Here's the short version:
 
 Our read is that Resurgence's netcode validates damage against your character's visibility state on the server tick that the damage event arrives. When you're in cover camera, your character model is server-side flagged as "in cover." When you ADS, that flag clears, but only after the camera transition completes. With Mixed ADS enabled, your bullets register against the *enemy's* hitbox during the transition, but your *own* hitbox is still flagged in-cover for those same frames.
 

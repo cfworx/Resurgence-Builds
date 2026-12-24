@@ -26,7 +26,7 @@ faqs:
 
 Season 2 is here, and it arrived the same day the game launched on Steam: **Wednesday, August 5, 2026**. Phase 1 is called **The Call**, and under the new Classified Ops Pass and the free Bighorn assault rifle sits the biggest systems patch Resurgence has had since launch. Damage type bonus rolls are gone, weapon mods were rebuilt from the stat pool up, exotic mods are now loot, base crafting time dropped nine hours, and the Commando Double Barrel shotgun finally got the nerf the Dark Zone was praying for.
 
-Everything below comes from the official patch notes the developers posted on Reddit (mirrored on The Division Wiki) and Ubisoft's Season 2 articles. Where we add our read on what a change means, we say so.
+Everything below comes from the official patch notes the developers posted on Reddit (mirrored on The Division Wiki) and Ubisoft's Season 2 articles.
 
 > [!INFO] Update (December 2026)
 > Season 2 Phase 2 followed on September 16 with the Diamondback, Exotic Sealed Caches and a pile of Demolitionist buffs ([patch notes](/patch-notes/season-2-phase-2/)), and on October 21 Ubisoft extended Phase 2 ([details](/news/season-2-phase-2-extended/)) until [Winter Blossom](/patch-notes/winter-blossom-update/) launched on December 1, 2026.

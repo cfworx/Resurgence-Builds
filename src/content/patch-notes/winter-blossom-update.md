@@ -146,7 +146,7 @@ Plus sorting for weapons, gear and mods, filters for weapons and gear, and rewor
 - The **Dark Zone Ops** event is back, in both the regular Dark Zone and Dark Zone PvE. In game it's **Dark Zone, SHD Special Operation** in the Events Center, with task tabs for Daily Target, Extract & Gather, Landmarks, Ringleaders and Rogue Agent, and a points track with rewards at 20, 40, 60, 100 and 120 points. GGReborn's screen on December 2 showed 41 days and 16 hours left ([his video](https://www.youtube.com/watch?v=QLWySdpVDe0), 9:38).
 - The Clan Base is decorated for the holidays, and its time of day is no longer stuck on daytime.
 
-Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) has every other route.
+Exotic hunters: a guaranteed exotic for 1,200 Encrypted Data is a very different deal from the [Sealed Cache odds](/guides/exotic-sealed-caches/). Ubisoft's notes don't say which exotics the cache can hold. More routes to an exotic are in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## Bug fixes
 

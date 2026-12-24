@@ -43,10 +43,10 @@ From Ubisoft's [What advantages do clans offer?](https://ubisoft-mobile.helpshif
 | **Weekly clan projects** | Reward gear, materials and currencies |
 | **Shared progress** | Upgrades are shared, so coordinated play moves everyone forward |
 
-The three that matter most for your build, in our experience of reading too many patch notes:
+The three that matter most for your build:
 
 - **The clan vendor.** It sells Tactical Augmentation Modules for weapons and gear, and Ubisoft's Season 1 Phase 2 notes added one more copy of each regular Weapon and Gear module to it. Creator GGReborn lists ignoring clan credits as one of his biggest early mistakes, which we cover in our [endgame tips](/guides/division-resurgence-endgame-tips/).
-- **The crafting bonus.** Season 2 Phase 1 cut base crafting time from 24 hours to **15 hours** and set the maximum clan duration reduction at **50%**. A fully boosted craft takes **7.5 hours**. That's two crafts a day instead of one, which is the difference between "eventually" and "this week" on a gold roll. Died Again Gaming added in May that a fully upgraded clan crafting station runs two crafts at once (the Base of Operations bench can't), which would double that again. Full details are in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).
+- **The crafting bonus.** Season 2 Phase 1 cut base crafting time from 24 hours to **15 hours** and set the maximum clan duration reduction at **50%**. A fully boosted craft takes **7.5 hours**, so twice as many fit into the same week. Died Again Gaming added in May that a fully upgraded clan crafting station runs two crafts at once (the Base of Operations bench can't), which would double that again. Full details are in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).
 - **The dismantling machine.** In Died Again Gaming's June video, his clan's maxed dismantling machine raised the chance of extra items when dismantling by 60%, which is why he breaks spare mods down instead of feeding them straight into upgrades.
 
 ### The Clan Base and its facilities
@@ -119,7 +119,7 @@ Ubisoft's disband page explains how the two currencies fit together: **supplies*
 
 One economy note from the patch notes: since Season 1 Phase 2, Tactical Augmentation Modules dismantle into **Encrypted Data** instead of clan credits. So don't dismantle a module expecting a clan credit refund.
 
-Ubisoft's points page calls basic income automatic, but in Died Again Gaming's May 28 video he hands the clan supplies he picked up in at the Clan Base, and that's where they turn into credits: in May each one came back as two clan credits (his 700 supplies paid 1,400). The vendor's big-ticket items are the weapon and armor Tactical Augmentation Modules: an armor line and one per weapon class, each with stages whose bonuses grow as you add modules. He put one weapon module at about three weeks of credits.
+Ubisoft's points page calls basic income automatic, but in his May 28 video Died Again Gaming carries his clan supplies to the Clan Base and hands them in there. That's where they turn into credits, two for each supply: his 700 paid 1,400. The vendor's big-ticket items are the weapon and armor Tactical Augmentation Modules: an armor line and one per weapon class, each with stages whose bonuses grow as you add modules. He put one weapon module at about three weeks of credits.
 
 ## Clan Hostile Nest Investigations
 
