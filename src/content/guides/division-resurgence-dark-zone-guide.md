@@ -135,7 +135,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights with a heavily armored mini-boss in the last wave, and they reactivate on a timer after a clear. On the in-game tracker, Normal runs **2 waves** (about a 3-minute reset), Hard runs **3 waves**, and Challenging and Heroic both run **5 waves** (`Wave 5/5` at Construction Site and Kalkesse Sports Store on Challenging with a 6-minute reset in [AbahKucingT's Week 49 run](https://youtu.be/Yv1RcxjOjJY?t=345), and `Wave 5/5` at Q Building on Heroic with an 8-minute reset in [PYM GameCat's run](https://youtu.be/CPQR-xbnIaU?t=985); AllThings.How's August guide had listed Challenging at four). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights with a heavily armored mini-boss in the last wave, and they reactivate on a timer after a clear. On the in-game tracker, Normal runs **2 waves** (about a 3-minute reset), Hard runs **3 waves**, and Challenging and Heroic both run **5 waves** (`Wave 5/5` at Construction Site and Kalkesse Sports Store on Challenging with a 6-minute reset in [AbahKucingT's Week 49 run](https://youtu.be/Yv1RcxjOjJY?t=345), and `Wave 5/5` at Q Building on Heroic with an 8-minute reset in [PYM GameCat's run](https://youtu.be/CPQR-xbnIaU?t=985)). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site

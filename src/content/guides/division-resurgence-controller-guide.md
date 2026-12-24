@@ -132,7 +132,7 @@ Keyboard keys can be rebound on PC: the key list, and how rebinding behaves, is 
 
 ### Controller Sensitivity
 
-The **Controller Sensitivity** tab splits aiming into **Global Sensitivity** (Low, Medium, High or Custom), **Camera Sensitivity** and **Firing Sensitivity**, each with horizontal and vertical sliders for No Scope/No Aim, Third-Person Aim and 1x, 4x, 8x and 12x scopes, plus separate X-axis and Y-axis **Sensitivity Acceleration** toggles ([Lordsly999 from 1:00](https://youtu.be/sarsqRVuH8M?t=60), recorded on an earlier mobile build). In his setup he runs ADS View on Third Person, Auto-ADS on Disable All, Aim Assist On, Camera Third-Person Aim at 61 horizontal / 62 vertical (X-axis acceleration at 120) and Firing Third-Person Aim lower at 53 / 54 to keep sprays steadier.
+The **Controller Sensitivity** tab splits aiming into **Global Sensitivity** (Low, Medium, High or Custom), **Camera Sensitivity** and **Firing Sensitivity**, each with horizontal and vertical sliders for No Scope/No Aim, Third-Person Aim and 1x, 4x, 8x and 12x scopes, plus separate X-axis and Y-axis **Sensitivity Acceleration** toggles ([Lordsly999 from 1:00](https://youtu.be/sarsqRVuH8M?t=60), recorded on an earlier mobile build). In his setup he runs ADS View on Third Person, Auto-ADS on Disable All, Aim Assist On, Camera Third-Person Aim at 61 horizontal / 62 vertical (X-axis acceleration at 120) and Firing Third-Person Aim lower at 53 / 54.
 
 ## PC and Steam Deck
 

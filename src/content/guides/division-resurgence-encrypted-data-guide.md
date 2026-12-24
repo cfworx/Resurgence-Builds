@@ -16,7 +16,7 @@ faqs:
   - question: "How do you get Encrypted Data fast?"
     answer: "Since Winter Blossom, the steadiest source is the Main Mission Playlist: each of its two daily chests holds 25 Encrypted Data. On top of that, dismantling an exotic weapon gives 420, Tactical Augmentation Modules dismantle into it, Sealed Caches can drop 5 to 100 at a time, and the Run & Gun pass has 100 on the free track and 150 on premium. Ops 1, 2 and 5 of the older passes have 50 at level 3 of their premium tracks."
   - question: "What should I buy with Encrypted Data?"
-    answer: "The Encrypted Store sells an Exotic Weapon Cache (a random pull from all seven exotics, Deadlock included) for 1,200, an Exotic Weapon TAM Selection Cache (pick any of the seven) for 1,200, Weapon modules for 900, Gear modules for 1,200, Regular and Exclusive SHD Keys for 100 and 320, and crafting materials with monthly limits. If you're chasing an exotic, a guaranteed one for 1,200 beats an average of about 220 Exotic Sealed Caches. Your wallet and your blood pressure agree."
+    answer: "The Encrypted Store sells an Exotic Weapon Cache (a random pull from all seven exotics, Deadlock included) for 1,200, an Exotic Weapon TAM Selection Cache (pick any of the seven) for 1,200, Weapon modules for 900, Gear modules for 1,200, Regular and Exclusive SHD Keys for 100 and 320, and crafting materials with monthly limits. If you're chasing an exotic, a guaranteed one for 1,200 beats an average of about 32 Exotic Sealed Caches. Your wallet and your blood pressure agree."
   - question: "How long does it take to save 1,200 Encrypted Data?"
     answer: "On Main Mission Playlist chests alone, 24 days: two chests a day at 25 each is 50 a day. One exotic dismantle (420) cuts that by more than a week. Patience is a currency too, it just doesn't show up in the top bar."
   - question: "Is Encrypted Data the same as Phoenix Credits or Premium Credits?"
@@ -97,7 +97,7 @@ The store prices are read off creators' screens (TikTokAndy's Tactical Augmentat
 
 ## What to save for
 
-**Missing exotics?** The **Exotic Weapon Cache** at 1,200 guarantees a random pull from all seven exotics, Deadlock included. Our [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/) works out that one specific exotic takes roughly **220 caches on average** at Ubisoft's published odds, so a guaranteed exotic pull for 1,200 Encrypted Data is a different universe. Every other route to each exotic is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+**Missing exotics?** The **Exotic Weapon Cache** at 1,200 guarantees a random pull from all seven exotics, Deadlock included. Our [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/) works out that an exotic takes roughly **32 caches on average** at Ubisoft's published odds, so a guaranteed exotic pull for 1,200 Encrypted Data is a different universe. Every other route to each exotic is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 **Already own the gun?** The **Exotic Weapon TAM Selection Cache** (1,200) is the next step: a module for the exotic you actually use, which is the slow part of making an exotic good. Regular Weapon (900) and Gear (1,200) modules come from the Clan Vendor and the Dark Zone vendor too, so check those first and spend Encrypted Data on what the vendors won't give you this week.
 
