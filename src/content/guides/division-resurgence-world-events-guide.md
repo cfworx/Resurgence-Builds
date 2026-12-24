@@ -102,7 +102,7 @@ How creators fit world events into a day:
 
 - **AgentHuntzman's dailies:** after his quick daily quests, a Heroic Hostile Nest if one is up and the clan donation, he does **three each of Arms Deal Disruption, Hostage Rescue and Supply Run** (nine, sometimes the full 10).
 - **Died Again Gaming's nest loop:** clear both active Hostile Nests, do a few open world activities while the nests respawn (about 15 minutes), then go back. The full nest clock is in our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#work-the-nest-clock).
-- **Level a weapon while you're at it.** Died Again Gaming says rifles and marksman rifles suit open world activities, where you get the range their Armory proficiency tasks want, and that enemies five or more levels below you don't count. More on proficiency in our [endgame tips](/guides/division-resurgence-endgame-tips/).
+- **Level a weapon while you're at it.** Died Again Gaming says rifles and marksman rifles suit open world activities, where you get the range their Armory proficiency tasks want, and that enemies five or more levels below you don't count. The quests and their bonuses are in our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
 - **Stack the quests.** If today's daily names a world event and a Weekly Bounty target still reads Unknown location, the same Supply Run can tick both.
 
 Our take: world events are the filler between the things on a timer. Nest on cooldown? Supply Run. Waiting for a squad? Hostage Rescue. Ten of those a day and your specialization tree stops begging for components.

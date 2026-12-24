@@ -125,7 +125,7 @@ The OS Protocol is your "watch" slot: one module with main-stat bonuses and a un
 
 ## 8. Start weapon proficiency on day one
 
-Every weapon model has a proficiency track in the **Armory**, with challenges like kill counts and weak-point hits. GGReborn lists ignoring it early as one of his biggest mistakes, and Died Again Gaming put a number on it in June: leveling weapon proficiency raises your Armory Proficiency level, and each of those levels added **0.2% Weapon Damage and 0.2% Skill Intensity** on his screen, up to **+20% each** at 100. That's free damage for every build you'll ever play, so rotate weapon types in your dailies. The full grinding tips are in our [endgame tips](/guides/division-resurgence-endgame-tips/).
+Every weapon model has a proficiency track in the **Armory**, with challenges like kill counts and weak-point hits. GGReborn lists ignoring it early as one of his biggest mistakes, and Died Again Gaming put a number on it in June: leveling weapon proficiency raises your Armory Proficiency level, and each of those levels added **0.2% Weapon Damage and 0.2% Skill Intensity** on his screen, up to **+20% each** at 100. That's free damage for every build you'll ever play, so rotate weapon types in your dailies. The quests, the bonuses and the rewards are in our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
 
 ## 9. Claim the new-player events
 

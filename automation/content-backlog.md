@@ -48,6 +48,8 @@ own yet. Link it both ways with the pages named in its notes.
 
 ## Done
 
+- 2026-12-24: Weapon proficiency, quests, bonuses and the Armory's 100 rewards (script alert, videos of December 23):
+  https://resurgencebuilds.com/guides/division-resurgence-weapon-proficiency-guide/
 - 2026-12-23: Best skill mod combos (morning run):
   https://resurgencebuilds.com/guides/division-resurgence-best-skill-mod-combos/
 - 2026-12-21: Best body armor and backpack talents (morning run):

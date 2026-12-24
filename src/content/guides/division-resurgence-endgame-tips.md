@@ -133,20 +133,11 @@ Oldfartsgaming says upgrading a decent OS Protocol that fits his build as far as
 
 ### Weapon proficiency
 
-- **Oldfartsgaming:** each proficiency level a weapon earns in the Armory adds a little weapon damage and skill intensity on his account, from tasks like neutralizing enemies shortly after hitting weak points. Using a weapon for your dailies counts toward its tasks, he says, so the game rewards rotating weapons.
-- **Died Again Gaming:** the payoff has a number. In his June 15 video the Armory shows its own proficiency level out of 100, and he says each level adds **0.2% Weapon Damage and 0.2% Skill Intensity**, so maxing it is worth 20% of each (he was at level 88, on 17.6%). Proficiency also gates Tier 2 upgrades: see [turning a T0 or T1 weapon into T2](/guides/division-resurgence-gear-farming-guide/).
+- **How it pays:** every quest you finish on a weapon's Proficiency tab gives that gun a bonus and your Armory one point. Each Armory Proficiency Level adds 0.2% Weapon Damage, 0.2% Skill Intensity and 8 Power Score to whatever you carry, up to 20%, 20% and 800 at level 100. The quests, the reward list and the grinding tips are in our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
+- **Oldfartsgaming:** using a weapon for your dailies counts toward its quests, so the game rewards rotating weapons.
+- **Died Again Gaming:** stood at Armory level 88 of 100 in June, on 17.6% of each. Proficiency also gates Tier 2 upgrades: see [turning a T0 or T1 weapon into T2](/guides/division-resurgence-gear-farming-guide/).
 - **GGReborn:** not focusing on proficiency from the beginning is the second mistake on his list.
 - **Official:** Ubisoft has fixed several proficiency bugs. Season 2 Phase 2 fixed LMG Proficiency Quests counting kills from any weapon and Armory progression levels staying locked, and the bug reporter marked two proficiency reports Done in August and September ([details](/news/bug-reporter-fixes-september-22/)).
-
-Died Again Gaming's grinding tips, from June. Task wording may have moved since, so read each task in the Armory:
-
-- **Farm with the gun you're leveling.** Run nests, world activities and bounties with a weapon that still needs levels, then swap. Rifles and marksman rifles suit open world activities, where you get the range their tasks want. He says enemies five or more levels below you don't count.
-- **Assists count.** Many tasks take a kill or an assist, so in a group, tag every enemy you can before going for kills.
-- **Hip fire includes cover and shields.** Shooting from cover without aiming, or with a Bulwark shield up, counted as hip fire for him.
-- **Aim tasks mean the scope.** For rifles and marksman rifles, only first-person scope view with a 2x or stronger optic (4x for marksman rifles) counted reliably for him. Third-person aiming was hit and miss.
-- **Weak points include damage type.** Headshots and the satchels, gas cans and ammo pouches enemies carry count, and so does hitting an armor bar with the matching damage type. The separate task that needs a matching damage type takes longest, so he saves it for Challenging or higher, where armor bars with a weakness show up.
-- **Do level 3 early.** On most weapon classes it asks you to upgrade the weapon. Below 40 that costs common materials. At 40 the next upgrade wants a Superior (purple) component, so his workaround is to craft a level 1 copy and upgrade that. Slow, since crafts take hours, but it saves the purple.
-- **Exotics have their own tasks.** His examples: Lady Death wants 10,000 Breathe Free stacks (swap away and back to rebuild them), the Strawberry Milkshake wants Anarchy triggered 1,000 times, and the Warlord's level 8 wants agent kills or assists, which means PvP.
 
 ### A second specialization
 
@@ -382,6 +373,7 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [Died Again Gaming: Join a Clan Now (YouTube, May 28, 2026)](https://www.youtube.com/watch?v=R7MWFt4rSVM) (crafting commendations)
 - [Died Again Gaming: How to Farm, New Agent Guide to Level Up Fast (YouTube, June 4, 2026)](https://www.youtube.com/watch?v=OLJPNceH_jo)
 - [Died Again Gaming: Unlock 20% Damage, New Agent Guide to Proficiency (YouTube, June 15, 2026)](https://www.youtube.com/watch?v=p64B2L1FWDg)
+- [GGReborn: How To Increase Weapon Proficiency (YouTube)](https://www.youtube.com/watch?v=RLycRfnUVtU&t=654s) (the Armory's reward list and its bonuses, from 10:54)
 - [Died Again Gaming: T2 Gear, How To Get End Game Gear (YouTube, June 29, 2026)](https://www.youtube.com/watch?v=hUYSQNVTrDY) (Find, Field Proficiency Cache)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (SHD level-up and commendation screens)
