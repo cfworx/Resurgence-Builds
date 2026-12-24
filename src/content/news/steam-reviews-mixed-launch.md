@@ -4,7 +4,7 @@ publishDate: 2026-08-09
 updatedDate: 2026-12-23
 author: "RapidF5"
 tags: ["News", "Steam", "PC", "Community", "Season 2"]
-description: "Division Resurgence Steam launch reviews: what PC players liked, what they flagged, and what Ubisoft changed in Season 2 Phase 2."
+description: "Division Resurgence Steam launch reviews: what PC players liked, what they flagged, and what Ubisoft has changed since."
 featuredImage: "/images/news/division-resurgence-steam-launch-reviews-cavern-talk-1200.webp"
 imageAlt: "An agent in red goggles talking with two settlers in The Cavern safe house in The Division Resurgence"
 shareTitle: "Steam reviews, the fair version"
@@ -67,15 +67,15 @@ GameJoy's verdict: try it if cross-progression matters, if your friends play on 
 
 Most launch-week complaints are the fixable kind (login, mouse, menus), and there's an official channel for reporting them. The daily-limit complaint is a design question rather than a bug, and it's the one we'll be watching most closely. If you're arriving from Steam, start with our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) and [which specialization to pick](/guides/which-specialization-to-pick/), then judge it yourself. It's free. Your only real risk is discovering the Dark Zone at 11 PM on a work night.
 
-## What changed after launch (October 2026 update)
+## What changed after launch
 
 Ubisoft's follow-up changes that line up with the launch-week feedback:
 
 - **Daily limits:** Season 2 Phase 2 "removed the daily XP cap to support longer progression sessions."
-- **Rewards:** Season 2 Phase 2 updated daily quests with improved objectives and rewards (Weapon Kill quests now reward weapons of the matching type, Main Mission quests reward random weapons and gear, both with chances of T2 at level 40; Dark Zone quests reward Skill Mods; Hostile Nest quests reward Weapon and Gear Mods; World Event quests reward Upgrade Materials). It also increased weapon and gear rewards from replaying Main Missions and Weapon Mod and Gear Mod rewards from Hostile Nests.
+- **Rewards:** Season 2 Phase 2 updated daily quests with improved objectives and rewards (Weapon Kill quests now reward weapons of the matching type, Main Mission quests reward random weapons and gear, both with chances of T2 at level 40; Dark Zone quests reward Skill Mods; Hostile Nest quests reward Weapon and Gear Mods; World Event quests reward Upgrade Materials). It also increased weapon and gear rewards from replaying Main Missions and Weapon Mod and Gear Mod rewards from Hostile Nests. Winter Blossom (December 1) added the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/), which pays a cache for a run twice a day.
 - **New players:** reduced enemy health in the tutorial and during the first playthrough of Main Missions 1, 2 and 3.
 - **Menus and controls:** improved cosmetic previews, Battle Pass reward presentation, store information panels and weapon skin displays, plus better navigation and controller support, including the Steam Deck control configuration.
-- **PC bugs:** the official bug reporter has marked PC issues such as "My F Key Will Not Revive A Player" as Done.
+- **PC bugs:** the official bug reporter has marked PC issues such as "My F Key Will Not Revive A Player" as Done. Winter Blossom fixed a short freeze after changing the language and the gray view through vehicle windows ([patch notes](/patch-notes/winter-blossom-update/)).
 
 ## Sources
 
@@ -84,5 +84,6 @@ Ubisoft's follow-up changes that line up with the launch-week feedback:
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) (bug reporter, Player Support, login help)
 - [Season 2 Phase 1 patch notes (official developer post on Reddit)](https://www.reddit.com/r/thedivisionresurgence/comments/1ve9ccz/season_2_phase_1_patch_notes/), mirrored on [The Division Wiki](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes) (launch-day PC fixes)
 - [The Division Resurgence on Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) (review scores read December 23, 2026)
-- [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (post-launch changes, for the update)
-- [Official The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) (issue statuses, for the update)
+- [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (post-launch changes)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Main Mission Playlist, PC fixes)
+- [Official The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) (issue statuses)
