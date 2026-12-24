@@ -162,7 +162,7 @@ On December 7, after the Winter Blossom update, [the sheet of a Water is Life ru
 | **Total** | **86.06%** | **134.98%** |
 | **On the sheet, Lady Death in hand** | **91.06%** | **184.98%** |
 
-The skill mods bring more Skill Critical Chance than the six gear pieces, so look there first when your own sheet is short on crit. The 5% and 50% left over are what a sheet starts with: [TikTokAndy's Bulwark](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) reads 5.00% Skill Critical Chance, [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) 50.00% Skill Critical Damage.
+The skill mods bring more Skill Critical Chance than the rolls on the six gear pieces, so look there first when your own sheet is short on crit. The 5% and 50% left over are what a sheet starts with: [TikTokAndy's Bulwark](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) reads 5.00% Skill Critical Chance, [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) 50.00% Skill Critical Damage.
 
 Skill Duration adds up the same way: 5.75% on the chest, 7.04% on the gloves, 9.6% from Mechanical Expert and 6.62% on a trap mod make 29.01%. Deep Focus II (+40%) and Brainstorm (+15%) come on top of that, because gear talents don't show on the Attributes screen.
 
@@ -273,7 +273,7 @@ PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby r
 
 - **No Lady Death:** an SMG that rolls In Sync and Multitasking. That's the [MPX](/database/weapons/mpx/), [PP-19](/database/weapons/pp-19/), [Converted SMG-9 A2](/database/weapons/converted-smg-9-a2/) or [First Wave Vector 45 ACP](/database/weapons/first-wave-vector-45-acp/).
 - **No Vector 45 ACP:** the MPX, or another SMG that rolls Torrential Downpour and Rapid Charge: First Wave Vector 45 ACP, [Modified USC](/database/weapons/modified-usc/), [MP40](/database/weapons/mp40/) or [AUG A3 Para XS](/database/weapons/aug-a3-para-xs/).
-- **No Mechanical Expert:** a fifth Jackpot piece gives nothing extra (Jackpot tops out at four), so put any skill set with Skill Duration in those two slots.
+- **No Mechanical Expert:** a fifth Jackpot piece gives nothing extra (Jackpot tops out at four), so put any skill pieces that roll Skill Duration in those two slots.
 - **Deep Focus** works at rank I too: +28% Skill Duration instead of +40%.
 
 ## Sources

@@ -17,7 +17,7 @@ faqs:
   - question: "How do the Daily Modifiers work?"
     answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic with body armor targeted, one modifier lists T1, T1 and T0 body armor, two list T2, T1 and T0, and three list T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid crafting materials and 7 to 14 level 40 items with one or two T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, and PYM GameCat's Wall Street Woes and Water is Life runs two T2 body armors each."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid crafting materials and 7 to 14 level 40 items with one to three T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, PYM GameCat's Wall Street Woes in 07:15 and Water is Life in 08:04 two T2 body armors each, and PYM GameCat's Take The Castle in 07:10 two T2 body armors and a T2 SMG."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
@@ -40,7 +40,7 @@ faqs:
 
 Open the **Activities Playlist**. The Main Mission Playlist card reads "Daily Modifiers", "PvE", "1-4 players" and "Highest Difficulty Tier: Heroic". On December 10 it sat beside four other cards: Dark Zone, Dark Zone PvE, Elite Mission Challenge and Lone Wolf Challenge.
 
-Ubisoft's patch notes describe it as a random Main Mission, solo or with a team, with 1 to 3 Daily Modifiers of your choice: more modifiers, more difficulty, more rewards. You don't choose the mission. Creators' runs have drawn A New Enemy, Water is Life, Chinatown Rescue and Wall Street Woes.
+Ubisoft's patch notes describe it as a random Main Mission, solo or with a team, with 1 to 3 Daily Modifiers of your choice: more modifiers, more difficulty, more rewards. You don't choose the mission. Creators' runs have drawn Chinatown Rescue, Wall Street Woes, Liberty and Justice for All, A New Enemy, Water is Life, Take The Castle, On The Radio and Precious Cargo.
 
 ## The lobby
 
@@ -145,7 +145,7 @@ More solo Heroic runs with all three modifiers, all with body armor targeted:
 | PYM GameCat, week of December 6 (Tactical Pharma) | Water is Life | 08:04 | 10: two T2 body armors (one with the Jackpot emblem), seven T1 pieces (three body armors, a shotgun, an assault rifle, knee pads and a backpack) and a T0 backpack, plus a gold skill mod and a gold weapon mod |
 | [PYM GameCat, December](https://www.youtube.com/watch?v=0wAeaFHJepw&t=699s) (Tactical Pharma) | Precious Cargo | 11:24 | 11: a T2 body armor, eight T1 pieces (two body armors, gloves, knee pads with the Jackpot emblem and four guns) and two T0 pieces (a holster and a mask) |
 
-At level 40 each of the five added 58,389 to 58,829 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. Five runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
+At level 40 each of the five added 58,389 to 58,829 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#clear-times) took home three T2 items each from [Take The Castle in 07:10](https://youtu.be/Z_zpKblQ4Mk?t=442), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304) and [Water is Life in 09:22](https://youtu.be/grVwRx3jIN8?t=570). These runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
 
 ## Daily rewards: two chests
 
@@ -181,6 +181,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
 - [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the lobby with Last Stand, Improvised Engineer and Grand Finale at 0:01, Precious Cargo's end screen at 11:37)
+- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Take The Castle](https://youtu.be/Z_zpKblQ4Mk) (the end screen at 7:22), [Liberty and Justice for All](https://youtu.be/asMNiiZi2uo) (at 5:04), [Water is Life](https://youtu.be/grVwRx3jIN8) (at 9:30) and [On The Radio](https://youtu.be/IC3jkyO9uJM) (at 8:10)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=192s) (the Activities Playlist at 3:12, the Heroic lobby with Grand Finale, Restorative Shot and Patience and one, two and three modifiers ticked at 3:18 to 3:28, Targeted Loot at 3:54, Ambushed's Heroic replay card at 15:30, the crate at 1:02:20)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
