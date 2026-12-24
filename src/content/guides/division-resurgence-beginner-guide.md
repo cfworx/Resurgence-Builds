@@ -97,7 +97,7 @@ That rifle is also an oddity. Target Acquisition isn't one of the 18 talents a [
 
 At level 24, each of AgentHuntzman's four daily quests listed 8,055 XP ([the quest tab](https://youtu.be/QhaQLLepLj8?t=105), December 2026). Together that is 32,220 of the 66,595 XP the level asks for. Each also listed 1,820 Specialization XP, 240 Pass XP and 15 Phoenix Credits. That day's four: Water is Life and a Hostile Nest on any difficulty, one Outpost Restoration, and leaving the Dark Zone by helicopter.
 
-AgentHuntzman's order while leveling a new Tech Operator: story missions first, then the dailies, [Weekly Bounties](/guides/division-resurgence-weekly-bounties-guide/) for upgrade material, Hostile Nests for skill mods and [open world activities](/guides/division-resurgence-world-events-guide/) for gear ([1:00](https://youtu.be/QhaQLLepLj8?t=60)). The limited-time [Dark Zone PvE](/guides/division-resurgence-dark-zone-guide/#dark-zone-pve) is on the list too: AgentHuntzman calls it one of the best places to level up, with the loot of the regular Dark Zone and no other agents to take it ([1:55](https://youtu.be/QhaQLLepLj8?t=115)).
+AgentHuntzman's routine while leveling a new Tech Operator: story missions and the dailies for XP, [Weekly Bounties](/guides/division-resurgence-weekly-bounties-guide/) for upgrade material, Hostile Nests for mods and [open world activities](/guides/division-resurgence-world-events-guide/) for gear ([1:00](https://youtu.be/QhaQLLepLj8?t=60)). The limited-time [Dark Zone PvE](/guides/division-resurgence-dark-zone-guide/#dark-zone-pve) is on the list too: AgentHuntzman calls it one of the best places to level up, with the loot of the regular Dark Zone and no other agents to take it ([1:55](https://youtu.be/QhaQLLepLj8?t=115)).
 
 ## 4. Levels 30 to 40: save the purple materials
 
@@ -217,7 +217,7 @@ These come from AgentHuntzman's May video on endgame mistakes and GGReborn's Sep
 - [AgentHuntzman: SHD Manual, How Progression Actually Works (YouTube, May 22, 2026)](https://www.youtube.com/watch?v=Mt3E4A0l0Zk)
 - [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://www.youtube.com/watch?v=tjo7oBeX3Fk) (the Build Database location)
 - [AgentHuntzman: Gear Farming Made EASY (YouTube, June 3, 2026)](https://www.youtube.com/watch?v=m5a01nBqv_U)
-- [AgentHuntzman: Build Your Agent the Right Way! Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8) (a Tech Operator at level 24: the order of activities from 1:00, the daily quests at 1:45, Dark Zone PvE at 1:55)
+- [AgentHuntzman: Build Your Agent the Right Way! Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8) (a Tech Operator at level 24: the routine from 1:00, the daily quests at 1:45, Dark Zone PvE at 1:55)
 - [Died Again Gaming: UNLOCK 20% DAMAGE, New Agent Guide To Proficiency (YouTube, June 15, 2026)](https://www.youtube.com/watch?v=p64B2L1FWDg)
 - [TikTokAndy: My First Time In The Level 40 Dark Zone (YouTube, September 16, 2026)](https://www.youtube.com/watch?v=lBIQT-SeBZg)
 - [TikTokAndy: UNLIMITED Purple & Gold Mods & Weapon Attachments (YouTube, September 26, 2026)](https://www.youtube.com/watch?v=UJTNo_5nQA0) (the stash timer)
