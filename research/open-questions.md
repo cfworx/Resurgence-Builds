@@ -57,12 +57,11 @@ they're placed.
   720 x 480). Settles it: a sharper map capture with the marker, to place the pin.
 - **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
   Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
-  Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. PYM GameCat's Teardown kill
-  (`3RXfI8D2F9I`, 3:59 to 4:07) filled the bar mid-mission: the pickup lines after it named a gold Tavor TS12, a blue
-  Resentful OS Protocol, a purple M870, a gold Rail Vertical Grip, purple Hybrid FC Gloves and gold Dionysus Rounded
-  Padding, and the end screen added a gold T1 backpack, a gold laser attachment, a gold chip-shaped item and Algorithm
-  Data that no pickup line named, so the cache's share can't be told apart from the boss's (the Weekly Bounties guide
-  lists them together). Settles it: opening one with the whole banner, or the inventory before and after.
+  Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. RogueMadras opens twelve on screen
+  (`TDH3imYJkYo`, 3:05 to 4:49): each paid that list with one stack of a material, all 24 pieces were T1, and every skill
+  mod was for Demolitionist, the active specialization. The endgame tips and the mod farming guide still need that
+  reading. Open after it: the chance of a T2 piece, and whether the skill mods follow the specialization on other
+  accounts. Settles it: twelve or more caches opened on another specialization.
 
 ## World events
 
@@ -114,8 +113,13 @@ Pages: endgame tips (Precious Cargo, Liberty and Justice for All and Water is Li
 
 Pages: `/guides/damage-types-color-bar-weakness-guide/`.
 
-- **How much less a hit of the wrong type does to armor.** The guide once said 60 to 70 percent, with no source. Settles
-  it: one gun, body hits without a crit, on armor of its own color and on another color, at the same enemy level.
+- **How much less a bullet of the wrong type does to armor.** The guide once said 60 to 70 percent, with no source. Skill
+  hits are settled (GGReborn, `Q92ubR8ab_w` 11:42 and `ke1hPFTdUec` 13:22). Settles it: one gun, body hits without a
+  crit, on armor of its own color and on another color, at the same enemy level.
+- **Does Oxidizing Swarm change its damage type at a gun swap?** GGReborn's Oxidizing Hive took the new gun's type and the
+  Chemical Trap kept the old one. Settles it: a swap while only the Swarm is out.
+- **Small extra factors in Collateral Damage's numbers** (1.05, 1.10 and 1.12 on some enemies, `Q92ubR8ab_w`). Settles it:
+  a proc on known enemies with the buffs on screen.
 - **Do players carry an armor color in Conflict or the Dark Zone?** The guide once said no, with no source. Settles it: a
   fight against players with an enemy's bar on screen, recorded after December 1.
 - **What the (i) next to Armor Weakness says about the change.** One card read "Armor Weaknesses refresh in: 1 Days 14
@@ -132,7 +136,37 @@ December 12) settled the base numbers, both talent lists (nine each), the profic
 - **Where the trailer's +24% comes from.** Level 1, level 20 and the blueprint all read +4% per enemy, up to 5 stacks.
 - **Optimal Range and Movement Speed at level 1.** The blueprint doesn't list them; the pages use the level 20 copy's
   15m and 95. Settles it: Deadlock in the Build-Making Database, which would also give the database page its card picture.
-- **Proficiency levels 5 to 10** (the screenshots show 1 to 4).
+- **Deadlock's proficiency quests 5 to 10** (the screenshots show 1 to 4).
+
+## Weapon proficiency
+
+Page: `/guides/division-resurgence-weapon-proficiency-guide/`.
+
+- **Quest lists we haven't recorded:** levels 1 to 3 of the Double Barrel Shotgun, and every list for LMGs, marksman
+  rifles, pistols and the other shotguns. Settles it: the Proficiency tab of one gun per class.
+- **Points per Armory level.** GGReborn needed 388 for level 62 (`RLycRfnUVtU` 0:17). Settles it: the reward list at
+  several levels.
+- **Does an unclaimed Armory level hold back its bonus?** Level 61 stood at +12.00%, 60 levels' worth, with its Claim
+  button still open. Settles it: the same screen before and after the claim.
+- **What level 100 pays in Basic Credits,** and the names of its eagle tile and of the plate material. Settles it: a tap on
+  each tile.
+- **Do headshots count as weak points?** Died Again Gaming said yes in June; GGReborn says to test it first. Settles it:
+  the counter before and after a headshot kill.
+- **Where the modules go when a tier upgrade removes them.** Settles it: the inventory before and after an upgrade.
+
+## Classified Ops passes
+
+Pages: `/news/run-and-gun-pass-rewards/`, `/guides/division-resurgence-exotic-weapons-list-2026/`, the Winter Blossom
+patch notes and roundup.
+
+- **Levels 48 to 50 of the older passes,** and the tracks of Ops 3 and Ops 4. If they follow Ops 1, 2 and 5, Scorpio and
+  The Bighorn are free at level 25 too. Settles it: a scroll through both.
+- **Run & Gun's premium 6 and 7:** which tube is the Muzzle and which the Barrel. Settles it: a tap on each.
+- **The small blue gun tile next to six of the skins** (premium 10, 15, 20, 30, 40 and 45). Settles it: a tap on one.
+- **Does a restored Elite Pass bring everything back?** The game's notice says Premium & Elite Passes "have been restored".
+  Settles it: the pass list of an account that owned an Elite Pass before December 1.
+- **Does Targeted Loot work in the regular Dark Zone?** Its lobby shows the slot (`TDH3imYJkYo` 1:42). Page: the Dark Zone
+  guide. Settles it: a run with a target set and its drops.
 
 ## Story and collectibles
 

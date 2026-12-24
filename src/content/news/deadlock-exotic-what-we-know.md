@@ -119,7 +119,7 @@ You can open Deadlock's blueprint in the Armory before you own one ("Blueprint u
 ## How to get it
 
 1. **Free:** spend Pass XP on Run & Gun until level 25. The Grip at 42 finishes its free parts.
-2. **Premium:** the premium track (600 Premium Credits) gives it at level 5, with the Magazine and Grip at 6 and 7.
+2. **Premium:** the premium track (600 Premium Credits) gives it at level 5 with Modified Optics, and its other four parts at 6 and 7.
 3. **Caches:** since Winter Blossom it's in the [Exotic Sealed Cache](/guides/exotic-sealed-caches/) pool, at 0.29% per cache. The pass is cheaper.
 4. **Don't panic about the Diamondback pass.** Every pass is back with no timers, so you can switch between Ops 5: Might and Blight and Run & Gun.
 5. **Plan for close range.** A talent that counts enemies within 20 meters wants armor and healing you can trust when you're already in someone's face.

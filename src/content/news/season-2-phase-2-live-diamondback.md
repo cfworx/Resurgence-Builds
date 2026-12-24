@@ -17,7 +17,7 @@ faqs:
   - question: "What's on the Season 2 Phase 2 premium pass?"
     answer: "The Football League apparel set and the Milky Way weapon cosmetic, per Ubisoft's article. Plus exotic mods, which Ubisoft added to the pass because exotic weapons stopped shipping with them this phase (the notes don't say which track)."
   - question: "Can I still get old exotics like the Strawberry Milkshake?"
-    answer: "Yes. Ubisoft added Exotic Sealed Caches in Season 2 Phase 2 as 'a new way to acquire Exotic Weapons from previous seasons' (0.29% per exotic in our caches guide), and since December 1, 2026 every older Classified Ops Pass is also back with no timer, including Ops 2: Ignition for the Strawberry Milkshake."
+    answer: "Yes. Ubisoft added Exotic Sealed Caches in Season 2 Phase 2 as 'a new way to acquire Exotic Weapons from previous seasons' (0.29% per exotic in our caches guide), and since December 1, 2026 every older Classified Ops Pass is also back with no timer, including Ops 2: Ignition, where the Strawberry Milkshake is free at level 25."
   - question: "What events are in Season 2 Phase 2?"
     answer: "Trigger Happy (September 16 to October 13), the 'Challenging' timed event at the Derelict Store (September 18 to 21), an Exotic SHD Keys daily login event (September 16 to October 26), Wall Street Woes (October 2 to 5) and Liberty & Justice For All (October 16 to 19)."
 ---

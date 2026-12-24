@@ -81,7 +81,7 @@ Deadlock arrived with the Winter Blossom update on December 1 as the exotic of t
 
 ## How do you get Exotic Sealed Caches?
 
-- **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Winter Blossom put a new Exotic Sealed Cache Deal with these keys in the store ([patch notes](/patch-notes/winter-blossom-update/)).
+- **Exotic SHD Keys.** The key's description in the game settles what they're for: "A SHD Key used to open Exotic Sealed Caches. Can be purchased with Phoenix Credits." Winter Blossom put a new Exotic Sealed Cache Deal with these keys in the store ([patch notes](/patch-notes/winter-blossom-update/)). The [SHD Special Operation event](/guides/division-resurgence-dark-zone-guide/#the-shd-special-operation-event) in the Dark Zone pays one at 100 points, until about January 12.
 - **Phoenix Credits.** In Afflicted Gamer's December 1 video, the Exotic Sealed Cache screen offers one cache for an Exotic SHD Key or **10 caches for 1,600 Phoenix Credits**, and shows the pity counter: "1 A Tier item is guaranteed after 10 openings."
 
 ## Cheaper routes to an exotic
@@ -91,18 +91,20 @@ Before you sink keys into a 0.29% roll, check whether you can just buy or unlock
 | Route | What you get | Since |
 |---|---|---|
 | Dark Zone vendor | Warlord (since Season 1 Phase 2), Scorpio (since Season 2 Phase 1) and Diamondback-related rewards (Season 2 Phase 2), at 15,000 DZ Credits for an exotic | Price cut from 17,500 in Season 2 Phase 2 |
-| Classified Ops Passes | Every pass is back with no timers. Deadlock is the level 25 free reward of Run & Gun ([every level](/news/run-and-gun-pass-rewards/)), and the older passes carry their exotics | Winter Blossom, December 1, 2026 |
+| Classified Ops Passes | Every pass is back with no timers. Level 25 of the free track is Deadlock on Run & Gun ([every level](/news/run-and-gun-pass-rewards/)), the Warlord on Ops 1: First Blood and the Strawberry Milkshake on Ops 2: Ignition. The other three passes carry their own exotics | Winter Blossom, December 1, 2026 |
 | Exotic mods | No longer pre-installed on exotics; they come from the pass, weekly quests, Elite Mission Challenge chests and the DZ vendor's weekly exotic mod crates (2,500 DZ Credits each), and since Winter Blossom from Dark Zone drops and a 500-credit Random Exotic Mod Cache | Season 2 Phases 1 and 2, Winter Blossom |
 
 Full details are in the [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) patch notes, and the [exotics database](/database/exotic-weapons/).
 
 ## Our take
 
-Exotic Sealed Caches are good news for collectors and a long shot for people chasing one gun. If you want the Warlord or the Scorpio, grind DZ Credits instead. If you want Lady Death, caches are the official route, and the honest expectation is "hundreds of caches," not "a few lucky pulls." The Strawberry Milkshake is back on its pass (Ops 2: Ignition) since December 1, so check that first. And if you want Deadlock, the free track of Run & Gun gets you there at level 25, no 0.29% roll required.
+Exotic Sealed Caches are good news for collectors and a long shot for people chasing one gun. The Warlord and the Strawberry Milkshake are free at level 25 of their own passes, Ops 1: First Blood and Ops 2: Ignition. For the Scorpio, grind DZ Credits. If you want Lady Death, caches are the official route, and the honest expectation is "hundreds of caches," not "a few lucky pulls." And if you want Deadlock, the free track of Run & Gun gets you there at level 25, no 0.29% roll required.
 
 ## Sources
 
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (the Exotic SHD Key description at 8:16, the Exotic Sealed Cache screen at 8:20)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=132s) (the Dark Zone event's points track at 2:12, the Ops 2: Ignition track at 2:37 to 2:46)
+- [ZinedammzyRamzy: The Division Resurgence, Neues Update, Was ist neu? (YouTube; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (the Warlord at level 25 of Ops 1, at 14:21)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
 - [Ubisoft: The Division Resurgence Season 2 Phase 1 launch trailer (YouTube, uploaded by GamesParade)](https://www.youtube.com/watch?v=LsL2vqPnIac) (its closing card lists Classified Ops Passes 2.1, 2.2 and 2.3, at 2:28)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)

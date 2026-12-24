@@ -1,6 +1,6 @@
 {
  "_about": "On-screen readings from creator videos that add to or confirm the in-game Build-Making Database record. Checked 2026-10-29 from frames captured in the browser; timestamps point at the frame. Rows read from the owner's screenshots say so in the note. Rows credited to \"Ubisoft (official video)\" are read from Ubisoft's own videos, not a creator's.",
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "readings": [
   {
    "topic": "Specialization focus",
@@ -1653,6 +1653,28 @@
    "note": "Read from the saved frame of the video (Heroic Solo (3 Modifiers) Take The Castle, Tactical Pharma Build). The card of this run is not in the video."
   },
   {
+   "topic": "Damage types",
+   "item": "Skill hits on matching, other and no armor (Tactical Pharma)",
+   "reading": "One corrosion tick with the Modified USC (Shredding) in hand: 11,977 on armor of the matching type, 7,984 on an enemy without armor, 3,992 on armor of another type (1.5 / 1 / 0.5). At 8:14 the hits carry the Piercing mark with the First Wave Vector 45 ACP in hand. The type follows the gun, not the skill.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "8:14, 11:42-11:44",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=702s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update. Read on exact frames."
+  },
+  {
+   "topic": "Damage types",
+   "item": "Skill hits with and without the Piercing mark (Tactical Pharma)",
+   "reading": "Two skill hits, each on two enemies: 59,223 and 7,765 with the Piercing mark, 19,741 and 2,588 without it (3 to 1).",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "13:22",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=802s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update. Read on exact frames."
+  },
+  {
    "topic": "Mission result",
    "item": "Take The Castle, Legendary: result and scoreboard",
    "reading": "Take The Castle, Legendary, 10:23. Tabs: Assists, Damage Taken, Damage Dealt, Overview. Overview, his row (Tech Operator, level 30): 55.01M dealt, 2.79M taken, Healing 123.08K, Rescues 0, Deceases 0. The other three: 195.61M dealt / 345.28K taken / 20.64K healing; 26.28M / 2.59M / 174.42K; 11.42M / 900.92K / 2.89M. Assists tab (columns Healing, Defense Buff, Rescues, Add Friend): his Defense Buff 30.84M; the others 889.09K (the 2.89M healer), 0 and 0.",
@@ -2795,6 +2817,17 @@
    "timestamp": "",
    "url": "https://www.youtube.com/watch?v=iH97-u0bvqM",
    "note": "From the owner's screenshots of Banjru's screens (November 25, 2026). Timestamp not recorded."
+  },
+  {
+   "topic": "Weapon talent, rank II",
+   "item": "Steady Hands II",
+   "reading": "Hip firing grants +20% Stability and +21% Weapon Damage, on GGReborn's Lady Death card. Rank I grants +20% Stability and +15% Weapon Damage.",
+   "creator": "GGReborn",
+   "videoId": "RLycRfnUVtU",
+   "videoDate": "",
+   "timestamp": "6:02",
+   "url": "https://www.youtube.com/watch?v=RLycRfnUVtU&t=362s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How To Increase Weapon Proficiency; 1920 x 1080, 12:44, spoken English). The upload date is not in the file; the counters Mods 363/400 and Equipment 92/150 put the recording before the December 1 update."
   },
   {
    "topic": "Backpack talent, rank II",
@@ -5294,6 +5327,17 @@
    "note": "Read from the video file the owner sent on December 12, 2026 (PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE | Deadlock Grind | LIVE; 720 x 480 at 16:9, PC client). Date from the game: an in-game mail dated 2026/12/10 at 32:02, and the Playlist lobby's daily modifiers are the December 10 set."
   },
   {
+   "topic": "Tactical Augmentation Module track",
+   "item": "Modified USC, whole track",
+   "reading": "Stage 1 (active): 'Increases Weapon Critical Hit Damage by 20% and Skill Critical Damage by 20%'. Stages 2 to 5: +20%, +40%, +60% and +80% Damage.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "2:34",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=154s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
    "topic": "Exotic weapons",
    "item": "PapiKimchi's Deadlock, Level 1, T1 (inventory card and recalibration)",
    "reading": "Deadlock Level 1 T1, SMG, Power Score 1532, Piercing Damage 242, core attributes +5 Firepower, +15 Toughness, +20 Engineering, RPM 700, MAG 60. Attribute Bonuses: Weapon Multi-Shot Chance +5.49%, Weapon Damage +5.86%. Talents: Incessant Chatter (same text as the blueprint); 1 Steady Suppression II 'Grants +25% Damage Reduction while firing.'; 2 Misdirection Insurance II 'Missing a shot has a 42% chance of returning the bullet to the magazine.' Mods row empty. Recalibrate: 'Choose a Mod to recalibrate.' lists the two attribute bonuses and the two rolled talents (not Incessant Chatter); Recalibration cost 5,000 credits (he had 35,249) plus two items at 1/5 and 0/4; dialog 'Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed. Continue?'",
@@ -5490,6 +5534,50 @@
    "timestamp": "6:40",
    "url": "https://www.youtube.com/watch?v=pwpeBjd0NOk&t=400s",
    "note": "Read from the video file the owner sent (December 23, 2026) (The Division Resurgence: BEST Demolitionist HE Munitions Build & Farming Guide!; 1920 x 1080, 12:37, spoken English). The upload date is not in the file; Dark Zone PvE is on screen, so it is from December 2026."
+  },
+  {
+   "topic": "OS Protocol, level 50 and talent upgrades",
+   "item": "Brains Over Brawn (os-20), 5 of 5 upgrades",
+   "reading": "Skill Critical Chance +21.60%, Engineering +268, Skill Damage +215, Health +7,052, Power Score 1,660. 'Hits deal additional damage equal to 48% Engineering.'",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "3:20",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=200s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
+   "topic": "OS Protocol, level 50 and talent upgrades",
+   "item": "Ambusher (os-15), 2 of 5 upgrades",
+   "reading": "Skill Intensity +24.00%, Engineering +358, Skill Damage +286, Health +9,402, Power Score 1,909. 'Being immobile for 3 seconds grants +31.50% Engineering.'",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "5:20",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=320s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
+   "topic": "OS Protocol, level 50 and talent upgrades",
+   "item": "Chain Reaction (os-8), 5 of 5 upgrades",
+   "reading": "Skill Critical Chance +28.80%, Engineering +358, Skill Damage +286, Health +9,402, Power Score 2,173. 'Kills grant +15% Skill Intensity for 10 seconds, up to 2 stacks.'",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "7:34",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=454s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
+   "topic": "OS Protocol, level 50 and talent upgrades",
+   "item": "Collateral Damage (os-2), 1 of 5 upgrades",
+   "reading": "Engineering +45.00%, Engineering +447, Skill Damage +358, Health +11,753, Power Score 2,767. The talent deals 3600% Engineering within 5 meters, 10 s cooldown.",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "3:07",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=187s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
   },
   {
    "topic": "OS Protocol",
@@ -5976,6 +6064,17 @@
    "note": "Read from the video file the owner sent on December 12, 2026 (Sergey Savchenko: Новый Сезон и его улучшения и баги - Division Resurgence; 720 x 480 anamorphic 16:9, 65:36, PC client in English, Russian commentary, our translation of what he says). In-game name LFRSergey. Dated by his Packages screen: a System package dated 2026/12/06 read '10 hour(s) ago' at 12:48, so the week of December 6."
   },
   {
+   "topic": "Elite Mission Challenge",
+   "item": "Weekly chest for two clears (week of December 1)",
+   "reading": "'Completing 2 Legendary Challenges grant the following rewards': 10,500 Basic Credits, two gold T2 equipment pieces, three red items (one each), purple metal x2 and purple carbon fiber x2. The mission is Liberty and Justice for All, Recommended Power Score 19.2k.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "0:57-1:02",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=62s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The red items have pictures and no names on screen: a blue booklet, a green book and a green case. The chest for one clear is not opened."
+  },
+  {
    "topic": "Classified Ops Pass",
    "item": "Operations screen; Run & Gun at level 27",
    "reading": "Operations: stored Pass XP 1,660 / 25,000; '00 Operations Completed', '1 in progress', '5 to be started'. Last Invested Pass: Ops 6 - Run and Gun, Level 27, 27000 / 50000. All Classified Ops Passes: Ops 5 - Might and Blight (Key Reward Diamondback), Ops 4 - Style and Substance, Ops 3 - Prime Assembly, Ops 2 - Ignition, Ops 1 - First Blood. Ops 6 track, levels 17 to 22: free 2500, 5000, x2, x1, x1, 2500 (all claimed); premium (locked) x1, x1, Stickers Galore - ACS-12 at 20, 7500, x1, matching our reward list. Ops 5 - Might and Blight at Level 01.",
@@ -5987,6 +6086,94 @@
    "note": "Read from the video file the owner sent on December 12, 2026 (Sergey Savchenko: Новый Сезон и его улучшения и баги - Division Resurgence; 720 x 480 anamorphic 16:9, 65:36, PC client in English, Russian commentary, our translation of what he says). In-game name LFRSergey. Dated by his Packages screen: a System package dated 2026/12/06 read '10 hour(s) ago' at 12:48, so the week of December 6."
   },
   {
+   "topic": "Classified Ops Pass",
+   "item": "Operations pop-up, the three texts",
+   "reading": "'Legacy Ops return: All Passes have returned. Premium & Elite Passes that you previously owned have been restored.' 'Progression Reset: Passes have been reset. You can complete them again to earn their rewards, or finish Passes you missed the first time.' 'No Time Limit: Choose which Pass you'd like to level at any time. Passes do not expire, so you can level at your own pace. Spend Pass XP to increase your Pass Level!'",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "0:12",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=12s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "All Classified Ops Passes on an account that owned Ops 1 to 4",
+   "reading": "Pass XP 60 / 25,000; 00 Operations Completed, 4 in progress, 2 to be started. Ops 1 to 4: Premium Track Unlocked, Level 01, 01000 / 50000. Ops 5 and Ops 6: Upgrade and Unlock Premium track. Collect All on Ops 1 at level 1 paid 182 Generic Cosmetic Shard and 2,500 Basic Credits.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:18-2:32",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=138s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 1 - First Blood, levels 1 to 18",
+   "reading": "The same reward type and amount as Ops 2 - Ignition at every level. Premium 3: 50 Encrypted Data. Premium 5: the Warlord and a gold grip. Premium 6: the magazine and a dark barrel or handguard. Premium 7: the muzzle and a barrel with a front sight.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:27-2:31",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 1 - First Blood, free level 25",
+   "reading": "Free track: the Warlord at 25, its magazine at 27, muzzle at 32 and barrel at 37. Premium track: its Tactical Augmentation Module at 35.",
+   "creator": "ZinedammzyRamzy",
+   "videoId": "7ypRPR8uOeE",
+   "videoDate": "2026-12",
+   "timestamp": "14:21",
+   "url": "https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (The Division Resurgence - Neues Update - Was ist neu?; German client, German commentary). The upload date is not in the file; the Run & Gun pass is on screen, so it is from December 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 2 - Ignition, free track, levels 1 to 47",
+   "reading": "2,500 Basic Credits at 1, 3, 7, 8, 12, 13, 17 and 22; 5,000 at 18, 23, 28, 31, 33, 36, 38, 41, 43 and 46; weapon skins at 2, 6, 11, 16, 21 and 26; Electronics Alpha Components x2 at 4, 19 and 34; Beta x2 at 9, 24 and 39; Gamma x2 at 14, 29 and 44; Regular SHD Key at 5, 15, 20, 35 and 45; Exclusive SHD Key at 10 and 30; the Strawberry Milkshake at 25; its parts at 27, 32, 37, 42 and 47; its Tactical Augmentation Module at 40.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:37-2:46",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=157s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures. Levels 48 to 50 are not shown."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 2 - Ignition, premium track, levels 1 to 48",
+   "reading": "An outfit at 1; 7,500 Basic Credits at 2, 11, 16, 21, 26, 31, 36 and 41; 15,000 at 46; 50 Encrypted Data at 3; the Strawberry Milkshake and a sight at 5; two parts at 6 and two at 7; Alpha Components at 4, 12, 19, 27, 34 and 42; Beta at 9, 17, 24, 32, 39 and 47; Gamma at 9, 14, 22, 29, 37 and 44; Exclusive SHD Key at 8, 18, 28, 38 and 48, five at 25; Regular SHD Key at 13, 23, 33 and 43; weapon skins at 10, 15, 20, 30, 40 and 45; the Tactical Augmentation Module at 35.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:37-2:46",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=157s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures. Each skin level also has a small tile with a blue gun, not identified."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Ops 5 - Might and Blight, levels 1 to 11",
+   "reading": "The same reward type and amount as Ops 2 - Ignition at every level. Premium 3: 50 Encrypted Data. Premium 5: the Diamondback and one part; two parts each at 6 and 7.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:49-2:51",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=169s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures."
+  },
+  {
+   "topic": "Classified Ops Pass",
+   "item": "Run & Gun, second items on the premium track",
+   "reading": "Premium 5: Deadlock and an optic. Premium 6: the Magazine and a tube-shaped part. Premium 7: the Grip and a tube-shaped part. Premium 9: Electronics Beta and Gamma Components. Premium 10: the G36-C skin and a small tile with a blue gun, not identified.",
+   "creator": "ZinedammzyRamzy",
+   "videoId": "7ypRPR8uOeE",
+   "videoDate": "2026-12",
+   "timestamp": "15:02",
+   "url": "https://www.youtube.com/watch?v=7ypRPR8uOeE&t=902s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (The Division Resurgence - Neues Update - Was ist neu?; German client, German commentary). The upload date is not in the file; the Run & Gun pass is on screen, so it is from December 2026. The track shows pictures without names; the names come from the Run & Gun list, which has the same pictures. Adds the second tiles to the list from Afflicted Gamer's video."
+  },
+  {
    "topic": "Events",
    "item": "An Agent's Journey (Events Center)",
    "reading": "'Complete the Missions for rewards': Mission Replay - Hard Unlock (two blue items, x1 each), Recalibration Unlock (two blue items, x5 each), 10 000 Power Score Milestone (a blue mask and a blue body armor), Superior Items Unlock (a purple item), all Completed. Events Center tabs: An Agent's Journey, Premium Credits First Purchase, Dark Zone, Purchase Bonus Redeem; a Time-Limited tab beside it.",
@@ -5996,6 +6183,28 @@
    "timestamp": "7:20",
    "url": "https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=440s",
    "note": "Read from the video file the owner sent on December 12, 2026 (Sergey Savchenko: Новый Сезон и его улучшения и баги - Division Resurgence; 720 x 480 anamorphic 16:9, 65:36, PC client in English, Russian commentary, our translation of what he says). In-game name LFRSergey. Dated by his Packages screen: a System package dated 2026/12/06 read '10 hour(s) ago' at 12:48, so the week of December 6."
+  },
+  {
+   "topic": "Events",
+   "item": "Dark Zone, SHD Special Operation: points track and Daily Target",
+   "reading": "Points track: 20 = 15 Phoenix Credits, 40 = Regular SHD Key, 60 = Exclusive SHD Key, 100 = Exotic SHD Key, 120 = Advanced Santa Hat. Daily Target: log in 1 point and 1,000 Basic Credits; extraction 2 points and 2,500; landmark 2 points and 2,500. 41 days 18 hours left.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:12",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=132s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026."
+  },
+  {
+   "topic": "Events",
+   "item": "Speedrun Challenge (Events Center), Take The Castle on Heroic",
+   "reading": "Mission Replay - Take The Castle (Heroic); the timer beside the hourglass reads 0 minute(s) 0 second(s). Solo Leaderboard, top four: 4min 23.88s (2026.12.01 02:30), 4min 34.65s (2026.11.30 23:23), 4min 40.04s (2026.11.29 10:55), 5min 1.10s (2026.11.30 12:52).",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:04",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=124s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026."
   },
   {
    "topic": "Dark Zone",
@@ -6042,6 +6251,17 @@
    "note": "Read from the video file the owner sent on December 12, 2026 (Sergey Savchenko: Новый Сезон и его улучшения и баги - Division Resurgence; 720 x 480 anamorphic 16:9, 65:36, PC client in English, Russian commentary, our translation of what he says). In-game name LFRSergey. Dated by his Packages screen: a System package dated 2026/12/06 read '10 hour(s) ago' at 12:48, so the week of December 6."
   },
   {
+   "topic": "Mission result",
+   "item": "Water is Life, Legendary, team of four, 11:21 (GGReborn)",
+   "reading": "Mission Completed, Water is Life, Legendary, 11:21. +10,000 Basic Credits, +7,880 Specialization XP, 1 Field Proficiency Cache; Field Proficiency +88,838 on a bar of 187,156.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "14:00-15:09",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=908s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update. Tactical Pharma with Collateral Damage and a Modified USC."
+  },
+  {
    "topic": "Inventory",
    "item": "Sort and filter menus; a Fearless body armor card",
    "reading": "Equipment 208/300, Mods 323/700. Sort menu: Default, Quality, Level, Tier, Damage Type, Power Score, Name. 'Filtering by': Availability (locked, unlocked), Quality (six boxes: grey, green, blue, purple, gold, red), Tier (Tier 0, Tier 1, Tier 2), Core Attribute (Firepower, Toughness, Engineering); Reset, Confirm. Body armor slot: 29. Card: Fearless \"Big Drum\" Body Armor Level 40 T2, Power Score 860, Health 3.40k, Armor 1.37k, core +72 Firepower, +5 Toughness, +73 Engineering; Attribute Bonuses Weapon Multi-Shot Chance +2.08%, Armor +5.55%; Combo Set Bonus Fearless Warrior (0/4); Improve, Equip. His sheet: Power Score 19.69k, Firepower 630, Toughness 539, Engineering 983, DPS 116.99k, Armor 4,706, Health 90,584; credits 6,374,952.",
@@ -6073,6 +6293,17 @@
    "timestamp": "12:43-12:49",
    "url": "https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s",
    "note": "Read from the video file the owner sent on December 12, 2026 (Sergey Savchenko: Новый Сезон и его улучшения и баги - Division Resurgence; 720 x 480 anamorphic 16:9, 65:36, PC client in English, Russian commentary, our translation of what he says). In-game name LFRSergey. Dated by his Packages screen: a System package dated 2026/12/06 read '10 hour(s) ago' at 12:48, so the week of December 6."
+  },
+  {
+   "topic": "Inventory",
+   "item": "Field Proficiency Caches: twelve opened",
+   "reading": "Twelve caches opened one by one, each with 1 gold skill mod, 2 gold T1 gear or weapon pieces, 2 gold weapon or gear mods and 1 stack of material; none of the 24 pieces is T2. Counters before and after 14 caches: weapon mods 86 to 107, gear mods 98 to 105, skill mods 180 to 194, Equipment 149 to 177. All skill mods seen are for the active specialization. Field Proficiency bar 168,380 / 187,156.",
+   "creator": "RogueMadras",
+   "videoId": "TDH3imYJkYo",
+   "videoDate": "2026-12",
+   "timestamp": "2:56-4:49",
+   "url": "https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (Now It's TIME to Farm In The Division Resurgence New Update / New Content !; 1920 x 864, 4:50, spoken English). The upload date is not in the file; a leaderboard entry on screen reads 2026.12.01 and the Dark Zone event shows 41 days 18 hours left, so the recording is from December 1 or 2, 2026. The creator owned 131 caches at the start."
   },
   {
    "topic": "Conflict",
@@ -6185,6 +6416,17 @@
    "note": "Read from the video file the owner sent (December 23, 2026). No commentary. The upload date is not in the file; the counters Mods 230/400 and Equipment 50/150 put the recording before the December 1 update."
   },
   {
+   "topic": "Loadout stats",
+   "item": "GGReborn Tactical Pharma (Field Medic), Collateral Damage version",
+   "reading": "First Wave Vector 45 ACP in hand: Power Score 25.17k; DPS 848.32k; Engineering 2.66k; Armor 12,112; Health 122,631. Jackpot 4/4 (Protective Tactical Mask, Chatzatz Chest, 'Kote' Hand Guards, Urban Warfare Kneepads), Fire Cycle 2/4 (AMP24, Jaivardhan Thigh Rig), Collateral Damage level 50 with no talent upgrade. Other gun: Modified USC.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "2:05-4:49",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=289s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
    "topic": "Attributes screen",
    "item": "PYM GameCat Tactical Pharma, Lady Death in hand",
    "reading": "Skill Critical Chance 91.06%, Skill Critical Damage 184.98%, Skill Intensity 53.50%, Skill Multi-Shot Chance 9.38%, Skill Radius 38.78%, Skill Duration 29.01%, Signature Ability Charge Efficiency 13.20% (lower half cut off), Headshot Damage 50.30%, Weapon Damage 23.78%, Weapon Critical Hit Chance 23.54%, Weapon Critical Hit Damage 87.19%, Damage Bonus 5.00%, Reload Speed 35.00%.",
@@ -6205,6 +6447,28 @@
    "timestamp": "2:14-2:19",
    "url": "https://www.youtube.com/watch?v=CdNpjzdaO3U&t=134s",
    "note": "Read from the video file the owner sent (December 23, 2026). No commentary. The upload date is not in the file; the counters Mods 230/400 and Equipment 50/150 put the recording before the December 1 update. Skill Radius and Skill Duration add up from rolls, mods and set bonuses alone: Deep Focus II and Brainstorm are not in the sheet."
+  },
+  {
+   "topic": "Attributes screen",
+   "item": "GGReborn Tactical Pharma, Collateral Damage version",
+   "reading": "First Wave Vector 45 ACP in hand: Weapon Critical Hit Chance 5.00%, Weapon Critical Hit Damage 55.20%, Weapon Multi-Shot Chance 14.32%, Headshot Damage 46.24%, Weapon Damage 8.40%, Skill Critical Chance 51.13%, Skill Critical Damage 173.07%, Skill Multi-Shot Chance 38.61%, Skill Cooldown Recovery -3.04%, Skill Duration 29.10%, Skill Radius 28.53%, Skill Intensity 44.89%, Signature Ability Charge Efficiency 8.00%, Damage to Elites 5.11%.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "4:42-4:56",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=289s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
+  },
+  {
+   "topic": "Attributes screen",
+   "item": "GGReborn Tactical Pharma, three OS Protocols on the same gear",
+   "reading": "Skill Critical Chance 76.81% with Brains Over Brawn (2:02), 55.21% with Ambusher (2:27), 84.01% with Chain Reaction (7:39). Skill Critical Damage 222.10%, 222.10% and 204.13% (another gun in hand on the third sheet). Skill Intensity 67.13% with Ambusher.",
+   "creator": "GGReborn",
+   "videoId": "ke1hPFTdUec",
+   "videoDate": "",
+   "timestamp": "2:02, 2:27, 7:39",
+   "url": "https://www.youtube.com/watch?v=ke1hPFTdUec&t=122s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (5 Mistakes Almost Every Tactical Pharma Player Makes; 13:40, spoken English). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update."
   },
   {
    "topic": "Gear",
@@ -6304,6 +6568,17 @@
    "timestamp": "1:57",
    "url": "https://www.youtube.com/watch?v=CdNpjzdaO3U&t=117s",
    "note": "Read from the video file the owner sent (December 23, 2026). No commentary. The upload date is not in the file; the counters Mods 230/400 and Equipment 50/150 put the recording before the December 1 update."
+  },
+  {
+   "topic": "Skill stats",
+   "item": "Collateral Damage (3000%, no upgrade) in a fight",
+   "reading": "One proc puts 82,080 on each of five enemies (410,400 in all; the creator's Total Damage rises by 415,216 in that second). 32 numbers read in the run: 78,870 to 128,920, white, without a damage type mark, none of them critical at 51.13% Skill Critical Chance.",
+   "creator": "GGReborn",
+   "videoId": "Q92ubR8ab_w",
+   "videoDate": "",
+   "timestamp": "10:17",
+   "url": "https://www.youtube.com/watch?v=Q92ubR8ab_w&t=617s",
+   "note": "Read from the video file the owner sent (December 23, 2026) (How Does Collateral Damage Work With This Build?; 15:18, no commentary). The upload date is not in the file; Shredding armor is still light blue, so the recording is from before the December 1 update. Read on exact frames."
   },
   {
    "topic": "Weapon mods",

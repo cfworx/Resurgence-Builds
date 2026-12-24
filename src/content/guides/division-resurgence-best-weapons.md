@@ -134,9 +134,9 @@ Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, R
 | Exotic | Builds | Where to get it now |
 |---|---|---|
 | [Scorpio](/database/exotic-weapons/scorpio/) | 3 | Dark Zone vendor (15,000 DZ Credits), Exotic Sealed Caches, the Ops 3: Prime Assembly pass |
-| [Warlord](/database/exotic-weapons/warlord/) | 2 | Dark Zone vendor (15,000 DZ Credits), Exotic Sealed Caches, the Ops 1: First Blood pass |
+| [Warlord](/database/exotic-weapons/warlord/) | 2 | Dark Zone vendor (15,000 DZ Credits), Exotic Sealed Caches, the Ops 1: First Blood pass (free track level 25, premium level 5) |
 | [The Bighorn](/database/exotic-weapons/the-bighorn/) | 1 | Exotic Sealed Caches, the Ops 4: Style and Substance pass |
-| [Strawberry Milkshake](/database/exotic-weapons/strawberry-milkshake/) | 1 | Exotic Sealed Caches, the Ops 2: Ignition pass |
+| [Strawberry Milkshake](/database/exotic-weapons/strawberry-milkshake/) | 1 | Exotic Sealed Caches, the Ops 2: Ignition pass (free track level 25, premium level 5) |
 | [Lady Death](/database/exotic-weapons/lady-death/) | 1 | Exotic Sealed Caches |
 | [Diamondback](/database/exotic-weapons/diamondback/) | 0 | Exotic Sealed Caches, the Ops 5: Might and Blight pass |
 | [Deadlock](/database/exotic-weapons/deadlock/) | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
@@ -174,4 +174,5 @@ Full loadouts for all 26 builds are on the [builds page](/builds/), with player 
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (exotics at 15,000 DZ Credits, Exotic Sealed Caches)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720) (every pass back with no timers)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (the Operations screen with each pass and its key reward, at 7:00 and 7:06)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s) (the Warlord and the Strawberry Milkshake on their pass tracks, at 2:27 to 2:46)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
