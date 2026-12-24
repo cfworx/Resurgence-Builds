@@ -158,6 +158,10 @@ December 12) settled the base numbers, both talent lists (nine each), the profic
 - **Do drops lean toward what you wear and carry?** Sergey Savchenko says gear sets you wear and weapon classes you
   carry drop "more likely, not always" (`tsdeat1Q3Zc` 4:48). Winter Blossom's notes only mention removing a mission
   loot bias. No page says it. Settles it: Ubisoft saying so, or a long drop log.
+- **Do weapon rolls at the Dark Zone vendor follow the active specialization?** Two pages said so without a record
+  behind it, and both lines came out on December 23, 2026. Pages: `/guides/which-specialization-to-pick/`,
+  `/news/division-resurgence-news-may-20-2026/`. Settles it: the vendor's Warlord opened once on a Firepower and once on
+  an Engineering specialization.
 - **A table of SHD level bonuses.** Porps's stream shows one level-up adding +0.50% Max Health and +40 Health. Page:
   `/guides/division-resurgence-endgame-tips/`. Settles it: the SHD level screen.
 - **Did Season 2 Phase 2's "enemy takes increased damage" fixes include Corrosion?** Page:

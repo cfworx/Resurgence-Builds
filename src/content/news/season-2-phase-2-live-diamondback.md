@@ -13,7 +13,7 @@ faqs:
   - question: "When did Division Resurgence Season 2 Phase 2 start?"
     answer: "Wednesday, September 16, 2026. Ubisoft posted the patch notes the day before on Steam and in the Help Center, then dropped the 'Victory Favors the Prepared' trailer on launch day."
   - question: "Is the Diamondback free?"
-    answer: "During Season 2 Phase 2, Ubisoft listed the Diamondback exotic on the free and premium tracks of that Classified Ops Pass, and its Tactical Augmentation Module was an event reward. Since December 1, 2026 (Winter Blossom), every older pass is back with no timer, so the Diamondback is on Ops 5: Might and Blight (Ubisoft's screen doesn't show which track older exotics sit on; the current free-track exotic is Deadlock at level 25 of Run & Gun)."
+    answer: "During Season 2 Phase 2, Ubisoft listed the Diamondback exotic on the free and premium tracks of that Classified Ops Pass, and its Tactical Augmentation Module was an event reward. Since December 1, 2026 (Winter Blossom), every older pass is back with no timer, so the Diamondback is on Ops 5: Might and Blight. The free-track exotic of the current pass, Run & Gun, is Deadlock at level 25."
   - question: "What's on the Season 2 Phase 2 premium pass?"
     answer: "The Football League apparel set and the Milky Way weapon cosmetic, per Ubisoft's article. Plus exotic mods, which Ubisoft added to the pass because exotic weapons stopped shipping with them this phase (the notes don't say which track)."
   - question: "Can I still get old exotics like the Strawberry Milkshake?"

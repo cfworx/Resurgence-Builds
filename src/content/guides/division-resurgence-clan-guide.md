@@ -3,6 +3,7 @@ title: "Clan Guide: Join, Create and Clan Base"
 category: "General"
 publishDate: 2026-10-25
 lastUpdated: 2026-10-26T12:00:00Z
+reviewed: 2026-12-23
 tags: ["clans", "clan-base", "clan-vendor", "crafting", "beginner", "Season 2"]
 description: "How clans work in Division Resurgence: joining at level 10, creating one, the 30-player cap, Clan Base, clan vendor, crafting bonus and disbanding."
 author: "RapidF5"
@@ -14,7 +15,7 @@ faqs:
   - question: "What level do you need to join a clan in Division Resurgence?"
     answer: "Level 10. Ubisoft's Help Center says clans unlock through the early campaign at level 10. Before that, your only clan is you and the voices in your headset."
   - question: "How much does it cost to create a clan?"
-    answer: "Ubisoft's Help Center lists a one-time 300 Phoenix Credits to create one. That page dates from spring 2026, so check the price on the Create Clan screen before you commit your coffee money."
+    answer: "300 Phoenix Credits, one time, per Ubisoft's Help Center (page last updated December 1, 2026). That's less than two Sealed Caches, and a clan never rolls you a duplicate."
   - question: "How many players can be in a clan?"
     answer: "30 to start, per the Help Center, and Clan Base upgrades raise the cap later. So yes, there is room for your cousin who only logs in for double XP weekends."
   - question: "Is clan membership shared between my characters?"
@@ -26,8 +27,6 @@ faqs:
 ---
 
 Clans in **The Division Resurgence** look like a social feature and play like a progression system. They unlock a shared Clan Base, a vendor that sells things you can't buy anywhere else, passive stat bonuses and a big cut to your crafting timer. Ubisoft's own Help Center says active clan members "can progress faster than solo players, especially in mid and endgame content." That's as close to an official "please join a clan" as you're going to get.
-
-Everything below comes from Ubisoft's Help Center clan section and the official patch notes. One honest caveat: the Help Center clan pages were last updated about six months ago, in spring 2026, so a menu name or a price may have moved since. Where it matters, we say so.
 
 > [!INFO] Quick answers
 > Clans unlock at **level 10**. The member cap starts at **30**. Creating one costs **300 Phoenix Credits** (per the Help Center). Membership is **per character**, not per account. A full clan crafting boost cuts craft time by **50%**.
@@ -104,7 +103,7 @@ To **kick** someone, the leader taps the player and picks **Kick from Clan** at 
 
 **Clan size:** the cap starts at **30 players** and rises with Clan Base upgrades ([Ubisoft](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2503-how-many-people-can-i-have-in-my-clan/?p=all)).
 
-**Leaders, log in.** Ubisoft's known-issues board has listed clan leaders losing the role after only one day of inactivity, with the team looking at lengthening that timer. We broke that board down [here](/news/division-resurgence-known-issues-trello-board-breakdown/). Until it changes, a weekend away can cost you the crown.
+**Leaders, log in.** In June, Ubisoft's [known-issues board](/news/division-resurgence-known-issues-trello-board-breakdown/) listed clan leaders losing the role after only one day of inactivity, with the team looking at lengthening that timer. Until it changes, a weekend away can cost you the crown.
 
 ## Clan points, supplies and credits
 
@@ -154,7 +153,7 @@ Ubisoft is blunt about it: the action is permanent, and all remaining supplies, 
 
 ## Sources
 
-- [Ubisoft Help Center: Clan section](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/540-clan/?p=all) (What are clans, advantages, joining, creating, managing, removing members, clan size, leaving, disbanding, disbanding steps, clan points)
+- [Ubisoft Help Center: Gameplay & Social Features](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/550-gameplay-social-features/?p=all) (What are clans, advantages, joining, creating, managing, removing members, clan size, leaving, disbanding, disbanding steps, clan points)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Died Again Gaming: Join a Clan Now, Farm Easy TAMs, Faster Crafting Times (YouTube, May 28, 2026)](https://www.youtube.com/watch?v=R7MWFt4rSVM)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=625s) (the Clan FOB card at 10:25, the Clan Base Coordinator at 10:56, Facility Construction from 10:58, Donation prioritization at 12:05, the Gear Crafting Station at 12:34)

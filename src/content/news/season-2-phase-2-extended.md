@@ -19,7 +19,7 @@ faqs:
   - question: "Is Division Resurgence shutting down?"
     answer: "No sign of that. Ubisoft framed the extension around a bigger update, and the game kept running events, store offers and cosmetic draws through October. Extending a phase is a scheduling decision, not a funeral."
   - question: "What happens to the Diamondback pass?"
-    answer: "Ubisoft's October 21 announcement didn't mention the pass. Since December 1, 2026 every Classified Ops Pass is back with no timers, so the Diamondback's pass is available as Ops 5: Might and Blight (progress on older passes was reset, while claimed rewards stay; Ubisoft's screen doesn't show which track older exotics sit on this time)."
+    answer: "Ubisoft's October 21 announcement didn't mention the pass. Since December 1, 2026 every Classified Ops Pass is back with no timers, so the Diamondback's pass is available as Ops 5: Might and Blight (progress on older passes was reset, while claimed rewards stay)."
 ---
 
 > [!INFO] Now dated
@@ -44,7 +44,7 @@ Six weeks after September 16 would have landed around **October 28**. Instead, P
 
 ## What the extension meant in October
 
-- **The Diamondback's pass wasn't mentioned.** Ubisoft's October 21 post only extended the phase; the pass carried the **Diamondback** on its free and premium tracks during Season 2 Phase 2. Since December 1, 2026 every pass is back with no timers, and the Diamondback is the key reward of **Ops 5: Might and Blight** (progress on older passes was reset, while claimed rewards stay, and Ubisoft's screen doesn't show which track older exotics sit on this time).
+- **The Diamondback's pass wasn't mentioned.** Ubisoft's October 21 post only extended the phase; the pass carried the **Diamondback** on its free and premium tracks during Season 2 Phase 2. Since December 1, 2026 every pass is back with no timers, and the Diamondback is the key reward of **Ops 5: Might and Blight** (progress on older passes was reset, while claimed rewards stay).
 - **The scheduled Phase 2 events wrapped up as planned.** Ubisoft's Phase 2 lineup ended with Liberty & Justice For All (October 16 to 19), and the Exotic SHD Keys daily login event ran through **October 26**.
 - **Season 2 Phase 2's changes stayed in place** through the extension: the Demolitionist buffs, the Dominating Presence cap and the Exotic Sealed Caches. See the [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
 

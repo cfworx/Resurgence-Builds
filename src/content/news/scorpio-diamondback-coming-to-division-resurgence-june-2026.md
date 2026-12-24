@@ -16,11 +16,11 @@ faqs:
   - question: "Is the Diamondback confirmed for Division Resurgence?"
     answer: "Yes, eventually. It skipped Phase 3 and arrived with Season 2 Phase 2 on September 16, 2026, on both the free and premium tracks of that phase's Classified Ops Pass. The patch notes also added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, so the leak that showed it in a weekly reward slot named the right gun, about three and a half months early."
   - question: "What is the best build for the Scorpio shotgun in Division Resurgence?"
-    answer: "We promised a full Scorpio build 'the day the tooltip lands.' The tooltip landed. The guide is still in the oven. What we can tell you: its Septicemia talent stacks Venom up to 7 times (2.5 seconds each), with Bleed at 1 stack, Confusion at 3, Shock at 6 and bonus damage at 7, which in our read makes it a close-range debuff tool rather than a spray gun. The full stat block is in our exotic weapons database."
+    answer: "Our Super Spreader build is made around it: the Scorpio makes enemies bleed, and a Contagion Seeker Mine on a Field Grenadier spreads that Bleed. Its Septicemia talent stacks Venom up to 7 times (2.5 seconds each), with Bleed at 1 stack, Confusion at 3, Shock at 6 and bonus damage at 7, which in our read makes it a close-range debuff tool rather than a spray gun. The full stat block is in our exotic weapons database."
   - question: "Are these the same as the Scorpio and Diamondback from Division 2?"
-    answer: "They share names, and the Resurgence Scorpio is a shotgun like the Division 2 one, but treat them as separate weapons. The Resurgence Scorpio has its own numbers (Ubisoft: up to 7 stacks of Venom, 2.5 seconds each, with extra bonuses per stack), and Ubisoft's Diamondback announcements don't spell out its weapon class, so check the in-game Armory instead of a Division 2 wiki."
+    answer: "They share names and weapon classes, a shotgun and a rifle, but treat them as separate weapons. The Resurgence Scorpio has its own numbers (Ubisoft: up to 7 stacks of Venom, 2.5 seconds each, with extra bonuses per stack), and the Resurgence Diamondback fires at 100 RPM from a 5-round magazine, with the Agonizing Bite talent."
   - question: "How do I get the Diamondback in Division Resurgence?"
-    answer: "Since December 1, 2026 its pass is back with no timer as Ops 5: Might and Blight (you store Pass XP and choose which pass gets it; progress on older passes was reset, while claimed rewards stay). It was on the free and premium tracks in Season 2 Phase 2, though Ubisoft's screen doesn't show which track older exotics sit on this time. Season 2 Phase 2 also added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, and it's in the Exotic Sealed Cache pool. Ubisoft extended Season 2 Phase 2 on October 21 before Winter Blossom landed on December 1."
+    answer: "Since December 1, 2026 its pass is back with no timer as Ops 5: Might and Blight (you store Pass XP and choose which pass gets it; progress on older passes was reset, while claimed rewards stay). It was on the free and premium tracks in Season 2 Phase 2, which also added Diamondback rewards to Dark Zone vendors, reward caches and weekly reward pools, and it's in the Exotic Sealed Cache pool. Ubisoft extended Season 2 Phase 2 on October 21 before Winter Blossom landed on December 1."
   - question: "What is the best build for the Diamondback in Division Resurgence?"
     answer: "Build around its talent, Agonizing Bite: after you hit the enemy it marks, every shot is a critical hit for 5 seconds and you gain +10% Skill Critical Hit Chance. Its full card and how to get it are in our exotic weapons list."
 ---
@@ -79,7 +79,7 @@ What we can reasonably say about a shotgun slot in the current Resurgence meta:
 - A new exotic shotgun creates a top-tier choice for close-range Vanguard and Demolitionist builds that already want high-burst weapons inside Hostile Nests and short-corridor Weekly Bounty fights
 - The free-pass delivery means anyone who logs in during Phase 3 and runs the pass tiers will have it, which usually shifts the meta within a week of release
 
-We will publish a full build guide the day the actual tooltip lands.
+Our [Super Spreader build](/builds/super-spreader-scorpio-field-grenadier-build/) is made around it.
 
 ---
 

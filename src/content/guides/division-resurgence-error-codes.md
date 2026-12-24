@@ -74,7 +74,7 @@ The full list, with verified fixes, is below. This page updates whenever Ubisoft
 | **Stuck at 99%** | Patch verification hanging | Free up 5+ GB storage, switch to mobile data for final 1% |
 | **Connection error in instances** | Drops you when entering missions | Same as 6000010, also reported on the first-gen 11-inch iPad Pro |
 | **No audio (Android)** | Silent gameplay | Use the in-game Mic / Speaker toggle workaround |
-| **No audio (iOS)** | Silent gameplay | Disable the iPhone hardware mute switch |
+| **No audio (iOS)** | Silent gameplay | Turn off silent mode: the side switch, or the Control Center |
 | **Hitbar / damage not registering** | Bullets visibly hit but no damage applies | Full app close and relogin |
 | **Cannot claim DZ Augmentation reward** | Reward stuck in claim screen | Ringleaders TAM reward fixed in 1.1.2.2; file a ticket if still stuck |
 | **Locked Golden OS icon** | OS appears locked but works fine | Visual only, no fix needed |
@@ -119,7 +119,7 @@ The most common error in Division Resurgence. Happens at login, during matchmaki
 
 ### When It Isn't Your Network
 
-If 6000010 hits everyone at the same time and the official [@TheDivMobile](https://x.com/TheDivMobile) X account has posted maintenance windows, it's a server issue. Ubisoft ran scheduled maintenance windows on **April 15, May 12, and May 26, 2026**, and the big update days since (Season 1 Phase 3 in late June, Season 2 Phase 1 and the Steam launch on August 5, Season 2 Phase 2 on September 16) are the usual suspects for downtime. Check the social channels before you reset your router for the fourth time.
+If 6000010 hits everyone at the same time and the official [@TheDivMobile](https://x.com/TheDivMobile) X account has posted maintenance windows, it's a server issue. Ubisoft ran scheduled maintenance windows on **April 15, May 12, May 26 and December 1, 2026**, and the other big update days (Season 1 Phase 3 in late June, Season 2 Phase 1 and the Steam launch on August 5, Season 2 Phase 2 on September 16) are the usual suspects for downtime. Check the social channels before you reset your router for the fourth time.
 
 ---
 
@@ -167,7 +167,7 @@ If you're getting kicked specifically out of the Dark Zone after looting, that's
 
 ## No Audio on Android
 
-Ubisoft has [confirmed this in their Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2492-why-is-there-no-sound-audio-on-my-android-device/). It was listed as under investigation when we wrote this section.
+Ubisoft's [help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2492-why-is-there-no-sound-audio-on-my-android-device/) says its team is investigating this, and gives a workaround.
 
 ### Official Workaround
 
@@ -189,7 +189,7 @@ If audio still doesn't return, **minimize the app and reopen it**. This has rest
 
 ## No Audio on iOS
 
-Different cause than Android. On iPhone and iPad, the **hardware silent switch** on the side of the device routes game audio through the silent channel. Flip the switch off (the orange indicator should disappear) and audio returns immediately. Per the [Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/538-other-questions/), this is the most common cause of "no sound" reports on iOS.
+Different cause than Android: Ubisoft's [help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2493-why-is-there-no-sound-audio-on-my-ios-device/) says it may be the **silent switch**. Turn it off on the left side of the iPhone, so that no orange shows. No switch on your device? Swipe down from the top-right corner and turn silent mode off in the **Control Center**. Still no sound? Contact Ubisoft support.
 
 ---
 
@@ -247,6 +247,7 @@ Some "errors" are just Ubisoft taking the servers down on purpose. Confirmed mai
 - **June 23-24, 2026** Season 1 Phase 3 update, plus a **June 26** [server hotfix](/news/server-hotfix-june-26-2026/)
 - **August 5, 2026** Season 2 Phase 1 and the Steam launch
 - **September 16, 2026** Season 2 Phase 2
+- **December 1, 2026** at 10 AM CET, several hours, for the [Winter Blossom update](/patch-notes/winter-blossom-update/)
 
 The one-minute version of this check is on our [server status page](/guides/division-resurgence-server-status/). Before you reset your router, check the official [@TheDivMobile](https://x.com/TheDivMobile) X account, the [Resurgence Discord](https://www.ubisoft.com/en-us/game/the-division/resurgence), and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues). If a maintenance is in progress, no fix on your end will change anything. Make a sandwich and check back in an hour.
 

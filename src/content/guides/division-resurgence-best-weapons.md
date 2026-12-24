@@ -136,7 +136,7 @@ Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, R
 | [The Bighorn](/database/exotic-weapons/the-bighorn/) | 1 | Exotic Sealed Caches, the Ops 4: Style and Substance pass |
 | [Strawberry Milkshake](/database/exotic-weapons/strawberry-milkshake/) | 1 | Exotic Sealed Caches, the Ops 2: Ignition pass |
 | [Lady Death](/database/exotic-weapons/lady-death/) | 1 | Exotic Sealed Caches |
-| [Diamondback](/database/exotic-weapons/diamondback/) | 0 | The Ops 5: Might and Blight pass |
+| [Diamondback](/database/exotic-weapons/diamondback/) | 0 | Exotic Sealed Caches, the Ops 5: Might and Blight pass |
 | [Deadlock](/database/exotic-weapons/deadlock/) | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
 
 Eight of the 52 slots are exotics. Both Warlords are in builds from the 1.1.2.2 patch, and GGReborn's Bighorn sits in his second slot for show: he says he doesn't use it. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).

@@ -136,7 +136,7 @@ These are not in 1.2.1; these came in Phase 2 itself and are still in effect:
 
 - **Dark Zone Credits on skill mod dismantle buffed:** Blue/Purple/Yellow went from 10/50/450 → **15/75/750**. A long-requested QoL change that the community actually liked. A genuine win.
 - **Tactical Augmentation Modules** (weapon, gear, exotic) now give **Encrypted Data instead of Clan Credits** on dismantle. Better long-term economy.
-- **Warlord added to the Dark Zone Vendor**: finally a reliable path to one of the strongest exotics in the game. **Tip:** switch to **Vanguard or your intended Firepower spec BEFORE buying**. In our experience the rolls follow your active specialization's primary stat (Firepower vs. Engineering), and switching first costs nothing.
+- **Warlord added to the Dark Zone Vendor**: finally a reliable path to one of the strongest exotics in the game.
 - **Strawberry Milkshake Tactical Augmentation Module** added to the Dark Zone Vendor.
 - **+1 Exotic Weapon Enhancement Kit** added to Dark Zone Vendor stock.
 - **Weekly Random Tactical Augmentation Module Crate** added to the Dark Zone Vendor.

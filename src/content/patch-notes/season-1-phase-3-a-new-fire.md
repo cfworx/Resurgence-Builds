@@ -249,7 +249,7 @@ A few quick reads on how this patch moves the meta:
 - **Aegis Tech Operator builds need a retest.** The Aegis Burst correction is officially shipped. Your damage profile in elite content will look different starting today. See the [Aegis Tech Operator build](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) for the baseline.
 - **Bulwark Juggernaut and Recon builds are slightly tamer.** The passive damage adjustment hits both. The [Involuntary Nap Time Bulwark Juggernaut build](/builds/involuntary-nap-time-bulwark-juggernaut-build/) is still strong because the build's identity is stun control and tankiness, not raw damage scaling.
 - **Combat Medic builds should reassess.** The Medic Hypershot correction hits them directly, so retest the [Muscular Nurse Combat Medicine build](/builds/muscular-nurse-combat-medicine-build-nadie/) in your usual content. (The Armor Strengthening proximity fix is a Tactical Pharma combo set change, so that one matters to Tactical Pharma players.)
-- **Scorpio is the new toy.** Premium-track tier 5 in the Ops Pass, stacks Venom, scales with stack count ([full breakdown here](/database/exotic-weapons/scorpio/)). We are working on a dedicated build write-up.
+- **Scorpio is the new toy.** Premium-track tier 5 in the Ops Pass, stacks Venom, scales with stack count ([full breakdown here](/database/exotic-weapons/scorpio/)). Our [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/) build is made around it.
 
 ---
 
