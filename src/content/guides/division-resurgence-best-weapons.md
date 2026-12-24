@@ -18,7 +18,7 @@ faqs:
   - question: "What is the best exotic weapon in Division Resurgence?"
     answer: "In the builds, the Scorpio: 3 builds carry it. The Warlord is in 2 (both from the older 1.1.2.2 patch), and The Bighorn, Strawberry Milkshake and Lady Death are in 1 each, though GGReborn keeps his Bighorn for show. No build here runs the Diamondback or Deadlock. Deadlock is the easiest to get: level 25 on the free track of the Run & Gun pass."
   - question: "Which weapon talents are best in Division Resurgence?"
-    answer: "In Sync and Torrential Downpour lead by a wide margin: In Sync is on 11 of the 52 weapons and Torrential Downpour on 10, both feeding skill builds. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
+    answer: "In Sync and Torrential Downpour lead by a wide margin: each is on 10 of the 52 weapons, and both feed skill builds. Both only roll as Talent 1, so one gun can't have the two together. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
   - question: "Is there a weapon tier list for Division Resurgence?"
     answer: "No. Players rank full builds on our build tier list, and this page counts the weapons inside those builds instead of grading individual guns without testing."
 ---
@@ -29,7 +29,7 @@ Every build on this site lists two weapons, giving 52 weapon slots across 26 bui
 > - **Most used:** the [Lightweight M4](/database/weapons/lightweight-m4/), in 5 of 26 builds.
 > - **Next:** the [Double Barrel Shotgun](/database/weapons/double-barrel-shotgun/) and the [First Wave Vector 45 ACP](/database/weapons/first-wave-vector-45-acp/), 4 each.
 > - **Most used class:** SMGs, 21 of 52 slots.
-> - **Most used talents:** [In Sync](/database/weapon-talents/in-sync/) (11) and [Torrential Downpour](/database/weapon-talents/torrential-downpour/) (10).
+> - **Most used talents:** [In Sync](/database/weapon-talents/in-sync/) and [Torrential Downpour](/database/weapon-talents/torrential-downpour/), 10 weapons each.
 > - **Most used exotic:** the [Scorpio](/database/exotic-weapons/scorpio/), in 3 builds.
 
 ## The most-used weapons
@@ -110,20 +110,22 @@ All four are Vanguard Commando builds. Three run **Misdirection Insurance** (a m
 
 ### Scorpio and PPSH-41
 
-The **Scorpio** runs In Sync with Calm and Collected in [Demø2x's Triple Threat Aegis](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/), Spec-Ops with Sentinel Aura in [Banjru's Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/), and In Sync with Performer in our [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/). The **PPSH-41** carries Backup Protection and Damage Trade in [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/), a tank build where the gun's job is to keep you standing.
+The **Scorpio** runs In Sync with Calm and Collected in [Demø2x's Triple Threat Aegis](/builds/triple-threat-aegis-hybrid-tech-operator-build-demo2x/), Spec-Ops with Sentinel Aura in [Banjru's Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/), and In Sync with Performer in our [Super Spreader](/builds/super-spreader-scorpio-field-grenadier-build/). The **PPSH-41** carries Backup Protection in all three of its builds: with Damage Trade in [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/), a tank build where the gun's job is to keep you standing, with Revitalize in our [Milkshake Machine](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) and with Performer in our Super Spreader.
 
 ## The talents that show up most
 
-| Talent | Weapons (of 52) | What it does (base) |
-|---|---|---|
-| [In Sync](/database/weapon-talents/in-sync/) | **11** | Weapon hits: +9% Skill Damage for 8 s. Skill hits: +9% Weapon Damage for 8 s. Doubled when both are up |
-| [Torrential Downpour](/database/weapon-talents/torrential-downpour/) | **10** | 10 hits within 5 s: +22.5% Engineering for 12 s |
-| [Rapid Charge](/database/weapon-talents/rapid-charge/) | **6** | 5 hits in 3 s: 50 Signature Ability Charge |
-| [Precise Crit](/database/weapon-talents/precise-crit/) | **5** | 10 hits: +15% Weapon and Skill Critical Damage to allies within 40 m for 10 s |
-| [Misdirection Insurance](/database/weapon-talents/misdirection-insurance/) | 4 | A missed shot: 30% chance to return the bullet (shotguns: only when every pellet misses) |
-| [Last Stand](/database/weapon-talents/last-stand/) | 4 | Hits behind cover: +24% Skill Duration for 10 s |
+| Talent | Rolls as | Weapons (of 52) | What it does (base) |
+|---|---|---|---|
+| [In Sync](/database/weapon-talents/in-sync/) | Talent 1 | **10** | Weapon hits: +9% Skill Damage for 8 s. Skill hits: +9% Weapon Damage for 8 s. Doubled when both are up |
+| [Torrential Downpour](/database/weapon-talents/torrential-downpour/) | Talent 1 | **10** | 10 hits within 5 s: +22.5% Engineering for 12 s |
+| [Rapid Charge](/database/weapon-talents/rapid-charge/) | Talent 2 | **6** | 5 hits in 3 s: 50 Signature Ability Charge |
+| [Precise Crit](/database/weapon-talents/precise-crit/) | Talent 1 | **5** | 10 hits: +15% Weapon and Skill Critical Damage to allies within 40 m for 10 s |
+| [Last Stand](/database/weapon-talents/last-stand/) | Talent 2 | **5** | Hits behind cover: +24% Skill Duration for 10 s |
+| [Multitasking](/database/weapon-talents/multitasking/) | Talent 2 | **5** | Damage 3 enemies within 5 s: +30% Skill Critical Damage for 12 s |
 
-Performer, Backup Battery and Multitasking are on 4 weapons each as well. Base values from the in-game Build-Making Database; ranked-up II copies read higher. One of the 11 In Sync weapons is an older roll: LtFoe's [Enhanced ACR-E](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), and a new ACR-E can't roll In Sync. Which guns roll each talent is on its database page.
+A gun takes one Talent 1 and one Talent 2, and no talent rolls as both. So In Sync and Torrential Downpour never share a gun, while Rapid Charge can go with either.
+
+Misdirection Insurance, Performer, Unhinged and Backup Protection are on 4 weapons each. Base values from the in-game Build-Making Database; ranked-up II copies read higher. One of the 10 In Sync weapons is an older roll: LtFoe's [Enhanced ACR-E](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), and a new ACR-E can't roll In Sync. Which guns roll each talent is on its database page.
 
 Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, Rapid Charge). Gun builds take crit and ammo talents (Precise Crit, Misdirection Insurance). Tanks pick survival and threat talents: Backup Protection, Thick Skin, Swift Taunt and Sentinel Aura each turn up in Bulwark Juggernaut builds.
 

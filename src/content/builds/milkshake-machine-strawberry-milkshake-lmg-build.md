@@ -7,7 +7,7 @@ pve: true
 pvp: true
 lastUpdated: 2026-10-28T12:00:00Z
 patch: "1.1.2.2"
-plannerHash: "s=Vanguard&sc=Commando&n=The+Milkshake+Machine&ms=gs-3&m1=chc&m2=chd&gs=gs-3&g1=chc&g2=chd&hs=gs-3&h1=chd&h2=wd&cs=gs-3&ct=ba-12&c1=chd&c2=wd&ps=gs-1&pt=bp-12&p1=chd&p2=wd&ks=gs-1&k1=chd&k2=chc&w1e=ew-3&w1tr=T1&w1t=wt-22&w1t2=wt-60&w1b1=wd&w1b2=chd&w2s=sw-13&w2tr=T2&w2t=wt-43&w2t2=wt-45&os=os-38&sm1=smc-62&sm2=smc-66&sm3=smc-65"
+plannerHash: "s=Vanguard&sc=Commando&n=The+Milkshake+Machine&ms=gs-3&m1=chc&m2=chd&gs=gs-3&g1=chc&g2=chd&hs=gs-3&h1=chd&h2=wd&cs=gs-3&ct=ba-12&c1=chd&c2=wd&ps=gs-1&pt=bp-12&p1=chd&p2=wd&ks=gs-1&k1=chd&k2=chc&w1e=ew-3&w1tr=T1&w1t=wt-22&w1t2=wt-60&w1b1=wd&w1b2=chd&w2s=sw-13&w2tr=T2&w2t=wt-6&w2t2=wt-43&os=os-38&sm1=smc-62&sm2=smc-66&sm3=smc-65"
 tags: ["Builds", "Vanguard", "LMG", "Exotic", "Strawberry Milkshake", "Phalanx Attack", "In Sync", "Multi-Shot", "Dominating Presence"]
 description: "Vanguard Strawberry Milkshake LMG build: Phalanx Attack 4pc, In Sync double-dip, Dominating Presence OS. 118-round Multi-Shot crit avalanche."
 author: "RapidF5"
@@ -55,8 +55,8 @@ loadout:
     name: PPSH-41
     note: survival swap
     talents:
+    - Backup Protection
     - Revitalize
-    - Sentinel Aura
   os:
     name: Dominating Presence
   mods:
@@ -120,7 +120,7 @@ Base values from the in-game Build-Making Database. A LVL2 Milkshake's talents r
 2. **Scanning Pulse first.** It should count as a skill hit, so In Sync's Weapon Damage half is up before you fire.
 3. **Hold the trigger on the crowd.** Your first hit doubles In Sync, every enemy within 20 m adds Multi-Shot, and 3 enemies hit in 5 s keep Swift Taunt's Extra Health up.
 4. **Tactical Link mid-fight.** Every kill you take part in while it's on you adds Commando's +10.2% Weapon Crit Chance, and kills on pulsed enemies top up the magazine.
-5. **Extra Health gone? PPSH-41.** Revitalize heals on kills and assists, Sentinel Aura on hits within 20 m. Then back to the Milkshake.
+5. **Extra Health gone? PPSH-41.** The swap gives you Extra Health equal to 20% Max Health for 8 s (Backup Protection), and kills and assists heal you (Revitalize). Then back to the Milkshake.
 
 ## The Numbers
 

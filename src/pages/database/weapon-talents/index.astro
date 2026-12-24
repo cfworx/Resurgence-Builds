@@ -6,12 +6,18 @@ import weaponTalents from '../../../data/weapon-talents.json';
 import DbIcon from '../../../components/DbIcon.astro';
 import { verifiedPatch } from '../../../data/site-config';
 import talentSources from '../../../data/weapon-talent-sources.json';
+import talentLines from '../../../data/weapon-talent-lines.json';
 import { isWeaponTalentSlugIndexable } from '../../../utils/indexability.mjs';
 // All 69 talents were re-checked in the in-game Build-Making Database on 2026-10-28 (Season 2 Phase 2).
 const lastVerified = verifiedPatch();
 
 // How many weapons can roll each talent: its Source list, recorded from the game.
 const sourceTalents: Record<string, any> = (talentSources as any).talents;
+// Which of a weapon's two rolled talents each one can be. No talent rolls as both.
+const rollsAs = new Map<string, string>([
+  ...talentLines.talent1.map((name) => [name, 'Talent 1'] as [string, string]),
+  ...talentLines.talent2.map((name) => [name, 'Talent 2'] as [string, string]),
+]);
 
 const title = "Division Resurgence Weapon Talents & Attachments Guide";
 const description = `All ${weaponTalents.length} Division Resurgence weapon talents: what each one does, plus how many weapons can roll each of the ${Object.keys(sourceTalents).length} standard talents.`;
@@ -20,8 +26,8 @@ const breadcrumbs = [
 ];
 
 const faqs = [
-  { question: "What are weapon talents in Division Resurgence?", answer: "Weapon talents are passive or conditional bonuses that roll on weapons, and they can change how a gun performs, from stacking damage on consecutive hits to returning bullets to the magazine. A weapon carries two rolled talent lines (Died Again Gaming's Scorpio breakdown shows each line drawing from its own list), and exotics add their own fixed talent on top. Talents roll on tier 0 and tier 1 guns too, not just Tier 2, and they come in ranks: a rank II talent is about 1.4 times rank I, like Strained's 10% and 14% in Ubisoft's Season 2 Phase 2 notes. The talents are often more important than the base stats." },
-  { question: "What is the best weapon talent in Division Resurgence?", answer: "The best weapon talent depends on your weapon type and build. For sustained DPS with ARs and LMGs, talents that ramp damage on hits are king. For burst damage with Marksman Rifles, look for talents that reward precision. SMG builds love anything that procs on close-range kills. Read the talent descriptions below and match one to how you actually play, not what sounds cool on paper." },
+  { question: "What are weapon talents in Division Resurgence?", answer: `Weapon talents are passive or conditional bonuses that roll on weapons, and they can change how a gun performs, from stacking damage on consecutive hits to returning bullets to the magazine. A weapon rolls two of them, Talent 1 and Talent 2, and each has its own list: ${talentLines.talent1.length} of the ${Object.keys(sourceTalents).length} standard talents only roll as Talent 1, the other ${talentLines.talent2.length} only as Talent 2. In Sync and Torrential Downpour are both Talent 1, so no gun has the two together. Exotics add their own fixed talent on top. Talents roll on tier 0 and tier 1 guns too, not just Tier 2, and they come in ranks: a rank II talent is about 1.4 times rank I, like Strained's 10% and 14% in Ubisoft's Season 2 Phase 2 notes.` },
+  { question: "What is the best weapon talent in Division Resurgence?", answer: "In the builds on this site, In Sync and Torrential Downpour: they're on more guns than any other talent. In Sync pays when your gun and your skills both hit: +9% Weapon Damage and +9% Skill Damage for 8 seconds, doubled while both are up. Torrential Downpour gives +22.5% Engineering for 12 seconds after 10 hits in 5 seconds. Gun builds take Precise Crit: 10 hits on an enemy grant all allies within 40 meters +15% Weapon and Skill Critical Damage for 10 seconds." },
   { question: "Can you change weapon talents in Division Resurgence?", answer: "Yes, through recalibration, but it's a reroll, not a pick: the talent line comes back as a random talent from its pool. TikTokAndy landed Misdirection Insurance on his Double Barrel 'after like the third or the fourth roll' and called that insanely lucky, while the last talent on his Lightweight M4 kept coming out wrong roll after roll. The preview shows the odds: on TikTokAndy's Copperhead in November, one talent line could roll nine of the gun's 18 talents, each 9.09% at rank I and 2.27% at rank II. Budget your materials before you chase one specific talent." },
 ];
 
@@ -86,7 +92,7 @@ const itemListLd = {
               <p>{talent.description}</p>
             </div>
             {sourceTalents[slug] && (
-              <p class="talent-rolls">Rolls on {sourceTalents[slug].weapons.length} weapons</p>
+              <p class="talent-rolls">{rollsAs.get(talent.name)} · rolls on {sourceTalents[slug].weapons.length} weapons</p>
             )}
           </div>
         </article>
