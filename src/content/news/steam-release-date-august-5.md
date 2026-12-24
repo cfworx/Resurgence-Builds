@@ -89,9 +89,9 @@ Meanwhile, the [Season 2 Countdown](/news/season-2-countdown-login-event/) daily
 
 - [MassivelyOP: The Division Resurgence locks down a full PC release date of August 5 (July 31, 2026)](https://massivelyop.com/2026/07/31/mobile-looter-shooter-the-division-resurgence-locks-down-a-full-pc-release-date-of-august-5/) (Steam date, Season 2 timing, end of early access, modes, cross-progression)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) (progress, guest accounts, regional servers, storage, inputs)
-- [The Division Resurgence on Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) (system requirements; release date, for the update)
+- [The Division Resurgence on Steam](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) (system requirements; release date)
 - [Steam news for The Division Resurgence](https://store.steampowered.com/news/app/3749720): "Wishlist Available Now!," June 5, 2026
 - [Ubisoft News: The Division Resurgence Roadmap (April 28, 2026)](https://news.ubisoft.com/en-us/article/9ZzMWcx5ADnaxAiOO3e0w/the-division-resurgence-roadmap-pc-launch-story-expansion-and-more) (early access as technical testing before the August launch)
 - [Ubisoft Help Center: Patch Note, 1.1.2.2 (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/) and [Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (guest account fixes)
-- [Ubisoft: Now Available on Steam (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam) (for the update)
-- Ubisoft's July 30 developer diary, as replayed in [Died Again Gaming: The Big Horn Is Coming, Steam Launch Update, Twitch Drops (YouTube, July 30, 2026)](https://www.youtube.com/watch?v=UVtGdT0p3Uo) (for the update)
+- [Ubisoft: Now Available on Steam (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
+- Ubisoft's July 30 developer diary, as replayed in [Died Again Gaming: The Big Horn Is Coming, Steam Launch Update, Twitch Drops (YouTube, July 30, 2026)](https://www.youtube.com/watch?v=UVtGdT0p3Uo)

@@ -65,7 +65,7 @@ Season 1 Phase 3 started on June 24. Six weeks after June 24 is **Wednesday, Aug
 - [Ubisoft News: The Division Resurgence Roadmap (April 28, 2026)](https://news.ubisoft.com/en-us/article/9ZzMWcx5ADnaxAiOO3e0w/the-division-resurgence-roadmap-pc-launch-story-expansion-and-more) (Season 2 PC launch, cadence, Season 3)
 - [Steam news for The Division Resurgence](https://store.steampowered.com/news/app/3749720): "Wishlist Available Now!," June 5, 2026
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), all you need to know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) (Ubisoft Connect progression and guest account linking)
-- [MassivelyOP: The Division Resurgence locks down a full PC release date of August 5 (July 31, 2026)](https://massivelyop.com/2026/07/31/mobile-looter-shooter-the-division-resurgence-locks-down-a-full-pc-release-date-of-august-5/) (for the update)
-- [Ubisoft: Season 2 Has Just Begun (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun) (for the update)
+- [MassivelyOP: The Division Resurgence locks down a full PC release date of August 5 (July 31, 2026)](https://massivelyop.com/2026/07/31/mobile-looter-shooter-the-division-resurgence-locks-down-a-full-pc-release-date-of-august-5/)
+- [Ubisoft: Season 2 Has Just Begun (August 5, 2026)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun)
 - [@TheDivMobile on X: Season 2 Phase 2 extension (October 21, 2026)](https://x.com/TheDivMobile/status/2112936959467561123) (Season 3 FAQ)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
