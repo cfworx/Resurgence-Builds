@@ -111,7 +111,7 @@ Our take: world events are the filler between the things on a timer. Nest on coo
 
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (World Event quests reward Upgrade Materials); our [summary](/patch-notes/season-2-phase-2/)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/) (Electronics Components in the sealed caches); our [drop rates table](/database/drop-rates/)
-- [hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=xuGL_ecvZo0) (the Daily Quests tab at 6:03, the hidden board at 6:07, the Supply Run and its rewards at 16:36, Trey revealed at 18:55)
+- hossAIN: Weekly Bounties, Arms Dealer, Supply & Target Hunt (YouTube, December 5, 2026; removed by uploader): the Daily Quests tab at 6:03, the hidden board at 6:07, the Supply Run and its rewards at 16:36, Trey revealed at 18:55
 - [PYM GameCat: Weekly Bounties Week 3 Boss #3-4, Trey & Teardown (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=124s) (the level 40 Daily Quests tab at 2:04; the picture is a frame from it)
 - [AgentHuntzman: Build Your Agent the Right Way! Zero to Hero Ep. 02 (YouTube, December 2026)](https://youtu.be/QhaQLLepLj8) (the Daily Quests tab of a level 24 agent at 1:45)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=4744s) (Arms Deal Disruption and Hostage Rescue objectives, 1:19:04 to 1:26:04)
