@@ -1523,13 +1523,13 @@
   {
    "topic": "Mission bosses",
    "item": "Precious Cargo finale, (9/10) Hold the Freemen off",
-   "reading": "Tracker lists four bosses: Arthur \"Exit Guy\" King, Bert \"RC\" Lindstrom, Kyrone \"Sawbones\" Small, Keith \"Flashbulb\" Donner. Bert's bar is red; the other three are blue, Arthur's a deeper shade than Kyrone's and Keith's. Order down in this run: Keith (by 11:20), Bert (by 11:34), Arthur (by 11:40), Kyrone (about 12:04). Arthur's overhead tag reads level 40 with a skull icon.",
+   "reading": "Tracker lists four bosses: Arthur \"Exit Guy\" King, Bert \"RC\" Lindstrom, Kyrone \"Sawbones\" Small, Keith \"Flashbulb\" Donner. Every bar is six armor segments over a gold health bar. Bert's segments are red. Kyrone's and Keith's are light blue. Arthur's have two layers: a thin dark blue strip over light blue segments. Order down in this run: Keith (by 11:20), Bert (by 11:34), Arthur (by 11:40), Kyrone (about 12:04). Arthur's overhead tag reads level 40 with a skull icon.",
    "creator": "GGReborn",
    "videoId": "niOtrLdkPrI",
    "videoDate": "",
    "timestamp": "10:56",
    "url": "https://www.youtube.com/watch?v=niOtrLdkPrI&t=656s",
-   "note": "Read from the video file the owner sent (November 19, 2026). No commentary, only game audio; the upload date is not in the file. The teammate's name is left out. Bar colors read off the tracker; the red one is Blast by our damage types guide, the blue shades are not settled."
+   "note": "Read from the video file the owner sent (November 19, 2026). No commentary, only game audio; the upload date is not in the file. The teammate's name is left out. Bar colors measured on the tracker on December 23, 2026 (red about 241,146,120; light blue about 190,245,250; dark blue about 175,192,240). They are the colors from before the Winter Blossom update: red Blast, light blue Shredding, dark blue Piercing."
   },
   {
    "topic": "Mission result",
@@ -1617,7 +1617,40 @@
    "videoDate": "",
    "timestamp": "8:30-9:39",
    "url": "https://www.youtube.com/watch?v=qFG1it9DFBA&t=510s",
-   "note": "Read from the video file the owner sent (November 20, 2026). No commentary; the upload date is not in the file. Teammates' names are left out. A grey dot sits at the middle of every frame (the recorder's overlay). Red is Blast by our damage types guide; the blue shade is not settled."
+   "note": "Read from the video file the owner sent (November 20, 2026). No commentary; the upload date is not in the file. Teammates' names are left out. A grey dot sits at the middle of every frame (the recorder's overlay). In the colors from before the Winter Blossom update, red is Blast and light blue is Shredding (settled December 23, 2026)."
+  },
+  {
+   "topic": "Damage types",
+   "item": "Armor colors and hit icons since the Winter Blossom update (December 1, 2026)",
+   "reading": "One theater fight on Legendary shows all three. Orange armor strip (about RGB 230,161,120): Blast hits carry the orange burst icon (45,655; 50,224). Green strip (about 141,251,204): the color of the Shredding icon. Blue strip: Piercing; two hits near the blue strips have no icon (10,432; 15,182). Tony \"Spark Plug\" Barr has an orange strip over a green one, both over a gold health line; the other enemies' health lines are red, purple and gold.",
+   "creator": "PYM GameCat",
+   "videoId": "SXRubXSBnMU",
+   "videoDate": "2026-12",
+   "timestamp": "8:56",
+   "url": "https://www.youtube.com/watch?v=SXRubXSBnMU&t=536s",
+   "note": "Measured in the video file on December 23, 2026. The same colors and icons in December videos of three more creators: GGReborn k0JVEizSjD0 (0:45, orange bursts and bare numbers on blue armor), DAGclip 5X_bdi5cRdM (green armor with the claw marks in the Jax fight), AbahKucingT Yv1RcxjOjJY (orange armor on Yu and Pug in Dark Zone PvE). Before December 1 the same strips were red (Blast), light blue (Shredding) and dark blue (Piercing). Ubisoft's Winter Blossom patch notes: \"Reworked Damage Type colors and visibility on enemies, making different damage types easier to distinguish in combat.\""
+  },
+  {
+   "topic": "Mission card",
+   "item": "Take The Castle, Mission Replay, Heroic: Armor Weakness Blast",
+   "reading": "Armor Weakness: ONE icon, the orange Blast burst, with an (i) next to it. Enemy level: 40. Recommended Power Score: 15.7k (Yours: 28.4k). Key Rewards: T0 and T1, gold. Regular Rewards: 57369 XP, 6800 SXP, 250 Pass XP, 8000 credits.",
+   "creator": "PYM GameCat",
+   "videoId": "Z_zpKblQ4Mk",
+   "videoDate": "2026-12",
+   "timestamp": "0:18",
+   "url": "https://www.youtube.com/watch?v=Z_zpKblQ4Mk&t=18s",
+   "note": "Read from the video file (Heroic Solo (3 Modifiers) Take The Castle, Tactical Pharma; 1920 x 1080, PC client, no commentary)."
+  },
+  {
+   "topic": "Damage types",
+   "item": "Take The Castle on Heroic with blue armor (Piercing)",
+   "reading": "An enemy with a blue armor strip over a purple health line takes 46,871 with the blue arrow icon; numbers on enemies that have only a health line carry no icon (31,872; 5,776). The same mission's card listed Blast alone in his other December run (Z_zpKblQ4Mk, 0:18), so the weakness changed between the two.",
+   "creator": "PYM GameCat",
+   "videoId": "3TJUxhiu9fU",
+   "videoDate": "2026-12",
+   "timestamp": "0:55",
+   "url": "https://www.youtube.com/watch?v=3TJUxhiu9fU&t=55s",
+   "note": "Read from the saved frame of the video (Heroic Solo (3 Modifiers) Take The Castle, Tactical Pharma Build). The card of this run is not in the video."
   },
   {
    "topic": "Mission result",

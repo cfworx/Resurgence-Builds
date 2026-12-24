@@ -1109,6 +1109,30 @@
   "small": "/images/guides/division-resurgence-ambushed-trust-draper-choice-480.webp",
   "thumb": "/images/guides/division-resurgence-ambushed-trust-draper-choice-thumb.webp"
  },
+ "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-1200.webp": {
+  "width": 1200,
+  "height": 619,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-1200.webp"
+   ],
+   [
+    1268,
+    "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-1268.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-480.webp",
+  "thumb": "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-thumb.webp"
+ },
  "/images/guides/division-resurgence-ayn-thor-handheld-667.webp": {
   "width": 667,
   "height": 720,
@@ -2652,6 +2676,22 @@
   ],
   "small": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-480.webp",
   "thumb": "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-thumb.webp"
+ },
+ "/images/guides/division-resurgence-take-the-castle-heroic-armor-weakness-blast-612.webp": {
+  "width": 612,
+  "height": 664,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-take-the-castle-heroic-armor-weakness-blast-480.webp"
+   ],
+   [
+    612,
+    "/images/guides/division-resurgence-take-the-castle-heroic-armor-weakness-blast-612.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-take-the-castle-heroic-armor-weakness-blast-480.webp",
+  "thumb": "/images/guides/division-resurgence-take-the-castle-heroic-armor-weakness-blast-thumb.webp"
  },
  "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-1200.webp": {
   "width": 1200,

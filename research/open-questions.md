@@ -110,6 +110,17 @@ Pages: endgame tips (Precious Cargo, Liberty and Justice for All and Water is Li
   his Ambushed replay's "Armor Weaknesses refresh in", so the timer restarted between the two. Page: endgame tips
   (Lone Wolf section, which quotes the card only).
 
+## Damage types and armor colors
+
+Pages: `/guides/damage-types-color-bar-weakness-guide/`.
+
+- **How much less a hit of the wrong type does to armor.** The guide once said 60 to 70 percent, with no source. Settles
+  it: one gun, body hits without a crit, on armor of its own color and on another color, at the same enemy level.
+- **Do players carry an armor color in Conflict or the Dark Zone?** The guide once said no, with no source. Settles it: a
+  fight against players with an enemy's bar on screen, recorded after December 1.
+- **What the (i) next to Armor Weakness says about the change.** One card read "Armor Weaknesses refresh in: 1 Days 14
+  Hours" (`tsdeat1Q3Zc`, 15:10). Settles it: the same countdown with the time it was recorded, and the card after it.
+
 ## Deadlock
 
 Pages: `/news/deadlock-exotic-what-we-know/`, `/guides/division-resurgence-exotic-weapons-list-2026/`,

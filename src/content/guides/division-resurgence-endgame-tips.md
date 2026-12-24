@@ -227,14 +227,14 @@ The mission card in the Elite Mission Challenge list says what you're walking in
 
 ![The objective tracker in The Division Resurgence's Precious Cargo mission on Legendary: (9/10) Hold the Freemen off, with four bosses and their bars, Arthur "Exit Guy" King, Bert "RC" Lindstrom with a red bar, Kyrone "Sawbones" Small and Keith "Flashbulb" Donner](/images/guides/division-resurgence-precious-cargo-four-bosses.webp "The finale's four bosses on the tracker. Frame from GGReborn's video.")
 
-The bar colors give away their weaknesses: Bert "RC" Lindstrom's is red, Blast by our [color key](/guides/damage-types-color-bar-weakness-guide/), and the other three are blue, Arthur's a deeper shade than Kyrone's and Keith's. GGReborn's pair took Keith down first, then Bert, Arthur and Kyrone last. The scoreboard shows the split: the Vanguard dealt 253.38M damage and took 709.56K, while GGReborn's Aegis dealt 26.68M and took 4.39M, six times as much.
+The bars give away their weaknesses, here in the colors from before Winter Blossom: Bert "RC" Lindstrom's is red (Blast), Kyrone's and Keith's are light blue (Shredding), and Arthur has a dark blue layer (Piercing) over a light blue one. Today those types are [orange, green and blue](/guides/damage-types-color-bar-weakness-guide/). GGReborn's pair took Keith down first, then Bert, Arthur and Kyrone last. The scoreboard shows the split: the Vanguard dealt 253.38M damage and took 709.56K, while GGReborn's Aegis dealt 26.68M and took 4.39M, six times as much.
 
 ### Take The Castle (Legendary)
 
 [Demø2x's four-player Legendary run](https://www.youtube.com/watch?v=qFG1it9DFBA) (10:23 on the clock, nobody downed) shows the mission's eight steps by name. You get into the Rikers' compound through an electronics store, where you open the rolling shutter. Then: secure the compound's main alley, open the main gate to let the JTF reinforcements in, hold off the Rikers reinforcements, find the JTF hostages (there's an ECHO to activate), clear the way to the "Freezer" and open its door, and **(7/8) Take down Ken Ito**.
 
 - **The game waits for stragglers before the boss.** On the way to Ken Ito the tracker switched to "Wait for the other agents" with a countdown (00:56 when it came up on his screen), and then the next area loaded.
-- **Ken Ito's bar has layers.** On the tracker it starts as a thin red strip on top of six blue segments. The red went first (red is Blast by our [color key](/guides/damage-types-color-bar-weakness-guide/)), then the segments, one at a time, until the fight was over.
+- **Ken Ito's bar has layers.** On the tracker it starts as a thin red strip over six light blue segments, Blast over Shredding in the colors from before Winter Blossom ([orange and green](/guides/damage-types-color-bar-weakness-guide/) today). The red went first, then the segments, one at a time, until the fight was over.
 - **Know who you're visiting.** Jorge Navarro's briefing on the way in describes the Rikers' leader as "some slick psycho who never says a word more than necessary." So don't expect a monologue.
 - **It ends like Precious Cargo.** Once the room is clear after Ken Ito, step 8, "Exit the Rikers' compound," comes up with "Mission Completed" already on screen.
 

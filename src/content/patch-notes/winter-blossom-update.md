@@ -136,7 +136,7 @@ Three new Hostile Nests: **Condemned Subway Station** (Heroic), **Deserted Night
 | Gear Mods | 100 | 200 |
 | Skill Mods | 200 | 300 |
 
-Plus sorting for weapons, gear and mods, filters for weapons and gear, and reworked damage type colors on enemies.
+Plus sorting for weapons, gear and mods, filters for weapons and gear, and [new damage type colors on enemies](/guides/damage-types-color-bar-weakness-guide/): orange for Blast and green for Shredding, while Piercing stays blue.
 
 ### Store and events
 

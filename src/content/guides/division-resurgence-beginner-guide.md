@@ -115,7 +115,7 @@ For gun builds, his other rule of thumb is to reach about **50% Critical Hit Cha
 
 ## 6. Learn the colored bars
 
-Weapons deal one of three damage types: **Blast, Shredding or Piercing**. Ubisoft's 2023 preview says the colored armor bars on enemies show what damage they're weak to, and that this starts to matter at higher-level encounters. AgentHuntzman's color key: dark blue for Piercing, light blue for Shredding, red for Blast. Carry two weapons of different damage types and swap to match. Our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) has the full chart.
+Weapons deal one of three damage types: **Blast, Shredding or Piercing**. Ubisoft's 2023 preview says the colored armor bars on enemies show what damage they're weak to, and that this starts to matter at higher-level encounters. Orange armor is weak to Blast, green to Shredding and blue to Piercing (red, light blue and dark blue in videos from before December 2026). Carry two weapons of different damage types and swap to match. Our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) has the full chart.
 
 One Season 2 change to know: since Season 2 Phase 1 (August 5), weapons no longer roll Blast, Shredding or Piercing damage bonuses; Ubisoft replaced them with All Weapon Damage and All Skill Damage. Older videos that tell you to stack a specific damage-type bonus are out of date.
 
