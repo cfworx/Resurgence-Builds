@@ -4,12 +4,12 @@ category: "Farming"
 publishDate: 2026-10-25
 lastUpdated: 2026-10-29T12:00:00Z
 tags: ["farming", "gear", "Tier 2", "endgame", "Season 2", "build-guide"]
-description: "Where to farm T1 and T2 gear in Division Resurgence: which missions lean to which slots, Elite missions, level 40 dailies, the Dark Zone, mods."
+description: "Where to farm T1 and T2 gear in Division Resurgence: targeted loot in the Playlist, Elite missions, level 40 dailies, the Dark Zone and mods."
 featuredImage: "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-1200.webp"
 imageAlt: "An agent walking into the Gear Crafting Station in The Division Resurgence's Base of Operations, with the title Gear Farming Guide"
 author: "RapidF5"
 shareTitle: "Stop farming the wrong mission"
-shareText: "Which missions lean toward which gear slots, where Tier 2 actually drops, and what's worth upgrading. The Division Resurgence gear farm, explained."
+shareText: "Targeted loot in the Playlist, where Tier 2 actually drops, and what's worth upgrading. The Division Resurgence gear farm, explained."
 videoId: "m5a01nBqv_U"
 videoTitle: "Gear Farming Made EASY | The Division Resurgence"
 videoChannel: "AgentHuntzman"
@@ -25,14 +25,14 @@ faqs:
   - question: "When do you start getting Tier 1 gear?"
     answer: "Around Challenging difficulty, according to AgentHuntzman, who guesses that's somewhere near level 30 to 36, and more often once you can run Heroic missions. Story missions mostly hand out T0. Oldfartsgaming says upgrading to item level 40 is cheap; save the purple materials for pieces you'll keep."
   - question: "Which mission drops which gear in Division Resurgence?"
-    answer: "Ubisoft doesn't publish mission loot tables, but AgentHuntzman's June list is a good start: Wall Street Woes leans toward SMGs and masks, Liberty and Justice for All LMGs and body armor, A New Enemy assault rifles and kneepads, Water is Life sniper and marksman rifles plus backpacks, On The Radio shotguns and holsters, Precious Cargo SMGs and masks, and Chinatown Rescue random gear. Leans, not guarantees: other slots still drop."
+    answer: "Ubisoft's December 1, 2026 Winter Blossom update removed the bias that made some Main Missions drop certain loot types more often and added Targeted Loot to the Main Mission Playlist, where you pick a weapon or gear type before you queue. Until December 1, 2026, AgentHuntzman's June Heroic list mapped mission leans: Wall Street Woes and Precious Cargo for SMGs and masks, Liberty and Justice for All for LMGs and body armor, A New Enemy for assault rifles and kneepads, Water is Life for marksman rifles and backpacks, On The Radio for shotguns and holsters, and Chinatown Rescue for random gear."
   - question: "How much Power Score do you need for Elite missions?"
     answer: "AgentHuntzman was working from a recommended 19.2k in June. The game's own tooltip says activities are very hard below the recommended score, play at the expected difficulty above it, and get much easier when you're far above it. You can go in under it, he says, if your stats are close to perfect. Your Power Score will tell you you're ready long before your build agrees."
   - question: "Should I upgrade gear before level 40?"
     answer: "Creators split on this. Oldfartsgaming (October) says the materials to take items to level 40 are plentiful, so upgrade freely to 40, then save the hard-to-find purple materials for keepers going from 40 to 50. AgentHuntzman, who ran out of resources in the pre-launch beta, said in April that he upgrades a set once, when it gives him the bonus he needs. Either way, items only go up to 10 levels above your own level, he says."
 ---
 
-You hit level 40, your gear is a patchwork quilt of blues and yellows, and the game says "go farm." (Not there yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/) gets you to 40 first.) Farm what, where, and for how long? Here's the map: what each tier is for, which missions lean toward which gear slots, where Tier 2 actually drops, and what's worth upgrading on the way.
+You hit level 40, your gear is a patchwork quilt of blues and yellows, and the game says "go farm." (Not there yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/) gets you to 40 first.) Farm what, where, and for how long? Here's the map: what each tier is for, how targeted loot replaced old mission leans, where Tier 2 actually drops, and what's worth upgrading on the way.
 
 **The short version:**
 
@@ -70,9 +70,9 @@ So if your build is written around a T2-only set, you'll need a bridge while you
 
 ## Where to Farm T1: Missions by Gear Slot
 
-According to AgentHuntzman, most repeatable missions lean toward certain weapons and gear slots (two hand out random gear). His list from June, before Season 2, farmed on Heroic (if a mission's reward preview says otherwise today, the preview wins):
+Ubisoft's [December 1, 2026 Winter Blossom update](/patch-notes/winter-blossom-update/) removed the bias that made some Main Missions more likely to drop certain loot types, and added Targeted Loot to the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) so you can pick a weapon class or gear slot instead. Until December 1, 2026, AgentHuntzman's June Heroic list mapped these mission leans (two handed out random gear):
 
-| Mission | Leans toward |
+| Mission | Leaned toward (until December 1, 2026) |
 |---|---|
 | Chinatown Rescue | Random gear (his pick for filling empty T1 slots early) |
 | Wall Street Woes | SMGs, masks |
@@ -85,7 +85,7 @@ According to AgentHuntzman, most repeatable missions lean toward certain weapons
 
 Three things to know before you queue:
 
-- **It's a lean, not a lock.** Other slots still drop from every mission, and longer missions give you more chances at extra pieces, he says.
+- **Before Winter Blossom, it was a lean, not a lock.** Other slots could still drop from those missions, and longer missions give you more chances at extra pieces, he says.
 - **Start with the backpack and the body armor.** In his opinion they matter most early, because they carry the talents.
 - **Take The Castle's reward list showed a T2 key item in June** that he never got in about 40 runs, so he suspected a display bug. No patch note mentions it either way.
 
@@ -104,7 +104,7 @@ Season 2 Phase 2 helps here too: Ubisoft increased the weapon and gear rewards f
 | Main Mission Playlist (Winter Blossom) | A random Main Mission with Targeted Loot for one weapon class or gear piece. Official: quality and quantity go up with difficulty and the number of modifiers. GGReborn's solo Heroic run with three modifiers on December 7 paid a T2 assault rifle, a T2 body armor and five T1 gear pieces, three of them the body armor he targeted. On December 10 the same setup paid him a T2 body armor among seven pieces, and PYM GameCat two T2 body armors among fourteen. The lobby's Key Rewards rise with the modifiers: T2, T1 and T0 with two on, T2, T2 and T1 with three ([our Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/)) |
 | Elite missions | "The best place" for T2, per AgentHuntzman. TikTokAndy says the week's Elite Legendary mission drops T2 guns "quite regularly" |
 | Elite Mission Challenge chest (weekly) | Official: High-End Gear and Weapon Selection Crates (Season 1 Phase 3 notes), plus one random exotic mod since Season 2 Phase 1. AgentHuntzman and Died Again Gaming both said in June that you can claim it twice a week by finishing the mission twice, and Died Again Gaming says each chest holds two T2 pieces, so that's four a week. He also says the Elite reward pool is T2 only, and that regular enemies in the mission can drop it too, not just the bosses |
-| Legendary missions | TikTokAndy's solo Legendary Precious Cargo run ended with "a bunch of T2 gear". GGReborn's four-player Legendary On The Radio run on November 12 shows five T2 cards on its reward screen: knee pads, body armor, an LMG, a rifle and one more gun. TikTokAndy's four-player run of the same mission on November 14 shows ten level 40 T2 cards, six High-End and four Superior, from gear in five slots to two guns. GGReborn's two-player Legendary Precious Cargo shows a single one, a level 40 T2 backpack, next to four stacks of materials, so the haul swings a lot from run to run. [Demø2x's four-player Legendary Take The Castle](https://www.youtube.com/watch?v=qFG1it9DFBA&t=622s) paid five level 40 T2 cards: a holster, knee pads and three guns. [PYM GameCat's two-player Legendary Water is Life](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) on December 7 (11:03) paid nine: seven High-End (two body armors and five guns) and two Superior, plus 300 Pass XP. [GGReborn's two-player run of the same mission](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s) on December 8 (10:58) paid five High-End: an LMG, an SMG, a shotgun, a mask and gloves, plus 300 Pass XP, and [his December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) (12:02) eight, two of them backpacks. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) on December 10 (09:57) paid nine: seven High-End (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two Superior (gloves and an assault rifle). Across those four Water is Life hauls backpacks turn up in two and marksman rifles in none, so treat the mission leans above as leans |
+| Legendary missions | TikTokAndy's solo Legendary Precious Cargo run ended with "a bunch of T2 gear". GGReborn's four-player Legendary On The Radio run on November 12 shows five T2 cards on its reward screen: knee pads, body armor, an LMG, a rifle and one more gun. TikTokAndy's four-player run of the same mission on November 14 shows ten level 40 T2 cards, six High-End and four Superior, from gear in five slots to two guns. GGReborn's two-player Legendary Precious Cargo shows a single one, a level 40 T2 backpack, next to four stacks of materials, so the haul swings a lot from run to run. [Demø2x's four-player Legendary Take The Castle](https://www.youtube.com/watch?v=qFG1it9DFBA&t=622s) paid five level 40 T2 cards: a holster, knee pads and three guns. [PYM GameCat's two-player Legendary Water is Life](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) on December 7 (11:03) paid nine: seven High-End (two body armors and five guns) and two Superior, plus 300 Pass XP. [GGReborn's two-player run of the same mission](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s) on December 8 (10:58) paid five High-End: an LMG, an SMG, a shotgun, a mask and gloves, plus 300 Pass XP, and [his December 9 run](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) (12:02) eight, two of them backpacks. [PerfectGame's four-player run](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) on December 10 (09:57) paid nine: seven High-End (gloves, a mask, two holsters, a rifle, a backpack and a body armor) and two Superior (gloves and an assault rifle). Across those four December 7 to 10 Water is Life hauls (after Winter Blossom removed mission loot bias), backpacks turned up in two and marksman rifles in none |
 | Lone Wolf Challenge | One-time floor rewards. Died Again Gaming spotted random T2 gear among them in June and again on his October 25 stream. Officially the challenge refreshes every three weeks ([patch 1.2.1](/patch-notes/patch-1-2-1/)), so it's a top-up, not a farm |
 | Dark Zone Heroic landmarks | Rare. AgentHuntzman says the Q Building, the Heroic landmark, gives the most, and by June he'd had two T2 pieces from it. Died Again Gaming (June) calls it a very small chance |
 | Dark Zone enemy leaders | AgentHuntzman calls the Heroic enemy leader and his cache the best Dark Zone farm for it |
@@ -163,7 +163,7 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 
 ## A Weekly Farming Plan (Our Take)
 
-**Every day:** your dailies (the T2 chance lives there at level 40), a few Heroic Hostile Nest repeats for mods when one is up, a few [world events](/guides/division-resurgence-world-events-guide/) for upgrade materials, and one run of whichever mission leans toward the slot you're missing.
+**Every day:** your dailies (the T2 chance lives there at level 40), a few Heroic Hostile Nest repeats for mods when one is up, a few [world events](/guides/division-resurgence-world-events-guide/) for upgrade materials, and a [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) run targeting the slot you're missing.
 
 **Every week:** the Elite mission and the Elite Mission Challenge chest, plus the rest of the weekly checklist in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
@@ -177,6 +177,7 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc&t=616s) (the Heroic Playlist end screen at 10:16)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=234s) (the Playlist lobby with two modifiers at 3:56, the Heroic end screen at 11:10) and [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with three at 0:00, the end screen at 7:20)
 - [GGReborn: DEMOLITIONIST Duo Legendary (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) and [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) (Legendary Water is Life end screens)
+- Our [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) (December 1, 2026 removal of Main Mission loot-type bias and Main Mission Playlist Targeted Loot)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (daily quest T2 chance, Main Mission replay rewards, Hostile Nest mods); our [summary](/patch-notes/season-2-phase-2/)
 - Our [Season 1 Phase 3 patch notes](/patch-notes/season-1-phase-3-a-new-fire/) (Elite Mission Challenge selection crates) and [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/) (exotic mod in the Elite Mission Challenge chest)
 - [AgentHuntzman: Gear Farming Made EASY (YouTube, June 3, 2026)](https://www.youtube.com/watch?v=m5a01nBqv_U)

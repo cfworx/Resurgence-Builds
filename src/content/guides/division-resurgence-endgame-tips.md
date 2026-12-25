@@ -179,7 +179,7 @@ GGReborn's list closes with the one we'd tattoo on every fresh level 40: ask you
 | Exotics from earlier seasons | Every old Classified Ops Pass is back since December 1, 2026 with no timers (Ops 1 to Ops 5 for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback; store Pass XP and choose which pass gets it), plus the Dark Zone vendor (Warlord and Scorpio, 15,000 DZ Credits) and [Exotic Sealed Caches](/guides/exotic-sealed-caches/) (the confirmed route for Lady Death, who isn't on a pass) |
 | SHD Keys | Weekly Rewards and Season 2 Phase 2 event rewards |
 
-One creator addition each: TikTokAndy says Elite missions are where he farms T2 guns, and AgentHuntzman runs a Heroic nest again right after he finishes it. Which mission leans toward which gear slot, and every other T2 source we know of, is in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
+One creator addition each: TikTokAndy says Elite missions are where he farms T2 guns, and AgentHuntzman runs a Heroic nest again right after he finishes it. How targeted loot works since Winter Blossom, and every other T2 source we know of, is in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
 
 Not sure where something comes from? Highlight it and tap **Find**. Died Again Gaming uses it for everything from specialization upgrade materials to Enhancement Kits. Treat it as a lead, not gospel: Ubisoft fixed some incorrect Find entries in [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/).
 
