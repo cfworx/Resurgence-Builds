@@ -176,7 +176,7 @@ There's also the **Armory**, which Ubisoft described in 2023 as "a catalog of al
 
 AgentHuntzman's line from his April 12 build video is the one to remember: "the game only truly starts at level 40." Since Season 2 Phase 1, hitting 40 also unlocks the **Legendary Agent** achievement. Then:
 
-- **Farm a full Tier 1 set,** backpack and chest first, because those two carry the strongest talents (AgentHuntzman). Heroic missions are the main source. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) lists which mission favors which slot.
+- **Farm a full Tier 1 set,** backpack and chest first, because those two carry the strongest talents (AgentHuntzman). Heroic missions are the main source. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Targeted Loot and Tier 2.
 - **Run your daily quests every day.** Since Season 2 Phase 2, Weapon Kill and Main Mission dailies have a chance of **Tier 2** loot at level 40.
 - **Start on Tactical Augmentation Modules.** In his September 16 video on the level 40 Dark Zone, TikTokAndy called modules "the most important thing" for getting his health and damage up. Our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/) covers where they come from.
 - **Farm mods with a plan.** Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the Hostile Nest route.

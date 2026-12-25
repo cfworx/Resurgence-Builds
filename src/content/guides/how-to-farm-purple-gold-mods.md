@@ -206,7 +206,7 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 - Run your Hostile Nest daily (weapon and gear mods) and Dark Zone daily (skill mods). First time in the Dark Zone? Our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) covers contamination, extraction and going Rogue.
 - Missing a skill mod set? Play Dark Zone PvE with Targeted Loot on it.
-- Farming gear rather than mods? Which missions lean toward which gear slots, and where Tier 2 drops, is in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
+- Farming gear rather than mods? Targeted loot and where Tier 2 drops are in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
 - If the Heroic named-boss nest is up, farm it through team matchmaking until your backpack begs for mercy.
 - Empty your stash.
 
