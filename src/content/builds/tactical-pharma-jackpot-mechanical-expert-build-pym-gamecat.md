@@ -257,15 +257,17 @@ Solo unless noted. The Heroic runs are three-modifier runs of the [Main Mission 
 | Water is Life (two players) | Legendary | [11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) |
 | Precious Cargo | Heroic | [11:24](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) |
 | Water is Life | Heroic | [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) |
-| On The Radio | Heroic | [08:03](https://youtu.be/IC3jkyO9uJM?t=490) |
+| On The Radio | Heroic | [07:33](https://youtu.be/gr1YRMvvUlI?t=460) |
 | Take The Castle | Heroic | [07:05](https://youtu.be/3TJUxhiu9fU?t=430) |
 | Wall Street Woes | Heroic | [06:33](https://youtu.be/SPUKUTVeM_E?t=410) |
 | Liberty and Justice for All | Heroic | [04:46](https://youtu.be/asMNiiZi2uo?t=304) |
 | Chinatown Rescue | Heroic | [04:27](https://youtu.be/5vExtgSM2fw?t=270) |
-| Ziegler ([Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/), Main Target) | Hard | [02:07](https://youtu.be/Evg-AoCVdNs?t=340) |
+| Stone Cold ([Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/), Main Target) | Hard | [03:56](https://youtu.be/cHTASbWjmZE?t=435) |
+| Ziegler (Weekly Bounty, Main Target) | Hard | [02:07](https://youtu.be/Evg-AoCVdNs?t=340) |
 | Teardown (Weekly Bounty, Main Target) | Hard | [01:48](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=247s) |
 | Trey (Weekly Bounty) | Normal | [01:45](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=115s) |
 | Fredrick "Gearhead" Montano (Weekly Bounty) | Normal | [02:25](https://www.youtube.com/watch?v=2x8dTe9CeMw&t=162s) |
+| Arturo "Juggernaut" Paredes (Weekly Bounty) | Normal | [02:37](https://youtu.be/cHTASbWjmZE?t=170) |
 
 PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby recommends 19.2k.
 
@@ -284,7 +286,7 @@ PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby r
 - [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) (the loadout and the chest swap at 0:30 to 0:36, the end screen at 11:12)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (Precious Cargo cleared in 11:24 at 11:37)
-- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Water is Life in 08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s), [in 08:41](https://youtu.be/RjUFnYG0fag) (the mission card at 0:14, the MPX at 8:30) and [in 09:22](https://youtu.be/grVwRx3jIN8) (the chest swap at 3:30), [On The Radio in 08:03](https://youtu.be/IC3jkyO9uJM?t=490), [Take The Castle in 07:05](https://youtu.be/3TJUxhiu9fU?t=430) and [in 07:10](https://youtu.be/Z_zpKblQ4Mk) (the mission card at 0:18), [Wall Street Woes in 06:33](https://youtu.be/SPUKUTVeM_E?t=410), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304), [Chinatown Rescue in 04:27](https://youtu.be/5vExtgSM2fw?t=270)
-- PYM GameCat's Weekly Bounties: [Trey and Teardown](https://www.youtube.com/watch?v=3RXfI8D2F9I), [Paredes and Ziegler](https://youtu.be/Evg-AoCVdNs) and [Gearhead](https://www.youtube.com/watch?v=2x8dTe9CeMw)
+- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Water is Life in 08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s), [in 08:41](https://youtu.be/RjUFnYG0fag) (the mission card at 0:14, the MPX at 8:30) and [in 09:22](https://youtu.be/grVwRx3jIN8) (the chest swap at 3:30), [On The Radio in 07:33](https://youtu.be/gr1YRMvvUlI?t=460) and [in 08:03](https://youtu.be/IC3jkyO9uJM?t=490), [Take The Castle in 07:05](https://youtu.be/3TJUxhiu9fU?t=430) and [in 07:10](https://youtu.be/Z_zpKblQ4Mk) (the mission card at 0:18), [Wall Street Woes in 06:33](https://youtu.be/SPUKUTVeM_E?t=410), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304), [Chinatown Rescue in 04:27](https://youtu.be/5vExtgSM2fw?t=270)
+- PYM GameCat's Weekly Bounties: [Trey and Teardown](https://www.youtube.com/watch?v=3RXfI8D2F9I), [Paredes and Ziegler](https://youtu.be/Evg-AoCVdNs), [Juggernaut and Stone Cold](https://youtu.be/cHTASbWjmZE) and [Gearhead](https://www.youtube.com/watch?v=2x8dTe9CeMw)
 - The two other sheets under Where the Crit Comes From: [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) (Attributes at 28:39) and [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (Attributes at 5:59)
 - Our [gear set database](/database/gear-set-effects/) for the set bonuses, the [OS Protocols database](/database/os-protocols/) for Tactical Layering, the [skill mod combos database](/database/skill-mod-combos/) for the lowest-tier values and the [weapons database](/database/weapons/) for the talent pools of the SMGs.
