@@ -30,7 +30,7 @@ faqs:
 > - **Pass XP cap:** **25,000 Pass XP** stored in your inventory. Spend it before you hit the ceiling.
 > - **Cost per level:** **1,000 Pass XP** per level (50 levels total). Starting at Level 1 (`1,000 / 50,000`), Level 5 takes **4,000**, Level 25 takes **24,000**, and Level 50 takes **49,000**.
 > - **Free vs. Premium:** Deadlock, Warlord and Strawberry Milkshake unlock at **Level 25 free** or **Level 5 premium**; a Premium track costs **600 Premium Credits** (1,200 with 10 instant levels).
-> - **Fastest Pass XP:** **300** per Elite Mission Challenge or Legendary clear, **250** per Heroic Playlist or Mission Replay, and **240** per Daily Quest (960 a day for all four).
+> - **Pass XP payouts:** **1,000** at Weekly Quests milestone 5, **300** per Elite Mission Challenge or Legendary clear, **250** per Heroic Playlist or Mission Replay, and **240** per Daily Quest (960 a day for all four).
 
 ## How the Winter Blossom pass system works
 
@@ -77,7 +77,7 @@ That 24,000 number is why the 25,000 storage cap works cleanly for a single unlo
 
 ## Best ways to earn Pass XP
 
-These payouts are read from level 40 in-game reward cards and Mission Completed screens recorded in December 2026 (Daily Quests also paid 240 Pass XP on level 22 and 24 agents, and Weekly Rewards come from Ubisoft's patch notes):
+These payouts are read from level 40 in-game reward cards, quest popups and Mission Completed screens recorded in December 2026 (Daily Quests also paid 240 Pass XP on level 22 and 24 agents, and Ubisoft's Season 2 Phase 1 patch notes increased Pass XP from Weekly Rewards):
 
 | Activity | Pass XP | Notes |
 |---|---|---|
@@ -88,7 +88,7 @@ These payouts are read from level 40 in-game reward cards and Mission Completed 
 | **Heroic Hostile Nest** | **130** | Confirmed on Condemned Subway Station and Deserted Nightclub cards and end screens ([mod farming guide](/guides/how-to-farm-purple-gold-mods/)) |
 | **Weekly Bounties** | **80** kill + **80** claim | Confirmed on target clears and board claims ([Weekly Bounties guide](/guides/division-resurgence-weekly-bounties-guide/)) |
 | **World Event (Level 40)** | **60** | Confirmed on Level 40 Hostage Rescue map card Key Rewards |
-| **Weekly Rewards** | Varies | Ubisoft's Season 2 Phase 1 patch notes increased Classified Ops Pass XP from Weekly Rewards |
+| **Weekly Rewards** | **1,000** at Weekly Quests milestone 5 | Shown in [ZinedammzyRamzy's December 2 Weekly Quests popup](https://youtu.be/7ypRPR8uOeE?t=175); Ubisoft's Season 2 Phase 1 patch notes also increased Classified Ops Pass XP from Weekly Rewards |
 
 **What that means in real time:** doing your four Daily Quests (**960 Pass XP**) plus the two daily Heroic Main Mission Playlist runs for your Encrypted Data chests (**500 Pass XP**) yields **1,460 Pass XP a day** before you touch an Elite Mission Challenge, a Hostile Nest or a Weekly Bounty. At that pace, **24,000 Pass XP** for a free Level 25 exotic takes about **17 days** of casual dailies, and heavy Heroic or Legendary farming cuts that down fast.
 
@@ -103,7 +103,7 @@ Every pass keeps both a free track and a premium track, and Ubisoft says the pre
 
 - **Already-owned Premium tracks:** Ubisoft's Help Center confirms they stay unlocked on that pass, and RogueMadras's December 1 Operations screen showed all four older passes he had previously bought unlocked at Level 1 (`Premium Track Unlocked`).
 - **Previously owned Elite Passes:** Ubisoft's two official texts disagree. Help Center article 2590 states *"Previously purchased Elite Passes are not applied to the revised Classified Ops Passes,"* while the in-game Operations popup on December 1 read *"Premium & Elite Passes that you previously owned have been restored."* Check your Operations screen before buying an upgrade on an older pass.
-- **Duplicate cosmetics:** when RogueMadras clicked Collect All on Ops 1 Level 1 after owning its outfit from the original run, the game paid **182 Generic Cosmetic Shards** alongside the 2,500 Basic Credits.
+- **Duplicate cosmetics:** when RogueMadras clicked Collect All on Ops 1 Level 1, the game paid **182 Generic Cosmetic Shards** alongside the 2,500 Basic Credits, probably because he already owned the Level 1 premium outfit from the original run.
 
 ## Which Classified Ops Pass should you level first?
 
@@ -119,7 +119,7 @@ Every pass keeps both a free track and a premium track, and Ubisoft says the pre
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (Operations screen with all six passes and their key exotics at 7:00 to 7:06)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Operations screen at 0:53, Run & Gun 1 to 50 track at 1:32 to 6:31, Upgrade Pass 600 and 1,200 offers at 6:36, CAD Premium Credits packs at 7:20)
 - [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=12s) (in-game Operations popup at 0:12, restored Premium tracks at 2:18 to 2:26, Ops 1 / Ops 2 / Ops 5 tracks and Generic Cosmetic Shard payout at 2:27 to 2:51)
-- [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (Warlord at Level 25 of Ops 1 at 14:21, Run & Gun premium parts by Level 7 at 15:02)
+- [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (Weekly Quests milestone 5 popup showing 1,000 Pass XP at 2:55, Warlord at Level 25 of Ops 1 at 14:21, Run & Gun premium parts by Level 7 at 15:02)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) (Run & Gun Level 27 reading 27,000 / 50,000 at 6:40)
 - [TikTokAndy: Double OS Protocol Boss Loot (YouTube, December 2026)](https://youtu.be/3TZQappAu5I?t=545) (in-game Pass XP currency tooltip at 9:05)
 - [PYM GameCat: Liberty and Justice for All Speedrun Challenge Solo (YouTube, December 2026)](https://youtu.be/_WvYeSqqxhk?t=0) (Challenging Mission Replay card showing 210 Pass XP at 0:00)
