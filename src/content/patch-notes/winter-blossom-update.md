@@ -103,7 +103,7 @@ A random Main Mission, solo or with a team, with 1 to 3 **Daily Modifiers** of y
 
 Every pass so far is back in the **Season Hub** with no end date. You earn Pass XP as before, store it, and spend it on the pass you choose. You can switch passes whenever you like and keep the progress you made on each one. Premium and Elite Passes are bought with **Premium Credits**.
 
-Every reward on the new pass, free and premium, is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/): Deadlock is level 25 on the free track and level 5 on the premium track. Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
+Every reward on the new pass, free and premium, is in our [Run & Gun pass rewards](/news/run-and-gun-pass-rewards/): Deadlock is level 25 on the free track and level 5 on the premium track. For all six returning passes, Pass XP math and confirmed Pass XP payouts by activity, see our [Classified Ops Pass guide](/guides/division-resurgence-classified-ops-pass-guide/). Ubisoft's [pass explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2590-classified-ops-pass-how-the-new-system-works/) fills in the details:
 
 - **Progress on previous passes was reset.** Rewards you already claimed stay in your inventory.
 - **You can store up to 25,000 Pass XP.** Spend it before you hit the cap.

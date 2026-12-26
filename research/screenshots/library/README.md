@@ -63,7 +63,7 @@ From Afflicted Gamer's Run & Gun review (`lWwdf2h7ovg`, December 1, 2026), the v
 
 | File | Time | What it shows | Used on |
 |---|---|---|---|
-| `operations-screen-all-passes.webp` | 0:53 | The Operations screen: Ops 6 Run and Gun (Key Reward Deadlock) over Ops 5 Might and Blight (Premium Track Unlocked, Level 5 Key Reward). | |
+| `operations-screen-all-passes.webp` | 0:53 | The Operations screen: Ops 6 Run and Gun (Key Reward Deadlock) over Ops 5 Might and Blight (Premium Track Unlocked, Level 5 Key Reward). | Classified Ops Pass guide (featured image, December 26, 2026) |
 | `store-featured-black-and-gold-porcelain-dreams.webp` | 6:57 | The store's Featured tab: Warden Field Supplies (Purchased), Sealed Caches, the "Black and Gold" skin pack at 1,620 Premium Credits and the "Porcelain Dreams" Cosmetic Draw. | |
 | `store-premium-credits-packs-cad.webp` | 7:20 | The Premium Credits tab with five packs in Canadian dollars. | |
 | `warden-field-supplies-perks.webp` | 7:58 | Warden Field Supplies and its four perks (30 Phoenix Credits daily, +30 inventory, +10% Basic Credits, -40% crafting time). | |

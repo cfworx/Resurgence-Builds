@@ -786,27 +786,6 @@
   "thumb": "/images/division-resurgence-center-ads-cover-peek-guide-hero-thumb.webp",
   "legacy": true
  },
- "/images/division-resurgence-damage-types-color-bar.png": {
-  "width": 1200,
-  "height": 486,
-  "srcset": [
-   [
-    480,
-    "/images/division-resurgence-damage-types-color-bar-480.webp"
-   ],
-   [
-    800,
-    "/images/division-resurgence-damage-types-color-bar-800.webp"
-   ],
-   [
-    1200,
-    "/images/division-resurgence-damage-types-color-bar-1200.webp"
-   ]
-  ],
-  "small": "/images/division-resurgence-damage-types-color-bar-480.webp",
-  "thumb": "/images/division-resurgence-damage-types-color-bar-thumb.webp",
-  "legacy": true
- },
  "/images/division-resurgence-demolitionist-glass-cannon-build-pveenjoyer.webp": {
   "width": 1200,
   "height": 571,
@@ -1373,6 +1352,30 @@
   "small": "/images/guides/division-resurgence-clan-guide-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-clan-guide-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-classified-ops-pass-operations-screen-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-classified-ops-pass-operations-screen-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-classified-ops-pass-operations-screen-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-classified-ops-pass-operations-screen-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-classified-ops-pass-operations-screen-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-classified-ops-pass-operations-screen-480.webp",
+  "thumb": "/images/guides/division-resurgence-classified-ops-pass-operations-screen-thumb.webp"
  },
  "/images/guides/division-resurgence-codes-redeem-guide-hero.jpg": {
   "width": 1200,

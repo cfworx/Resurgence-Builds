@@ -242,7 +242,7 @@ That's up to +20% fire rate for a whole magazine, and kills stretch it. The numb
 
 ## How to get exotic weapons
 
-1. **Classified Ops Passes.** Each of the six passes has its own exotic, and since December 1, 2026 all six are open with no timers: you store Pass XP and choose which pass gets it. The Warlord, the Strawberry Milkshake and Deadlock are free at level 25 of theirs, or at level 5 of the premium track. The Bighorn and the Diamondback launched on the free track too, the Scorpio on premium tier 5.
+1. **Classified Ops Passes.** Each of the six passes has its own exotic, and since December 1, 2026 all six are open with no timers: you store Pass XP and choose which pass gets it. The Warlord, the Strawberry Milkshake and Deadlock are free at level 25 of theirs, or at level 5 of the premium track. The Bighorn and the Diamondback launched on the free track too, the Scorpio on premium tier 5. Full rules, level costs and Pass XP farms are in our [Classified Ops Pass guide](/guides/division-resurgence-classified-ops-pass-guide/).
 2. **The Dark Zone vendor.** Warlord since Season 1 Phase 2, Scorpio since Season 2 Phase 1, plus Diamondback-related rewards since Season 2 Phase 2. Exotic price: 15,000 DZ Credits since Season 2 Phase 2.
 3. **Exotic Sealed Caches.** Added in Season 2 Phase 2 "as a new way to acquire Exotic Weapons from previous seasons." Read the [odds](/guides/exotic-sealed-caches/) first: about 220 caches on average for one specific exotic, by our math.
 4. **The Encrypted Data store.** Since Winter Blossom it sells an Exotic Weapon Cache with a guaranteed exotic weapon for 1,200 Encrypted Data, per the [patch notes](/patch-notes/winter-blossom-update/). How to earn the 1,200 is in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/).
@@ -273,6 +273,7 @@ See the [exotics database](/database/exotic-weapons/) for each weapon's full pag
 
 ## Related pages on Resurgence Builds
 
+- [Classified Ops Pass guide: permanent passes, 25,000 Pass XP cap and farms](/guides/division-resurgence-classified-ops-pass-guide/)
 - [Exotic Sealed Caches: drop rates and odds](/guides/exotic-sealed-caches/)
 - [Best weapons: what the builds run](/guides/division-resurgence-best-weapons/)
 - [Winter Blossom patch notes](/patch-notes/winter-blossom-update/)
