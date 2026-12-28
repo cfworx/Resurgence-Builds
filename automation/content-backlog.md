@@ -29,20 +29,16 @@ own yet. Link it both ways with the pages named in its notes.
    (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
    attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
    Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
-5. `ready` **Best OS Protocols in Division Resurgence** (guide). Count which OS Protocols all 26 builds run against
-   `src/data/os-protocols.json`, broken down by specialization and archetype, alongside player votes from
-   `/tier-list/os-protocols/`. Link both ways with `/builds/`, `/database/os-protocols/` and `/tier-list/os-protocols/`.
-6. `ready` **Best weapon talents in Division Resurgence** (guide). Count which weapon talents all 26 build sheets list
-   across their 52 weapon slots against `src/data/weapon-talents.json` and `src/data/weapon-talent-sources.json` (which
-   weapons can roll each talent, rank I vs rank II creator readings, primary vs secondary picks, and exotic talents).
-   Link both ways with `/builds/`, `/database/weapon-talents/` and `/guides/division-resurgence-best-weapons/`.
-7. `needs: date` **Holiday Twitch Drops end on December 28** (update, not a new post). From December 29, 2026: in
+5. `needs: date` **Holiday Twitch Drops end on December 28** (update, not a new post). From December 29, 2026: in
    `/guides/division-resurgence-codes/` take the campaign out of the first paragraph, the description, the first FAQ
    and the "Active Codes" table, delete the section "Twitch Drops: December 1 to 28, 2026" (keep Ubisoft's Help Center
    steps for linking Twitch in the August section) and set the last row of "Past Rewards & Expired Promotions" to
    Ended. First look for a new campaign on twitchdrops.app and in Ubisoft's posts.
 
 ## Done
+
+- 2026-12-28: Best weapon talents in Division Resurgence (morning run; skipped former item "Best OS Protocols in Division Resurgence" because `/guides/best-os-protocol/` already covers that search intent):
+  https://resurgencebuilds.com/guides/division-resurgence-best-weapon-talents/
 
 - 2026-12-26: Classified Ops Pass guide (Winter Blossom) (morning run):
   https://resurgencebuilds.com/guides/division-resurgence-classified-ops-pass-guide/

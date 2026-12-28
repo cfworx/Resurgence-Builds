@@ -74,6 +74,7 @@ const itemListLd = {
   {faqs}
   contents={weaponTalents.map((talent) => ({ depth: 2, slug: toSlug(talent.name), text: talent.name }))}
 >
+  <p style="color: var(--ink-muted); font-size: var(--text-sm); line-height: 1.7; max-width: var(--measure); margin: 0 0 var(--sp-5) 0;">See which talents our 26 build sheets list in <a href="/guides/division-resurgence-best-weapon-talents/">best weapon talents in Division Resurgence</a>.</p>
   <ul class="db-rows" role="none">
     {inRows(weaponTalents).map((row) => <li role="none"><div class="db-grid">{row.map((talent) => {
       const slug = toSlug(talent.name);
