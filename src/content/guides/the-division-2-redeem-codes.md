@@ -5,7 +5,7 @@ publishDate: 2026-11-16
 lastUpdated: 2026-11-16
 reviewed: 2026-12-23
 tags: ["The Division 2", "Codes", "Twitch Drops", "Cross-Game Rewards"]
-description: "13 creator arm patch codes for The Division 2, where to redeem them, and what is free in the game right now, from Twitch Drops to login rewards."
+description: "13 creator arm patch codes for The Division 2, where to redeem them, and what is free in the game right now, from seasonal events to login rewards."
 author: "RapidF5"
 featuredImage: "/images/guides/the-division-2-redeem-codes-billboard-plaza-1200.webp"
 imageAlt: "An agent seen from behind in a snowy New York plaza under a lit billboard and a bare tree, a scene from The Division Resurgence, with the title Division 2 Codes"
@@ -31,7 +31,6 @@ sources:
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/7oURZWwfkQHUHGwd3mX8zB/creator-collab-limitedtime-merch-coming-to-the-division-2" target="_blank" rel="noopener noreferrer">Ubisoft: Creator Collab: Limited-Time Merch Coming to The Division 2</a>, September 22, 2025'
   - '<a href="https://theprofanedgeek.com/gaming/the-division-2-redeem-codes/" target="_blank" rel="noopener noreferrer">The Profaned Geek: The Division 2 redeem codes</a>, updated October 14, 2026'
   - '<a href="https://itemlevel.net/how-to-get-all-new-creator-collab-items-arm-patch-codes-in-division-2/" target="_blank" rel="noopener noreferrer">ItemLevel: Creator collab items and arm patch codes in Division 2</a>, updated July 25, 2026'
-  - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/5ypyDvJjg2dV5jYquXHtty/the-division-2-polar-light-event-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Polar Light Event Twitch Drops</a>, December 17, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3uzDeXIWYA8ppeSIcmr0md/tuy8s41-polar-light-event-central-park-updates-more" target="_blank" rel="noopener noreferrer">Ubisoft: [TUY8S4.1] Polar Light Event, Central Park Updates &amp; More</a>, December 15, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/3PTrbamgqs4rzoxSJ3bKQd/the-division-2-spearfall" target="_blank" rel="noopener noreferrer">Ubisoft: The Division 2: Spearfall</a>, November 25, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/2d5HeiKrddY3JbjYT9QAGF/the-division-2-spearfall-season-launch-twitch-drops" target="_blank" rel="noopener noreferrer">Ubisoft: Spearfall Season Launch Twitch Drops</a>, November 26, 2026'
@@ -43,7 +42,7 @@ sources:
   - '<a href="https://www.sportskeeda.com/mmo/division-2-codes" target="_blank" rel="noopener noreferrer">Sportskeeda: The Division 2 cache codes, Battle for Brooklyn</a>, May 27, 2025'
 ---
 
-**Checked December 23, 2026.** 13 redeem codes for The Division 2 are in circulation, each for a free arm patch. They come from Ubisoft's Creator Collaborations, where each creator shares a code on their own channels. Redeem them at [redeem.ubisoft.com/thedivision2](https://redeem.ubisoft.com/thedivision2/).
+**Checked December 28, 2026.** 13 redeem codes for The Division 2 are in circulation, each for a free arm patch. They come from Ubisoft's Creator Collaborations, where each creator shares a code on their own channels. Redeem them at [redeem.ubisoft.com/thedivision2](https://redeem.ubisoft.com/thedivision2/).
 
 ## The Division 2 redeem codes: creator arm patches
 
@@ -83,7 +82,6 @@ These codes are for The Division 2 on PC, PlayStation and Xbox. For the mobile a
 
 | What | When | What you get | How |
 |---|---|---|---|
-| Polar Light Twitch Drops | December 17 to December 24, 2026 | Polar 1 Arm Patch (30 min), Legacy Twitch Drops Cache (1 hr), Polar 2 Arm Patch (2 hr), Exotic Cache (3 hr), Polar Light Weapon Skin (4 hr) | Link Twitch and Ubisoft Connect, watch drop-enabled streams from partnered creators, claim on Twitch and log in |
 | Polar Light Event (TUY8S4.1) | December 17, 2026 to January 7, 2027 | Cold Weave login reward (in-game mailbox), free access to Warlords of New York for the event, Polar Keys for Haven Event Vendor caches (Apparel, Gear and Community), Drífa's mask, Jökull's Arm Patch, and four Treasury Caches from event bounties | Log in anytime during the event for Cold Weave; play in Lower Manhattan with a Level 40 character |
 | Spearfall Season Pass, free track | The Spearfall season, from November 26, 2026 | 3 Arm Patches, White Tusk Turret Skill VFX, Stymphalian Outfit, Forward Observer Exotic Mask, the August Exotic Weapon, Convergent Universal Weapon Skin, 2 Named Weapons, 4 Named Gear Items, 2 Exotic Caches, 18 Spearfall Caches, 3 Named Item Caches | Earned by leveling the season's pass; the premium track costs 1,000 Premium Credits |
 | Veteran Rewards | November 26, 2026 to January 6, 2027 | The Quartermaster Rifle, plus weapon skins that depend on when you first played | Log in while the event runs |
