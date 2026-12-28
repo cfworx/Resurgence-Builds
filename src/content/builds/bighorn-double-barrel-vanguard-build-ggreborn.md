@@ -139,6 +139,16 @@ So if you've set up this page's build, his solo video needs one change: Compound
 
 To watch it in a full mission, his ["4 Bullets, 1 Vanguard!" video](https://www.youtube.com/watch?v=4ikGBfSeEIA) runs the same Double Barrel and Bighorn with Scanning Pulse, Tactical Link and Smart Cover solo through Wall Street Woes on Legendary. It has no commentary and no loadout screen, so it's gameplay only.
 
+## His Overwhelming Power Version (December 2026)
+
+In his December 2026 ["Vanguard Build using OVERWHELMING POWER & Gameplay" video](https://youtu.be/VB91qPIbXIc), GGReborn keeps the same 3 Quick Draw and 3 Phalanx Attack core, solo Double Barrel Shotgun (Predatory Aura II, Adaptation II; level 50 T2, 3,055 Power Score, 21.09k Blast Damage, TAM 4/5) and The Bighorn (Target Acquisition II, Adaptation II; TAM 5/5), and switches his OS Protocol from Close Quarters Menace to **[Overwhelming Power](/database/os-protocols/overwhelming-power/)**.
+
+- **OS Protocol (0:10):** level 50 Overwhelming Power with 2 of 5 talent upgrades (3,067 Power Score, +60.00% Weapon Critical Hit Damage, +447 Firepower, +358 All Weapon Damage, +11,753 Health). At 2 of 5 upgrades its talent reads +8.40% Weapon Damage for 2 seconds per shot (up to 6 stacks, against +6% base) and +50% Damage Reduction for 2 seconds after shooting for 2 seconds.
+- **New backpack and holster (2:45 and 3:15):** his All Hazards Nitro Backpack now rolls Weapon Damage +3.81% and Weapon Critical Hit Chance +4.45% with rank I Inspiration (+30% Rate of Fire when skills are deployed, 969 Power Score, 13.36k Health, TAM 3/4), and his Jaivardhan Thigh Rig now rolls Weapon Multi-Shot Chance +4.98% and Weapon Damage +3.42% (659 Power Score, 9.09k Health). Mask, X-TREYME Pro Ribcage (Suppressive Fire), gloves and knee pads keep the rolls above.
+- **Upgraded skill mods (0:20 to 0:45):** Optimized Armor on Smart Cover is now three gold pieces (+8.0% Reload Speed 2-piece), Tactical Loop stays three gold pieces (4.0% Skill Cooldown Recovery 2-piece), and Compound Effect on Scanning Pulse moves up to one gold Software (+16.82% Scanning Pulse Radius, +9.50% Weapon Critical Hit Damage, +11.38% Headshot Damage) with two purple pieces (3.0% Skill Cooldown Recovery 2-piece).
+- **Updated sheet (3:55, Double Barrel in hand):** 27.91k Power Score, 1.19m DPS, 10,567 Armor and 130,572 Health. Offensive Attributes read 54.91% Weapon Critical Hit Chance, 217.68% Weapon Critical Hit Damage, 36.96% Multi-Shot Chance, 68.06% Headshot Damage, 76.98% Weapon Damage, 18.00% Rate of Fire, 30.00% Reload Speed and 45.00% Magazine Size, with a maxed level 30 Commando tree (1,160 Power Score).
+- **In action (14:00):** a four-player Legendary clear of On The Radio in 09:57, where GGReborn deals 144.28M damage with 604.85K damage taken, 199.50K healing and 0 deaths (behind baywok at 158.24M and ahead of FieldofJoy at 129.80M and Maruii at 2.60M).
+
 ## What Changed Since October
 
 | | October 31 | November 16 |
@@ -217,9 +227,10 @@ More from GGReborn on [his creator page](/creators/ggreborn/), his October versi
 
 ## Sources
 
-- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8). Every card, caption and number on this page is from this video except the "His Solo Version" section; the loadout picture and the gameplay frame are taken from it.
+- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8). Every card, caption and number on this page is from this video except the "His Solo Version" and "His Overwhelming Power Version (December 2026)" sections; the loadout picture and the gameplay frame are taken from it.
 - [GGReborn: BEST Vanguard DB Spamming Build! (YouTube, October 31, 2026)](https://www.youtube.com/watch?v=NBB6j05PvsE), for the October numbers.
 - [GGReborn: Close Quarters Menace MAXED! (YouTube)](https://www.youtube.com/watch?v=E9-oAJJ2BNE), gameplay only; Wall Street Woes Legendary 12:41 at 13:00.
 - [GGReborn: 4 Bullets, 1 Vanguard! Solo Legendary Wall Street Woes (YouTube)](https://www.youtube.com/watch?v=4ikGBfSeEIA), gameplay only.
 - [GGReborn: SOLO VANGUARD BUILD! (YouTube)](https://www.youtube.com/watch?v=nEYcv2JG3dA), for "His Solo Version": gear and weapon cards from 0:36, skill mods at 3:00 to 3:42, Attributes at 3:48.
+- [GGReborn: Vanguard Build using OVERWHELMING POWER & Gameplay (YouTube, December 2026)](https://youtu.be/VB91qPIbXIc), for "His Overwhelming Power Version (December 2026)": Overwhelming Power card at 0:10, skill mods at 0:20 to 0:45, weapons at 1:00 to 1:45, gear at 2:10 to 3:30, Attributes at 3:55, Commando tree at 4:15, On The Radio Legendary scoreboard at 14:00.
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).
