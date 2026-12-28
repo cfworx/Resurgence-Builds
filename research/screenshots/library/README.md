@@ -46,7 +46,7 @@ so its bars are cropped. Each frame is the sharpest in a short window around the
 | `horde-experiment-early-footage-fight.webp` | `WtdLpIB02Xc` | 10:22.9 | Horde Experiment early gameplay footage: a fight in smoke behind a truck (HUD and Ubisoft's EARLY GAMEPLAY FOOTAGE caption visible). | Horde Experiment post |
 | `december-8-card.webp` | `WtdLpIB02Xc` | 12:04.4 | The showcase recap's "DECEMBER 8" card over agents holding a sandbag line. | Horde Experiment post (featured) |
 | `early-2027-tease-hooded-figure.webp` | `WtdLpIB02Xc` | 12:21.0 | The early 2027 tease: a hooded figure with a diamond emblem on the hood (1920 x 824). Ubisoft didn't name it. | |
-| `run-and-gun-agent-blue-light.webp` | `N6jc4xCrxvE` | 0:05.0 | An agent in a blue cap firing an SMG in blue light (Run & Gun trailer). | |
+| `run-and-gun-agent-blue-light.webp` | `N6jc4xCrxvE` | 0:05.0 | An agent in a blue cap firing an SMG in blue light (Run & Gun trailer). | Best weapon talents guide (featured image, December 28, 2026) |
 | `run-and-gun-times-square-crane-barricades.webp` | `N6jc4xCrxvE` | 0:22.0 | Times Square with a crane, barricades and orange fire light, no people (Run & Gun trailer). | |
 | `run-and-gun-agent-yellow-puffer.webp` | `N6jc4xCrxvE` | 0:43.0 | An agent in a yellow puffer jacket mid-throw, orange light (Run & Gun trailer). | |
 | `run-and-gun-agent-slide-wet-street.webp` | `N6jc4xCrxvE` | 0:46.6 | An agent sliding across a wet blue street (Run & Gun trailer). | |
