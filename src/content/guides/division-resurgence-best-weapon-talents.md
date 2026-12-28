@@ -14,13 +14,13 @@ faqs:
   - question: "What is the best weapon talent in Division Resurgence?"
     answer: "Across the 26 build sheets on this site, In Sync and Torrential Downpour tie for first at 10 weapon slots each (9 builds each). In Sync dominates primary weapons (9 of 10 picks) because gun hits and skill hits feed each other for up to +18% Weapon Damage and +18% Skill Damage at rank I, while Torrential Downpour dominates secondary stat-sticks (9 of 10 picks) for +22.50% Engineering after 10 hits in 5 seconds. For pure gun builds, Precise Crit (5 slots), Unhinged (4), Performer (4) and Misdirection Insurance (4) lead."
   - question: "Can a weapon roll In Sync and Torrential Downpour together?"
-    answer: "No. Every standard gun rolls one Talent 1 and one Talent 2 from separate pools: 39 standard talents only roll as Talent 1 and 28 only roll as Talent 2, with zero overlap. Both In Sync and Torrential Downpour sit in Talent 1, which is why skill builds put In Sync on their primary weapon and Torrential Downpour on their secondary weapon instead of hunting a unicorn roll that does not exist."
+    answer: "No. Every standard gun rolls one Talent 1 and one Talent 2 from separate pools: 39 standard talents only roll as Talent 1 and 28 only roll as Talent 2, with zero overlap. Both In Sync and Torrential Downpour sit in Talent 1, which is why skill builds put In Sync on their primary weapon and Torrential Downpour on their secondary weapon."
   - question: "What is the most common two-talent weapon roll in Division Resurgence?"
     answer: "Rapid Charge plus Torrential Downpour leads with 5 weapon slots across the 26 build sheets, four of the five on a secondary SMG or AR used to spike Engineering and refill the Signature Ability. Last Stand plus Torrential Downpour and In Sync plus Multitasking tie for second at 3 slots each."
   - question: "How much stronger are rank II weapon talents than rank I?"
     answer: "Creator weapon cards consistently put rank II weapon talents at roughly 1.4x their rank I value: In Sync II climbs from +9% to +12.60% (doubled to +25.20% when both halves are active), Torrential Downpour II climbs from +22.50% to +31.50% Engineering, Precise Crit II jumps from +15% to +21% Critical Damage, and Misdirection Insurance II climbs from a 30% to a 42% bullet-return chance. Recalibration preview odds on TikTokAndy's Copperhead showed 9.09% per rank I talent and 2.27% per rank II talent, so chasing a specific rank II roll eats materials fast."
   - question: "Do exotic weapons roll standard weapon talents too?"
-    answer: "Yes. Every exotic weapon carries its own fixed exotic talent (such as Scorpio's Septicemia or The Bighorn's Big Game Hunter) plus two rolled standard weapon talents on top. That is why Scorpio builds on this site still chase In Sync and Revitalize or Swift Taunt on the same shotgun."
+    answer: "Yes. Every exotic weapon carries its own fixed exotic talent (such as Scorpio's Septicemia or The Bighorn's Big Game Hunter) plus two rolled standard weapon talents on top."
 ---
 
 As of December 28, 2026, the 26 build sheets on this site fill 99 standard weapon talent picks across 50 weapon slots (52 total slots; two older Warlord slots leave standard talents open, and PVE Enjoyer's secondary StG 44 lists one talent), using 36 of the 67 rollable standard weapon talents in the in-game Build-Making Database.
@@ -34,7 +34,7 @@ As of December 28, 2026, the 26 build sheets on this site fill 99 standard weapo
 
 ## Most-used standard weapon talents
 
-Twenty of the 26 build sheets adapt named creators' loadouts and six are our own designs. All 67 rollable talent descriptions, slot positions (Talent 1 or Talent 2) and weapon roll counts come from the in-game Build-Making Database, where two exotic talents ([Breathe Free](/database/weapon-talents/#breathe-free) on Lady Death and [Play Rough](/database/weapon-talents/#play-rough) on Warlord) also sit in the 69-entry Weapon Talents list. Sixteen standard talents appear on three or more weapon slots.
+Twenty of the 26 build sheets adapt named creators' loadouts and six are our own designs. All 67 rollable talent descriptions, slot positions (Talent 1 or Talent 2) and weapon roll counts come from the in-game Build-Making Database, where two exotic talents ([Breathe Free](/database/weapon-talents/#breathe-free) on Lady Death and [Play Rough](/database/weapon-talents/#play-rough) on Warlord) also sit in the 69-entry Weapon Talents list.
 
 | Weapon Talent | Slot | Picks (Builds) | Primary / Secondary | Rank I Effect | Rolls On (of 86 Guns) |
 |---|---|---|---|---|---|
@@ -71,13 +71,13 @@ Seven exact Talent 1 + Talent 2 pairs repeat across multiple weapon slots:
 
 | Talent Pair (Talent 1 + Talent 2) | Slots | Role & Builds |
 |---|---|---|
-| Rapid Charge + Torrential Downpour | **5** | Fast Signature refill + Engineering spike on secondary SMGs/ARs (GGReborn Demolitionist, Demø2x Triple Threat, Tampishach Tech Aegis, AgentHuntzman Support primary, Jackpot Striker Drone) |
-| In Sync + Multitasking | **3** | Skill damage + Skill Crit Damage primary pair (GGReborn Tactical Pharma, PYM GameCat Tactical Pharma on both MPX and Lady Death) |
-| Last Stand + Torrential Downpour | **3** | Skill Duration + Engineering secondary pair (GGReborn Tactical Pharma, TikTokAndy Aegis Team Healer, TikTokAndy Misdirection Double Barrel) |
-| Fully Charged + Torrential Downpour | **2** | Reload-stacked Engineering on secondary SMGs/LMGs (AgentHuntzman Support, Noise Complaint Demolitionist) |
-| In Sync + Revitalize | **2** | Skill damage + kill healing on primaries (GGReborn Demolitionist, Noise Complaint Demolitionist) |
-| In Sync + Swift Taunt | **2** | Skill damage + taunt/Extra Health on Scorpio primaries (Demø2x Triple Threat, Super Spreader) |
-| Last Stand + Precise Crit | **2** | Cover Skill Duration + team crit damage on Vanguard guns (GGReborn Team or Solo Double Barrel, TikTokAndy Lightweight M4 secondary) |
+| Rapid Charge + Torrential Downpour | **5** | Fast Signature refill + Engineering spike on SMGs/ARs (GGReborn Demolitionist, Demø2x Triple Threat, Tampishach Tech Aegis, AgentHuntzman Support primary, Jackpot Striker Drone) |
+| In Sync + Multitasking | **3** | Skill damage + Skill Crit Damage pair (Noise Complaint Demolitionist primary PKM, PYM GameCat Tactical Pharma on both MPX and secondary Lady Death) |
+| Last Stand + Torrential Downpour | **3** | Skill Duration + Engineering secondary pair (Noise Complaint Demolitionist Military L86 LSW, TikTokAndy Aegis Team Healer, TikTokAndy Misdirection Double Barrel) |
+| Fully Charged + Torrential Downpour | **2** | Reload-stacked Engineering on secondary SMGs (AgentHuntzman Support P90, GGReborn Tactical Pharma First Wave Vector 45 ACP) |
+| In Sync + Revitalize | **2** | Skill damage + kill healing on primaries (GGReborn Demolitionist, GGReborn Tactical Pharma) |
+| In Sync + Swift Taunt | **2** | Skill damage + taunt/Extra Health on primaries (Tampishach Tech Aegis Copperhead, Milkshake Machine Strawberry Milkshake) |
+| Last Stand + Precise Crit | **2** | Cover Skill Duration + team crit damage on Vanguard guns (GGReborn Team or Solo Double Barrel, GGReborn Four-Shell G36-C secondary) |
 
 ## Best weapon talents by specialization
 
@@ -89,9 +89,9 @@ Seven exact Talent 1 + Talent 2 pairs repeat across multiple weapon slots:
 | Bulwark | 4 | [Backup Protection](/database/weapon-talents/backup-protection/) (2), then 1 each across 14 survivability, taunt and close-range gun talents |
 | Demolitionist | 4 | [In Sync](/database/weapon-talents/in-sync/) (3), [Performer](/database/weapon-talents/#performer) (2), [Torrential Downpour](/database/weapon-talents/torrential-downpour/) (2) |
 
-Vanguard gun builds split cleanly between team utility and raw magazine output. [GGReborn's Team or Solo Double Barrel](/builds/bighorn-double-barrel-vanguard-build-ggreborn/) pairs **Precise Crit II** with **Last Stand** in groups, while his solo shotgun swaps to **Predatory Aura II** and **Adaptation II**. [TikTokAndy's Beginner Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) and [Lightweight M4 Commando](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) lean on **Unhinged**, **Steady Handed** and **Misdirection Insurance** (Ubisoft's December 1, 2026 Winter Blossom patch fixed Misdirection Insurance so it triggers properly on shotguns as well).
+Vanguard gun builds split cleanly between team utility and raw magazine output. [GGReborn's Team or Solo Double Barrel](/builds/bighorn-double-barrel-vanguard-build-ggreborn/) pairs **Precise Crit II** with **Last Stand** in groups, while his solo shotgun swaps to **Predatory Aura II** and **Adaptation II**. [TikTokAndy's Beginner Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) and [Lightweight M4 Commando](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) lean on **Unhinged**, **Steady Handed** and **Misdirection Insurance** (since Winter Blossom it triggers on shotguns only when every pellet misses).
 
-Bulwark spreads widest across survivability tools: [Banjru's Bulwark Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/) pairs **Backup Protection** with **Sentinel Aura**, [TikTokAndy's Unflinching Bulwark](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) uses **Backup Protection**, **Unhinged** and **Performer** on his Scorpio and FAMAS/PPSH-41 slots, and [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) uses **Steady Suppression** and **Swift Taunt**.
+Bulwark spreads widest across survivability tools: [Banjru's Bulwark Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/) pairs **Unhinged** with **Performer** on the First Wave Vector 45 ACP and **Spec-Ops** with **Sentinel Aura** on Scorpio, [TikTokAndy's Unflinching Bulwark](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) pairs **Steady Suppression** with **Misdirection Insurance** on the Military MK46 and **Backup Protection** with **Thick Skin** on the Copperhead, and [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) pairs **Backup Protection** with **Damage Trade** on the PPSH-41 and **Shooting Repair** with **Swift Taunt** on the FAMAS.
 
 ## Which weapons can actually roll these talents
 
@@ -101,14 +101,14 @@ Every standard weapon rolls **18 of the 67 standard talents**, split across its 
 - **Performer (14 weapons)** has the tightest pool among top picks: 10 SMGs and 4 Shotguns only, including **First Wave Vector 45 ACP**, **Modified USC** and **PPSH-41** at T2.
 - **Unhinged (17 weapons)** rolls on 5 LMGs, 5 SMGs, 4 Assault Rifles and 3 Shotguns (including **Lightweight M4**, **Military SA-58**, **PKM**, **Military MK46** and **Stoner LAMG** at T2), never on Rifles or Marksman Rifles.
 - **In Sync (27 weapons)** spans every weapon class: 8 SMGs, 6 LMGs, 4 Shotguns, 3 Assault Rifles, 3 Rifles and 3 Marksman Rifles.
-- **Rapid Charge (21 weapons)** rolls on 7 SMGs, 6 Assault Rifles, 4 Shotguns and 4 LMGs, with **First Wave Vector 45 ACP**, **Modified USC**, **MP7**, **FAMAS** and **Military SA-58** at T2.
+- **Rapid Charge (21 weapons)** rolls on 7 SMGs, 6 Assault Rifles, 4 Shotguns and 4 LMGs, including **First Wave Vector 45 ACP**, **Modified USC**, **MP7**, **FAMAS** and **Military SA-58** at T2.
 - **Misdirection Insurance (46 weapons)** is the easiest top pick to find, rolling across 46 of the 86 standard guns in every class.
 
 Because recalibration rerolls randomly inside one line's half of a gun's 18-talent pool (9 talents per line on TikTokAndy's November Copperhead preview: 9.09% per rank I talent and 2.27% per rank II talent), verify that your weapon can actually roll the talent in the [weapon talents database](/database/weapon-talents/) before spending resources.
 
 ## Rank I vs. rank II creator readings
 
-The in-game Build-Making Database displays rank I values. Creator loadout cards across Season 2 Phase 2 and Winter Blossom show rank II rolls climbing roughly **1.4x** above rank I (matching the 10% to 14% Strained example in Ubisoft's Season 2 Phase 2 patch notes):
+The in-game Build-Making Database displays rank I values. Creator loadout cards show rank II rolls climbing roughly **1.4x** above rank I (matching the 10% to 14% Strained example in Ubisoft's Season 2 Phase 2 patch notes):
 
 | Talent | Rank I (Database) | Rank II (Creator Cards) |
 |---|---|---|
@@ -153,5 +153,5 @@ Compare the guns those builds carry in [best weapons in Division Resurgence](/gu
 - In-game Build-Making Database, Weapon Talents section and Source lists (our screen recordings, October 28, 2026): all 69 weapon talent entries, 67 standard talent Source pools and Talent 1 / Talent 2 slot assignments
 - The 26 builds counted, each with its creator's video or our own sheet: [builds page](/builds/)
 - Ubisoft Help Center official patch notes: [Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (Strained rank I/II scaling) and [Winter Blossom Update (December 1, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Misdirection Insurance shotgun fix, Deadlock)
-- Creator rank II weapon card and recalibration readings: [GGReborn: BEST Vanguard Build UPDATED! (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8), [GGReborn: Vanguard Build using OVERWHELMING POWER (YouTube, December 2026)](https://youtu.be/VB91qPIbXIc) (Predatory Aura II, Adaptation II, Target Acquisition II), [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM) (Torrential Downpour II), [RogueMadras: Updated Highest DPS Tactical Pharma (YouTube, December 2026)](https://youtu.be/KgHchn_ZA-c) (Fully Charged II), and [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U) (Copperhead recalibration preview odds)
-- [Ubisoft: New Classified Ops Pass, Run & Gun trailer (YouTube, December 2026)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (featured image frame at 0:05)
+- Creator rank II weapon card and recalibration readings: [GGReborn: BEST Vanguard Build UPDATED! (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8), [GGReborn: Vanguard Build using OVERWHELMING POWER (YouTube, December 2026)](https://youtu.be/VB91qPIbXIc) (Predatory Aura II, Adaptation II, Target Acquisition II), [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM) (Torrential Downpour II), [RogueMadras: Updated Highest DPS Tactical Pharma (YouTube, August 11, 2026)](https://youtu.be/KgHchn_ZA-c) (Fully Charged II), [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U) (Copperhead recalibration preview odds, Rapid Charge II, Misdirection Insurance II, Revitalize II), [SannoNYC: Vanguard build video (YouTube, 0:46)](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=46s) (Performer II), [PYM GameCat: Lady Death card (YouTube, 0:22)](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=22s) (Multitasking II), and [Banjru's Bulwark Juggernaut build (First Wave Vector 45 ACP card)](/builds/bulwark-juggernaut-tank-dps-build-banjru/) (Unhinged II)
+- [Ubisoft: New Classified Ops Pass, Run & Gun trailer (YouTube, November 30, 2026)](https://www.youtube.com/watch?v=N6jc4xCrxvE) (featured image frame at 0:05)
