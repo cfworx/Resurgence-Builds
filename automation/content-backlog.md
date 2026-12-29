@@ -29,14 +29,28 @@ own yet. Link it both ways with the pages named in its notes.
    (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
    attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
    Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
-5. `needs: date` **Holiday Twitch Drops end on December 28** (update, not a new post). From December 29, 2026: in
-   `/guides/division-resurgence-codes/` take the campaign out of the first paragraph, the description, the first FAQ
-   and the "Active Codes" table, delete the section "Twitch Drops: December 1 to 28, 2026" (keep Ubisoft's Help Center
-   steps for linking Twitch in the August section) and set the last row of "Past Rewards & Expired Promotions" to
-   Ended. First look for a new campaign on twitchdrops.app and in Ubisoft's posts.
+5. `ready` **Lone Wolf Challenge guide** (guide). Solo wave-climbing mode in the Activities Playlist: Training Stage 1
+   to 12 unlock gates, Tactical Boost cards, Veteran buff (`SbBkFdVL36M`), Challenging mode and the 21-day buff cycle
+   (`TDH3imYJkYo`, `endgame-tips.md`), skill mod drops following equipped specialization, and creator builds/clears
+   reaching Floor 20 six-star (`src/content/builds/`). Link both ways with `/guides/division-resurgence-endgame-tips/`,
+   `/guides/how-to-farm-purple-gold-mods/`, and `/builds/`.
+6. `ready` **Power Score and SHD Level guide** (guide). Every source that raises endgame Power Score: Level 50 gear and
+   weapons, Power Tier Enhancement (T0 to T2), OS Protocol upgrades, Specialization Focus trees (1,160 PS at Level 30),
+   Tactical Augmentation Modules, and SHD Levels (SHD Level 99 = 840 PS in `B00zHeQ00sU`), plus official difficulty
+   thresholds (Challenging 12.3k, Heroic 15.7k, Ambushed 20.7k). Link both ways with
+   `/guides/division-resurgence-endgame-tips/`, `/guides/tactical-augmentation-modules-guide/`, and
+   `/guides/division-resurgence-stats-explained/`.
+7. `ready` **Weapon Power Tier Enhancement and Recalibration guide** (guide). How to upgrade weapons from T0 to T1 and
+   T2 while keeping talents and attributes (`X7YMhbiyTZs`, `winter-blossom-update.md`), where Weapon Enhancement Kits
+   and Recalibration Booklets/Manuals drop (`division-resurgence-weapon-proficiency-guide.md`,
+   `exotic-sealed-caches.md`, `division-resurgence-main-mission-playlist-guide.md`), and how weapon talent pools work
+   (`src/data/weapon-talent-sources.json`). Link both ways with `/guides/division-resurgence-weapon-proficiency-guide/`,
+   `/guides/division-resurgence-gear-farming-guide/`, and `/guides/division-resurgence-best-weapon-talents/`.
 
 ## Done
 
+- 2026-12-29: Holiday Twitch Drops ended December 28 update on `/guides/division-resurgence-codes/` (morning run):
+  https://resurgencebuilds.com/guides/division-resurgence-codes/
 - 2026-12-28: Best weapon talents in Division Resurgence (morning run; skipped former item "Best OS Protocols in Division Resurgence" because `/guides/best-os-protocol/` already covers that search intent):
   https://resurgencebuilds.com/guides/division-resurgence-best-weapon-talents/
 
