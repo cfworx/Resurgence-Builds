@@ -111,9 +111,8 @@ A few things follow from the text itself:
 - **Restorative Shot pays crit builds.** Every Critical Hit heals 2% of your Max Health and puts back bullets equal to 5% of your magazine, so the more often you crit, the more it gives back.
 - **Patience favors slow, heavy shots.** Once a second, your next hit deals x3 Weapon Damage, so the slower a gun fires, the bigger the share of its shots that get it: every shot at 60 RPM, about one in twelve at 700 RPM.
 - **407 Proxy Authentification Required rewards active skill cycling.** Deploying a skill gives +50% Weapon Damage for 5 seconds, with no extra downside beyond the +10% enemy bonus per modifier.
-- **Engineering Degree cuts skill cooldowns in half at a steep health cost.** Enemies gain +50% Max Health, so it suits skill-heavy builds more than pure weapon builds.
-- **Long Distance Relationship favors range.** Targets past 20 meters take x1.5 damage while closer targets take less, so shotguns and close-range SMGs lose out.
-- **Akimbo boosts SMGs and Rifles.** Submachine Guns and Rifles deal x1.5 Weapon Damage while other weapon types drop to x0.7.
+- **Engineering Degree cuts skill cooldowns in half, but makes enemies tougher.** Enemies gain +50% Max Health, so it suits skill-heavy builds more than pure weapon builds.
+- **Long Distance Relationship favors range.** Targets past 20 meters take x1.5 damage while closer targets take x0.85, so shotguns and close-range SMGs lose out.
 - **Last Stand, Improvised Engineer, Improvised Controller and Grand Finale only add trouble.** None of the four gives you anything back: dying enemies throw grenades at you, enemies can drop Cleaner Turrets or Freemen RC Cars every few seconds, and a kill can leave a Cleaner Drone, a Cleaner Turret or a Freemen RC Car behind. On a day with several of them, each one you tick is +10% enemy damage and health plus more things shooting at you, so tick them only for the better Key Rewards.
 
 ### More modifiers, better Key Rewards
