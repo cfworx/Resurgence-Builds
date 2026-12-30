@@ -20,7 +20,7 @@ faqs:
   - question: "Which weapon talents are best in Division Resurgence?"
     answer: "In Sync (11 of the 52 weapons) and Torrential Downpour (10) lead by a wide margin, and both feed skill builds. Both only roll as Talent 1, so one gun can't have the two together. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
   - question: "Which weapon has the highest DPS in Division Resurgence?"
-    answer: "Of six T2 guns compared, the Enhanced AUG A3P: about 2,630 damage per second for a best-roll Level 1 copy with reloads counted, just ahead of the Vector 45 ACP (2,580), the P90 (2,560) and Lady Death (2,530). The Lightweight M4, the gun our builds use most, comes to 2,200. Talents, mods and crits come on top."
+    answer: "The Enhanced AUG A3P leads the six T2 guns we compared, hitting about 2,630 damage per second on a top Level 1 roll with reloads counted. The Vector 45 ACP (2,580), P90 (2,560) and Lady Death (2,530) sit close behind. Our most-used gun, the Lightweight M4, lands at 2,200 before talents, mods or crits."
   - question: "Is there a weapon tier list for Division Resurgence?"
     answer: "No. Players rank full builds on our build tier list, and this page counts the weapons inside those builds instead of grading individual guns without testing."
 ---
@@ -33,7 +33,7 @@ Every build on this site lists two weapons, giving 52 weapon slots across 26 bui
 > - **Most used class:** SMGs, 21 of 52 slots.
 > - **Most used talents:** [In Sync](/database/weapon-talents/in-sync/) on 11 weapons and [Torrential Downpour](/database/weapon-talents/torrential-downpour/) on 10.
 > - **Most used exotic:** the [Scorpio](/database/exotic-weapons/scorpio/), in 3 builds.
-> - **Most damage per second of six T2 guns compared:** the [Enhanced AUG A3P](/database/weapons/enhanced-aug-a3p/), with three more SMGs right behind it.
+> - **Highest DPS (six T2 guns):** the [Enhanced AUG A3P](/database/weapons/enhanced-aug-a3p/), with three other SMGs close behind.
 
 ## The most-used weapons
 
@@ -73,9 +73,9 @@ Even though the Armory treats the two Vectors as separate guns, they combine for
 
 SMGs win on numbers because skill builds love them: three of the four Tactical Pharma builds and three of the four Aegis Operations builds carry at least one, for the fast hits that trigger Engineering talents. LMGs are rarer than you'd think, and five of the seven LMG slots are in our own designs.
 
-## Damage per second on paper
+## Which weapon has the highest DPS?
 
-Six guns at T2, each with the best Level 1 damage roll and reloads counted, before talents, mods and crits:
+The Enhanced AUG A3P leads the six T2 guns we compared at 2,630 damage per second, with three SMGs right behind it. Every number below uses the best Level 1 roll with reloads counted, before talents, mods or crits:
 
 | Gun | Damage per second |
 |---|---|
@@ -86,10 +86,9 @@ Six guns at T2, each with the best Level 1 damage roll and reloads counted, befo
 | [M1](/database/weapons/m1/) (rifle) | 2,260 |
 | [Lightweight M4](/database/weapons/lightweight-m4/) (assault rifle) | 2,200 |
 
-- **The four SMGs lead.** They do 15% to 19% more than the Lightweight M4.
-- **The M1 wins a short burst.** Until it's empty it does 7,090 per second, ahead of the Vector 45 ACP at 6,720. But its 8 rounds are gone in 1.5 seconds, and the reload takes 3.2.
-- **One talent can close the gap.** Unhinged, on both of TikTokAndy's Lightweight M4 builds, adds 18% Weapon Damage.
-- **A power tier weighs as much as the gun.** A P90 still at T1 does 2,140, less than the Lightweight M4 at T2. Here is [what a tier upgrade takes](/guides/division-resurgence-weapon-proficiency-guide/#how-does-proficiency-open-t2-upgrades).
+All four SMGs outpace the Lightweight M4 by 15% to 19%. The M1 wins a short burst at 7,090 per second until empty, beating the Vector 45 ACP's 6,720. Its 8 rounds vanish in 1.5 seconds, though, and the reload eats 3.2.
+
+One talent can close that gap: Unhinged gives 18% Weapon Damage on both of TikTokAndy's Lightweight M4 builds. Power tier swings just as hard. A T1 P90 drops to 2,140, behind a T2 Lightweight M4, so check [what a tier upgrade takes](/guides/division-resurgence-weapon-proficiency-guide/#how-does-proficiency-open-t2-upgrades).
 
 ## What the top weapons run
 
