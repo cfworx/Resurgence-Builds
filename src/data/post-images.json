@@ -1911,6 +1911,26 @@
   "small": "/images/guides/division-resurgence-echo-locations-echo-hologram-480.webp",
   "thumb": "/images/guides/division-resurgence-echo-locations-echo-hologram-thumb.webp"
  },
+ "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-900.webp": {
+  "width": 900,
+  "height": 338,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-800.webp"
+   ],
+   [
+    900,
+    "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-900.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-480.webp",
+  "thumb": "/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears-thumb.webp"
+ },
  "/images/guides/division-resurgence-encrypted-data-echo-holograms-1200.webp": {
   "width": 1200,
   "height": 675,
@@ -2096,6 +2116,30 @@
   "small": "/images/guides/division-resurgence-exotic-weapons-list-2026-v2-480.webp",
   "thumb": "/images/guides/division-resurgence-exotic-weapons-list-2026-v2-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-1200.webp": {
+  "width": 1200,
+  "height": 487,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-1200.webp"
+   ],
+   [
+    1380,
+    "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-1380.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-480.webp",
+  "thumb": "/images/guides/division-resurgence-field-proficiency-cache-six-rewards-thumb.webp"
  },
  "/images/guides/division-resurgence-gear-farming-guide-gear-crafting-station-1200.webp": {
   "width": 1200,
@@ -2561,6 +2605,26 @@
   ],
   "small": "/images/guides/division-resurgence-precious-cargo-four-bosses-480.webp",
   "thumb": "/images/guides/division-resurgence-precious-cargo-four-bosses-thumb.webp"
+ },
+ "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-960.webp": {
+  "width": 960,
+  "height": 420,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-800.webp"
+   ],
+   [
+    960,
+    "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-960.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-480.webp",
+  "thumb": "/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors-thumb.webp"
  },
  "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-1200.webp": {
   "width": 1200,
