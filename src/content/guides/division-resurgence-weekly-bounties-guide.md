@@ -28,7 +28,7 @@ faqs:
   - question: "Can you do Weekly Bounties solo?"
     answer: "Yes. The card's dropdown has Solo and Co-op (Join Team), and PYM GameCat clears Normal targets solo in under three minutes. Main Targets are on Hard, and PYM GameCat has soloed all three: Teardown in 1:48, Ziegler in 2:07 and Stone Cold in 3:56. Two co-op teams of four took about five minutes on Stone Cold. The Team Finder lists Weekly Bounties as an objective if you want help."
   - question: "What damage type should I bring to Weekly Bounties?"
-    answer: "Whatever the target's card shows under Enemy Armor Weakness Type, and check it every week, because it can change. In the week of December 20 to 27, 2026, Gearhead's and Stone Cold's cards list Blast and Piercing, and Trey's lists Piercing and Shredding. A week earlier Gearhead's listed Blast and Shredding, and in November Stone Cold's listed Piercing alone and Piercing and Shredding."
+    answer: "Match whatever your own target card shows under Enemy Armor Weakness Type, and check it before every run. During December 20 to 27, 2026, Stone Cold's card listed Blast and Piercing for PYM GameCat but Piercing and Shredding for TikTokAndy, while Gearhead shifted from Blast and Shredding the week before to Blast and Piercing."
 ---
 
 **Weekly Bounties are Division Resurgence's weekly manhunt:** three named targets, a fourth Main Target that opens up once they're down, and a reward board you have to remember to claim. The last claim is the prize: a gold OS Protocol, a different one in each of the four claims AbahKucingT, Banjru and PYM GameCat recorded.
@@ -39,7 +39,7 @@ faqs:
 > - **Main Target:** at 3/3, press Reveal. Stone Cold, Ziegler and Teardown were all on Hard.
 > - **A Normal target paid:** 2,000 Basic Credits and 1,080 Specialization XP on the kill in December. Most kills added three level 40 items, a green OS Protocol and materials.
 > - **The Main Target paid:** 4,000 Basic Credits on the kill, and on the claim a gold OS Protocol, 300 DZ Intel, 10,000 credits, a gold T1 item and three purple ones.
-> - **Bring:** the damage type the card lists under Enemy Armor Weakness Type. It can change from week to week.
+> - **Bring:** the damage type on your own card under Enemy Armor Weakness Type. Weaknesses change week to week, and two players even saw different ones for Stone Cold in the same week.
 
 ## Where to find Weekly Bounties
 
@@ -83,7 +83,7 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 |---|---|---|---|
 | December 20 to 27 | Fredrick "Gearhead" Montano | Wall Street Woes | Blast, Piercing |
 | December 20 to 27 | Trey | Chelsea | Piercing, Shredding |
-| December 20 to 27 | Stone Cold (Main Target) | New York | Blast, Piercing |
+| December 20 to 27 | Stone Cold (Main Target) | New York | Blast, Piercing (PYM GameCat); Piercing, Shredding (TikTokAndy) |
 | December 13 to 20 | Fredrick "Gearhead" Montano | Wall Street Woes | Blast, Shredding |
 | December 13 to 20 | Frag Man | Clinton-Rikers Compound | Piercing, Shredding |
 | December 13 to 20 | Arturo "Juggernaut" Paredes | Underground Water Distribution Facility | Blast, Piercing |
@@ -98,7 +98,7 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 | November 22 to 29 | Stone Cold (Main Target) | New York | Piercing |
 | November 8 to 15 | Stone Cold (Main Target) | New York | Piercing, Shredding |
 
-The same target in the same place can change from one week to the next: Gearhead went from Blast and Shredding to Blast and Piercing on December 20, and Ziegler from Shredding alone to Blast and Piercing in two weeks. Read the card again every week before you pick your guns.
+The same target in the same spot can shift from week to week: Gearhead went from Blast and Shredding to Blast and Piercing on December 20, and Ziegler moved from Shredding alone to Blast and Piercing two weeks later. It can even vary between players in the same week. On December 24 (2 d 22 h left), PYM GameCat's Stone Cold card listed Blast and Piercing, while TikTokAndy's (2 d 0 h left) listed Piercing and Shredding. Always check your own card before picking your guns.
 
 Loaded in with the wrong gun? You can still change it: on December 20, PYM GameCat swapped an [MPX](/database/weapons/mpx/) (Shredding) for a [Vector 45 ACP](/database/weapons/vector-45-acp/) (Piercing) inside Gearhead's instance ([0:11](https://youtu.be/TVIpX41E7zw?t=11)).
 
@@ -107,7 +107,7 @@ Loaded in with the wrong gun? You can still change it: on December 20, PYM GameC
 PYM GameCat's solo runs on Normal show what a regular target looks like:
 
 - **Gearhead** (late November and December 20): through Wall Street Woes to the NYSE and on to Trinity Church's Cemetery, where Gearhead is. 2:25, then 2:30.
-- **Juggernaut** (weeks of December 6 to 13 and December 20 to 27): into the underground water supply hub where Water is Life takes place, through the filter room, valve room, lounge, Bio-Diesel Room and Napalm Room. 2:47, then 2:37 on December 24.
+- **Juggernaut** (weeks of December 6 to 13 and December 20 to 27): into the underground water supply hub where Water is Life takes place, through the filter room, valve room, lounge, Bio-Diesel Room and Napalm Room. 2:47, then 2:37 on December 24, and a fastest clear of 2:28.
 - **Frag Man** (week of December 6 to 13): into an apartment, through the basement and across the shops along the street, to a fight on a burning street. 2:51.
 - **Trey** (weeks of December 6 to 13 and December 20 to 27): up a rope onto the Chelsea rooftops, in through a window and down through an office building, then "Take the elevator to the rooftop" for the fight with Trey (which flashes **"WARNING! No Respawn Zone"** on entry). 1:45, then 1:53 on December 22.
 
@@ -154,7 +154,7 @@ The Main Target also ticks a weekly quest: "Eliminate the Main Target in Weekly 
 
 ### Stone Cold in New York
 
-Stone Cold was the Main Target on PYM GameCat's board in the week of December 20 to 27 (**Blast and Piercing**), on AbahKucingT's in the week that ended November 29 (**Piercing** alone), and on Banjru's in the week to November 15 (**Piercing and Shredding**). The card read **New York** and **Hard** every time.
+Stone Cold was the Main Target during December 20 to 27, rolling **Blast and Piercing** for PYM GameCat and **Piercing and Shredding** for TikTokAndy. Earlier, AbahKucingT saw **Piercing** alone in the week ending November 29, and Banjru saw **Piercing and Shredding** in the week ending November 15. Every card read **New York** and **Hard**.
 
 ![The Weekly Bounties board in The Division Resurgence: three targets marked ELIMINATED with Replay buttons, among them Fredrick "Gearhead" Montano (Wall Street Woes) and Frag Man (Clinton-Rikers Compound), and the Main Target at 3/3 revealed as Stone Cold in New York, in a blue hood and a respirator, with four reward tiles and a Hunt button](/images/guides/division-resurgence-weekly-bounties-stone-cold-board.webp "The Main Target in the week that ended November 29. Frame from AbahKucingT's video.")
 
@@ -206,7 +206,7 @@ Once a reward is claimed, the row gets a **Replay** button and a new list. A reg
 
 ## Who has been on the list
 
-- **December 20 to 27** (PYM GameCat's board): Fredrick "Gearhead" Montano (Wall Street Woes), Trey (Chelsea) and Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), with **Stone Cold** (New York) as the Main Target.
+- **December 20 to 27** (PYM GameCat's and TikTokAndy's boards): Fredrick "Gearhead" Montano (Wall Street Woes), Trey (Chelsea) and Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), with **Stone Cold** (New York) as the Main Target.
 - **December 13 to 20** (PYM GameCat's board): Gearhead, Frag Man (Clinton-Rikers Compound) and Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), with **Ziegler** (Spring Blossom Greenhouse) as the Main Target.
 - **December 6 to 13** (PYM GameCat's): Juggernaut, Frag Man and Trey, with **Teardown** (Liberty Island).
 - **November 29 to December 6** (AbahKucingT's and hossAIN's): Frag Man, Trey and Gearhead, with **Ziegler**.
@@ -219,6 +219,8 @@ The November and December boards show four regular targets (Trey, Gearhead, Frag
 ## Sources
 
 - [PYM GameCat: Weekly Bounties Boss 3 & 4 (Solo), Tactical Pharma (YouTube, December 24, 2026)](https://youtu.be/cHTASbWjmZE) (Juggernaut end screen at 2:50, December 20 to 27 board at 3:00 and 7:30, Stone Cold's Blast and Piercing card at 3:05, Stone Cold solo clear in 3:56 at 7:15, Happy Survival claim at 7:35, +300 DZ Intel and +2,160 Specialization XP feed at 7:39)
+- [TikTokAndy: Double OS Protocol Boss Loot (YouTube, December 2026)](https://youtu.be/3TZQappAu5I?t=50) (the December 20 to 27 board at 0:35, Stone Cold's Piercing and Shredding card at 0:50)
+- [PYM GameCat: Weekly Bounty, Arturo "Juggernaut" Paredes, Tactical Pharma (YouTube, December 2026)](https://youtu.be/cDaHGQEZBbk) (the 2:28 end screen at 2:40)
 - [PYM GameCat: Weekly Bounty Solo, Trey, Tactical Pharma (YouTube, December 22, 2026)](https://www.youtube.com/watch?v=SBQWaNz54a0) (rooftop No Respawn Zone at 1:40, 10 / 20 / 35 headshot Weekly Quest at 1:58 to 2:05, full Normal end screen with blue and green OS Protocols at 2:09)
 - [kamokurii: The Division Resurgence mobile 2026, World Events (YouTube, June 20, 2026)](https://youtu.be/XAglFqnUGiI) (Level 40 Weekly Bounties board with Granados and Deadeye at Unknown location at 0:05 and 4:30; Firearms, Hostage and Supply Investigation Results banners at 2:14, 6:10, 8:28 and 9:50)
 - [PYM GameCat: Weekly Bounty #1, Fredrick "Gearhead" Montano, Wall Street Woes (YouTube, December 20, 2026)](https://www.youtube.com/watch?v=TVIpX41E7zw) (the card at 0:00, the gun swap at 0:11 to 0:15, the kill at 2:31, the end screen at 2:49)

@@ -3128,6 +3128,26 @@
   "small": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-480.webp",
   "thumb": "/images/guides/division-resurgence-weekly-bounty-target-instance-gearhead-thumb.webp"
  },
+ "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-960.webp": {
+  "width": 960,
+  "height": 738,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-800.webp"
+   ],
+   [
+    960,
+    "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-960.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-world-event-hostage-rescue-map-card-thumb.webp"
+ },
  "/images/guides/division-resurgence-world-events-daily-quests-tab-1200.webp": {
   "width": 1200,
   "height": 630,

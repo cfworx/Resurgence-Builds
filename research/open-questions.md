@@ -11,8 +11,9 @@ here. Each item says what would settle it, so the owner knows what to record.
 Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in endgame tips).
 
 - **Does the open world find step come back every week at level 40?** hossAIN's level 22 board (December 5) had every
-  target at "Unknown location" with two activities each; the level 40 boards of PYM GameCat, AbahKucingT and GGReborn
-  already showed every location. Settles it: a level 40 board right after the Sunday reset.
+  target at "Unknown location" with two activities each, and so had Granados and Deadeye on kamokurii's level 40 board
+  in June (`XAglFqnUGiI`); the level 40 boards of PYM GameCat, AbahKucingT and GGReborn already showed every location.
+  Settles it: a level 40 board right after the Sunday reset.
 - **What a Replay pays,** for a regular target and for the Main Target. The board lists it after the claim (Banjru,
   `kLIQNDeEU18`, 0:25 and 6:50): a blue OS Protocol, gold T0 gear and XP 27,175 for a regular target, a purple OS
   Protocol, gold T0 gear, XP 27,175 and SXP for the Main Target. Settles it: a replay and its end screen.
@@ -31,14 +32,6 @@ Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in 
 - **The hour of the weekly reset.** AgentHuntzman says Sundays; the cards' countdowns pointed to five Sundays in a row,
   November 29 to December 27. In `kLIQNDeEU18` the bounty card (2 d 7 h at 0:30) and the Daily Quests (7 h 32 min at
   0:09) run out at the same hour. Settles it: a countdown with the time it was recorded, or Ubisoft.
-
-## Daily quests
-
-Page: `/guides/division-resurgence-endgame-tips/` (what each daily paid at level 40).
-
-- **The teal eagle reward on every daily card** (15 per daily, next to 20,381 XP, 3,640 SXP and 240 Pass XP, in the
-  stream `oQcXtZj08OM` and PYM GameCat's `3RXfI8D2F9I` at 2:04). The page leaves it out until it has a name. Settles it:
-  hovering the icon, or the currency in the inventory.
 
 ## Dark Zone currencies
 
@@ -81,9 +74,8 @@ they're placed.
 Page: `/guides/division-resurgence-world-events-guide/`.
 
 - **Outpost Restoration's objectives** (the steps the HUD lists). Settles it: a recording of one from start to finish.
-- **What a world event pays at level 40,** and whether Arms Deal Disruption, Hostage Rescue and Outpost Restoration pay
-  the same as a Supply Run (4,936 XP, 2 Electronics Alpha Components and 800 Specialization XP at level 22). Settles it:
-  the end screen of each at level 40.
+- **What a world event pays at level 40 since Season 2.** The page has the June amounts (`XAglFqnUGiI`: Supply Run, Arms
+  Deal Disruption and Hostage Rescue). Settles it: the end screen of each in a recording from after December 1.
 - **The daily cap of 10** comes from AgentHuntzman (April) and Died Again Gaming (June), both before Season 2 Phase 2.
   Settles it: the 11th world event of a day and its end screen.
 

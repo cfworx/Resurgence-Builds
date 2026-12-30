@@ -28,7 +28,7 @@ faqs:
 > [!INFO] The short version
 > - **Six permanent passes:** Ops 1 through Ops 6 are all open in the Operations menu with no end dates.
 > - **Pass XP cap:** **25,000 Pass XP** stored in your inventory. Spend it before you hit the ceiling.
-> - **Cost per level:** **1,000 Pass XP** per level (50 levels total). Starting at Level 1 (`1,000 / 50,000`), Level 5 takes **4,000**, Level 25 takes **24,000**, and Level 50 takes **49,000**.
+> - **Cost per level:** **1,000 Pass XP** per level (50 levels total). Starting at Level 1 (1,000 / 50,000 on the bar), Level 5 takes **4,000**, Level 25 takes **24,000**, and Level 50 takes **49,000**.
 > - **Free vs. Premium:** Deadlock, Warlord and Strawberry Milkshake unlock at **Level 25 free** or **Level 5 premium**; a Premium track costs **600 Premium Credits** (1,200 with 10 instant levels).
 > - **Pass XP payouts:** **1,000** at Weekly Quests milestone 5, **300** per Elite Mission Challenge or Legendary clear, **250** per Heroic Playlist or Mission Replay, and **240** per Daily Quest (960 a day for all four).
 
@@ -38,8 +38,8 @@ Ubisoft's [Help Center explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-
 
 1. **No timers, no expiration.** Every pass released from launch through Run & Gun is available in the Operations menu with no deadline to hit tier 50.
 2. **Pass XP goes into your inventory.** The in-game tooltip reads: *"Used to increase the Level of your Operations Pass. Obtained by completing various activities."* Earning it works the same way as before, except you store it instead of spending it automatically.
-3. **You hold up to 25,000 Pass XP.** The Operations screen displays your counter at the top (`0 / 25,000`). Spend it before it fills up, because XP earned at the cap has nowhere to go.
-4. **Spend on one pass at a time, switch anytime.** Open any pass, hit **Level Up** (the screen includes a `+` button to buy multiple levels at once), and swap to another pass whenever you want. Unspent Pass XP stays in your inventory, and progress on every pass stays saved.
+3. **You hold up to 25,000 Pass XP.** The Operations screen displays your counter at the top (0 / 25,000). Spend it before it fills up, because XP earned at the cap has nowhere to go.
+4. **Spend on one pass at a time, switch anytime.** Open any pass, hit **Level Up** (the + button buys several levels at once), and switch to another pass whenever you want. Unspent Pass XP stays in your inventory, and your progress on every pass stays saved.
 5. **Old progress reset, claimed rewards stayed.** Winter Blossom reset tier progress on older passes so players can earn them again or finish passes they missed. Everything you already claimed stays in your inventory.
 
 ## All six Classified Ops Passes and their exotics
@@ -63,7 +63,7 @@ On [RogueMadras's December 1 screens](https://www.youtube.com/watch?v=TDH3imYJkY
 
 ## Pass XP math: what a pass actually costs
 
-On the Operations screen, passes start at **Level 01** (`1,000 / 50,000`, seen across Ops 1 through Ops 5) and run **1,000 Pass XP per level** through Level 50 (`27,000 / 50,000` at Level 27 on Run & Gun on Sergey Savchenko's screen, and 3,200 down to 200 for three levels on Ops 4: Style and Substance).
+On the Operations screen, passes start at **Level 01** (1,000 / 50,000, seen across Ops 1 through Ops 5) and run **1,000 Pass XP per level** through Level 50 (27,000 / 50,000 at Level 27 on Run & Gun on Sergey Savchenko's screen, and 3,200 down to 200 for three levels on Ops 4: Style and Substance).
 
 | Milestone (from Level 1) | Levels to buy | Pass XP needed | Fits inside one 25,000 cap? |
 |---|---|---|---|
@@ -77,7 +77,7 @@ That 24,000 number is why the 25,000 storage cap works cleanly for a single unlo
 
 ## Best ways to earn Pass XP
 
-These payouts are read from level 40 in-game reward cards, quest popups and Mission Completed screens recorded in December 2026 (Daily Quests also paid 240 Pass XP on level 22 and 24 agents, and Ubisoft's Season 2 Phase 1 patch notes increased Pass XP from Weekly Rewards):
+Level 40 payouts from December 2026 reward cards, quest popups and Mission Completed screens (the World Event card is from June):
 
 | Activity | Pass XP | Notes |
 |---|---|---|
@@ -87,7 +87,7 @@ These payouts are read from level 40 in-game reward cards, quest popups and Miss
 | **Challenging Mission Replay** | **210** | Confirmed on Precious Cargo and Liberty and Justice for All Challenging Speedrun cards |
 | **Heroic Hostile Nest** | **130** | Confirmed on Condemned Subway Station and Deserted Nightclub cards and end screens ([mod farming guide](/guides/how-to-farm-purple-gold-mods/)) |
 | **Weekly Bounties** | **80** kill + **80** claim | Confirmed on target clears and board claims ([Weekly Bounties guide](/guides/division-resurgence-weekly-bounties-guide/)) |
-| **World Event (Level 40)** | **60** | Confirmed on Level 40 Hostage Rescue map card Key Rewards |
+| **World Event** | **60** | Hostage Rescue map card from June 2026, before Season 2 ([world events guide](/guides/division-resurgence-world-events-guide/)) |
 | **Weekly Rewards** | **1,000** at Weekly Quests milestone 5 | Shown in [ZinedammzyRamzy's December 2 Weekly Quests popup](https://youtu.be/7ypRPR8uOeE?t=175); Ubisoft's Season 2 Phase 1 patch notes also increased Classified Ops Pass XP from Weekly Rewards |
 
 **What that means in real time:** doing your four Daily Quests (**960 Pass XP**) plus the two daily Heroic Main Mission Playlist runs for your Encrypted Data chests (**500 Pass XP**) yields **1,460 Pass XP a day** before you touch an Elite Mission Challenge, a Hostile Nest or a Weekly Bounty. At that pace, **24,000 Pass XP** for a free Level 25 exotic takes about **17 days** of casual dailies, and heavy Heroic or Legendary farming cuts that down fast.
@@ -101,7 +101,7 @@ Every pass keeps both a free track and a premium track, and Ubisoft says the pre
 
 **What carried over from before Winter Blossom:**
 
-- **Already-owned Premium tracks:** Ubisoft's Help Center confirms they stay unlocked on that pass, and RogueMadras's December 1 Operations screen showed all four older passes he had previously bought unlocked at Level 1 (`Premium Track Unlocked`).
+- **Already-owned Premium tracks:** Ubisoft's Help Center confirms they stay unlocked on that pass, and RogueMadras's December 1 Operations screen showed all four older passes he already owned unlocked at Level 1 ("Premium Track Unlocked").
 - **Previously owned Elite Passes:** Ubisoft's two official texts disagree. Help Center article 2590 states *"Previously purchased Elite Passes are not applied to the revised Classified Ops Passes,"* while the in-game Operations popup on December 1 read *"Premium & Elite Passes that you previously owned have been restored."* Check your Operations screen before buying an upgrade on an older pass.
 - **Duplicate cosmetics:** when RogueMadras clicked Collect All on Ops 1 Level 1, the game paid **182 Generic Cosmetic Shards** alongside the 2,500 Basic Credits, probably because he already owned the Level 1 premium outfit from the original run.
 
@@ -123,7 +123,7 @@ Every pass keeps both a free track and a premium track, and Ubisoft says the pre
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=400s) (Run & Gun Level 27 reading 27,000 / 50,000 at 6:40)
 - [TikTokAndy: Double OS Protocol Boss Loot (YouTube, December 2026)](https://youtu.be/3TZQappAu5I?t=545) (in-game Pass XP currency tooltip at 9:05)
 - [PYM GameCat: Liberty and Justice for All Speedrun Challenge Solo (YouTube, December 2026)](https://youtu.be/_WvYeSqqxhk?t=0) (Challenging Mission Replay card showing 210 Pass XP at 0:00)
-- [kamokurii: Arms Deal Disruption, Hostage Rescue, Outpost World Events (YouTube, December 2026)](https://youtu.be/XAglFqnUGiI?t=375) (Level 40 Hostage Rescue map card showing 60 Pass XP at 6:15)
+- [kamokurii: Arms Deal Disruption, Hostage Rescue, Outpost World Events (YouTube, June 20, 2026)](https://youtu.be/XAglFqnUGiI?t=375) (Level 40 Hostage Rescue map card showing 60 Pass XP at 6:15)
 - [DAGclip: Demolitionist Makes Liberty Island Easy (YouTube, December 2026)](https://youtu.be/5X_bdi5cRdM?t=120) (Legendary Liberty and Justice for All reward screens showing 300 Pass XP at 2:00 and 7:50)
 - [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (Water is Life Elite Mission Challenge card showing 300 Pass XP)
 - [PYM GameCat: Heroic Solo Take The Castle (YouTube, December 2026)](https://youtu.be/Z_zpKblQ4Mk?t=19) (Heroic Mission Replay card showing 250 Pass XP)
