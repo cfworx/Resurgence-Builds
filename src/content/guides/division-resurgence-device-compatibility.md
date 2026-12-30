@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-05-28
 lastUpdated: 2026-10-28T12:00:00Z
 tags: ["device-compatibility", "supported-devices", "pc-requirements", "iphone", "android", "cross-play", "controller-support", "emulator"]
-description: "The Division Resurgence system requirements from Ubisoft's own lists: minimum iPhone and Android specs, supported devices, PC specs, storage and controllers."
+description: "The Division Resurgence system requirements from Ubisoft: minimum iPhone and Android specs, supported devices, PC specs, storage and controllers."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-device-compatibility-guide-hero.jpg"
 imageAlt: "Division Resurgence device compatibility guide showing iPhone, Android, and PC platform support for May 2026"
@@ -227,7 +227,7 @@ What to try:
 ## Handhelds and Other Devices
 
 - **Steam Deck** and other handheld PCs run the Windows client. Valve hasn't rated the game for Steam Deck: the Steam page said "Unknown" on December 23, 2026, and it lists Windows 11 as the minimum OS. Ubisoft's Season 2 Phase 2 patch notes mention an improved "Steam Deck control configuration." Earlier, players who installed Windows on their Deck reported it works.
-- **Android gaming handhelds.** These run the Android version, so Ubisoft's Android list decides. In a launch-week test (April 1, 2026), Retro Game Testing played it on six handhelds, all on Medium graphics. The AYN Thor, Retroid Pocket 6 and AYN Odin 2 Portal ran at about 60 FPS. The Retroid Pocket 5, Retroid Pocket Flip 2 and Anbernic RG 477V ran at about 45, and by this account the game locks a Snapdragon 865 at 45. On all six, the game took the built-in controls as a controller and showed button prompts on the HUD. That is one creator's test of an early build, not Ubisoft's word, and settings may have changed since. [Watch the test](https://www.youtube.com/watch?v=g4asgpLn-rw).
+- **Android gaming handhelds.** These run the Android version, so Ubisoft's Android list still applies. In a launch-week test (April 1, 2026), Retro Game Testing ran it on six handhelds at Medium graphics: the AYN Thor, Retroid Pocket 6 and AYN Odin 2 Portal hovered around 60 FPS, while the Retroid Pocket 5, Retroid Pocket Flip 2 and Anbernic RG 477V sat near 45, with Retro Game Testing noting the game locks Snapdragon 865 chips at 45. All six recognized the built-in controls as a controller and showed button prompts on the HUD. That's one creator's test on an early build, not Ubisoft's word, so settings may have changed since. [Watch the test](https://www.youtube.com/watch?v=g4asgpLn-rw).
 - **Android tablets** run the Android version as well, so the same device list counts. A creator's test on a **[Xiaomi Pad 8](https://www.amazon.com/dp/B0FKWC87RF?tag=resurgencebuilds-20)** after Xiaomi's HyperOS 4 update plays Liberty and Justice for All with the touch controls, and Xiaomi's Game Turbo panel, opened in Performance mode during the opening cutscene, read 60 FPS ([video](https://www.youtube.com/watch?v=jEaExLmkw_M)). The specs, reviewers' verdicts and every Xiaomi tablet on Ubisoft's list are in our [Xiaomi Pad 8 guide](/guides/division-resurgence-xiaomi-pad-8/).
 - **Chromebooks:** only the Intel and AMD models Ubisoft has named, listed above.
 - **Apple Silicon Macs** (M1, M2, M3, M4, M5) running the iPad app: not officially supported.
