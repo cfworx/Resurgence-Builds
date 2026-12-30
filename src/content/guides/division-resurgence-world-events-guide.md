@@ -14,23 +14,23 @@ faqs:
   - question: "What are world events in The Division Resurgence?"
     answer: "Short open world activities on the city map: Supply Run, Arms Deal Disruption, Hostage Rescue and Outpost Restoration. You walk up, the activity's name banner comes up, and the objectives take over your tracker. They're the side hustle of the apocalypse."
   - question: "What do world events reward?"
-    answer: "On kamokurii's level 40 agent in June, a Hostage Rescue card listed 13,587 XP, 800 Specialization XP and 60 Pass XP, and each event paid 32,000 Basic Credits, materials and gear. In December, one Supply Run on hossAIN's level 22 agent paid 4,936 XP, 800 Specialization XP and 2 Electronics Alpha Components."
+    answer: "At level 40 in June, kamokurii's Hostage Rescue card listed 13,587 XP, 800 Specialization XP and 60 Pass XP, and each clear he recorded paid 32,000 Basic Credits, materials and gear. In December, a Supply Run on hossAIN's level 22 agent paid 4,936 XP, 800 Specialization XP and 2 Electronics Alpha Components."
   - question: "How many world events can you do a day?"
     answer: "Ten, going by two creators: AgentHuntzman said in April that they reset daily and pay out for 10 a day, and Died Again Gaming said in June that open world activities cap at 10. After that you're just helping the JTF out of the goodness of your heart."
   - question: "Do world events help with Weekly Bounties?"
-    answer: "Yes. A Weekly Bounty target at Unknown location lists two world events to finish first. On hossAIN's board, Trey wanted 2 Supply Runs and 2 Arms Deal Disruptions, and once both were done his card had a Hunt button."
+    answer: "Yes. A Weekly Bounty target at Unknown location asks for two world events first. On hossAIN's board, Trey needed 2 Supply Runs and 2 Arms Deal Disruptions before his card switched to a Hunt button."
   - question: "Where are world events on the Division Resurgence map?"
-    answer: "All over the open world. Tap the red World Events icon beside the map for a list of what's up, then Fast Travel on the card. Our interactive map has a World Events layer too, and the Team Finder lists World Events if you'd rather bring friends to the crime scene."
+    answer: "All over the open world. Tap the red World Events icon beside the map for a list of what's up, then hit Fast Travel on the card. Our interactive map has a World Events layer too, and the Team Finder lists World Events if you don't want to run them alone."
 ---
 
-**World events are the small fires all over Division Resurgence's New York:** a supply drop to grab, an arms deal to break up, a hostage to walk out, an outpost to take back. They aren't missions, but they quietly feed three things you care about at level 40: your specialization upgrades, your daily quests and your Weekly Bounty targets.
+**World events** are the quick open world fights scattered around Division Resurgence's New York: Supply Runs, Arms Deal Disruptions, Hostage Rescues and Outpost Restorations. They aren't full missions, but at level 40 they feed your specialization upgrades, daily quests and Weekly Bounty targets.
 
 > [!INFO] The short version
 > - **The four:** Supply Run, Arms Deal Disruption, Hostage Rescue and Outpost Restoration.
-> - **What one pays at level 40:** a Hostage Rescue card listed 13,587 XP, 800 Specialization XP and 60 Pass XP in June, and each event added 32,000 Basic Credits, materials and gear.
+> - **What one pays at level 40:** a Hostage Rescue card listed 13,587 XP, 800 Specialization XP and 60 Pass XP in June, and each clear kamokurii recorded paid 32,000 Basic Credits, materials and gear.
 > - **The cap:** creators say 10 rewarded world events a day, reset daily.
 > - **Why bother:** Electronics Components for specialization upgrades, the World Event daily quest (Upgrade Materials, per Ubisoft) and revealing hidden Weekly Bounty targets.
-> - **Where:** in the city map's World Events list (each card has a Fast Travel button), on our [interactive map](/division-resurgence-interactive-map/) and in the Team Finder.
+> - **Where:** in the city map's World Events list (every card has a Fast Travel button), on our [interactive map](/division-resurgence-interactive-map/) and in the Team Finder.
 
 ## The four world events
 
@@ -43,13 +43,13 @@ The objectives, as the game puts them on screen:
 | **Hostage Rescue** | Secure the area, Protect the Hostage, then Neutralize enemy reinforcements | The hostage gets a bar of its own, and more enemies come after the first fight |
 | **Outpost Restoration** | Turns up as a tracked activity in the HUD, as a daily quest and as a Weekly Bounty step | One of the two activities on Frag Man's hidden Weekly Bounty card |
 
-Each one tells you when it's over: "Supplies Recovered", "Arms Deal Disrupted" or "Hostage Secured". After a Supply Run a JTF soldier even says thanks: "Appreciate the help, Agent. We got a squad on the way to pick up those supplies."
+When you wrap one up, the banner reads "Supplies Recovered", "Arms Deal Disrupted" or "Hostage Secured". After a Supply Run, a JTF soldier even thanks you: "Appreciate the help, Agent. We got a squad on the way to pick up those supplies."
 
 Outposts have a look: one of the crates in our [SHD crate guide](/guides/division-resurgence-shd-crate-locations/) sits behind a green military hut at an outpost of the kind that hosts Outpost Restoration, so you can grab both on one trip.
 
 ## Where to find them
 
-- **On the in-game map.** The red World Events icon on the right opens a list of what's up. [kamokurii's](https://youtu.be/XAglFqnUGiI?t=375) showed nine without scrolling: three Hostage Rescues, three Supply Runs, two Outpost Restorations and an Arms Deal Disruption. Pick one, and its card has the faction, the distance, the Key Rewards and two buttons, **Track** and **Fast Travel**.
+- **On the in-game map.** Tap the red World Events icon on the right to see what's active. [kamokurii's list](https://youtu.be/XAglFqnUGiI?t=375) showed nine without scrolling: three Hostage Rescues, three Supply Runs, two Outpost Restorations and one Arms Deal Disruption. Picking one shows its faction, distance, Key Rewards, and **Track** and **Fast Travel** buttons.
 - **On our interactive map.** Switch on the **World Events** layer on the [interactive map](/division-resurgence-interactive-map/) to see Supply Run, Arms Deal Disruption, Hostage Rescue and Outpost Restoration markers across the city.
 - **With a team.** The Team Finder's objective list has **World Events** next to Main Mission, PVP, Weekly Bounties, Hostile Nest and Legendary Instance, with Refresh, Create Team and Quick Join buttons.
 
@@ -62,7 +62,7 @@ Outposts have a look: one of the crates in our [SHD crate guide](/guides/divisio
 | **Hostage Rescue** | Level 40, June | 32,000 Basic Credits, a purple PP-19, materials |
 | **Supply Run** | Level 22, December | 4,936 XP, 800 Specialization XP, 2 Electronics Alpha Components |
 
-The level 40 agent is [kamokurii's](https://youtu.be/XAglFqnUGiI?t=134), recorded before Season 2, so today's amounts can differ. The level 22 one is hossAIN's.
+Those level 40 runs come from [kamokurii's June video](https://youtu.be/XAglFqnUGiI?t=134), before Season 2, so current payouts can differ. The level 22 run is hossAIN's.
 
 ![A Hostage Rescue world event card on a level 40 agent's map in The Division Resurgence: 0.7 km away, Rikers, Key Rewards 13,587 XP, 800 SXP, 60 Pass XP, a purple Tier 0 item, Algorithm Data and Metal Components, with Track and Fast Travel buttons](/images/guides/division-resurgence-world-event-hostage-rescue-map-card.webp "Key Rewards of a Hostage Rescue at level 40, June 2026. Frame from kamokurii's video.")
 
@@ -81,18 +81,18 @@ So the 11th Supply Run of the day is charity work. Count to 10, then go do somet
 
 ## The World Event daily quest
 
-Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked daily quest rewards, and **World Event quests reward Upgrade Materials**. The quest names a world event and asks you to finish one. Each daily also pays 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/):
+Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked daily quest rewards, and **World Event quests reward Upgrade Materials**. The quest names one world event to clear, and every daily also pays 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/):
 
 - On hossAIN's level 22 agent (December 5): "Arms Deal Disruption", complete 1 event, for **7,620 XP, 1,820 SXP and 240 Pass XP** plus a rewards item.
 - On AgentHuntzman's level 24 agent (December): one **Outpost Restoration** for **8,055 XP, 1,820 SXP and 240 Pass XP**, plus a rewards item.
 - On Afflicted Gamer's Daily Quests screen (December 1): an Arms Deal Disruption daily worth **20,381 XP, 3,640 SXP and 240 Pass XP**, the same as his other dailies that day.
-- On PYM GameCat's level 40 tab in the week of December 6: three world event dailies at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all four at the same 20,381 XP, 3,640 SXP and 240 Pass XP. [Another day](https://youtu.be/tG69ELqvxpA?t=730) it was Supply Run, Outpost Restoration and Arms Deal Disruption, for the same pay.
+- On PYM GameCat's level 40 tab in the week of December 6: three world event dailies at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all four at the same 20,381 XP, 3,640 SXP and 240 Pass XP. [Another day](https://youtu.be/tG69ELqvxpA?t=730) he rolled Supply Run, Outpost Restoration and Arms Deal Disruption for the same payout.
 
 Our [endgame tips](/guides/division-resurgence-endgame-tips/#your-daily-routine) put this quest in a full daily routine, and you can reroll a daily you don't want: hossAIN's and Afflicted Gamer's screens showed 5 free refreshes a day, and on PYM GameCat's tab each reroll button read **5,000 Basic Credits**.
 
 ## World events reveal Weekly Bounty targets
 
-A Weekly Bounty target that reads **"Unknown location"** lists two world events to finish first:
+A Weekly Bounty target marked **"Unknown location"** makes you clear two world events first:
 
 | Target | World events it asked for | Board |
 |---|---|---|

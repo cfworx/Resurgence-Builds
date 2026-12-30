@@ -23,7 +23,7 @@ faqs:
     answer: "The II version is the same effect at a higher rank, and in most cases we've checked it's about 1.4 times the base value. Ubisoft's own Season 2 Phase 2 notes give the cleanest example: the Strained talent is 10% at tier 1 and 14% at tier 2. The game's own recalibration preview shows most talents following that pattern, for example Misdirection Insurance at 30% and Misdirection Insurance II at 42%. A few step up more or less: Slaughter Fortitude, Slaughter Healing and Steady Handed by 1.5 times, Rock Solid by about 1.33, so check the tooltip before you do the math."
 ---
 
-Your stat sheet in The Division Resurgence is long, and about half of it sounds the same. Three attributes do the heavy lifting: **Firepower** raises weapon damage, **Toughness** raises Max Health and **Engineering** raises what your skills do. The rest is crit, multi-shot, uptime and staying alive, and damage reduction stops counting at 80%.
+Your stat sheet in The Division Resurgence is long, and half of it sounds the same. Three core stats run your build: **Firepower** raises weapon damage, **Toughness** raises Max Health and **Engineering** scales your skills. Everything else is crit, multi-shot, uptime and defense, with damage reduction capped at 80%.
 
 One warning before you read any build advice on the internet: this is **not** The Division 2. Some names overlap, the math doesn't.
 
@@ -60,7 +60,7 @@ A Signature Ability weapon counts as its own thing. In [GGReborn's Demolitionist
 
 **Skill crit starts at 5% chance and 50% damage.** Three sheets add up to it. [TikTokAndy's Bulwark](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) reads 5.00% Skill Critical Chance and 54.16% Skill Critical Damage, and one glove mod brings the 4.16%. [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) reads 17.00% and 50.00%, and 12% of the chance comes from the first [TAM](/guides/tactical-augmentation-modules-guide/) stage of the Double Barrel. [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#where-the-crit-comes-from) reads 91.06% and 184.98%, and its gear, mods and set bonuses add up to 86.06% and 134.98%.
 
-**Gun crit starts at 5% chance and 50% damage, and Headshot Damage at 40%.** [GGReborn's Tactical Pharma sheet](https://youtu.be/Q92ubR8ab_w?t=282) reads 5.00%, 55.20% and 46.24%: the 5.20% comes from one mask mod, the 6.24% from one knee pad mod.
+**Gun crit starts at 5% chance and 50% damage, and Headshot Damage starts at 40%.** [GGReborn's Tactical Pharma sheet](https://youtu.be/Q92ubR8ab_w?t=282) reads 5.00%, 55.20% and 46.24%, with the extra 5.20% coming from one mask mod and the 6.24% from one knee pad mod.
 
 By what they do, the stats fall into three groups:
 

@@ -39,7 +39,7 @@ Ubisoft's [Help Center explainer](https://ubisoft-mobile.helpshift.com/hc/en/41-
 1. **No timers, no expiration.** Every pass released from launch through Run & Gun is available in the Operations menu with no deadline to hit tier 50.
 2. **Pass XP goes into your inventory.** The in-game tooltip reads: *"Used to increase the Level of your Operations Pass. Obtained by completing various activities."* Earning it works the same way as before, except you store it instead of spending it automatically.
 3. **You hold up to 25,000 Pass XP.** The Operations screen displays your counter at the top (0 / 25,000). Spend it before it fills up, because XP earned at the cap has nowhere to go.
-4. **Spend on one pass at a time, switch anytime.** Open any pass, hit **Level Up** (a + button buys several levels at once), and swap to another pass whenever you want. Unspent Pass XP stays in your inventory, and progress on every pass stays saved.
+4. **Spend on one pass at a time, switch anytime.** Open any pass, hit **Level Up** (the + button buys several levels at once), and switch to another pass whenever you want. Unspent Pass XP stays in your inventory, and your progress on every pass stays saved.
 5. **Old progress reset, claimed rewards stayed.** Winter Blossom reset tier progress on older passes so players can earn them again or finish passes they missed. Everything you already claimed stays in your inventory.
 
 ## All six Classified Ops Passes and their exotics
@@ -101,7 +101,7 @@ Every pass keeps both a free track and a premium track, and Ubisoft says the pre
 
 **What carried over from before Winter Blossom:**
 
-- **Already-owned Premium tracks:** Ubisoft's Help Center confirms they stay unlocked on that pass, and RogueMadras's December 1 Operations screen showed all four older passes he had previously bought unlocked at Level 1 ("Premium Track Unlocked").
+- **Already-owned Premium tracks:** Ubisoft's Help Center confirms they stay unlocked on that pass, and RogueMadras's December 1 Operations screen showed all four older passes he already owned unlocked at Level 1 ("Premium Track Unlocked").
 - **Previously owned Elite Passes:** Ubisoft's two official texts disagree. Help Center article 2590 states *"Previously purchased Elite Passes are not applied to the revised Classified Ops Passes,"* while the in-game Operations popup on December 1 read *"Premium & Elite Passes that you previously owned have been restored."* Check your Operations screen before buying an upgrade on an older pass.
 - **Duplicate cosmetics:** when RogueMadras clicked Collect All on Ops 1 Level 1, the game paid **182 Generic Cosmetic Shards** alongside the 2,500 Basic Credits, probably because he already owned the Level 1 premium outfit from the original run.
 
