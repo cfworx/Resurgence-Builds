@@ -3,6 +3,7 @@ title: "Beginner Guide: Your First 40 Levels"
 category: "Beginner"
 publishDate: 2026-05-08
 lastUpdated: 2026-10-29T12:00:00Z
+reviewed: 2026-12-30
 tags: ["beginner", "new-player", "leveling", "build-guide", "Season 2"]
 description: "New to Division Resurgence? Your level 1 to 40 order of operations: pick a spec, stack one stat, save your materials and skip the classic traps."
 featuredImage: "/images/guides/division-resurgence-beginner-guide-new-york-street-1200.webp"
@@ -12,7 +13,7 @@ shareTitle: "Level 1 to 40 without the regrets"
 shareText: "Every veteran wishes someone had told them this on day one: what to upgrade, what to save, and the in-game menu that shows every talent's real numbers."
 faqs:
   - question: "What should a beginner do first in Division Resurgence?"
-    answer: "Pick one specialization and stick with it, learn which main stat it uses (Firepower, Toughness or Engineering), and stop upgrading every piece of gear that drops. AgentHuntzman says the game 'only truly starts at level 40,' so the early levels are for learning systems, not for spending every material you own. Your future self wants those purple materials. Listen to him."
+    answer: "Pick one specialization and stick with it, learn which main stat it uses (Firepower, Toughness or Engineering), and stop upgrading every piece of gear that drops. AgentHuntzman says the game 'only truly starts at level 40,' so the early levels are for learning systems, not for spending every material you own. Your future self wants those purple materials."
   - question: "What is the max level in Division Resurgence?"
     answer: "Level 40 for your agent. Gear goes higher: at 40 your gear and weapons can be upgraded to item level 50. The Upgrade Station shows the cap for your level on every item and says it rises with Character Level; on a new account at level 2 it read 'Upgrade Cap: Level 3'. The last ten item levels need scarce purple Superior materials, which is why everyone tells you to save them."
   - question: "Can I change my specialization in Division Resurgence?"
@@ -20,15 +21,15 @@ faqs:
   - question: "Where can I see exact talent and gear set numbers in game?"
     answer: "Open the menu, go to Agent Career and pick Build Database. AgentHuntzman showed it listing weapons, gear sets and talents with their full text, including what a talent does at level two. It's the most accurate reference in the game, and it doesn't need a Wi-Fi password from your teenager."
   - question: "Is Division Resurgence easier for new players now?"
-    answer: "A bit. Season 2 Phase 2 (September 16, 2026) reduced enemy health in the tutorial and in the first playthrough of Main Missions 1, 2 and 3, removed the daily XP cap and increased the rewards for replaying Main Missions. The Dark Zone is still the Dark Zone, so don't take that as a promise."
+    answer: "A bit. Season 2 Phase 2 (September 16, 2026) reduced enemy health in the tutorial and in the first playthrough of Main Missions 1, 2 and 3, removed the daily XP cap and increased the rewards for replaying Main Missions. Winter Blossom (December 1, 2026) opened all six Classified Ops Passes at once with no end date and raised the equipment inventory from 150 to 300. The Dark Zone is still the Dark Zone, so don't take that as a promise."
 ---
 
 Welcome, agent. The Division Resurgence is Ubisoft's free-to-play Division game for iOS, Android and PC: it launched on mobile on **March 31, 2026**, opened PC early access on Ubisoft Connect on **April 28** and launched in full on PC, Steam included, on **August 5**, with cross-play and cross-progression on one Ubisoft Connect account ([our accounts and servers guide](/guides/division-resurgence-account-server-guide/) has the fine print). It plays like a Division game, and it is **not** The Division 2: different specializations, different gear sets, different talents, different math. Advice written for the other games will lie to you here.
 
-This guide is the order of operations from level 1 to your first real build at level 40. It pulls together what creators who have played since launch wish they'd known, plus the official changes Ubisoft has made for new players since. Creator advice is labeled as theirs.
+This guide is the order of operations from level 1 to your first real build at level 40.
 
 > [!INFO] Update (December 2026)
-> The first hour (the free rifle, the Upgrade Station, the solo or team choice), the new-player events, the six passes and the inventory counters now come from a new account recorded on December 6, after the [Winter Blossom update](/patch-notes/winter-blossom-update/). The rest of the page was last checked in October, for Season 2 Phase 2.
+> [Winter Blossom](/patch-notes/winter-blossom-update/) (December 1) helps new agents too: all six Classified Ops Passes are open at once with no end date, and the inventory holds 300 pieces of equipment and 700 mods, up from 150 and 400.
 
 ## The short version
 
@@ -44,6 +45,12 @@ This guide is the order of operations from level 1 to your first real build at l
 ## 1. Pick a specialization and commit
 
 There are five specializations: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each has two **Focuses**, talent trees that change how it plays: Field Medic can heal (Combat Medicine) or melt rooms with chemicals (Tactical Pharma), and Tech Operator can run attack drones (Offensive Operations) or healing and defensive drones (Aegis Operations). Ubisoft's 2023 preview said skill points you earn count toward both Focuses of a specialization, so trying the other Focus isn't a restart. Each specialization levels on its own, to 30, with 49 talent points to spend, going by the specialization screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a brand-new account, Portuguese client, our translation).
+
+A new account starts with four of them to choose from. Tech Operator isn't on the tutorial's selection screen ([OGKWorld's recording](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=490s)), but the game promises "you will unlock new ones later on" and that you can "freely switch between unlocked Specializations at any time."
+
+![Four Division agents side by side on the first specialization screen of The Division Resurgence, each with the emblem of the specialization: an octopus, a rhino, a wolf and a snake around a staff](/images/guides/division-resurgence-beginner-four-starting-specializations.webp "The first choice, from left: Demolitionist, Bulwark, Vanguard and Field Medic.")
+
+The choice that is final is your agent's face: character creation warns that "Character Appearance cannot be modified after confirmation" ([12:55](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=775s)).
 
 The game gives you a hint of its own. The Change Specialization screen labels each one (Weapons Expert for the Vanguard, Explosives Expert for the Demolitionist, Drone Expert for the Tech Operator, Defense Expert for the Bulwark, Healing & Skills Expert for the Field Medic) and rates its difficulty out of five stars: 1 for the Tech Operator, 2 for the Demolitionist, 3 for the Vanguard and 3.5 for the Bulwark, on Porps's screen and [GGReborn's](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s).
 
@@ -91,7 +98,7 @@ After the opening mission, Chinatown Rescue, the tutorial walks you through both
 
 Equipping the new rifle brings up the **Transfer Equipment Mods** prompt: "The mods on the old equipment can be transferred to the new equipment." Pick "Change equipment and transfer mods" and they move across, so you don't have to strip the old piece by hand. The same prompt shows up when you swap gear.
 
-That rifle is also an oddity. Target Acquisition isn't one of the 18 talents a [Military 416](/database/weapons/military-416/) can roll, so the tutorial copy is the only one we know of that has it.
+That rifle is also an oddity: Target Acquisition isn't one of the 18 talents a [Military 416](/database/weapons/military-416/) can roll.
 
 ### Daily quests: about half a level a day at level 24
 
@@ -101,7 +108,7 @@ AgentHuntzman's routine while leveling a new Tech Operator: story missions and t
 
 ## 4. Levels 30 to 40: save the purple materials
 
-The first point in Oldfartsgaming's October endgame video is the one to avoid:
+Oldfartsgaming's October endgame video opens with the mistake to avoid here:
 
 - Upgrading to **item level 40** uses common materials, and there are plenty.
 - **From 40 to 50**, you need purple **Superior** materials: Superior Fabric for gear and Superior Metal Components for weapons, according to AgentHuntzman, mostly from Heroic missions.
@@ -176,19 +183,22 @@ There's also the **Armory**, which Ubisoft described in 2023 as "a catalog of al
 
 AgentHuntzman's line from his April 12 build video is the one to remember: "the game only truly starts at level 40." Since Season 2 Phase 1, hitting 40 also unlocks the **Legendary Agent** achievement. Then:
 
-- **Farm a full Tier 1 set,** backpack and chest first, because those two carry the strongest talents (AgentHuntzman). Heroic missions are the main source. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Targeted Loot and Tier 2.
-- **Run your daily quests every day.** Since Season 2 Phase 2, Weapon Kill and Main Mission dailies have a chance of **Tier 2** loot at level 40.
+- **Farm a full Tier 1 set,** backpack and body armor first: no other gear slot has a talent. Heroic missions are the main source. To aim for one slot, pick it as Targeted Loot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/). Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Tier 2.
+- **Run your daily quests every day.** Since Season 2 Phase 2, Weapon Kill and Main Mission dailies have a chance of **Tier 2** loot at level 40. Since Winter Blossom, so do the Field Proficiency Caches that your XP fills at 40.
 - **Start on Tactical Augmentation Modules.** In his September 16 video on the level 40 Dark Zone, TikTokAndy called modules "the most important thing" for getting his health and damage up. Our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/) covers where they come from.
 - **Farm mods with a plan.** Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the Hostile Nest route.
 
 ## A starter build that works with whatever you've got
 
-If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) is built for exactly this stage: Vanguard Commando, a Fury Strike and Phalanx Attack gear split and any assault rifle or SMG you have. When you outgrow it, his [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) builds keep the same three Vanguard Commando skills, swap two of the combo sets and move to Phalanx Attack 4pc + Gunny Johnny 2pc. Prefer skills to guns? GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) is the creator favorite on the Engineering side.
+If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) is built for exactly this stage: Vanguard Commando, a Fury Strike and Phalanx Attack gear split and any assault rifle or SMG you have. When you outgrow it, his [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) builds keep the same three Vanguard Commando skills, swap two of the combo sets and move to Phalanx Attack 4pc + Gunny Johnny 2pc. Prefer skills to guns? Start with GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/).
 
 ## What Season 2 changed for new players
 
 | Change | When | What it means for you |
 |---|---|---|
+| All six Classified Ops Passes open at once, with no end date | Winter Blossom, December 1 | Free rewards on six passes from level 1 |
+| Room for 300 pieces of equipment and 700 mods, up from 150 and 400 | Winter Blossom | Room for a second set |
+| Main Mission Playlist with Targeted Loot | Winter Blossom | You choose the weapon or gear type you farm |
 | Less enemy health in the tutorial and the first playthrough of Main Missions 1, 2 and 3 | Season 2 Phase 2, September 16 | A smoother start |
 | Daily XP cap removed "to support longer progression sessions" | Season 2 Phase 2 | Level as long as you like in one sitting |
 | More weapon and gear rewards from replaying Main Missions | Season 2 Phase 2 | Replays are worth more |
@@ -196,7 +206,7 @@ If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Com
 | Base crafting time cut from 24 to 15 hours | Season 2 Phase 1 | Keep a craft running |
 | Legendary Agent achievement for reaching level 40 | Season 2 Phase 1 | Bragging rights, officially |
 
-All of it is in our [Season 2 Phase 2](/patch-notes/season-2-phase-2/) and [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) patch notes.
+All of it is in our [Winter Blossom](/patch-notes/winter-blossom-update/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/) and [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) patch notes.
 
 ## Five mistakes to skip
 
@@ -226,10 +236,12 @@ These come from AgentHuntzman's May video on endgame mistakes and GGReborn's Sep
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw) (the Change Specialization screen at 1:10, the Core Attributes popup at 1:37)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (specialization levels, New Agent Training, the recalibration tutorial)
 - [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: the Events Center at 8:45, the login event at 8:53, the JTF Quartermaster at 10:18, the Upgrade Station at 11:19, the six passes at 11:51, the dismantle refund at 13:04, the Main Mission 2 prompt at 14:08)
+- [OGKWorld: Getting Ready for WAR! | The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=87-4Q5-qpJo) (a new mobile account: the first specialization choice at 8:10, the appearance warning at 12:55)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (Focuses, damage types, the Armory)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
-- [Ubisoft Help Center: Gameplay & Social Features](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/550-gameplay-social-features/?p=all)
+- [Ubisoft Help Center: Gameplay & Social Features](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/section/550-gameplay-social-features/?p=all) (clans)
 - [Ubisoft press release via Game Developer: The Division Resurgence is now available on PC via Ubisoft Connect and Steam (August 5, 2026)](https://www.gamedeveloper.com/press-release/tom-clancy-s-the-division-resurgence-is-now-available-on-pc-via-ubisoft-connect-and-steam)
 - [Steam: The Division Resurgence news (official announcements)](https://store.steampowered.com/news/app/3749720)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s) (the Packages screen at 12:48)

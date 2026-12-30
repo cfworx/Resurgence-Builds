@@ -275,7 +275,7 @@ Conflict is 8 players in teams of 4. The game's activity list tags both Conflict
 ## Frequently Asked Questions
 
 ### Can I switch specializations?
-Yes. You can switch your active specialization freely. Your focus progress and chipset unlocks are tied to the individual specialization, not a global character level. Switching specs doesn't delete your progress on the original.
+Yes. You can switch your active specialization freely, once you have it: a new account picks its first from Demolitionist, Bulwark, Vanguard and Field Medic, and [the tutorial](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=490s) says "you will unlock new ones later on." If drones are the plan, you start as something else and switch to Tech Operator. Your focus progress and chipset unlocks are tied to the individual specialization, not a global character level. Switching specs doesn't delete your progress on the original.
 
 Each specialization levels on its own, to 30, with 49 talent points to spend: [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) shows the screen, with his Demolitionist at 4/30 and 6/49 points and the game rating each spec's difficulty in stars (Demolitionist 2 of 5, Vanguard 3, Bulwark 3.5; the Tech Operator shows 1 of 5 on [GGReborn's screen](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s)). The game gives each one a label, too: Weapons Expert (Vanguard), Explosives Expert (Demolitionist), Drone Expert (Tech Operator), Defense Expert (Bulwark) and Healing & Skills Expert (Field Medic). At level 30 the focus screen in [Demø2x's](https://www.youtube.com/watch?v=ufNZIXHoR00) and [GGReborn's](https://www.youtube.com/watch?v=AUfSHF6gYjg) October videos shows the focus at 1,160 Power Score.
 
