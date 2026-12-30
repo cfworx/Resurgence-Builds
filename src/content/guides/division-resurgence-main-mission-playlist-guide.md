@@ -52,7 +52,7 @@ The picture at the top of this page is the lobby on Heroic with all three modifi
 
 ## Difficulties
 
-The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Heroic both put you against level 40 enemies (Normal was shown at enemy level 40 in Ubisoft's November 30 Winter Showcase build, where Heroic matched the live Heroic numbers):
+The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Heroic both put you against level 40 enemies (Normal was shown at enemy level 40 in Ubisoft's November 30 Winter Showcase build):
 
 | Difficulty | Recommended Power Score | XP | SXP | Pass XP | Credits |
 |---|---|---|---|---|---|
