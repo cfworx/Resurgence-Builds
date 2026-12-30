@@ -156,15 +156,18 @@ Seconds left in his October 23 Lone Wolf runs, stats kept as close as he could. 
 
 GGReborn's video on [five Tactical Pharma mistakes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=122s) puts three protocols on the same level 50 gear. The sheet reads 55.21% Skill Crit Chance with [Ambusher](/database/os-protocols/ambusher/) (two of five upgrades), 76.81% with Brains Over Brawn and 84.01% with Chain Reaction (both five of five). Ambusher pays in Skill Intensity instead: +24%. GGReborn's rule: at about 50 to 55% Skill Crit Chance, wear a protocol that raises it.
 
-## Rampart on Liberty and Justice for All
+## Rampart: Solo Clears and Post-Winter Blossom Loadout
 
-In "Liberty and Justice for All SOLO with RAMPART", GGReborn takes the build solo through **Liberty and Justice for All on Legendary and clears it in 12:02**. The title is the only place Rampart is named: the video has no commentary and doesn't open his loadout. What the game shows:
+In "Liberty and Justice for All SOLO with RAMPART", GGReborn takes the build solo through **Liberty and Justice for All on Legendary and clears it in 12:02**. That earlier video has no commentary and does not open his loadout, showing an M4-style rifle, a Vector-style SMG, the same three Tactical Pharma skills, Field Medic at Level 30 Max, and two health readings (146,133 and 124,245).
 
-- **The same kit.** An M4-style rifle and a Vector-style SMG, the same three Tactical Pharma skills as his loadout screen above, and Field Medic at Level 30 Max on the results screen.
-- **Two health readings.** His bar reads 146,133 for parts of the run and 124,245 for others, so something in the build moves his max health. The video doesn't say what.
-- **Rampart's deal,** in the words of our [database](/database/os-protocols/rampart/): "While immobile, grants +5% Damage for 1 seconds, up to 6 stacks. This bonus resets upon moving." Six stacks is +30% Damage, for a build that already wants you parked behind cover while the skills work.
+In a later post-Winter Blossom upload, ["Tactical Pharma Rampart Build"](https://youtu.be/FCOU0EokDXA?t=0), GGReborn shows his weapons, six gear pieces, OS Protocol, skill mods and Offensive Attributes sheet on a level 50 T2 Rampart version and solos **Precious Cargo on Legendary in 18:49** (`212.32M` damage dealt, `1.62M` damage taken, `1.14M` healing, `0` deaths, [16:35](https://youtu.be/FCOU0EokDXA?t=995)):
 
-Wall Street Woes and Liberty and Justice for All are different missions, so the 14:11 and the 12:02 don't tell you which OS Protocol is faster. They do tell you the build clears Legendary solo with either one.
+- **Rampart (level 50 High-End, Power Score 2,467, 0/5 talent upgrades):** Skill Critical Chance +36.00%, Engineering +447, Skill Damage +358, Health +11,753. Talent text matches our [database](/database/os-protocols/rampart/): "While immobile, grants +5% Damage for 1 seconds, up to 6 stacks. This bonus resets upon moving" (+30% Damage at six stacks while parked behind cover).
+- **Sheet (Vector in hand):** 26.41k Power Score, 1.33M DPS, 7,722 Armor, 128,671 Health, 2.11k Engineering, **92.18% Skill Critical Chance**, **201.35% Skill Critical Damage**, 35.58% Skill Multi-Shot Chance, -4.48% Skill Cooldown Recovery, 30.83% Skill Duration, 38.05% Skill Radius and 42.75% Skill Intensity.
+- **Dual-SMG setup (both level 50 T2):** [Modified USC](/database/weapons/modified-usc/) (Shredding, Torrential Downpour II + Sentinel Aura II) paired with [First Wave Vector 45 ACP](/database/weapons/first-wave-vector-45-acp/) (Piercing, Torrential Downpour II + Rapid Charge).
+- **Gear and skill mod combos:** The same 4-piece Jackpot (Protective Tactical Mask, Chatzatz Chest with Glass Cannon, "Kote" Hand Guards, Urban Warfare Kneepads) and 2-piece Fire Cycle (AMP24 with Minion Training II, Jaivardhan Thigh Rig) shell. His upgraded skill mod combos read **Hereafter Resilience** (3 gold: 12.70% Armor, backpack drones every 0.60 s), **Enhanced Formula** (2 gold, 1 purple: -24% enemy Damage for 20 s) and **Chemical Recharge** (1 gold, 2 purple: 6 Signature Ability Charges).
+
+Wall Street Woes, Liberty and Justice for All and Precious Cargo are different missions, so the 14:11, 12:02 and 18:49 times do not crown one OS Protocol over another, but they show the build clears Legendary solo with Brains Over Brawn or Rampart.
 
 ## Before You Copy It
 
@@ -187,7 +190,8 @@ He runs 55% Skill Crit Chance and 200% Skill Crit Damage and wants more Engineer
 
 - [GGReborn: BEST Tactical Pharma Build + Solo Legendary Gameplay (YouTube, October 16, 2026)](https://www.youtube.com/watch?v=OVnksyrlj88)
 - GGReborn's follow-ups: [three stat setups](https://www.youtube.com/watch?v=f1q44KbdS6g) (October 22), [four OS Protocols](https://www.youtube.com/watch?v=Kz9YlTUl_1s) (October 23), [Chain Reaction gameplay](https://www.youtube.com/watch?v=yR7YWOzqVlA) (October 24), [Meditation II](https://www.youtube.com/watch?v=AUfSHF6gYjg) (October 28).
-- [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s), for "Rampart on Liberty and Justice for All": the results screen at 12:14, his HUD from 0:30.
+- [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s), for his earlier Rampart run: the results screen at 12:14, his HUD from 0:30.
+- [GGReborn: Tactical Pharma Rampart Build (YouTube, post-Winter Blossom)](https://youtu.be/FCOU0EokDXA?t=0) (loadout, Level 50 Rampart card, dual SMGs, gear, skill mod combos and Offensive Attributes sheet from 0:00 to 1:40; solo Legendary Precious Cargo clear in 18:49 with 212.32M damage at [16:35](https://youtu.be/FCOU0EokDXA?t=995)).
 - [GGReborn: How to MELT Elite Enemies with Tactical Pharma! (YouTube)](https://www.youtube.com/watch?v=cG0RNbQo75M&t=499s), for "His Later Loadout": loadout at 8:19, the Vector and Modified USC at 8:22 to 8:30, the comparison at 11:07, Wall Street Woes Legendary 14:11 at 15:00.
 - GGReborn, two videos from before Winter Blossom: [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=115s) (the Skill Crit Chance target at 1:55, the three OS Protocol sheets at 2:02, 2:27 and 7:39, the rule at 3:55) and [How Does Collateral Damage Work With This Build?](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=154s) (loadout at 2:34, the five hits at 10:17, the result at 15:08).
 - TikTokAndy: [Tactical Pharma and Dark Zone](https://www.youtube.com/watch?v=f20v8_cv9Ls) (October 15), [solo vs. squads montage](https://www.youtube.com/watch?v=lbk6aUoOtds) (October 22).

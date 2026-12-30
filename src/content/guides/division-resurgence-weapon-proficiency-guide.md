@@ -99,7 +99,7 @@ The Lightweight M4 and the M1 ("M1 Garand" in its quests) want distance and aim:
 
 The Double Barrel Shotgun's level 4 wants 100 Flinches within 10 meters, and its level 8 a Hit Rate of 30% or more while emptying a magazine, 100 times. The kill quests at levels 6, 7, 9 and 10 add up to 470 enemies, and level 5 wants five Superior mods.
 
-Exotics can have quests of their own. Died Again Gaming's June video names two more: the Strawberry Milkshake wants Anarchy triggered 1,000 times, and the Warlord's level 8 wants 30 agent kills or assists, which means PvP. On [Milton Marcelo's Armory screen](https://youtu.be/B00zHeQ00sU?t=695) (Spanish client), Scorpio's level 5 quest asks you to trigger Septic Shock 1,000 times. [Deadlock's](/news/deadlock-exotic-what-we-know/) first four are the same as Lady Death's.
+Exotics can have quests of their own. Died Again Gaming's June video names two more: the Strawberry Milkshake wants Anarchy triggered 1,000 times, and the Warlord's level 8 wants 30 agent kills or assists, which means PvP. Scorpio's level 5 quest reads "Trigger Septicemia 1000 times using Scorpio" on the English client ([Hooligan Game Channel](https://youtu.be/bTFSnWw4K9A?t=85); also shown on [Milton Marcelo's Spanish Armory screen](https://youtu.be/B00zHeQ00sU?t=695)). [Deadlock's](/news/deadlock-exotic-what-we-know/) first four are the same as Lady Death's.
 
 ## What counts toward a quest?
 
@@ -181,6 +181,7 @@ Where Tier 2 guns drop is in our [gear farming guide](/guides/division-resurgenc
 - [GGReborn: How To Increase Weapon Proficiency (YouTube)](https://www.youtube.com/watch?v=RLycRfnUVtU) (the Armory level at 0:17, the game's rules at 0:30, the T1 to T2 screen at 0:52, Lady Death's quests from 1:20, the Double Barrel's from 7:37, the M1's from 10:07, the reward list from 10:54)
 - [GGReborn: That's How to Upgrade Weapons Tier (YouTube)](https://www.youtube.com/watch?v=X7YMhbiyTZs) (T0 to T1 at 1:22, T1 to T2 at 1:47, the Lightweight M4's quests at 2:08 and 3:17, the four SMGs' from 2:41, the kit's Where to Find list at 4:47, the module warning at 6:27, live P90 and Vector 45 ACP upgrades from 6:40 to 7:25)
 - [Milton Marcelo: Sube tu Puntuación de Potencia en The Division Resurgence (YouTube, December 2026; Spanish client)](https://youtu.be/B00zHeQ00sU?t=695) (Scorpio's level 5 proficiency quest at 11:35)
+- [Hooligan Game Channel: THE UPDATE CHANGED EVERYTHING! (YouTube, post-Winter Blossom; English client)](https://youtu.be/bTFSnWw4K9A?t=85) (English in-game popup reading "Trigger Septicemia 1000 times using Scorpio" at 1:25)
 - [Died Again Gaming: Unlock 20% Damage, New Agent Guide to Proficiency (YouTube, June 15, 2026)](https://www.youtube.com/watch?v=p64B2L1FWDg)
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (kits in the daily caches)
