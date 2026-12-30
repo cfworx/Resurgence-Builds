@@ -4,7 +4,7 @@ version: "1.2.0"
 patchDate: "2026-05-12"
 updatedDate: 2026-10-28
 author: "RapidF5"
-summary: "The official Division Resurgence patch notes for Season 1 Phase 2. Featuring new events, the free Strawberry Milkshake exotic weapon, and Dark Zone vendor updates."
+summary: "Division Resurgence Season 1 Phase 2 patch notes (May 12, 2026): new events, the free Strawberry Milkshake exotic and Dark Zone vendor updates."
 featuredImage: "/images/patch-notes/division-resurgence-season-1-phase-2-patch-notes-firefight-1200.webp"
 imageAlt: "An agent firing at enemies as an explosion goes off on a New York street in The Division Resurgence, with the title Season 1 Phase 2 patch notes"
 shareTitle: "Save them from reading"

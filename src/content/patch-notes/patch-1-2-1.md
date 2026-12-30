@@ -2,125 +2,86 @@
 title: "Patch 1.2.1 Notes | Division Resurgence"
 version: "1.2.1"
 patchDate: "2026-05-20"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-30
 author: "RapidF5"
-summary: "Division Resurgence Patch 1.2.1 dropped May 20, 2026, fixing the vendor sell bug, inventory disappearance, Classified Ops Pass delivery failures, Lone Wolf reset, and more. Plus 500,000 Basic Credits and 750 Phoenix Credits compensation for every account."
+summary: "Division Resurgence Patch 1.2.1 fixed vendor, inventory and Ops Pass bugs, gave everyone 750 Phoenix Credits, and left five issues for later."
 featuredImage: "/images/patch-notes/division-resurgence-patch-1-2-1-clinic-1200.webp"
 imageAlt: "An agent at the clinic window in the Base of Operations in The Division Resurgence, with the title Patch 1.2.1"
-shareTitle: "Warn your squad"
-shareText: "Share this so your team knows what got fixed, what didn't, and why you still can't complete Outpost Annihilation."
+shareTitle: "Patch 1.2.1: fixes and free credits"
+shareText: "Vendor, inventory and Ops Pass fixes, 500,000 Basic Credits and 750 Phoenix Credits for everyone, and when the leftover bugs got fixed."
 
 faqs:
   - question: "What are the most important changes in Patch 1.2.1?"
-    answer: "The inventory fix (items randomly disappearing, usually when your inventory was full) is the headliner. Around it: vendor fixes (sell lists, locked and favorited items, missing DZ vendor item names), Classified Ops Pass purchases that never arrived or levels that cost more than listed, the Lone Wolf reset schedule, a corrected Anarchy talent description on the Strawberry Milkshake, and a batch of translation fixes. Plus 500,000 Basic Credits and 750 Phoenix Credits for every player. No balance changes. It's a stability patch with a thank-you-for-your-patience gift attached."
+    answer: "Patch 1.2.1 was a bug-fix update plus free credits. It fixed disappearing items, broken vendor sell lists, locked items being sellable, missing Classified Ops Pass purchases, overpriced pass levels, the Lone Wolf reset schedule and missing translations. Every player also got 500,000 Basic Credits and 750 Phoenix Credits."
   - question: "Did Patch 1.2.1 nerf any builds?"
-    answer: "No. Patch 1.2.1 contained zero balance changes: no weapon tuning, no gear set changes, nothing. If your build worked before the patch, it works after the patch. If your build didn't work before the patch, it still doesn't, and that's a you problem, not a Ubisoft problem."
+    answer: "No. Ubisoft didn't touch weapon, talent or gear set numbers, so a build that worked on May 19 worked the same on May 21."
   - question: "Is the Strawberry Milkshake fixed in Patch 1.2.1?"
-    answer: "Partly. 1.2.1 fixed the Anarchy talent description (it wasn't showing the proper effect value) and let Weekly mission Exotic Manual and Booklet rewards drop its recalibration material. On the 'underwhelming perks' feedback, Ubisoft said it was 'looking into how this may be addressed', which is an acknowledgement, not a buff. What followed: Season 1 Phase 3 fixed it showing Piercing instead of Shredding in the Armory and dropping with LVL1 talents instead of LVL2 (owners got an updated copy), and Season 2 Phase 1 fixed its talent debuff being applied on heal. Back then the Milkshake brought nobody to the yard. The fixes at least got it into the driveway."
+    answer: "Partly. Patch 1.2.1 fixed the Anarchy tooltip and let Weekly Mission Exotic Manuals and Booklets drop its recalibration material, while Ubisoft was 'looking into how this may be addressed' on the perks. Season 1 Phase 3 (June 24) fixed its Armory damage type and level 1 talent drops, and Season 2 Phase 1 (August 5) fixed a debuff on heal."
+  - question: "When was Outpost Annihilation fixed?"
+    answer: "June 24, 2026, in Season 1 Phase 3. Patch 1.2.1 still listed it as under investigation, and Ubisoft's June note said completion had been impossible 'due to objectives not advancing'."
 ---
 
-Patch 1.2.1 deployed on **May 20, 2026**. This is a targeted hotfix, not a content drop, aimed at the vendor bugs, inventory losses, and Classified Ops Pass purchase problems that followed the Phase 2 launch on May 12. It also includes a significant line about **Strawberry Milkshake** that every Phase 2 player needs to read. Source: [Ubisoft Mobile Help Center, Patch Note 1.2.1](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2513-patch-note---1-2-1-update-20-may-2026/).
+Division Resurgence Patch 1.2.1 landed on **May 20, 2026**, eight days after [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/). It was a bug-fix patch for vendors, disappearing items, Classified Ops Pass purchases and broken translations, with no balance changes to any weapon, talent or gear set. Every player also got **500,000 Basic Credits** and **750 Phoenix Credits**.
 
-> [!INFO] Update (October 2026)
-> None of the official patch notes since list a stat buff for Strawberry Milkshake. What Ubisoft did ship: [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) (June 24) fixed it showing Piercing instead of Shredding in the Armory and dropping with LVL1 talents instead of LVL2, sent owners an updated copy, and fixed Outpost Annihilation. [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) then fixed its talent debuff being applied on heal.
+> [!INFO] Update (December 2026)
+> Strawberry Milkshake still has no stat buff in any later patch note. [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) (June 24) fixed its Armory damage type and talent levels and sent owners an updated copy. [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) (August 5) fixed a debuff firing on heal.
 
----
+## Free credits for every player
 
-## Compensation: Sent to Every Account
-
-Ubisoft is mailing this directly to your in-game mailbox. No claim button, no timer, no special offer. Just open your mail.
+Ubisoft sent both payouts straight to accounts for the rough week after Phase 2:
 
 - **500,000 Basic Credits**
-- **750 Phoenix Credits**
+- **750 Phoenix Credits** ([what they buy](/guides/division-resurgence-phoenix-credits-guide/))
 
-As far as we know, this is the largest blanket compensation the game has issued since launch.
+## Vendor fixes
 
----
+Sellable items that had vanished from the sell list showed up again. Locked and favorited gear can't be sold by mistake anymore, and the Dark Zone vendor stopped showing blank names.
 
-### Vendor Fixes
+## Strawberry Milkshake
 
-The vendor had several issues after Phase 2 launched. Here's the cleanup:
+Patch 1.2.1 fixed **Anarchy's** tooltip so it shows the real numbers: hits inflict a debuff of 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks, and a dead target passes all stacks to a nearby enemy within 12 meters. The full card is in the [exotic database](/database/exotic-weapons/strawberry-milkshake/).
 
-- Fixed vendors not showing items the player could sell
-- Fixed players being able to sell locked or favorited items
-- Fixed the Dark Zone vendor displaying no item names
+Weekly Mission Exotic Manuals and Booklets can now drop its recalibration material ([how recalibration works](/guides/division-resurgence-recalibration-guide/)). On the weak perks, Ubisoft noted players "report underwhelming perks for the weapon" and said it was "looking into how this may be addressed", without changing any stats.
 
----
+## Lone Wolf Challenge
 
-### Strawberry Milkshake: Fixes and an Official "Looking Into It"
+Patch 1.2.1 fixed the reset schedule for the [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/), which runs on a 21-day cycle.
 
-This is the section everyone's been waiting for.
+## Classified Ops Pass
 
-> *"We are aware that many players report underwhelming perks for the weapon and are looking into how this may be addressed."*
-> (Ubisoft, Patch 1.2.1 notes)
+Two store bugs got fixed: paid passes not showing up in-game, and pass levels charging more than the listed price. If you hit either bug, Ubisoft said to use the in-game support button.
 
-That's not a buff announcement. It's an official, in-writing acknowledgement mid-phase, which is still useful: the feedback landed. Our advice at the time: don't spend recalibrations until something actually changes.
+## Disappearing inventory items
 
-Additional Strawberry Milkshake changes in 1.2.1:
+This patch went after a bug that deleted items at random, "generally when the inventory is full", though Ubisoft warned that "other issues may have a similar effect". Two more fixes followed: [one on the server on May 21](/news/inventory-bug-fixed-may-21-2026/) and another in Season 1 Phase 3. If gear still vanishes, use the support button.
 
-- **Anarchy talent description fixed**: per the notes, it wasn't showing the proper effect value. The notes don't list numbers; the in-game tooltip (also in our [exotic database](/database/exotic-weapons/)) reads **2.40% Weapon Damage over 4.50 seconds, up to 50 stacks; death transfers stacks within 12 meters.** The pre-fix tooltip reportedly showed 100% WD / 10s / 25m, numbers that inflated community expectations
-- **Weekly Mission Exotic Manual / Booklet rewards** can now correctly drop Strawberry Milkshake recalibration material: worth stockpiling if you plan to recalibrate it later
+## Text and translations
 
----
+- "Sold Out" got translated in the Specials store.
+- Exotic Weapon Tactical Augmentations Cache translations were fixed in the Dark Zone vendor shop.
+- Special Offers purchases stopped leaving untranslated text behind.
+- The Exclusive SHD Key reward in Special Offers stopped showing "text not found".
 
-### Lone Wolf Challenge
+## Open issues after Patch 1.2.1
 
-- "Fixed the Lone Wolf Challenge reset schedule." These notes don't give the schedule; the Season 1 Phase 2 notes had already fixed it to refresh every 3 weeks.
+Ubisoft closed the notes with five known bugs.
 
----
+| Under investigation in 1.2.1 | What happened later |
+|---|---|
+| "Outpost Annihilation" side mission won't progress | Fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), June 24 |
+| Some purchases don't arrive in-game | Season 1 Phase 3 fixed "some purchase issues" for the pass and store |
+| Tactical Augmentation reward from the Dark Zone quest can't be claimed | [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/), May 29, fixed the shotgun module from "Ringleaders" |
+| Weapon proficiency gets blocked in some cases | [Season 2 Phase 2](/patch-notes/season-2-phase-2/), September 16, fixed Armory levels staying locked ([still stuck?](/guides/division-resurgence-error-codes/#weapon-proficiency-stuck-at-a-level)) |
+| Gamepad support on iOS | Season 2 Phase 2 improved controller navigation ([controller guide](/guides/division-resurgence-controller-guide/)) |
 
-### Classified Ops Pass
+## What came next
 
-- Fixed players who purchased the pass **not receiving their purchase**
-- Fixed pass level upgrades **costing more than the listed in-game price**
+[Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) arrived June 24 with the Scorpio exotic shotgun, the Freemen Apparel Set and a new Classified Ops Pass.
 
-If you were hit by either of these bugs, Ubisoft says to contact support via the **in-game support button**. Have your transaction ID ready; support will likely ask for it.
+## Sources
 
----
-
-### Inventory Items Disappearing
-
-- Fixed the bug where items would randomly disappear when inventory was full
-
-Ubisoft's caveat: "While this should be fixed for most players, other issues may have a similar effect." Their recommendation: if it happens again, contact customer support through the in-game support button. Our recommendation: screenshot your inventory before and after every patch until this is fully stable.
-
-Items lost before this patch are being handled case by case through support tickets. Community reports put some pre-1.2.1 support offers as low as 300 credits for lost god-rolls, so the 500K/750 Phoenix Credits blanket payout today is a clear step up.
-
----
-
-### Localization Fixes
-
-Not glamorous, but real, especially for non-English players who have been staring at mystery text since Phase 2:
-
-- "Sold Out" now translates correctly in the Specials store
-- Exotic Weapon Tactical Augmentations Cache now has correct translations in the Dark Zone vendor
-- Fixed untranslated text appearing after purchasing deals in non-English languages
-- Fixed "Text not found" placeholder showing for the Exclusive SHD Key reward
-
----
-
-### Known Issues: Still Not Fixed
-
-Ubisoft explicitly acknowledges the following are **not resolved** in this patch. This list is in the official patch notes, unusually transparently:
-
-- Gamepad support issues on iOS
-- **"Outpost Annihilation"** side mission not progressing (reportedly broken since beta), still listed as under investigation
-- Some purchases still not being received in-game: contact support with a transaction ID
-- Tactical Augmentation reward from the Dark Zone quest cannot be claimed
-- Weapon proficiency blocked in some cases (a community workaround for iOS: logging into the PC client once reportedly clears it)
-
----
-
-### What This Patch Doesn't Include
-
-To be clear: **Patch 1.2.1 is not a content patch.** There are no new missions, no new exotics and no balance changes at all (the Strawberry Milkshake line is a "looking into it", not a number change). The next content milestone is **Phase 3 in June 2026**, which brings the Scorpio exotic, the Freemen apparel set, and a refreshed Classified Ops Pass.
-
-We'll have full coverage of Phase 3 the moment it drops.
-
-## Player Impact
-
-Patch 1.2.1 is the trust patch. The 500K Basic Credits and 750 Phoenix Credits compensation acknowledges that Phase 2’s launch was rough, and the transparency of listing known-but-unfixed issues in the official notes is unusual for a live-service studio. Most devs bury those acknowledgments. Ubisoft put them in bold.
-
-For build-focused players, the key takeaway is: **do not invest recalibration materials into the Strawberry Milkshake yet.** Ubisoft's "looking into it" is in writing, but it isn't a promise of new numbers. Farm the Weekly Mission Exotic Manuals now so you're ready to recalibrate if and when the weapon changes.
-
-The inventory fix is the critical one. If you lost items before this patch, your path is a [support ticket](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/) with screenshots. If you're still experiencing connection issues, check the [error codes guide](/guides/division-resurgence-error-codes/) for the full troubleshooting stack. And if you're wondering what the [Phase 3 Scorpio exotic](/news/season-1-2-3-roadmap/) will bring, we'll have coverage the day it launches.
+- [Ubisoft Help Center: Patch Note, 1.2.1 Update (May 20, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2513-patch-note---1-2-1-update-20-may-2026/)
+- [Ubisoft Help Center: Patch Note, 1.1.2.2 Update (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/)
+- [Ubisoft Help Center: Patch Note, Season 1 Phase 3 (June 24, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/)
+- [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes) (the Milkshake's debuff on heal)
+- [Ubisoft Help Center: Patch Note, Season 2 Phase 2 (September 16, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)

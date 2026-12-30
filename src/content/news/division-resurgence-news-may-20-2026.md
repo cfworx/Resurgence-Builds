@@ -153,7 +153,7 @@ The Phase 2 free exotic LMG is the dominant conversation in the community right 
 ### What's Confirmed (Official Sources)
 
 - Free reward on the Classified Ops Pass 1.2 track.
-- **Anarchy** talent: the description was wrong before 1.2.1 and is now fixed. The patch notes don't print the numbers, but the corrected in-game tooltip reads: **hits inflict a debuff dealing 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks; enemies dying with the debuff transfer all stacks to a nearby enemy within 12 meters.** The pre-fix tooltip reportedly showed 100% WD / 10 seconds / 25 meters, which would explain why early build guides had wildly wrong expectations.
+- **Anarchy** talent: the description was wrong before 1.2.1 and is now fixed. The patch notes don't print the numbers, but the corrected in-game tooltip reads: **hits inflict a debuff dealing 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks; enemies dying with the debuff transfer all stacks to a nearby enemy within 12 meters.**
 - Tactical Augmentation Module sold at the Dark Zone Vendor.
 - Ubisoft is "looking into" the underwhelming perks. That part is in writing, in the official patch notes. The word "buff" is not.
 
@@ -243,7 +243,7 @@ Keep these bookmarked. If something drops, it drops here first:
 
 ## Bottom Line
 
-Patch 1.2.1 is Ubisoft's "we hear you" patch. The 500K Basic Credits and 750 Phoenix Credits compensation is the largest blanket payout we've seen from them so far, and the list of acknowledged-but-not-yet-fixed issues at the bottom of the patch notes is unusually honest by live-service standards. Most studios bury those acknowledgments. Ubisoft put them in writing.
+Patch 1.2.1 is Ubisoft's "we hear you" patch. Every player gets 500K Basic Credits and 750 Phoenix Credits, and the notes finish by listing the five known issues Ubisoft is still working on.
 
 The Strawberry Milkshake acknowledgment is the most important signal in this patch. Ubisoft is willing to revisit a flagship Pass exotic **mid-phase** rather than waiting until Phase 3 quietly makes it irrelevant. That's a good precedent.
 
