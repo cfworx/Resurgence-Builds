@@ -81,12 +81,11 @@ So the 11th Supply Run of the day is charity work. Count to 10, then go do somet
 
 ## The World Event daily quest
 
-Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked daily quest rewards, and **World Event quests reward Upgrade Materials**. The quest names one world event to clear, and every daily also pays 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/):
+Ubisoft's [Season 2 Phase 2 notes](/patch-notes/season-2-phase-2/) reworked daily quests so **World Event dailies pay Upgrade Materials**. Every daily also adds 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/) alongside the XP.
 
-- On hossAIN's level 22 agent (December 5): "Arms Deal Disruption", complete 1 event, for **7,620 XP, 1,820 SXP, 240 Pass XP and 15 Phoenix Credits**, plus a rewards item.
-- On AgentHuntzman's level 24 agent (December): one **Outpost Restoration** for **8,055 XP, 1,820 SXP, 240 Pass XP and 15 Phoenix Credits**, plus a rewards item.
-- On Afflicted Gamer's Daily Quests screen (December 1): an Arms Deal Disruption daily worth **20,381 XP, 3,640 SXP, 240 Pass XP and 15 Phoenix Credits**, the same as the other dailies that day.
-- On PYM GameCat's level 40 tab in the week of December 6: three world event dailies at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all four at the same 20,381 XP, 3,640 SXP, 240 Pass XP and 15 Phoenix Credits. [Another day](https://youtu.be/tG69ELqvxpA?t=730) PYM GameCat rolled Supply Run, Outpost Restoration and Arms Deal Disruption for the same payout.
+XP scales with your level while Pass XP and Phoenix Credits stay flat. On December 5, hossAIN's level 22 agent had an "Arms Deal Disruption" daily (1 event) for **7,620 XP, 1,820 SXP, 240 Pass XP and 15 Phoenix Credits** plus a rewards item; in December, AgentHuntzman's level 24 agent rolled **Outpost Restoration** for **8,055 XP, 1,820 SXP, 240 Pass XP and 15 Phoenix Credits** plus a rewards item.
+
+At level 40, every daily pays **20,381 XP, 3,640 SXP, 240 Pass XP and 15 Phoenix Credits**. Afflicted Gamer saw that rate on a December 1 Arms Deal Disruption alongside the other dailies, and in the week of December 6 PYM GameCat's tab rolled three at once (**Supply Run, Arms Deal Disruption and Hostage Rescue**, one event each) beside a Hostile Nest, all paying the same. [Another day](https://youtu.be/tG69ELqvxpA?t=730), PYM GameCat got Supply Run, Outpost Restoration and Arms Deal Disruption for the same payout.
 
 Our [endgame tips](/guides/division-resurgence-endgame-tips/#your-daily-routine) put this quest in a full daily routine, and you can reroll a daily you don't want: hossAIN's and Afflicted Gamer's screens showed 5 free refreshes a day, and on PYM GameCat's tab each reroll button read **5,000 Basic Credits**.
 

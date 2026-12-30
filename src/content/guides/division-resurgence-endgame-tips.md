@@ -20,7 +20,7 @@ faqs:
   - question: "What should I do after reaching level 40 in Division Resurgence?"
     answer: "Run your daily quests every day (since Season 2 Phase 2, Weapon Kill and Main Mission dailies have a chance of Tier 2 loot at level 40), save your purple upgrade materials for gear worth keeping, level weapon proficiency and SHD level, and keep a craft running. Then accept that endgame is the part where your gear is never quite good enough."
   - question: "How do I get Tier 2 gear in Division Resurgence?"
-    answer: "Ubisoft's Season 2 Phase 2 notes say Weapon Kill dailies reward weapons of the quest's type and Main Mission dailies reward random weapons and gear, both with a chance of T2 at level 40. Since Winter Blossom, each Field Proficiency Cache holds two yellow T1 pieces with a chance of T2, too. TikTokAndy farms T2 guns from Elite missions, and GGReborn's solo Legendary clear of Liberty and Justice for All paid five T2 pieces. Chance is the operative word. RNG did not get the memo about your schedule."
+    answer: "At level 40, Tier 2 gear drops from Legendary and Elite missions, daily quests and Field Proficiency Caches. TikTokAndy farms Elite missions for T2 guns, and GGReborn's solo Legendary clear of Liberty and Justice for All dropped five T2 pieces. Ubisoft's Season 2 Phase 2 notes also give Weapon Kill dailies (matching that weapon type) and Main Mission dailies (random weapons and gear) a chance at T2, and Winter Blossom added two yellow T1 pieces with a chance of T2 to every Field Proficiency Cache."
   - question: "Is there still a daily XP cap in Division Resurgence?"
     answer: "No. Season 2 Phase 2 (September 16, 2026) removed it 'to support longer progression sessions.' Your 2 a.m. self is thrilled. Your 7 a.m. self has notes."
   - question: "What is SHD level in Division Resurgence?"
@@ -37,9 +37,9 @@ You hit **level 40**. Congratulations: that's the **Legendary Agent** achievemen
 2. **Stop upgrading everything.** Save purple upgrade materials for gear and mods you'll keep.
 3. **Level the side systems:** weapon proficiency, SHD level, maybe a second specialization.
 4. **Keep the crafting bench busy:** 15 hours base since Season 2 Phase 1.
-5. **Farm with a plan:** mods from Hostile Nests, skill mods from the Dark Zone, exotics from the Dark Zone vendor, a pass, the Encrypted Store or Exotic Sealed Caches.
+5. **Farm with a plan.** Grab mods from Hostile Nests, skill mods from the Dark Zone, and exotics from the Dark Zone vendor, a pass, the Encrypted Store or Exotic Sealed Caches.
 
-Not at 40 yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/) covers the road there, and our [stats guide](/guides/division-resurgence-stats-explained/) explains the numbers you'll be optimizing once you arrive. Most of the creator advice here comes from Oldfartsgaming's "7 Things I Wish I Knew Before Endgame" (October 11, embedded above) and GGReborn's video on the seven mistakes he made (September 29).
+If you haven't hit 40 yet, start with our [beginner guide](/guides/division-resurgence-beginner-guide/), and check our [stats guide](/guides/division-resurgence-stats-explained/) when you're ready to dig into your numbers. Most of the creator advice below comes from Oldfartsgaming's "7 Things I Wish I Knew Before Endgame" (October 11, embedded above) and GGReborn's September 29 video on the seven mistakes he made.
 
 ## What changes at level 40, officially
 
@@ -47,18 +47,18 @@ Not at 40 yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/)
 - **Tier 2 chances on dailies:** Weapon Kill quests reward weapons matching the quest's weapon type, and Main Mission quests reward random weapons and gear, both "with chances of T2 at level 40" (Season 2 Phase 2).
 - **No daily XP cap:** Phase 2 removed it "to support longer progression sessions."
 
-One more, in the game's own words. The Field Proficiency Caches item reads: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them waiting.
+Once you cap out, extra XP rolls into Field Proficiency Caches. The item description spells it out: "After you reach the max character level, gained Character XP will be converted into Field Proficiency. Increasing Field Proficiency can earn you Field Proficiency Caches that grant random equipment, mods, and materials as rewards." [GGReborn's inventory](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) had 205 of them stacked up.
 
-Since Winter Blossom ([patch notes](/patch-notes/winter-blossom-update/)) a cache gives 2 yellow Equipment T1 with a chance of T2, 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. RogueMadras opened [twelve on screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s): each held exactly that, none of the 24 pieces was T2, and all twelve skill mods were for the specialization RogueMadras was wearing. So switch to the one that needs skill mods before you open yours.
+Per the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/), each cache now drops 2 yellow Equipment T1 pieces (with a chance of T2), 2 yellow Equipment Mods, 1 yellow Skill Mod and random upgrade resources. When RogueMadras opened [twelve on screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s), every cache matched that list, none of the 24 equipment pieces rolled T2, and all twelve skill mods matched whichever specialization was equipped. Switch to whichever spec needs skill mods before you open yours.
 
-They come quickly now that the daily XP cap is gone. One cache takes 187,156 Field Proficiency:
+Without a daily XP cap, caches pile up fast. Each bar takes 187,156 Field Proficiency:
 
 | What you run | Field Proficiency | Runs for one cache |
 |---|---|---|
-| A Legendary mission | 68,417 ([GGReborn](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s)) to 68,827 ([Milton Marcelo](https://youtu.be/FxK_uikHUqs?t=1135)) | 2.7 |
-| A Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) run with three modifiers | 58,389 ([PYM GameCat](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=440s)) to 58,719 ([GGReborn](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s)) | 3.2 |
-| A Heroic Hostile Nest | 30,724 ([PYM GameCat](https://www.youtube.com/watch?v=1yP9iVtBFP8&t=122s)) and 31,014 ([a duo](https://www.youtube.com/watch?v=oQcXtZj08OM&t=617s)) | 6 |
-| A Legendary mission with "XP bonus expired" on the end screen | 13,693 and 13,703 (TeckDeckV2, [11:59](https://youtu.be/7Arpy1n2vTI?t=721) and [07:34](https://youtu.be/7cGGTiC-2eo?t=459)) | 13.7 |
+| Legendary mission | 68,417 ([GGReborn](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s)) to 68,827 ([Milton Marcelo](https://youtu.be/FxK_uikHUqs?t=1135)) | 2.7 |
+| Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) (three modifiers) | 58,389 ([PYM GameCat](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=440s)) to 58,719 ([GGReborn](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s)) | 3.2 |
+| Heroic Hostile Nest | 30,724 ([PYM GameCat](https://www.youtube.com/watch?v=1yP9iVtBFP8&t=122s)) and 31,014 ([a duo](https://www.youtube.com/watch?v=oQcXtZj08OM&t=617s)) | 6 |
+| Legendary mission ("XP bonus expired") | 13,693 and 13,703 (TeckDeckV2, [11:59](https://youtu.be/7Arpy1n2vTI?t=721) and [07:34](https://youtu.be/7cGGTiC-2eo?t=459)) | 13.7 |
 
 ## Your daily routine
 
@@ -70,7 +70,7 @@ They come quickly now that the daily XP cap is gone. One cache takes 187,156 Fie
 | Hostile Nest | Weapon and Gear Mods | The mod farm ([our guide](/guides/how-to-farm-purple-gold-mods/)) |
 | World Event | Upgrade Materials | Fuel for upgrading keepers |
 
-What each daily paid on a level 40 account in the week of December 6: **20,381 XP, 3,640 SXP, 240 Pass XP and 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/)** plus a rewards box, the same on all four that day (complete Wall Street Woes, complete Precious Cargo, evacuate from the Dark Zone by helicopter, complete a Hostile Nest, each on any difficulty). PYM GameCat's four later that week paid the same for a Supply Run, an Arms Deal Disruption, a Hostage Rescue and a Hostile Nest, and each card had a reroll button marked 5,000 Basic Credits.
+On a level 40 account in the week of December 6, every daily paid **20,381 XP, 3,640 SXP, 240 Pass XP and 15 [Phoenix Credits](/guides/division-resurgence-phoenix-credits-guide/)** plus a rewards box, whether the task was Wall Street Woes, Precious Cargo, a Dark Zone helicopter extraction or a Hostile Nest (all on any difficulty). PYM GameCat saw the same payout later that week across a Supply Run, an Arms Deal Disruption, a Hostage Rescue and a Hostile Nest, with a 5,000 Basic Credits reroll button on each card.
 
 Since Winter Blossom there's a sixth stop: two **Main Mission Playlist** runs a day, for the two daily chests (25 Encrypted Data and 12,000 credits each, among other things) and targeted gear. How it works is in our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/), and what to spend the Encrypted Data on is in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/).
 
@@ -107,7 +107,7 @@ From Ubisoft's patch notes:
 
 PYM GameCat cleared Gearhead solo on Normal in 2:25. In his December runs, each regular kill paid 2,000 Basic Credits and 1,080 Specialization XP on the spot, and most of his end screens added three level 40 items, a green OS Protocol, Algorithm Data and materials. He has soloed all three Hard Main Targets too: Teardown in 1:48, Ziegler in 2:07 and Stone Cold in 3:56, for 4,000 Basic Credits on each kill. The gold is at the end of the week: four recorded Main Target claims paid four different gold OS Protocols (Explosive Round, Surgical Engineering, Explosive Charge and Happy Survival).
 
-Creator layer: Oldfartsgaming buys the vendor's weekly upgrade materials every week, both purple items included, plus the maximum of everything else, even the green stuff. He says you'll need all of it. And the Weekly Bounty looks better than it did in April, when AgentHuntzman described a chance of gold: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol**, so that's one a week. He calls it a really good change. Died Again Gaming's SHD Keys chase the same thing: back in July he recommended spending Exclusive SHD Keys only on the OS Protocol Sealed Cache, calling it one of the few routes to a gold outside the Weekly Bounty's Key Rewards.
+Oldfartsgaming buys out the vendor's weekly upgrade materials every reset, from the purple items down to the green ones, because you'll burn through all of them. Weekly Bounties are also more generous than they were back in April when AgentHuntzman called gold a chance: Died Again Gaming says the fourth boss's Key Rewards now guarantee a **gold OS Protocol** every week. Back in July, he also recommended saving Exclusive SHD Keys strictly for the OS Protocol Sealed Cache, since it was one of the few other ways to pull a gold.
 
 ## Rule 1: stop upgrading everything
 
@@ -157,7 +157,7 @@ Oldfartsgaming says upgrading a decent OS Protocol that fits his build as far as
 - **AgentHuntzman's counterpoint:** switching your *main* every few days is, in his words, one of the biggest progression traps, because your farming priorities, gear requirements and stat needs change each time, and he has more wasted recalibrations than he can count. Level a second specialization on the side if you like, but commit your materials to one.
 - **Official:** Ubisoft's August 5 PC launch press release describes "the flexibility to switch roles at any time." Our [specialization guide](/guides/which-specialization-to-pick/) covers what each one does.
 
-Oldfartsgaming also needed a while to understand how the specialization's skill stacks work together, and says that putting points into the skills that feed them made a big difference. Read your skill tree tooltips slowly; future you will thank you.
+Oldfartsgaming also notes it took him a while to see how his specialization's skill stacks feed each other, and investing in the nodes that fuel them made a big difference. It's worth reading your skill tree tooltips closely before you spend points.
 
 ## Rule 4: don't ignore clan credits
 
@@ -183,16 +183,16 @@ GGReborn's list closes with the one we'd tattoo on every fresh level 40: ask you
 
 | You need | Where Ubisoft says it comes from |
 |---|---|
-| One weapon type or gear slot | Targeted Loot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/): pick the type before you start |
-| Weapon and gear mods | Hostile Nests, Hostile Nest dailies and Field Proficiency Caches (2 yellow ones each) |
-| Skill mods | Dark Zone dailies and Field Proficiency Caches (1 yellow one each) |
-| Tier 2 weapons and gear | Weapon Kill and Main Mission dailies at level 40, and Field Proficiency Caches (a chance each time) |
+| One weapon type or gear slot | Targeted Loot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/): pick the slot or weapon class before you start |
+| Weapon and gear mods | Hostile Nests, Hostile Nest dailies and Field Proficiency Caches (2 yellow mods each) |
+| Skill mods | Dark Zone dailies and Field Proficiency Caches (1 yellow mod each) |
+| Tier 2 weapons and gear | Weapon Kill and Main Mission dailies at level 40, plus Field Proficiency Caches (a chance in each) |
 | Upgrade materials | World Event dailies |
-| Exotic mods | Classified Ops Pass, Weekly Quest, Elite Mission Challenge chest, the DZ vendor (a crate per exotic, plus the 500-credit Random Exotic Mod Cache) and, since Winter Blossom, Dark Zone bosses, landmarks and Contaminated Loot boxes |
-| Exotics from earlier seasons | Every old Classified Ops Pass is back since December 1, 2026 with no timers (Ops 1 to Ops 5 for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback; store Pass XP and choose which pass gets it), plus the Dark Zone vendor (Warlord and Scorpio, 15,000 DZ Credits), the Encrypted Store's Exotic Weapon Cache (a guaranteed exotic for 1,200 Encrypted Data) and [Exotic Sealed Caches](/guides/exotic-sealed-caches/) (the confirmed route for Lady Death, who isn't on a pass) |
+| Exotic mods | Classified Ops Pass, Weekly Quest, Elite Mission Challenge chest, the DZ vendor (one crate per exotic plus the 500-credit Random Exotic Mod Cache) and, since Winter Blossom, Dark Zone bosses, landmarks and Contaminated Loot boxes |
+| Exotics from earlier seasons | Every past Classified Ops Pass returned on December 1, 2026 with no timer (Ops 1 to Ops 5 for Warlord, Strawberry Milkshake, Scorpio, The Bighorn and Diamondback; bank Pass XP and put it into whichever pass you want), the Dark Zone vendor (Warlord and Scorpio, 15,000 DZ Credits), the Encrypted Store's Exotic Weapon Cache (a guaranteed exotic for 1,200 Encrypted Data) and [Exotic Sealed Caches](/guides/exotic-sealed-caches/) (the confirmed route for Lady Death, which isn't on a pass) |
 | SHD Keys | Weekly Rewards and Season 2 Phase 2 event rewards |
 
-One creator addition each: TikTokAndy says Elite missions are where he farms T2 guns, and AgentHuntzman runs a Heroic nest again right after he finishes it. How to target one slot, and what Legendary runs paid in T2, is in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
+From creators: TikTokAndy farms Elite missions for T2 guns, and AgentHuntzman re-runs a Heroic nest right after clearing it. For Targeted Loot tips and what Legendary runs paid in T2, see our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
 
 Not sure where something comes from? Highlight it and tap **Find**. Died Again Gaming uses it for everything from specialization upgrade materials to Enhancement Kits. Treat it as a lead, not gospel: Ubisoft fixed some incorrect Find entries in [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/).
 
@@ -216,7 +216,7 @@ It's also a mission the [Main Mission Playlist](/guides/division-resurgence-main
 
 ### Precious Cargo (Legendary)
 
-In October TikTokAndy called Precious Cargo the final mission in the game and, from his experience, the one that pays out the most gear, a lot of it T2. His solo Legendary run went up on October 6:
+Back in October, TikTokAndy called Precious Cargo the final mission in the game and his best source for raw gear volume, including plenty of T2. Notes from his October 6 solo Legendary run:
 
 - **Snipers first, then the Grenadier.**
 - **Save Tactical Link for the second wave,** which comes out of the door on your left.
@@ -227,11 +227,11 @@ For the finale his two videos disagree: solo with a shotgun he fights from a noo
 
 The mission card in the Elite Mission Challenge list says what you're walking into: **Recommended Power Score 19.2k**, three damage type icons (Blast, Piercing and Shredding) and two instance features. **No Respawn** means you can't respawn during the instance, and only allies can revive you when you're downed. **Multi-Armored Enemy** means every battle has enemies with 3 different armor types, so bring more than one damage type. The team check on the same screen flags a missing Piercing damage dealer, tank or healer, and a team of fewer than 4 (that's from [Smakt's two-player run](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5177s), at 28.9k). A solo player also gets a warning that the team has only one DPS specialization.
 
-[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (nobody downed) shows the steps by name, and a [duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=648s) that starts from the door adds the first. The mission has ten. It opens with **(1/10) Find an access to the Freemen ship**, where you meet up with Kevin, and most of the rest are headed "Rescue Gabrielle Liu": clear the Freemen reinforcements, open the hostages' cells, activate an ECHO, reach the bridge, survive a Freemen ambush ("Defend Kevin"), take the elevator, then **(9/10) Hold the Freemen off** against four named bosses. When the last one drops the game calls "Mission Completed" right away, while step 10, extracting Sean O'Neill's blood samples, still says to leave the Freemen Headquarters. TikTokAndy's tip holds.
+[GGReborn's two-player Legendary run](https://www.youtube.com/watch?v=niOtrLdkPrI) with a Vanguard teammate (nobody downed) lists the objectives by name, and a [duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=648s) starting at the door adds the opening step. There are ten steps in all, starting with **(1/10) Find an access to the Freemen ship**, where you meet Kevin. Most of the middle falls under "Rescue Gabrielle Liu": clear Freemen reinforcements, open the hostage cells, activate an ECHO, push to the bridge, survive the ambush ("Defend Kevin") and ride the elevator up to **(9/10) Hold the Freemen off** against four named bosses. The instant the last boss drops, "Mission Completed" triggers even though step 10 (extracting Sean O'Neill's blood samples) still tells you to leave the Freemen Headquarters, confirming TikTokAndy's tip.
 
 ![The objective tracker in The Division Resurgence's Precious Cargo mission on Legendary: (9/10) Hold the Freemen off, with Arthur "Exit Guy" King's bar in blue over green, Bert "RC" Lindstrom's in green, and Kyrone "Sawbones" Small's and Keith "Flashbulb" Donner's in blue](/images/guides/division-resurgence-precious-cargo-four-bosses-armor-colors.webp "The finale's four bosses in a solo run. Frame from GGReborn's video.")
 
-**The bosses' armor depends on the run.** Four runs since Winter Blossom, by [bar color](/guides/damage-types-color-bar-weakness-guide/):
+Boss armor weaknesses shift between solo and group runs. Across four post-Winter Blossom clears (read by [bar color](/guides/damage-types-color-bar-weakness-guide/)):
 
 | Boss | Solo (three runs) | Four players (one run) |
 |---|---|---|
@@ -240,9 +240,9 @@ The mission card in the Elite Mission Challenge list says what you're walking in
 | Kyrone "Sawbones" Small | Piercing | Shredding |
 | Keith "Flashbulb" Donner | Piercing | Shredding |
 
-GGReborn's pair, from before the update, had the same types as the four players. So bring Piercing and Shredding when you go alone, and add Blast for Bert when you don't. The solo bars are from [GGReborn's Vanguard](https://www.youtube.com/watch?v=LbojDDQFdWg&t=490s), [PYM GameCat](https://youtu.be/9BTq0ACwC3k?t=890) and [GGReborn's Tactical Pharma](https://www.youtube.com/watch?v=FCOU0EokDXA&t=835s), the squad's from [Hooligan Game Channel](https://www.youtube.com/watch?v=bTFSnWw4K9A&t=730s).
+GGReborn's pre-update duo matched the four-player column. Bring Piercing and Shredding if you're going solo, and pack Blast for Bert if you're bringing teammates. The solo reads come from [GGReborn's Vanguard](https://www.youtube.com/watch?v=LbojDDQFdWg&t=490s), [PYM GameCat](https://youtu.be/9BTq0ACwC3k?t=890) and [GGReborn's Tactical Pharma](https://www.youtube.com/watch?v=FCOU0EokDXA&t=835s), and the four-player read comes from [Hooligan Game Channel](https://www.youtube.com/watch?v=bTFSnWw4K9A&t=730s).
 
-**Kill order.** Alone, GGReborn's Vanguard and PYM GameCat both dropped Bert first and Keith second. PYM GameCat fought from the doorway of the metal cabin ([15:00](https://youtu.be/9BTq0ACwC3k?t=900)). GGReborn's pair took Keith down first, then Bert, Arthur and Kyrone last. The scoreboard shows the split: the Vanguard dealt 253.38M damage and took 709.56K, while GGReborn's Aegis dealt 26.68M and took 4.39M, six times as much.
+Solo, both GGReborn's Vanguard and PYM GameCat killed Bert first and Keith second, with PYM GameCat holding the metal cabin doorway ([15:00](https://youtu.be/9BTq0ACwC3k?t=900)). GGReborn's duo took Keith first, then Bert, Arthur and Kyrone, and the scoreboard shows who took the hits: the Vanguard put out 253.38M damage while taking 709.56K, and GGReborn's Aegis dealt 26.68M while soaking 4.39M, six times as much.
 
 | Run | Difficulty and team | Time |
 |---|---|---|
@@ -340,7 +340,7 @@ Chloë Aguilar needs to get into the Freemen's broadcast mainframe, and you clea
 | [PYM GameCat, Main Mission Playlist](https://youtu.be/gr1YRMvvUlI?t=460) | Heroic, solo | 07:33 |
 | [A duo's December stream](https://www.youtube.com/watch?v=oQcXtZj08OM&t=2888s) | Challenging, two players | 11:57 |
 
-PYM GameCat's two solo runs use this [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/). TeckDeckV2's 07:34 dealt 223.69M damage without a death. A Legendary clear pays 300 Pass XP (Milton Marcelo's end screen), the duo's Challenging run 210. The gear each Legendary run paid is in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#what-legendary-runs-paid).
+PYM GameCat ran both solo clears on this [Tactical Pharma build](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/), while TeckDeckV2's 07:34 clear put up 223.69M damage without a death. Legendary clears pay 300 Pass XP on Milton Marcelo's end screen, compared to 210 on the duo's Challenging run. Full gear drops for each Legendary clear are in the [gear farming guide](/guides/division-resurgence-gear-farming-guide/#what-legendary-runs-paid).
 
 ### Lone Wolf Challenge
 

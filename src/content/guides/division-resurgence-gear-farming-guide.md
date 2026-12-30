@@ -18,7 +18,7 @@ videoUploadDate: "2026-06-03T03:36:01-07:00"
 videoDuration: "PT14M46S"
 faqs:
   - question: "Where do you farm Tier 2 gear in Division Resurgence?"
-    answer: "At level 40, in a few places. Legendary missions pay the most on record: 13 of 19 end screens in players' videos showed five T2 items or more. The Main Mission Playlist on Heroic lists one T2 key reward with two modifiers and two with three, and the Elite Mission Challenge pays two T2 pieces for your second Legendary clear of the week. Ubisoft's notes also give a chance of T2 to Weapon Kill and Main Mission daily quests (Season 2 Phase 2) and to the Field Proficiency Cache (Winter Blossom). In the Dark Zone, AgentHuntzman calls the Heroic landmarks rare for T2 but rates the Heroic enemy leader's cache as the best spot there. RNG keeps its own schedule."
+    answer: "Legendary missions pay the most Tier 2 gear once you hit level 40, with 13 of 19 recorded player end screens dropping five T2 pieces or more. You also get two T2 pieces from the Elite Mission Challenge's second weekly Legendary clear, and Heroic Main Mission Playlist runs list one T2 key reward with two modifiers and two with three. Beyond those, Ubisoft's patch notes give a T2 chance to Weapon Kill and Main Mission dailies (Season 2 Phase 2) and to Field Proficiency Caches (Winter Blossom). In the Dark Zone, AgentHuntzman says Heroic landmarks rarely drop T2 and points to the Heroic enemy leader's cache instead."
   - question: "Which gear sets drop on T0, T1 and T2 gear in Division Resurgence?"
     answer: "Per the in-game Armory (checked October 28, 2026), T0 pieces roll two sets each, T1 three and T2 four. Eight sets roll from T0 up: Fury Strike, Quick Draw, Phalanx Attack, Jackpot, Long-term Effect, Boom-Shakalaka, Captain Cow and Fearless Warrior. Four roll from T1 up: One Shot One Kill, Dr. Medic, Mechanical Expert and Self-Propelled Shield. Four only roll on T2: Gunny Johnny, Mechanical Enemy, Fire Cycle and Healing Elites."
   - question: "Can you upgrade a T1 weapon to T2 in Division Resurgence?"
@@ -26,21 +26,21 @@ faqs:
   - question: "When do you start getting Tier 1 gear?"
     answer: "Around Challenging difficulty, according to AgentHuntzman, who guesses that's somewhere near level 30 to 36, and more often once you can run Heroic missions. Story missions mostly hand out T0. Oldfartsgaming says upgrading to item level 40 is cheap; save the purple materials for pieces you'll keep."
   - question: "Which mission drops which gear in Division Resurgence?"
-    answer: "No Main Mission should favor a slot anymore. The Winter Blossom update (December 1, 2026) removed a bias that made some Main Missions more likely to drop certain loot types, so older lists, AgentHuntzman's June one included, are out of date. To aim for one weapon class or gear piece, set it as Targeted Loot in the Main Mission Playlist: the game then raises its chance when you loot."
+    answer: "None of them do anymore. The December 1, 2026 Winter Blossom update removed the loot bias that tied specific Main Missions to certain slots, so older cheat sheets like AgentHuntzman's June list are out of date. If you want a specific weapon class or gear piece, pick one as Targeted Loot in the Main Mission Playlist to bump your odds when you loot."
   - question: "How much Power Score do you need for Elite missions?"
     answer: "AgentHuntzman was working from a recommended 19.2k in June. The game's own tooltip says activities are very hard below the recommended score, play at the expected difficulty above it, and get much easier when you're far above it. You can go in under it, he says, if your stats are close to perfect. Your Power Score will tell you you're ready long before your build agrees."
   - question: "Should I upgrade gear before level 40?"
     answer: "Creators split on this. Oldfartsgaming (October) says the materials to take items to level 40 are plentiful, so upgrade freely to 40, then save the hard-to-find purple materials for keepers going from 40 to 50. AgentHuntzman, who ran out of resources in the pre-launch beta, said in April that he upgrades a set once, when it gives him the bonus he needs. Either way, items only go up to 10 levels above your own level, he says."
 ---
 
-You hit level 40, your gear is a patchwork quilt of blues and yellows, and the game says "go farm." (Not there yet? Our [beginner guide](/guides/division-resurgence-beginner-guide/) gets you to 40 first.) Farm what, where, and for how long?
+You hit level 40 in a patchwork of blues and yellows, and the game turns you loose to farm. If you're not 40 yet, our [beginner guide](/guides/division-resurgence-beginner-guide/) gets you there first.
 
 **The short version:**
 
 1. **T0** is story gear. Wear it, don't love it.
 2. **T1** starts showing up around Challenging and becomes the farm on Heroic. Build your set on T1 first.
-3. **Aim with Targeted Loot.** Since Winter Blossom you pick one weapon class or gear piece in the Main Mission Playlist. No single mission favors a slot anymore.
-4. **T2** is the endgame tier. Legendary missions pay the most of it, then come the Playlist on Heroic with two or three modifiers, the two weekly Elite Mission Challenge chests, your level 40 dailies, and the Dark Zone on a good day.
+3. **Use Targeted Loot.** Winter Blossom dropped the old mission-by-slot leans, so you pick one weapon class or gear piece in the Main Mission Playlist instead.
+4. **T2** is the endgame grind. Legendary missions drop the most of it, backed up by Heroic Playlist runs with two or three modifiers, the two weekly Elite Mission Challenge chests, level 40 dailies and the Dark Zone when your luck holds.
 5. **Upgrade keepers only.** Level 40 to 50 costs purple materials, which Oldfartsgaming found hard to come by.
 6. **Mods are Power Score you're leaving on the table.** Run Heroic Hostile Nests, then run them again.
 
@@ -60,7 +60,7 @@ Don't judge any of it by the number on the item. A T1 piece from the right set w
 
 ### Which Gear Sets Each Tier Can Roll
 
-The tier also decides which gear sets you can find. The in-game Armory lists them for every piece: two sets on a T0 piece, three on T1 and four on T2.
+Tier also controls which gear sets can roll. Every slot in the in-game Armory shows two possible sets on T0, three on T1 and four on T2.
 
 - **From T0 up (8 sets):** Fury Strike, Quick Draw, Phalanx Attack, Jackpot, Long-term Effect, Boom-Shakalaka, Captain Cow and Fearless Warrior.
 - **From T1 up (4):** One Shot One Kill, Dr. Medic, Mechanical Expert and Self-Propelled Shield.
@@ -70,14 +70,13 @@ So if your build is written around a T2-only set, you'll need a bridge while you
 
 ---
 
-## Where to Farm T1: Pick the Slot, Not the Mission
+## Where to Farm T1 Gear
 
-There is no best mission for masks or backpacks anymore. The [Winter Blossom update](/patch-notes/winter-blossom-update/) (December 1, 2026) "removed a bias that made some Main Missions more likely to drop certain loot types", so lists that tie a mission to a gear slot are out of date, the one in AgentHuntzman's June video included.
+There's no best mission for masks or backpacks anymore. The December 1, 2026 [Winter Blossom update](/patch-notes/winter-blossom-update/) "removed a bias that made some Main Missions more likely to drop certain loot types", which retired old slot-by-mission tables like the one in AgentHuntzman's June video.
 
-To aim now, use **Targeted Loot** in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/). You pick one weapon class or gear piece before the run, and the game raises its chance when you loot. Eight solo Heroic runs with three modifiers each paid 3 to 11 T1 pieces, plus one to three T2 pieces.
+Use **Targeted Loot** in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) instead. You pick one weapon class or gear piece before you queue, and the game bumps its drop odds during the run. Across eight solo Heroic clears with three modifiers on, players pulled 3 to 11 T1 pieces a run along with one to three T2 pieces.
 
-- **Start with the backpack and the body armor.** In AgentHuntzman's opinion they matter most early. They're the two gear slots that come with a talent.
-- **A plain Heroic replay still pays.** Ubisoft increased the weapon and gear rewards for replaying Main Missions in Season 2 Phase 2. TikTokAndy says Chinatown Rescue pays Superior Fabric, random T1 gear and the weapon components that take weapons to level 50. He soloed it with his [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
+If you're starting from scratch, AgentHuntzman recommends targeting your backpack and body armor first, since those are the only two slots that roll a talent. Plain Heroic mission replays still pay out too after Season 2 Phase 2 bumped their weapon and gear rewards: TikTokAndy likes Chinatown Rescue for Superior Fabric, random T1 gear and the weapon components that push guns to level 50, which he soloed with his [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
 
 ---
 
@@ -85,22 +84,22 @@ To aim now, use **Targeted Loot** in the [Main Mission Playlist](/guides/divisio
 
 | Source | What drops |
 |---|---|
-| Legendary missions | Five T2 items or more on 13 of 19 end screens in players' videos ([every run](#what-legendary-runs-paid)). TikTokAndy's solo Precious Cargo ended with "a bunch of T2 gear" |
-| Elite missions | “The best place” for T2, per AgentHuntzman. TikTokAndy says the week's Elite Legendary mission drops T2 guns "quite regularly" |
-| Elite Mission Challenge chests (weekly) | Two a week. The game lists the second one as the reward for two Legendary clears: two T2 pieces, 10,500 Basic Credits, three red items and purple materials ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=62s)). Died Again Gaming counts two T2 pieces in each chest, so that's four a week, and says regular enemies in the mission can drop T2 as well as the bosses. Ubisoft's notes add High-End Gear and Weapon Selection Crates (Season 1 Phase 3) and one random exotic mod (Season 2 Phase 1) |
-| Main Mission Playlist | A random Main Mission with Targeted Loot for one weapon class or gear piece. Official (Winter Blossom): quality and quantity go up with difficulty and the number of modifiers. On Heroic the Key Rewards list one T2 with two modifiers and two T2 with three, and eight solo Heroic runs with three modifiers each paid one to three T2 pieces ([our Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/)) |
+| Legendary missions | 13 of 19 recorded end screens dropped five or more T2 pieces ([every run](#what-legendary-runs-paid)), and TikTokAndy walked out of solo Precious Cargo with "a bunch of T2 gear" |
+| Elite missions | AgentHuntzman calls them "the best place" for T2, and TikTokAndy says the weekly Elite Legendary mission drops T2 guns "quite regularly" |
+| Elite Mission Challenge chests (weekly) | Two chests a week. On [RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=62s), the second chest unlocks after two Legendary clears and pays two T2 pieces, 10,500 Basic Credits, three red items and purple materials. Died Again Gaming counts two T2 pieces per chest (four a week) and says regular enemies drop T2 alongside bosses. Ubisoft's notes also list High-End Gear and Weapon Selection Crates (Season 1 Phase 3) and one random exotic mod (Season 2 Phase 1) |
+| Main Mission Playlist | A random Main Mission with Targeted Loot for one weapon class or gear piece. Winter Blossom notes say loot quality and quantity scale with difficulty and active modifiers. Heroic Key Rewards list one T2 piece with two modifiers and two with three, and eight solo Heroic three-modifier runs paid one to three T2 pieces each ([our Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/)) |
 | Weapon Kill daily quests | Official (Season 2 Phase 2): weapons of the quest's weapon type, "with chances of T2 at level 40" |
 | Main Mission daily quests | Official (Season 2 Phase 2): random weapons and gear, same T2 chance at level 40 |
-| Field Proficiency Cache | Official (Winter Blossom): two gold T1 equipment pieces "with a chance of T2" in each cache. None of the 24 pieces in [twelve caches RogueMadras opened](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) was T2. At level 40 your Character XP fills the bar that pays them ([how fast it fills](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)) |
+| Field Proficiency Cache | Winter Blossom added two gold T1 pieces "with a chance of T2" per cache, though none of the 24 pieces in [twelve caches RogueMadras opened](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) rolled T2. Character XP fills the bar at level 40 ([how fast it fills](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)) |
 | Dark Zone enemy leaders | AgentHuntzman calls the Heroic enemy leader and his cache the best Dark Zone farm for it |
 | Dark Zone Heroic landmarks | Rare. AgentHuntzman says the Q Building, the Heroic landmark, gives the most, and by June he'd had two T2 pieces from it. Died Again Gaming (June) calls it a very small chance |
-| [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) | One-time floor rewards. Died Again Gaming spotted random T2 gear among them in June and again on his October 25 stream. Officially the challenge refreshes every three weeks ([Season 1 Phase 2 notes](/patch-notes/phase-2-patch-notes/)), so it's a top-up, not a farm |
+| [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) | One-time floor rewards that Died Again Gaming saw drop random T2 gear in June and on his October 25 stream. It resets every three weeks per the [Season 1 Phase 2 notes](/patch-notes/phase-2-patch-notes/), so treat it as an occasional bonus instead of a farm |
 
 ![The About Weekly Rewards window of the Elite Mission Challenge in The Division Resurgence: Completing 2 Legendary Challenges grant the following rewards, with 10500 credits, two T2 pieces, three red items, two purple metal and two purple fabric](/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears.webp "The second weekly chest of the Elite Mission Challenge. Frame from RogueMadras's video.")
 
 ### What Legendary Runs Paid
 
-**You don't need a squad for it.** Solo clears paid 3 to 13 T2 items here (two with an expired XP bonus paid none), four-player clears 4 to 10. Most of it is gold: 71 of the 87 items in eleven of these runs were High-End, the rest Superior.
+You don't need a full squad to farm Legendary. Solo clears paid 3 to 13 T2 items (outside two runs with an expired XP bonus that dropped nothing), while four-player runs paid 4 to 10. Most drops are gold: 71 of the 87 pieces across eleven of these runs were High-End, with the rest Superior.
 
 | Mission | T2 items per clear |
 |---|---|
@@ -111,13 +110,13 @@ To aim now, use **Targeted Loot** in the [Main Mission Playlist](/guides/divisio
 | Take The Castle | 5 ([Demø2x's squad of four, 10:23](https://www.youtube.com/watch?v=qFG1it9DFBA&t=622s)) |
 | Wall Street Woes | 6 ([GGReborn solo, 14:11](https://www.youtube.com/watch?v=cG0RNbQo75M&t=900s)) |
 
-**The two clears with no gear had one thing in common.** Both of TeckDeckV2's end screens said "XP bonus expired", and they added about 13,700 Field Proficiency where a normal Legendary clear adds about 68,500. See that line, and it's time to farm something else.
+Both of TeckDeckV2's empty clears showed "XP bonus expired" on the end screen and gave about 13,700 Field Proficiency instead of the usual 68,500. If you see that line, switch to another farm.
 
 **About that Power Score requirement.** AgentHuntzman worked from a recommended 19.2k Power Score for Elite missions in June. Died Again Gaming put Elites at "at least 19.2" in early July, and Heroic missions at about 15,000 to 16,000. The game's own tooltip explains what the number means: below the recommended score, an activity is very hard; above it, it plays at the expected difficulty; far above it, it gets much easier. You can go in under, AgentHuntzman says, but only with your stats close to perfect.
 
-**What the Elite Mission Challenge screen shows.** On [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) and on [TikTokAndy's November 14 run](https://www.youtube.com/watch?v=4GoB017732U&t=1347s), the week's challenge was On The Radio at a recommended 19.2k, co-op for 1 to 4 players. It has two instance features: **No Respawn** (only allies can revive you when you're downed) and **Multi-Armored Enemy** (every battle has enemies with three different armor types, so bring two damage types; our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) explains the bars). The weekly reward panel shows two chests, and the second one asks for two Legendary clears.
+On both [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) and [TikTokAndy's November 14 run](https://www.youtube.com/watch?v=4GoB017732U&t=1347s), the weekly Elite Mission Challenge was On The Radio: co-op for 1 to 4 players at a recommended 19.2k Power Score, with two weekly chests (the second takes two Legendary clears). It also turns on **No Respawn**, meaning only teammates can pick you up when you go down, and **Multi-Armored Enemy**, where every fight mixes three armor types so you'll want two damage types on hand (our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) breaks down the bars).
 
-**The game grades your squad before you start.** The Team Information checklist holds your guns against the mission's damage types (Blast, Piercing and Shredding on On The Radio) and looks for a tank, a healer, DPS and a full team of four. Queued alone with a Shredding MK46 and a Piercing Copperhead, TikTokAndy was flagged for lacking Blast damage, a healing specialization and a DPS specialization, and for a team under four.
+Before you launch, the Team Information checklist checks your weapons against the mission's armor types (Blast, Piercing and Shredding for On The Radio) and warns you if your squad lacks a tank, a healer, DPS or four players. When TikTokAndy queued solo with a Shredding MK46 and a Piercing Copperhead, the panel flagged him for missing Blast damage, a healing specialization, a DPS specialization and a full team of four.
 
 The Dark Zone side of this (contamination, extraction, what the Q Building is) is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/). TikTokAndy says the level 40 Dark Zone is where he got access to T0, T1 and T2 gear.
 
@@ -167,11 +166,11 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 
 ## A Weekly Farming Plan (Our Take)
 
-**Every day:** your dailies (the T2 chance lives there at level 40), a few Heroic Hostile Nest repeats for mods when one is up, a few [world events](/guides/division-resurgence-world-events-guide/) for upgrade materials, and two [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) runs with Targeted Loot on the slot you're missing, one for each of the day's two chests.
+**Every day:** knock out your dailies for the level 40 T2 rolls, repeat a Heroic Hostile Nest for mods whenever one is up, clear a few [world events](/guides/division-resurgence-world-events-guide/) for upgrade materials, and run two [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) missions to grab both daily chests with Targeted Loot set to the slot you need.
 
-**Every week:** two clears of the Elite Mission Challenge, one for each weekly chest, plus the rest of the weekly checklist in our [endgame tips](/guides/division-resurgence-endgame-tips/).
+**Every week:** clear the Elite Mission Challenge twice to open both weekly chests, then work through the rest of the weekly list in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
-**Always:** know what you're farming for before you queue. GGReborn's rule, and the one that saves the most time: work out which piece your build is missing. Then target it.
+**Before you queue:** follow GGReborn's rule: figure out which piece your build is missing, then target that slot.
 
 ---
 
