@@ -17,7 +17,7 @@ faqs:
   - question: "How do the Daily Modifiers work?"
     answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic with body armor targeted, one modifier lists T1, T1 and T0 body armor, two list T2, T1 and T0, and three list T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. On top of that, 15 solo Heroic clears with all three modifiers paid 7 to 14 gold level 40 items each, about nine on average. One to three of them were T2, and every run had at least one T2 body armor."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. On top of that, 15 solo Heroic clears with all three modifiers paid 7 to 13 gold level 40 items each, about nine on average. One to three of them were T2, and every run had at least one T2 body armor."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
@@ -135,7 +135,7 @@ It works the way it reads. GGReborn ran Heroic with **body armor** targeted on D
 
 ## What a Heroic run pays
 
-**About nine gold level 40 items, two of them T2.** That's the average of 15 solo Heroic clears with all three modifiers on. The smallest haul was 7 gold items, the biggest 14.
+**About nine gold level 40 items, two of them T2.** That's the average of 15 solo Heroic clears with all three modifiers on. The smallest haul was 7 gold items, the biggest 13.
 
 The lobby lists two T2 pieces under Key Rewards, but don't count on two. Six of the 15 runs ended with one, three with two and six with three. Body armor was the Targeted Loot in every lobby these videos show, and every run paid at least one T2 body armor.
 
@@ -146,7 +146,7 @@ The game picks the mission, and that draw decides your time more than your loot:
 | Chinatown Rescue, [04:27](https://youtu.be/5vExtgSM2fw?t=270) to [09:54](https://www.youtube.com/watch?v=27seef0kHoc&t=616s) | 7 to 11, one or two T2 |
 | A New Enemy, [04:33](https://youtu.be/UUnQvCAdz2c?t=285) | 7, three T2 |
 | Liberty and Justice for All, [04:46](https://youtu.be/asMNiiZi2uo?t=304) | 7, three T2 |
-| Wall Street Woes, [06:33](https://youtu.be/KK15JN1Tpd0?t=415) and [07:15](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=440s) | 11 with three T2, 14 with two |
+| Wall Street Woes, [06:33](https://youtu.be/KK15JN1Tpd0?t=415) and [07:15](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=457s) | 11 with three T2, 13 with two |
 | Take The Castle, [07:10](https://youtu.be/Z_zpKblQ4Mk?t=442) | 9, three T2 |
 | On The Radio, [07:33](https://youtu.be/gr1YRMvvUlI?t=460) | 9, one T2 |
 | Water is Life, [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) to [09:22](https://youtu.be/grVwRx3jIN8?t=570) | 7 to 11, one to three T2 |
@@ -198,7 +198,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=540s) (the Activities Playlist card at 4:03, the Normal difficulty card at 9:00, the Heroic lobby at 9:03)
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc) (the Heroic lobby with three modifiers at 0:02, the end screen at 10:16)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
-- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:37)
 - [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the lobby with Last Stand, Improvised Engineer and Grand Finale at 0:01, Precious Cargo's end screen at 11:37)
 - PYM GameCat, Heroic Solo (3 Modifiers) runs, end screens (YouTube, December 2026): Chinatown Rescue in [04:27](https://youtu.be/5vExtgSM2fw) (at 4:30) and [04:44](https://youtu.be/eC63Skzyi-0) (at 4:59), [A New Enemy](https://youtu.be/UUnQvCAdz2c) (at 4:45), [Liberty and Justice for All](https://youtu.be/asMNiiZi2uo) (at 5:04), [Wall Street Woes](https://youtu.be/KK15JN1Tpd0) (at 6:55), [Take The Castle](https://youtu.be/Z_zpKblQ4Mk) (at 7:22), [On The Radio](https://youtu.be/gr1YRMvvUlI) (at 7:40), Water is Life in [08:14](https://youtu.be/HVpqcwlk72Y) (at 8:25), [08:41](https://youtu.be/RjUFnYG0fag) (at 8:51) and [09:22](https://youtu.be/grVwRx3jIN8) (at 9:30)

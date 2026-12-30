@@ -55,8 +55,8 @@ Without a daily XP cap, caches pile up fast. Each bar takes 187,156 Field Profic
 
 | What you run | Field Proficiency | Runs for one cache |
 |---|---|---|
-| Legendary mission | 68,417 ([GGReborn](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s)) to 68,827 ([Milton Marcelo](https://youtu.be/FxK_uikHUqs?t=1135)) | 2.7 |
-| Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) (three modifiers) | 58,319 ([Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=442)) to 58,829 ([Precious Cargo](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s)) | 3.2 |
+| Legendary mission | 68,417 ([GGReborn](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s)) to 68,827 ([Milton Marcelo](https://youtu.be/FxK_uikHUqs?t=1135)) | 2.7 |
+| Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) (three modifiers) | 58,319 to 58,829 (PYM GameCat, [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=442) and [Precious Cargo](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s)) | 3.2 |
 | Heroic Hostile Nest | 30,724 ([PYM GameCat](https://www.youtube.com/watch?v=1yP9iVtBFP8&t=122s)) and 31,014 ([a duo](https://www.youtube.com/watch?v=oQcXtZj08OM&t=617s)) | 6 |
 | Legendary mission ("XP bonus expired") | 13,693 and 13,703 (TeckDeckV2, [11:59](https://youtu.be/7Arpy1n2vTI?t=721) and [07:34](https://youtu.be/7cGGTiC-2eo?t=459)) | 13.7 |
 
@@ -406,9 +406,10 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [GGReborn: Liberty and Justice for All SOLO with RAMPART (YouTube)](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) (the steps, the end screen at 12:14)
 - [PerfectGame: Water is life. Legendary. (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=O3MztrCs52c) (the Elite Mission Challenge card at 0:28, the steps from 1:05, the sprinkler at 5:57, the end screen and scoreboard at 9:43 to 9:48; the card picture is a frame from it)
 - [GGReborn: What Happens When 3 Demolitionists Join Legendary (YouTube, December 2026)](https://www.youtube.com/watch?v=E7yXPrurVh0) (Water is Life on Legendary, the steps from 0:00, the scoreboard at 8:02)
+- [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s) (the Legendary Water is Life end screen at 10:50)
 - [えむわいけいてぃ: Elite Mission Challenge Water is Life, solo with a Demolitionist (YouTube, December 2026)](https://www.youtube.com/watch?v=Nfg-CZ_26Qo) (the challenge card at 0:02, the end screen at 10:45; Japanese client)
 - [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=8104s) (the Activities Playlist with the Elite Mission Challenge card at 2:15:04)
-- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52, the Heroic Chinatown Rescue end screen at 11:10)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist with the Lone Wolf card at 3:52)
 - [PYM GameCat: Weekly Bounties Week 2 (Boss #2), Tactical Pharma Solo (YouTube)](https://www.youtube.com/watch?v=2x8dTe9CeMw) (the Target Instance card at 0:00, the drops at 2:24 to 2:36 and the end screen at 2:42)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=145s) (the Field Proficiency Caches item text)
 - [TikTokAndy: Most Overpowered Team Healer Build, Striker + Aegis (YouTube, October 10, 2026)](https://www.youtube.com/watch?v=VHKfmW4BtEk)
@@ -428,6 +429,9 @@ The Heroic Hostile Nest with a named boss is the mod farm in our [mod farming gu
 - [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
 - [PYM GameCat: Heroic Solo (3 Modifiers) On The Radio, Tactical Pharma (YouTube, December 2026)](https://youtu.be/gr1YRMvvUlI?t=460) (On The Radio Heroic result screen at 7:40: 07:33)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Main Mission Playlist, Tactical Pharma Build (YouTube)](https://youtu.be/IC3jkyO9uJM) (On The Radio Heroic result screen at [8:10](https://youtu.be/IC3jkyO9uJM?t=490): 08:03)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Take The Castle, Tactical Pharma (YouTube, December 2026)](https://youtu.be/Z_zpKblQ4Mk?t=442) (the end screen at 7:22)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) (Precious Cargo's end screen at 11:37)
+- [PYM GameCat: High-End Mods Farming Location, Condemned Subway Station (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1yP9iVtBFP8&t=122s) (the Heroic Hostile Nest end screen at 2:02)
 - [TeckDeckV2: Strongest Tech Drone Build, Solo Legendary On The Radio (YouTube, December 2026)](https://youtu.be/7Arpy1n2vTI?t=720) (solo Legendary On The Radio clear in 11:59, 170.21M damage dealt, 0 deaths, XP bonus expired at 12:00 to 12:03)
 - [TeckDeckV2: #1 HE Demo, On The Radio, 7 minutes Solo Legendary (YouTube, December 2026)](https://youtu.be/7cGGTiC-2eo?t=459) (the end screen at 7:39)
 - [GGReborn: Is Demo Squad THE BEST Squad? (YouTube, December 2026)](https://youtu.be/i8x3wPCgGXY?t=528), [Vanguard ELITE Mission Gameplay (YouTube, December 2026)](https://youtu.be/eOgMWYBPXEY?t=718) and [RogueMadras: Legendary Mission With The NEW Demo Build (YouTube, December 2026)](https://youtu.be/SLX5dBQC9Oo?t=664) (Legendary On The Radio end screens)
