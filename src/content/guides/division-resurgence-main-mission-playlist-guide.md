@@ -186,7 +186,7 @@ Encrypted Data is the part worth planning around. The game calls it a "special c
 1. **Do two runs a day** for both chests. The panel says "Completing 1 Main Mission Playlist session" and names no difficulty.
 2. **Set Targeted Loot before every run** to the slot your build is missing. It's free odds.
 3. **Read the day's modifiers before ticking all three.** Each one is +10% enemy damage and health whatever its own rule says, so only take the ones your build can use. A headshot build wants Headache; a skill build may not want Calculated.
-4. **Pick the highest difficulty you clear comfortably.** The lobby shows the Recommended Power Score next to yours.
+4. **Pick the highest difficulty you clear comfortably.** The lobby shows the Recommended Power Score next to yours. If you're short, our [Power Score guide](/guides/division-resurgence-power-score-guide/#how-to-raise-your-power-score) has what each upgrade adds.
 5. **Weekly quests count.** A Playlist run ticked up the "Complete Mission Replay on any difficulty" weekly quest in GGReborn's video.
 6. **Open the crate on the way out.** Sergey Savchenko says that in a Playlist run the crate at the end of the mission holds the gear you targeted, body armor if you picked body armor. In a plain Heroic replay of Ambushed the same crate, past the elevator, held 100 Basic Credits and two crafting materials.
 

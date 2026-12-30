@@ -196,7 +196,7 @@ From creators: TikTokAndy farms Elite missions for T2 guns, and AgentHuntzman re
 
 Not sure where something comes from? Highlight it and tap **Find**. Died Again Gaming uses it for everything from specialization upgrade materials to Enhancement Kits. Treat it as a lead, not gospel: Ubisoft fixed some incorrect Find entries in [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/).
 
-GGReborn's other gear mistakes deserve a line each: judging gear by level and rarity instead of its set, talents and attributes, and not checking the character stats screen to see whether your build actually gets what you think it does. A higher Power Score isn't the same as a better build, which our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains at length.
+GGReborn's other gear mistakes deserve a line each: judging gear by level and rarity instead of its set, talents and attributes, and not checking the character stats screen to see whether your build actually gets what you think it does. A higher Power Score isn't the same as a better build: our [Power Score guide](/guides/division-resurgence-power-score-guide/) has what each part adds, and our [hidden mechanics guide](/guides/hidden-mechanics-explained/) shows where the number misleads.
 
 ## Rule 8: learn the missions you'll farm
 

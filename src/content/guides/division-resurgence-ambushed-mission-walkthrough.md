@@ -76,7 +76,7 @@ The lobby shows level 40 enemies, the 20.7k Recommended Power Score and the same
 
 ### Tips for the ambush
 
-- **Get to 20.7k first.** That's the recommended Power Score on the Story version. Afflicted Gamer was at 18.16k with his new Deadlock equipped and swapped to his strongest weapons at the door to reach it.
+- **Get to 20.7k first.** That's the recommended Power Score on the Story version. Afflicted Gamer was at 18.16k with the new Deadlock equipped and swapped to stronger guns at the door to reach it. Our [Power Score guide](/guides/division-resurgence-power-score-guide/#how-to-raise-your-power-score) has what each upgrade adds.
 - **The EMP devices are part of the objective.** Around them the screen glitches and a "System jammed" warning pops up, so they're worth hitting early. They cost you your skills too: in Sergey Savchenko's Heroic replay his Artillery Turrets stayed down until he found and destroyed the device, and he tracked one he couldn't see by its sound.
 - **Watch for No Respawn Zone warnings.** The fight flashes "WARNING! No Respawn Zone" in places, and a "Checkpoint reached" banner marks the saves. In a zone like that a teammate's revive is your way back, and the revive bug there was fixed in October ([our news](/news/revive-bug-no-respawn-zones-fixed/)).
 - **Chimera is the target.** The named enemy you have to neutralize taunts you through the fight, so follow the voice.

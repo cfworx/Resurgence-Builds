@@ -138,7 +138,7 @@ On any of these lists, ten guns at level 5 pay the same 50 Armory points as five
 
 ## What does the Armory Proficiency Level give?
 
-Each level adds +0.2% Weapon Damage, +0.2% Skill Intensity and +8 Power Score, and the game says they "apply at all times to your character". At level 100 that's +20%, +20% and +800.
+Each level adds +0.2% Weapon Damage, +0.2% Skill Intensity and +8 [Power Score](/guides/division-resurgence-power-score-guide/), and the game says they "apply at all times to your character". At level 100 that's +20%, +20% and +800.
 
 ![Armory Proficiency Level Rewards in The Division Resurgence: level 61, 384/388 points, Weapon Damage and Skill Intensity +12.00% each, Power Score +480](/images/guides/division-resurgence-armory-proficiency-level-rewards-list.webp)
 

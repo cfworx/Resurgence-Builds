@@ -165,7 +165,7 @@ The in-game Build-Making Database still showed Ammo Refill's old text (a 29% cha
 - **Recon:** Tactical Link now benefits from improved auto-aim support. Good news for the [Recon support build](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/).
 - **Weekly Bounties:** safeguards against progression and reward desync during the Season 2 rollout.
 - **Bounty missions:** several encounters got stronger enemy compositions, with some standard enemies replaced by veterans.
-- **Lone Wolf Challenge Floor 14:** star time thresholds raised from 900/720/600/540/480/420/360 seconds to 1080/900/840/780/720/660/600 seconds. Read that as "more time to finish," which is the rare change that makes Lone Wolf less miserable.
+- **Lone Wolf Challenge Floor 14:** star time thresholds raised from 900/720/600/540/480/420/360 seconds to 1080/900/840/780/720/660/600 seconds.
 
 ## Bug fixes worth knowing
 
