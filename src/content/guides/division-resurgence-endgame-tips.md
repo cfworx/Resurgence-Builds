@@ -56,7 +56,7 @@ Without a daily XP cap, caches pile up fast. Each bar takes 187,156 Field Profic
 | What you run | Field Proficiency | Runs for one cache |
 |---|---|---|
 | Legendary mission | 68,417 ([GGReborn](https://www.youtube.com/watch?v=ReacXkcaPRI&t=640s)) to 68,827 ([Milton Marcelo](https://youtu.be/FxK_uikHUqs?t=1135)) | 2.7 |
-| Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) (three modifiers) | 58,389 ([PYM GameCat](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=440s)) to 58,719 ([GGReborn](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s)) | 3.2 |
+| Heroic [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) (three modifiers) | 58,319 ([Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=442)) to 58,829 ([Precious Cargo](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s)) | 3.2 |
 | Heroic Hostile Nest | 30,724 ([PYM GameCat](https://www.youtube.com/watch?v=1yP9iVtBFP8&t=122s)) and 31,014 ([a duo](https://www.youtube.com/watch?v=oQcXtZj08OM&t=617s)) | 6 |
 | Legendary mission ("XP bonus expired") | 13,693 and 13,703 (TeckDeckV2, [11:59](https://youtu.be/7Arpy1n2vTI?t=721) and [07:34](https://youtu.be/7cGGTiC-2eo?t=459)) | 13.7 |
 
