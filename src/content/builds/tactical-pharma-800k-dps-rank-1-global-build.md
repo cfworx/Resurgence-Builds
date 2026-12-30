@@ -131,7 +131,7 @@ Base values from the in-game Build-Making Database. RogueMadras's upgraded copie
 | **Surgical Engineering**, for Skill Crit Damage | **Prime Engineer**, for Engineering |
 | **Tactical Layering**, Ambusher, Chase the Weak or Together We Stand, for Engineering | **Minion Training**, for Skill Crit Damage |
 
-![RogueMadras's Tactical Pharma loadout in The Division Resurgence with Tactical Layering: 28.42k Power Score, 1.57m DPS, 3.05k Engineering, a Lightweight M4, Lady Death and six gear pieces](/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout.webp "The Tactical Layering version, with the Engineering buffs running.")
+![RogueMadras's Tactical Pharma loadout in The Division Resurgence with the Tactical Layering OS Protocol, a Lightweight M4, Lady Death and six gear pieces](/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout.webp "Tactical Layering in the slot, still with the Prime Engineer backpack.")
 
 **Don't compare the two DPS numbers.** The sheet jumps to 1.57m with Tactical Layering, but Engineering stood at 3.05k instead of 1.73k: three Layering stacks (+45%) and Prime Engineer II (+31.5%) were running. The 1.01m has neither.
 
