@@ -5,50 +5,42 @@ publishDate: 2026-05-27
 lastUpdated: 2026-10-25T12:00:00Z
 reviewed: 2026-12-30
 tags: ["mechanics", "hidden-systems", "optimization", "rpm", "amplification", "cooldown", "recalibration", "power-score", "endgame", "build-guide"]
-description: "Cooldown rolls multiply, talents count hits, and your DPS number follows the gun in your hand: seven mechanics the game doesn't spell out."
+description: "Cooldown rolls multiply, talents count hits, and DPS tracks the gun in your hand. Seven hidden mechanics Division Resurgence never spells out."
 author: "RapidF5"
 featuredImage: "/images/division-resurgence-hidden-mechanics-guide.jpg"
 imageAlt: "A Division agent on a dark New York street by a Road Closed sign while someone watches from a window"
 shareTitle: "7 Division Resurgence Mechanics the Game Doesn't Explain"
-shareText: "Cooldown rolls multiply, talents count hits, and your DPS number follows the gun in your hand. With numbers from real stat sheets."
+shareText: "Cooldown rolls multiply, talents count hits, and your DPS moves with the gun in your hand. Real stat sheets, no guesswork."
 faqs:
   - question: "Why does my DPS number look low on my support build in Division Resurgence?"
-    answer: "The number on your sheet is yours alone. It moves with the gun in your hand, your skill stats and the buffs that are running, but not with what your teammates gain from you. AgentHuntzman's support Vanguard showed 142.11k DPS in April 2026, and AgentHuntzman says it takes the team \"from 100,000 to almost 200,000. Almost 300,000.\""
+    answer: "Your sheet only counts your own output. It moves with the gun in your hand, your skill stats and active buffs, while ignoring what your squad gains from you. AgentHuntzman's support Vanguard read 142.11k DPS in April 2026, yet he says it takes the team \"from 100,000 to almost 200,000. Almost 300,000.\""
   - question: "Is Power Score useless in Division Resurgence?"
-    answer: "Not useless, just easy to misread. It adds up everything you've got on, even if the rolls do nothing for your build. GGReborn's two December Demolitionists were only 340 points apart (26.22k vs. 26.56k), yet the second one pushed a third more DPS. Check Power Score to see if you meet a mission's target, and check your character stats screen to see if your build works."
+    answer: "No, it's just easy to misread. It adds up every roll you have on, useful or not. GGReborn's two December Demolitionists sat 340 points apart (26.22k vs. 26.56k), yet the second pushed a third more DPS. Use Power Score for mission requirements, and check your character stats screen to judge the build."
   - question: "Should I stack all Engineering or all Firepower on my build?"
-    answer: "Stack the one your damage comes from: Firepower for guns, Engineering for skills and healing, Toughness for a tank. Creators commit to one. PYM GameCat's Field Medic runs 2.33k Engineering next to 245 Firepower, and GGReborn's Vanguard runs 2.40k Firepower next to 417 Engineering."
+    answer: "Stack the one your build runs on: Firepower for guns, Engineering for skills and healing, Toughness for a tank. Creators commit to one. PYM GameCat's Field Medic runs 2.33k Engineering against 245 Firepower, while GGReborn's Vanguard runs 2.40k Firepower against 417 Engineering."
   - question: "Does RPM actually matter more than damage per bullet?"
-    answer: "For talents that count hits, yes. Torrential Downpour asks for 10 hits within 5 seconds. A P90 at 900 RPM fires its tenth shot after 0.6 seconds, the M1 rifle at 320 RPM after 1.7 seconds. For a talent that asks for a single headshot, such as Ex Machina, rate of fire matters much less."
+    answer: "Yes, when your weapon talents count hits. Torrential Downpour needs 10 hits within 5 seconds: a P90 at 900 RPM fires its tenth shot in 0.6 seconds, while the M1 rifle at 320 RPM takes 1.7 seconds. For a single-headshot talent like Ex Machina, fire rate matters much less."
   - question: "When should I stop stacking Skill Cooldown Recovery?"
-    answer: "Once the skill lasts longer than its cooldown. It's ready again before it ends, so more recovery \"becomes less valuable,\" as AgentHuntzman puts it. In April 2026, AgentHuntzman's Scanning Pulse lasted 17.44 seconds on a 14.94 second cooldown. From there, the advice is to invest in stronger buffs, survivability or utility."
+    answer: "Once the skill lasts longer than its cooldown. It's ready before it ends, so extra recovery \"becomes less valuable,\" as AgentHuntzman puts it. On his April 2026 sheet, Scanning Pulse ran 17.44 seconds on a 14.94 second cooldown. After that, put rolls into stronger buffs, survivability or utility."
   - question: "Does cover-to-cover movement give damage reduction in Division Resurgence?"
-    answer: "Not by any documented rule: Ubisoft's patch notes describe no damage-reduction buff for moving between cover. Cover-to-cover is safer for the plain reason that fewer bullets reach you. Two damage reduction rules Ubisoft has confirmed: damage reduction was capped at 80% in the June 26 server hotfix, and Dark Zone spawns and respawns grant a 10-second immunity buff that firing, using skills, or throwing grenades cancels."
+    answer: "Nothing in Ubisoft's patch notes gives a damage-reduction buff for moving between cover. Cover-to-cover is safer because fewer bullets hit you. Two damage reduction rules are confirmed: the June 26 server hotfix capped damage reduction at 80%, and Dark Zone spawns and respawns grant a 10-second immunity buff that cancels if you fire, use skills or throw grenades."
 ---
 
-The seven hidden mechanics in Division Resurgence, in short:
+The menus in Division Resurgence look clean, which hides a lot of weird math. Weapon talents count hits, your DPS changes when you swap guns, Power Score counts dead rolls, and cooldown rolls multiply instead of adding up (six rolls worth 21.48% only cut 19.63%). Here are seven hidden mechanics that throw off real builds.
 
-1. **Talents count hits.** A faster gun starts them sooner.
-2. **Your DPS number follows the gun in your hand.** So do your skill stats.
-3. **Cooldown rolls multiply.** Six rolls that add up to 21.48% cut 19.63%.
-4. **Enemies react to angles.** Fire from a second side gets them moving.
-5. **Percentages build on your core stat.** Put the same one on all six gear pieces.
-6. **A comfort roll takes the place of a damage roll.**
-7. **Power Score counts your rolls, useful or not.**
-
-New to Firepower, Toughness and Engineering? Start with our [stats guide](/guides/division-resurgence-stats-explained/).
+If Firepower, Toughness and Engineering are still new, read our [stats guide](/guides/division-resurgence-stats-explained/) first.
 
 ## Why Does RPM Matter in Division Resurgence?
 
-Because plenty of weapon talents count hits. The faster your gun fires, the sooner they start:
+Plenty of weapon talents count hits instead of bullet damage, so a faster gun turns them on sooner.
 
-- [Torrential Downpour](/database/weapon-talents/torrential-downpour/): 10 hits within 5 seconds give you +22.5% Engineering for 12 seconds.
+- [Torrential Downpour](/database/weapon-talents/torrential-downpour/): 10 hits within 5 seconds give +22.5% Engineering for 12 seconds.
 - [Precise Crit](/database/weapon-talents/precise-crit/): 10 hits on an enemy give allies within 40 meters +15% Weapon and Skill Critical Damage for 10 seconds.
 - [Rapid Charge](/database/weapon-talents/rapid-charge/): 5 hits in 3 seconds add 50 Signature Ability Charge.
-- [Target Acquisition](/database/weapon-talents/target-acquisition/): 5 hits in a row on one enemy raise the damage it takes by 2.5%, up to 3 stacks.
+- [Target Acquisition](/database/weapon-talents/target-acquisition/): 5 hits in a row on one enemy add 2.5% damage taken, up to 3 stacks.
 - [Concentrated Fire](/database/weapon-talents/concentrated-fire/): hits on the same enemy add 0.36% Weapon Critical Hit Damage each, up to 100 stacks.
 
-Here's how soon the tenth shot leaves the barrel at the RPM on each gun's card, reloads not included:
+Here is when the tenth shot leaves the barrel at each gun's card RPM, reloads aside:
 
 | Gun | Tenth shot after |
 |---|---|
@@ -59,20 +51,15 @@ Here's how soon the tenth shot leaves the barrel at the RPM on each gun's card, 
 | [1886](/database/weapons/1886/) and [Diamondback](/database/exotic-weapons/diamondback/) (100 RPM) | 5.4 seconds |
 | [M700](/database/weapons/m700/) (54 RPM) | 10 seconds |
 
-So the 1886, the Diamondback and the M700 are too slow to start Torrential Downpour at one hit per shot. It takes at least 108 RPM.
+At one hit per shot, the 1886, Diamondback and M700 can't start Torrential Downpour at all. You need at least 108 RPM to get ten rounds out in five seconds.
 
-That's why AgentHuntzman runs a P90 on a Scout build. On a build like that, "your weapon stops being just a gun, and becomes a triggered engine." The catch: "If you stop shooting, your build actually becomes weaker."
+That's why AgentHuntzman carries a P90 on a Scout build. Once talents run on hits, "your weapon stops being just a gun, and becomes a triggered engine." The tradeoff is simple: "If you stop shooting, your build actually becomes weaker."
 
-Two things to check first:
-
-- **What the talent counts.** [Ex Machina](/database/weapon-talents/ex-machina/) wants a headshot (+30% Skill Critical Damage for 10 seconds), so a slow, accurate rifle does fine. Commando's Concerted Strike has counted shots instead of hits since [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
-- **How old your weapon mods are.** The same patch doubled the main stats on weapon mods and cut their attribute bonuses by 25%, to get away from flat bonuses that "were more impactful for high RPM weapons than low RPM weapons." An older mod only moves to the new values when you level it.
-
-**What to do:** if your talents count hits, take the fastest gun of the class you like. If they reward a headshot, take the hard hitter.
+Still, check what your talent asks for. [Ex Machina](/database/weapon-talents/ex-machina/) only wants a headshot (+30% Skill Critical Damage for 10 seconds), so a slow rifle does fine, and Commando's Concerted Strike has counted shots instead of hits since [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/). That patch also doubled weapon mod main stats and cut attribute bonuses by 25%, stepping back from flat bonuses that "were more impactful for high RPM weapons than low RPM weapons." Older mods keep the old numbers until you level them. Take the fastest gun in your class for talents that count hits, and save the hard hitters for headshot triggers.
 
 ## What Does the DPS Number on Your Sheet Count?
 
-Your own damage, skills included, with the gun you're holding and the buffs that are running. Swap the gun and your skill stats move too. Here's PYM GameCat's Field Medic with the same gear and the same 28.23k Power Score:
+It counts your own output right now, skills included, using the gun in your hands and whatever buffs are active. Swap guns and even your skill stats shift. Here is PYM GameCat's Field Medic with the same gear and the same 28.23k Power Score:
 
 | Stat | Lady Death in hand | Vector 45 ACP in hand |
 |---|---|---|
@@ -84,21 +71,19 @@ Your own damage, skills included, with the gun you're holding and the buffs that
 
 ![Attributes tab in The Division Resurgence with the Vector 45 ACP as current weapon: 28.23k Power Score, 1.37m DPS, 91.06% Skill Critical Chance, 213.38% Skill Critical Damage and 19.38% Skill Multi-Shot Chance](/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats.webp "The Attributes tab names the gun in your hand. PYM GameCat's Field Medic.")
 
-What else moves the number, and what doesn't:
+Skills count toward that DPS too. An [earlier sheet](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=77s) of PYM GameCat's Field Medic shows 1.35m DPS on 245 Firepower, while [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s), a gun build with 2.40k Firepower, shows 1.01m. Active buffs move it on the fly as well: on [one Dark Zone run](https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s), PYM GameCat's DPS climbs from 1.66m to 2.33m as Engineering jumps from 2.48k to 3.70k.
 
-- **Skills count.** An [earlier sheet](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=77s) of PYM GameCat's Field Medic shows 1.35m DPS on 245 Firepower. [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s), a gun build, shows 1.01m on 2.40k Firepower.
-- **Buffs count while they run.** On [one Dark Zone run](https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s), PYM GameCat's DPS climbs from 1.66m to 2.33m as Engineering goes from 2.48k to 3.70k.
-- **What your team gains isn't in it.** AgentHuntzman's support Vanguard [showed 142.11k in April](https://www.youtube.com/watch?v=b1ZjnGeeRKI), and AgentHuntzman says it takes the team "from 100,000 to almost 200,000. Almost 300,000." The reason given: Pulse, Smart Cover and Tactical Link raise what the whole squad does, and "adding damage and multiplying damage are not the same thing." So support ["scales directly with the squad quality."](https://www.youtube.com/watch?v=kl_bGvFy96A)
+What stays off the sheet is everything your teammates gain from you. AgentHuntzman's support Vanguard [showed 142.11k in April](https://www.youtube.com/watch?v=b1ZjnGeeRKI), yet he says it takes the team "from 100,000 to almost 200,000. Almost 300,000." Pulse, Smart Cover and Tactical Link lift the whole squad, and as he puts it, "adding damage and multiplying damage are not the same thing." A support build ["scales directly with the squad quality."](https://www.youtube.com/watch?v=kl_bGvFy96A)
 
-**What to do:** compare two setups with the same gun in hand and no buffs running.
+If you're comparing two setups on the sheet, hold the same gun and wait for your buffs to wear off first.
 
 ## When Should You Stop Stacking Cooldown Recovery?
 
-Once a skill lasts longer than its cooldown. It's ready again before it ends, so a shorter cooldown can't keep it up any longer.
+Stop once a skill lasts longer than its cooldown. If it's ready again before it ends, cutting another second buys no extra uptime.
 
-AgentHuntzman calls this the breaking point: past it, cooldown reduction "becomes less valuable." On the April sheet, Scanning Pulse lasted 17.44 seconds on a 14.94 second cooldown, and Smart Cover 41.20 seconds on 35.59. Both were past it. Tactical Link wasn't, with 21.74 seconds on 30.95.
+AgentHuntzman calls that line the breaking point, where extra cooldown reduction "becomes less valuable." On his April sheet, Scanning Pulse lasted 17.44 seconds on a 14.94 second cooldown, and Smart Cover ran 41.20 seconds on 35.59. Both were past it. Tactical Link still had room to shrink at 21.74 seconds against 30.95.
 
-Your rolls also cut less than you'd think, because they multiply. Three stat sheets show it:
+Cooldown rolls also give less than they look like on paper because they multiply instead of adding up. Three stat sheets prove it:
 
 | Build and its rolls | Added up | Multiplied | On the sheet |
 |---|---|---|---|
@@ -106,25 +91,19 @@ Your rolls also cut less than you'd think, because they multiply. Three stat she
 | [GGReborn's Demolitionist](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s): body armor and one skill mod | 6.66% | 6.55% | **6.54%** |
 | [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s): gloves and two pieces of [Tactical Loop](/database/skill-mod-combos/tactical-loop/) | 8.61% | 8.43% | **8.42%** |
 
-Each roll takes its cut from what the others left. Two 5% rolls make 9.75%, not 10%. Other percentages do add up: on the same GGReborn Demolitionist, 12% Skill Radius from the [Jackpot](/database/gear-set-effects/jackpot/) set and 7.07% from one chipset show up as 19.07%.
+Each roll trims a percentage off whatever cooldown is left, so two 5% rolls make 9.75%, not 10%. Other percentages still add straight up: on that same GGReborn Demolitionist, 12% Skill Radius from [Jackpot](/database/gear-set-effects/jackpot/) plus 7.07% from a chipset lands right at 19.07%.
 
-**What to do:** compare duration and cooldown on the skill's card. Past the breaking point, AgentHuntzman moves on to stronger buffs, survivability or utility. An instant skill has no duration to fill, so there a shorter cooldown keeps paying.
+Check duration against cooldown on the skill card. Past the breaking point, AgentHuntzman shifts into stronger buffs, survivability or utility. Instant skills have no duration to fill, so cooldown recovery keeps paying off there.
 
 ## Why Does Positioning Matter in Legendary?
 
-Because enemies react to where the fire comes from. AgentHuntzman's May 13 video breaks it down:
+Enemy AI reacts to where your fire comes from. In his May 13 video, AgentHuntzman lays out why single-lane fights stall: enemies hunker down and hold formation. Open a second angle and they start rotating, which catches them out of cover.
 
-- **Fire from one side lets enemies settle.** They hold cover and keep formation. Add a second angle and they start to rotate, which exposes them on the way.
-- **The safest spot isn't always the best one.** The best is "the position that gives your team the most control over the fight." Stay in it too long and you become predictable.
-- **Front-line pressure splits their fire.** A Bulwark who pushes makes enemies fall back, and shock traps "interrupt enemy combat rhythm."
-- **Don't bunch up.** AgentHuntzman calls standing too close together "extremely dangerous."
-- **Push when it counts:** enemies are distracted, your buffs are up and your team can follow.
-
-**What to do:** split up over two or three angles before the first shot, and move once enemies have your spot covered.
+The safest corner isn't always the best spot. You want "the position that gives your team the most control over the fight," and sitting in it too long makes you predictable. A Bulwark pushing up splits their fire and forces them back, while shock traps "interrupt enemy combat rhythm." Don't clump up either, which AgentHuntzman calls "extremely dangerous." Split over two or three angles before the first shot, and move as soon as enemies lock onto your cover. Save your push for when they're distracted, your buffs are up and your team can follow.
 
 ## Should You Split Your Core Stats?
 
-No. Pick one and stack it. That's what these three stat sheets have in common:
+No. Pick one core stat and put it on all six gear pieces, like these three builds:
 
 | Build | Firepower | Toughness | Engineering |
 |---|---|---|---|
@@ -132,51 +111,45 @@ No. Pick one and stack it. That's what these three stat sheets have in common:
 | [Banjru's Bulwark](https://www.youtube.com/watch?v=iH97-u0bvqM) (tank) | 516 | **2.40k** | 405 |
 | [PYM GameCat's Field Medic](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=77s) (skills) | 245 | 381 | **2.33k** |
 
-Firepower raises your gun damage, Toughness your Health, and Engineering what your skills do, healing included. Talents and OS Protocols then add a percentage of it: Torrential Downpour gives +22.5% Engineering, and [Tactical Layering](/database/os-protocols/tactical-layering/) +15% for each skill you deploy, up to 3 stacks. A percentage of 2.33k is worth a lot more than the same percentage of 1k.
+Firepower scales gun damage, Toughness scales Health and Engineering scales skills, healing included. Talents and OS Protocols multiply off that base: Torrential Downpour gives +22.5% Engineering, and [Tactical Layering](/database/os-protocols/tactical-layering/) adds +15% per deployed skill, up to 3 stacks. A percentage of 2.33k does a lot more work than the same percentage of 1k. Builds here, as AgentHuntzman puts it, "don't reward balance. They reward focus."
 
-AgentHuntzman sums it up: builds in this game "don't reward balance. They reward focus."
+For quick loot sorting, Oldfartsgaming reads the icon first: red for an offensive build, blue for a tank, Engineering for a skill build like the Demolitionist in his video. Once the core matches, check the set and secondary rolls before spending purple materials.
 
-**Sorting drops fast.** Oldfartsgaming goes by the icon: red for an offensive build, blue for a tanky one, Engineering for a skill build like the Demolitionist in the video. Core stat fits? Then check the set and the second stats before you spend purple materials on it.
+The core stat isn't the whole job. AgentHuntzman's May 27 video adds three checks:
 
-**The core stat isn't the whole build.** AgentHuntzman's May 27 video adds three checks:
-
-- Guns: get to 50% Weapon Critical Hit Chance before you stack Weapon Critical Hit Damage. At a 1% chance, even huge crit damage lands once in a hundred shots.
+- Guns: hit 50% Weapon Critical Hit Chance before stacking Weapon Critical Hit Damage. Huge crit damage at a 1% chance lands once in a hundred shots.
 - Skills: back up Engineering with Skill Damage, Skill Critical Chance, Skill Critical Damage or Healing Intensity.
-- Tanks: Health needs Armor behind it, or you still go down fast.
+- Tanks: Health still melts without Armor behind it.
 
 ## Should You Recalibrate for Survivability or Damage?
 
-Damage or skill stats, for most builds. A slot holds one roll, so Health, Armor or Damage Reduction takes the place of something that ends the fight sooner. On gloves, that same slot holds about 4% to 10% Max Health or 2.4% to 6% Skill Critical Chance. Of the 47 rerolled bonuses in our [recalibration guide](/guides/division-resurgence-recalibration-guide/#what-creators-reroll), three went to Health, Armor or Damage Reduction, all on guns.
+Recalibrate for damage or skill stats on almost every build. Each slot holds one roll, so taking Health, Armor or Damage Reduction gives up a stat that ends the fight sooner. On gloves, that slot holds about 4% to 10% Max Health or 2.4% to 6% Skill Critical Chance. Out of 47 rerolled bonuses in our [recalibration guide](/guides/division-resurgence-recalibration-guide/#what-creators-reroll), three went to Health, Armor or Damage Reduction, all on guns.
 
-AgentHuntzman calls it "choosing comfort over impact" and admits making that mistake "quite a few times." The strongest recalibrations, says the May 6 video, "enhance your build's purpose. Reinforce your strengths. Not just patch your weaknesses."
+AgentHuntzman calls that habit "choosing comfort over impact" and admits making the mistake "quite a few times." Strong recalibrations, from his May 6 video, "enhance your build's purpose. Reinforce your strengths. Not just patch your weaknesses."
 
-Even a tank can spend rerolls on offense. Banjru's Bulwark, at 430,521 Health, carries rerolled Weapon Critical Hit Damage on the mask, Weapon Multi-Shot Chance on the holster and Skill Cooldown Recovery on the knee pads.
+Even tanks spend rerolls on offense. Banjru's Bulwark sits at 430,521 Health yet still carries rerolled Weapon Critical Hit Damage on the mask, Weapon Multi-Shot Chance on the holster and Skill Cooldown Recovery on the knee pads. Get your defense from the body armor talent instead: [Socialite](/database/body-armor-talents/#socialite) adds +36% Armor while an enemy is within 20 meters without burning an attribute slot.
 
-**What to do:** get your survival from the body armor talent. [Socialite](/database/body-armor-talents/#socialite) gives +36% Armor while an enemy is within 20 meters, and it doesn't use up an attribute slot.
+## Does Power Score Measure Build Quality?
 
-## Is Power Score Meaningful for Build Quality?
+No. Power Score adds up your gear without grading how it fits. Use it to see if you meet a mission's requirement, then read your stat sheet to see if the build holds up.
 
-Power Score adds up your gear without grading it. It shows if you hit a mission's target, while your stats show if the build works.
+Higher-tier gear with bigger raw rolls pushes the number up by simple math. Ubisoft's Season 2 Phase 1 notes even fixed mod stats "not counting in the mod's Power Score." It doesn't care whether those rolls fit your build, whether your talents pair up or whether your damage type fits the fight. Our [Power Score guide](/guides/division-resurgence-power-score-guide/) breaks down every piece.
 
-Higher-tier gear with bigger raw rolls pushes the number up. It's pure arithmetic: Ubisoft's Season 2 Phase 1 notes even fixed some mod stats "not counting in the mod's Power Score." It never asks if those rolls fit your build, if your talents pair up or if your damage type fits the fight. Our [Power Score guide](/guides/division-resurgence-power-score-guide/) breaks down every piece.
+GGReborn's [two December Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) show the gap. On December 8 the setup sat at 26.22k Power Score and 712.90k DPS; on December 10 it hit 26.56k and 957.91k with the same Vector out. That's 340 more points for a third more DPS.
 
-GGReborn's [two December Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) show how wide the gap gets. On December 8 the loadout sat at 26.22k Power Score and 712.90k DPS; on December 10 it hit 26.56k and 957.91k with the same Vector out. That's 340 more points for a third more DPS.
-
-AgentHuntzman agrees: "a properly optimized low-score build can outperform a random high score setup." The same video warns against switching classes every few days, "probably one of the biggest progression traps in the entire game right now."
-
-**What to do:** check your stats after each swap. A piece with a higher score can break your fourth set slot, and the 4-piece bonus goes with it.
+AgentHuntzman agrees: "a properly optimized low-score build can outperform a random high score setup." In the same video he warns against switching classes every few days, calling it "probably one of the biggest progression traps in the entire game right now." Check your stats after each swap, because a higher-score piece can break your fourth set slot and cost you the 4-piece bonus.
 
 ## The Diagnostic: Is Your Build Actually Weak?
 
-Five checks, each with its fix:
+Run these five checks if a mission feels rougher than your Power Score looks:
 
-1. **Core stats.** Do your six gear pieces roll two or three different ones? Settle on one.
-2. **Rerolls.** Did you trade a damage or skill roll for Health? Reroll it, and let your body armor talent cover survival.
-3. **Damage types.** Do both guns deal the same type? Carry two, so one fits the enemy in front of you. Our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) has the matchups.
-4. **Cooldowns.** Does a skill already last longer than its cooldown? Put the next roll somewhere else.
-5. **Set bonuses.** Did a higher score cost you a 4-piece bonus? Put the old piece back on.
+1. Look at your six core stats. If they're split across two or three types, commit to one.
+2. Review your rerolls. If you traded a damage or skill stat for Health, roll it back and let your body armor talent handle defense.
+3. Carry two weapon damage types. Running two guns of the same type leaves you stuck on the wrong armor bar (matchups are in our [damage types guide](/guides/damage-types-color-bar-weakness-guide/)).
+4. Compare skill duration to cooldown. Once a skill outlasts its cooldown, stop putting rolls into Cooldown Recovery.
+5. Make sure a higher-score drop didn't break a 4-piece bonus. If it did, put the old piece back on.
 
-For a finished support setup, see [AgentHuntzman's Leaderboard Ranking Vanguard Support Build](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/). Its numbers are from April. In June, [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed Recon dealing more passive damage than intended, so yours can come in lower.
+For a complete support setup built around these rules, see [AgentHuntzman's Leaderboard Ranking Vanguard Support Build](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/). His numbers are from April. In June, [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed Recon dealing more passive damage than intended, so yours can come in lower.
 
 ## Sources
 
