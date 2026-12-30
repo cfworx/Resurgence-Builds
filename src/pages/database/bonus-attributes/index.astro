@@ -140,7 +140,7 @@ const moduleLines = (a: string) =>
 const { armory } = rollData;
 const armoryLine = (a: string) =>
   armory.bonuses.includes(a)
-    ? line(`up to +${one(armory.perLevel * armory.levels)}%`, `+${armory.perLevel}% for each <a href="/guides/division-resurgence-weapon-proficiency-guide/#what-does-the-armory-proficiency-level-give">Armory Proficiency Level</a>, up to level ${armory.levels}`)
+    ? line(`up to +${one(armory.perLevel * armory.levels)}%`, `+${armory.perLevel}% per <a href="/guides/division-resurgence-weapon-proficiency-guide/#what-does-the-armory-proficiency-level-give">Armory Proficiency Level</a>, up to level ${armory.levels}`)
     : '';
 const builds = (await getCollection('builds')).map((b) => ({
   id: b.id,
@@ -196,7 +196,7 @@ const faqs = [
   { question: "What are bonus attributes in Division Resurgence?", answer: "Bonus attributes are the secondary stats that roll on gear and weapons next to the core stats. A gear piece shows Firepower, Toughness and Engineering values together, plus two bonus attributes such as Weapon Critical Hit Chance, Skill Intensity or Damage Reduction. We group the attributes by the core stat they feed, but a piece isn't locked to one group: TikTokAndy's Tier 1 body armor with a strong Firepower roll came with Skill Cooldown Recovery next to Weapon Critical Hit Damage." },
   { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "For gun damage, put Weapon Critical Hit Chance and Weapon Critical Hit Damage on your gear, Weapon Critical Hit Damage or Weapon Damage on your guns, and Weapon Multi-Shot Chance after that. Skill damage builds chase Skill Critical Damage, Skill Critical Chance and Skill Multi-Shot Chance. Tanks stack Damage Reduction, Armor and Max Health on gear with Received Healing on their guns, while support setups lean on Skill Cooldown Recovery and Skill Duration (the rolls that show up most in creator builds)." },
   { question: "What is a good bonus attribute roll in The Division Resurgence?", answer: `Look for a white bar around ${middleBar}% full or better. On creators' level 50 gear and guns, the typical roll sits right there, at about ${Math.round(middle * 100)}% of the cap. A full bar hits the max (+5% Weapon Damage on gear, +10% on a gun), while an empty bar starts at 40% of it.` },
-  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1 (+${mods.gear['Weapon Critical Hit Chance']}% on a gold one at level 20), and a few optics like Modified Optics (+7.2%).` },
+  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1 (+${mods.gear['Weapon Critical Hit Chance']}% on a level 20 gold), and a few optics like Modified Optics (+7.2%).` },
   { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, once you hit character level 20. You can reroll one line on an item, either a bonus attribute or a talent, and the replacement is random. You can keep rerolling that same slot and hold onto your old stat until you choose to save the new one, so start with a dead stat or whichever line has the shortest white bar." },
 ];
 
@@ -345,7 +345,7 @@ const itemListLd = {
       <li><b>Reroll one line</b><span><a href="/guides/division-resurgence-recalibration-guide/">Recalibration</a> lets you reroll a single bonus or talent per item. Target whichever bar is emptiest.</span></li>
       <li><b>Season 2 Phase 1</b><span>New guns no longer roll Blast, Piercing or Shredding bonuses. Drops filmed since then roll Weapon Damage instead.</span></li>
     </ul>
-    <p>How core stats, crits and talents fit together is in our <a href="/guides/division-resurgence-stats-explained/">stats guide</a>.</p>
+    <p>For how core stats, crits and talents stack up, check our <a href="/guides/division-resurgence-stats-explained/">stats guide</a>.</p>
   </section>
 
   <!-- What mods give: fixed numbers, by rarity and level -->
@@ -353,15 +353,10 @@ const itemListLd = {
     <h2 class="ab-h2" id="mod-values-h">How much do mods add?</h2>
     <div class="ab-rolls__grid">
       <div>
-        <p>At level 20, a gold gear mod gives {SHARE.gear * 100}% of a gear piece's best roll, and a gold weapon mod gives {SHARE.weapon * 100}%. Which bonuses a mod carries is random. The numbers aren't: two gold mods of the same level give the same.</p>
-        <ul class="ab-rolls__list">
-          <li><strong>Purple mods</strong> give 80% of what a gold one does.</li>
-          <li><strong>Exotic weapon mods</strong> give 10% more than gold: <a href="/database/exotic-weapons/lady-death/">Lady Death</a>'s optic has +8.58% Weapon Critical Hit Damage at level 20.</li>
-          <li><strong>Level</strong> matters: a gold weapon mod goes from +0.9% Weapon Damage at level 1 to +{mods.weapon['Weapon Damage']}% at level 20.</li>
-          <li><strong>Skill mods</strong> do roll, and upgrades raise the bonus. PYM GameCat's gold one with five upgrades gives <a href={watch('CdNpjzdaO3U', '1:36')}>+9.82% Skill Critical Damage</a>. A gear piece stops at {one(ranges['Skill Critical Damage'].gear)}%.</li>
-        </ul>
-        <p><a href="/patch-notes/season-2-phase-1-the-call/">Season 2 Phase 1</a> (August 5, 2026) set these pools. New weapon mods no longer roll damage-type or All Damage bonuses, and gear mods lost Elite Enemy and Enemy Leader Resistance. Mods you already own keep their bonuses.</p>
-        <p>Each Field Proficiency Cache has held two gold equipment mods since <a href="/patch-notes/winter-blossom-update/">Winter Blossom</a>. For the rest, see <a href="/guides/how-to-farm-purple-gold-mods/">how to farm purple and gold mods</a>.</p>
+        <p>At level 20, a gold gear mod gives {SHARE.gear * 100}% of a gear piece's cap, and a gold weapon mod gives {SHARE.weapon * 100}%. Which stats drop on a mod is random, but the numbers aren't: two gold mods at the same level give the same number.</p>
+        <p>Purple mods sit at 80% of gold, and exotic weapon mods beat gold by 10% (<a href="/database/exotic-weapons/lady-death/">Lady Death</a>'s optic adds +8.58% Weapon Critical Hit Damage at level 20). A gold weapon mod starts at +0.9% Weapon Damage at level 1 and climbs to +{mods.weapon['Weapon Damage']}% at level 20.</p>
+        <p>Skill mods work differently because their stats roll and grow with upgrades. PYM GameCat's five-upgrade gold mod hits <a href={watch('CdNpjzdaO3U', '1:36')}>+9.82% Skill Critical Damage</a>, nearly matching a gear piece's {one(ranges['Skill Critical Damage'].gear)}% cap.</p>
+        <p><a href="/patch-notes/season-2-phase-1-the-call/">Season 2 Phase 1</a> (August 5, 2026) set these pools: new weapon mods dropped damage-type and All Damage rolls, gear mods lost Elite Enemy and Enemy Leader Resistance, and older mods kept what they had. Since <a href="/patch-notes/winter-blossom-update/">Winter Blossom</a>, every Field Proficiency Cache drops two gold equipment mods. Our guide on <a href="/guides/how-to-farm-purple-gold-mods/">how to farm purple and gold mods</a> covers the rest.</p>
       </div>
       <div>
         <table class="ab-ranges">
