@@ -68,7 +68,7 @@ Check the talent pool before you roll. Standard guns draw from 18 of the 67 [wea
 
 ## Is the new roll good?
 
-Check the white bar under the bonus. Empty is 40% of max, half full is 70%, and full is the cap. Caps stay the same across levels and tiers, with guns rolling twice as high as gear. Every maximum is in our [bonus attributes database](/database/bonus-attributes/).
+Check the white bar under the bonus. Empty is 40% of max, half full is 70%, and full is the cap. Caps stay the same across levels and tiers, with guns rolling twice as high as gear. Every maximum is in our [bonus attributes database](/database/bonus-attributes/#max-rolls).
 
 You don't need a full bar. In 47 rerolled bonuses from creators' videos, the middle roll sits at 87% of max, and seven fill less than half the bar.
 

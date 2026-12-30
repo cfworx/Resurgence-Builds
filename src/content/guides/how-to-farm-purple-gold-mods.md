@@ -71,7 +71,7 @@ Season 2 Phase 1 (August 5) rebuilt the mod stat pools, which changes what's wor
 - **Gear mods:** Elite Enemy and Enemy Leader Resistance are out. In came Max Health %, Armor %, Received Healing %, Weapon and Skill Critical Hit Damage %, Weapon and Skill Multi-Shot Chance %, Weapon Damage %, Skill Intensity %, Headshot Damage %, Weapon and Skill Critical Hit Chance %, and Signature Ability Charge Efficiency %.
 - **Exotic mods:** reworked to match the weapon mod changes, and they can now be unequipped from exotic weapons.
 
-Our read: if you want one of the newer weapon mod attributes, like Headshot Damage, you need a mod that dropped after the rework. Leveling an old weapon mod changes its growth, not its attributes. Details are in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).
+Our read: if you want one of the newer weapon mod attributes, like Headshot Damage, you need a mod that dropped after the rework. Leveling an old weapon mod changes its growth, not its attributes. At level 20, a gold weapon mod adds +7.8% Weapon Critical Hit Damage and a gold gear mod adds +5.2%. Check [what each bonus gives on a gold mod](/database/bonus-attributes/#mod-values), or read the rework in our [Season 2 Phase 1 patch notes](/patch-notes/season-2-phase-1-the-call/).
 
 ## TikTokAndy's Heroic Hostile Nest farm
 
