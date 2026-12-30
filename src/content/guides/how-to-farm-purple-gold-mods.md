@@ -169,7 +169,7 @@ What to expect? PYM GameCat's [two solo runs](https://youtu.be/tG69ELqvxpA) took
 
 ![A Heroic Enemy Leader's loot in The Division Resurgence: a gold Healing Hive skill mod and two gold backpacks, with +150 DZ Credits and +180 DZ Intel](/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod.webp "The one gold skill mod of both runs, Offensive Defense for the Healing Hive. Frame from PYM GameCat's video.")
 
-What three of the leaders pay, and a map with all five, is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#landmarks-leaders-and-bosses). What each set does is in the [skill mod combos guide](/guides/division-resurgence-best-skill-mod-combos/).
+What three of the leaders pay, and a map with all five, is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#landmarks-leaders-and-bosses). What each set does is in the [skill mod combos guide](/guides/division-resurgence-best-skill-mod-combos/). Every three weeks, the solo [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) also drops two gold skill mods for whatever specialization you have equipped when you claim them, according to Died Again Gaming.
 
 ## Exotic mods are their own farm
 

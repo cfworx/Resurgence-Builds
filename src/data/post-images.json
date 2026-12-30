@@ -2109,6 +2109,54 @@
   "small": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-480.webp",
   "thumb": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-thumb.webp"
  },
+ "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-1200.webp": {
+  "width": 1200,
+  "height": 570,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-480.webp",
+  "thumb": "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-thumb.webp"
+ },
+ "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-1200.webp": {
+  "width": 1200,
+  "height": 571,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-480.webp",
+  "thumb": "/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts-thumb.webp"
+ },
  "/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels-1035.webp": {
   "width": 1035,
   "height": 810,
