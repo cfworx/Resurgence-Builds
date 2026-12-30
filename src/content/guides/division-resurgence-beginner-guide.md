@@ -21,7 +21,7 @@ faqs:
   - question: "Where can I see exact talent and gear set numbers in game?"
     answer: "Open the menu, go to Agent Career and pick Build Database. AgentHuntzman showed it listing weapons, gear sets and talents with their full text, including what a talent does at level two. It's the most accurate reference in the game, and it doesn't need a Wi-Fi password from your teenager."
   - question: "Is Division Resurgence easier for new players now?"
-    answer: "A bit. Season 2 Phase 2 (September 16, 2026) reduced enemy health in the tutorial and in the first playthrough of Main Missions 1, 2 and 3, removed the daily XP cap and increased the rewards for replaying Main Missions. Winter Blossom (December 1, 2026) opened all six Classified Ops Passes at once with no end date and raised the equipment inventory from 150 to 300. The Dark Zone is still the Dark Zone, so don't take that as a promise."
+    answer: "A bit. Season 2 Phase 2 (September 16, 2026) reduced enemy health in the tutorial and in the first playthrough of Main Missions 1, 2 and 3, removed the daily XP cap and increased the rewards for replaying Main Missions. Winter Blossom (December 1, 2026) also opened all six Classified Ops Passes with no end date and doubled equipment space from 150 to 300. The Dark Zone is still the Dark Zone, so don't take that as a promise."
 ---
 
 Welcome, agent. The Division Resurgence is Ubisoft's free-to-play Division game for iOS, Android and PC: it launched on mobile on **March 31, 2026**, opened PC early access on Ubisoft Connect on **April 28** and launched in full on PC, Steam included, on **August 5**, with cross-play and cross-progression on one Ubisoft Connect account ([our accounts and servers guide](/guides/division-resurgence-account-server-guide/) has the fine print). It plays like a Division game, and it is **not** The Division 2: different specializations, different gear sets, different talents, different math. Advice written for the other games will lie to you here.
@@ -29,7 +29,7 @@ Welcome, agent. The Division Resurgence is Ubisoft's free-to-play Division game 
 This guide is the order of operations from level 1 to your first real build at level 40.
 
 > [!INFO] Update (December 2026)
-> [Winter Blossom](/patch-notes/winter-blossom-update/) (December 1) helps new agents too: all six Classified Ops Passes are open at once with no end date, and the inventory holds 300 pieces of equipment and 700 mods, up from 150 and 400.
+> [Winter Blossom](/patch-notes/winter-blossom-update/) (December 1) made starting out easier: all six Classified Ops Passes stay open with no end date, and inventory holds 300 equipment and 700 mods instead of 150 and 400.
 
 ## The short version
 
@@ -46,11 +46,11 @@ This guide is the order of operations from level 1 to your first real build at l
 
 There are five specializations: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each has two **Focuses**, talent trees that change how it plays: Field Medic can heal (Combat Medicine) or melt rooms with chemicals (Tactical Pharma), and Tech Operator can run attack drones (Offensive Operations) or healing and defensive drones (Aegis Operations). Ubisoft's 2023 preview said skill points you earn count toward both Focuses of a specialization, so trying the other Focus isn't a restart. Each specialization levels on its own, to 30, with 49 talent points to spend, going by the specialization screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a brand-new account, Portuguese client, our translation).
 
-A new account starts with four of them to choose from. Tech Operator isn't on the tutorial's selection screen ([OGKWorld's recording](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=490s)), but the game promises "you will unlock new ones later on" and that you can "freely switch between unlocked Specializations at any time."
+You start with four choices. On [OGKWorld's tutorial recording](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=490s), Tech Operator isn't on the selection screen, though the popup says "you will unlock new ones later on" and that you can "freely switch between unlocked Specializations at any time."
 
 ![Four Division agents side by side on the first specialization screen of The Division Resurgence, each with the emblem of the specialization: an octopus, a rhino, a wolf and a snake around a staff](/images/guides/division-resurgence-beginner-four-starting-specializations.webp "The first choice, from left: Demolitionist, Bulwark, Vanguard and Field Medic.")
 
-The choice that is final is your agent's face: character creation warns that "Character Appearance cannot be modified after confirmation" ([12:55](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=775s)).
+You can't change your agent's face later. At [12:55 in that run](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=775s), character creation warns: "Character Appearance cannot be modified after confirmation."
 
 The game gives you a hint of its own. The Change Specialization screen labels each one (Weapons Expert for the Vanguard, Explosives Expert for the Demolitionist, Drone Expert for the Tech Operator, Defense Expert for the Bulwark, Healing & Skills Expert for the Field Medic) and rates its difficulty out of five stars: 1 for the Tech Operator, 2 for the Demolitionist, 3 for the Vanguard and 3.5 for the Bulwark, on Porps's screen and [GGReborn's](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s).
 
@@ -183,22 +183,22 @@ There's also the **Armory**, which Ubisoft described in 2023 as "a catalog of al
 
 AgentHuntzman's line from his April 12 build video is the one to remember: "the game only truly starts at level 40." Since Season 2 Phase 1, hitting 40 also unlocks the **Legendary Agent** achievement. Then:
 
-- **Farm a full Tier 1 set,** backpack and body armor first: no other gear slot has a talent. Heroic missions are the main source. To aim for one slot, pick it as Targeted Loot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/). Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Tier 2.
-- **Run your daily quests every day.** Since Season 2 Phase 2, Weapon Kill and Main Mission dailies have a chance of **Tier 2** loot at level 40. Since Winter Blossom, so do the Field Proficiency Caches that your XP fills at 40.
+- **Farm a full Tier 1 set,** starting with the backpack and body armor because no other gear slot carries a talent. Heroic missions are your main source, and you can target a single slot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/). Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Tier 2.
+- **Run your daily quests every day.** Weapon Kill and Main Mission dailies can drop **Tier 2** loot at level 40 since Season 2 Phase 2, and Winter Blossom added that same Tier 2 chance to Field Proficiency Caches.
 - **Start on Tactical Augmentation Modules.** In his September 16 video on the level 40 Dark Zone, TikTokAndy called modules "the most important thing" for getting his health and damage up. Our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/) covers where they come from.
 - **Farm mods with a plan.** Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the Hostile Nest route.
 
 ## A starter build that works with whatever you've got
 
-If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) is built for exactly this stage: Vanguard Commando, a Fury Strike and Phalanx Attack gear split and any assault rifle or SMG you have. When you outgrow it, his [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) builds keep the same three Vanguard Commando skills, swap two of the combo sets and move to Phalanx Attack 4pc + Gunny Johnny 2pc. Prefer skills to guns? Start with GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/).
+If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) is built for exactly this stage: Vanguard Commando, a Fury Strike and Phalanx Attack gear split and any assault rifle or SMG you have. When you outgrow it, his [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) builds keep the same three Vanguard Commando skills, swap two of the combo sets and move to Phalanx Attack 4pc + Gunny Johnny 2pc. If you'd rather lean on skills than guns, start with GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/).
 
-## What Season 2 changed for new players
+## What Season 2 and Winter Blossom changed for new players
 
 | Change | When | What it means for you |
 |---|---|---|
-| All six Classified Ops Passes open at once, with no end date | Winter Blossom, December 1 | Free rewards on six passes from level 1 |
-| Room for 300 pieces of equipment and 700 mods, up from 150 and 400 | Winter Blossom | Room for a second set |
-| Main Mission Playlist with Targeted Loot | Winter Blossom | You choose the weapon or gear type you farm |
+| All six Classified Ops Passes stay open with no end date | Winter Blossom, December 1 | Free rewards on six passes from level 1 |
+| Inventory raised to 300 equipment and 700 mods, up from 150 and 400 | Winter Blossom | Room for a second set |
+| Main Mission Playlist with Targeted Loot | Winter Blossom | You pick the weapon or gear type you farm |
 | Less enemy health in the tutorial and the first playthrough of Main Missions 1, 2 and 3 | Season 2 Phase 2, September 16 | A smoother start |
 | Daily XP cap removed "to support longer progression sessions" | Season 2 Phase 2 | Level as long as you like in one sitting |
 | More weapon and gear rewards from replaying Main Missions | Season 2 Phase 2 | Replays are worth more |

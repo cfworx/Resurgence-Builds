@@ -64,7 +64,7 @@ Winter Blossom (December 1, 2026) added a time-limited **Dark Zone PvE**: the sa
 
 What carries over, going by the mode's own tutorial and AgentHuntzman's December 9 guide:
 
-- **The whole loop:** landmarks, bosses and contaminated areas, a contaminated bag that holds 15 items, and the helicopter or the Smuggler to get loot out. Contamination works the same way, too.
+- **The same loop.** Landmarks, bosses, contamination and contaminated areas work the same way, your bag holds 15 items, and you still get loot out by helicopter or through the Smuggler.
 - **Other agents are still there.** The instance matchmakes up to 20 players; they just can't shoot you.
 - **It isn't risk-free.** AgentHuntzman's point: die to NPCs and you can still lose some of the contaminated loot you carry, so extract in small batches instead of waiting for a full bag.
 
@@ -95,7 +95,7 @@ Contamination is the Dark Zone's way of saying "hurry up."
 
 ## Loot and the Contaminated Backpack
 
-- **15 slots, in both Dark Zones.** It was nine before Winter Blossom, going by AllThings.How and TikTokAndy's "9 out of 9 on me again." The Dark Zone PvE tutorial says the bag "can carry up to 15 Contaminated Loot items", and the counter under the biohazard icon reads out of 15 in PvP as well, for example in hossAIN's level 22 run in December.
+- **15 slots, in both Dark Zones.** Before Winter Blossom it held nine, going by AllThings.How and TikTokAndy's "9 out of 9 on me again." Now the Dark Zone PvE tutorial says the bag "can carry up to 15 Contaminated Loot items", and PvP matches it: hossAIN's level 22 December run shows the biohazard counter reading out of 15.
 - **Contaminated means unusable.** Dark Zone items can't be used on the regular map until they're extracted (AllThings.How).
 - **Die and you drop loot.** AllThings.How describes a normal death as dropping the whole backpack where you fell, for anyone to loot. The game's tutorial words it more gently: "some of the Contaminated Loot you were carrying will be dropped on the ground." Winter Blossom's notes add that loot no longer rerolls on death.
 - **Loot is shared.** TikTokAndy says that when someone on your team opens a crate, everyone gets something, and ammo boxes refill the whole team.
@@ -136,7 +136,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ## Landmarks, Leaders and Bosses
 
-**Landmarks** are wave fights with a heavily armored mini-boss in the last wave, and they reactivate on a timer after a clear. On the in-game tracker, Normal runs **2 waves** (about a 3-minute reset) and Hard **3 waves**, as in [a duo's December run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=1664s), and Challenging and Heroic both run **5 waves** ("Wave 5/5" at Construction Site and Kalkesse Sports Store on Challenging with a 6-minute reset in [AbahKucingT's Week 49 run](https://youtu.be/Yv1RcxjOjJY?t=345), and "Wave 5/5" at Q Building on Heroic with an 8-minute reset in [PYM GameCat's run](https://youtu.be/CPQR-xbnIaU?t=985)). The Q Building clear paid +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
+**Landmarks** are wave fights with a heavily armored mini-boss at the end, and they reset on a timer after a clear. Normal runs **2 waves** (about a 3-minute reset) and Hard runs **3 waves**, as seen in [a duo's December run](https://www.youtube.com/watch?v=oQcXtZj08OM&t=1664s). Challenging and Heroic both run **5 waves**: [AbahKucingT's Week 49 run](https://youtu.be/Yv1RcxjOjJY?t=345) shows "Wave 5/5" and a 6-minute reset at Construction Site and Kalkesse Sports Store on Challenging, while [PYM GameCat's run](https://youtu.be/CPQR-xbnIaU?t=985) shows "Wave 5/5" and an 8-minute reset at Q Building on Heroic, paying +180 DZ Intel and +150 DZ Credits. Our map marks 12 landmarks, with the difficulty the community map gives each:
 
 - **Heroic:** Q Building
 - **Challenging:** Kalkesse Sports Store, Construction Site
@@ -149,7 +149,7 @@ The Q Building is the one TikTokAndy keeps coming back to; in his September 19 b
 
 ![The Q Building - Heroic landmark card on the Dark Zone PvE map in The Division Resurgence: Remaining Time 03:28, Suggested Agents 1-4 Players, two gold Key Rewards tiles (one T1 gear), Regular Rewards of 36233 XP, 4280 SXP, 160 Pass XP and 150 and 120 of two Dark Zone currencies, the landmark description and a Track button](/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card.webp "Q Building, the Heroic landmark, on the Dark Zone PvE map. Frame from AgentHuntzman's video.")
 
-**See a red pillar of light?** Going by community answers on the official subreddit, it marks a landmark where a fight is happening right now ([June 16 Reddit roundup](/news/reddit-weekly-highlights-june-16/)).
+**Red pillars of light** mark a landmark where a fight is already underway, going by community answers in our [June 16 Reddit roundup](/news/reddit-weekly-highlights-june-16/).
 
 **Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default). When one goes down the game names who did it ("DZ Enemy Leader neutralized by ..."), the tracker switches to "Open DZ Enemy Leader cache", and the chest is labeled **Boss Loot**. It comes back on a timer like a landmark: right after a duo opened one in a December run, the tracker read "Enemy Leader cache claimed, Resets in: 09:55", so about ten minutes.
 
@@ -178,7 +178,7 @@ Since Winter Blossom, exotic mods drop in the Dark Zone. Ubisoft's notes give th
 | Landmarks | 2%, 5%, 7% or 10%, by difficulty |
 | Contaminated Loot boxes | 1% |
 
-The vendor adds a steadier route: a **Random Exotic Mod Cache** for **500 DZ Credits**, up to 5 a week, next to the weekly crate for each exotic (2,500 DZ Credits). The top landmark rate is double that of a Heroic boss, and AgentHuntzman's advice is to stick to landmarks you can clear every time and to extract in small batches. Either way the mod is random. Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#exotic-mods-are-their-own-farm) has every other exotic mod source.
+The vendor gives you a steadier route: a **Random Exotic Mod Cache** for **500 DZ Credits**, up to 5 a week, alongside the weekly crate for each exotic at 2,500 DZ Credits. Top-difficulty landmarks double a Heroic boss's drop rate, so AgentHuntzman suggests sticking to landmarks you clear reliably and extracting in small batches. Either way the mod is random. Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/#exotic-mods-are-their-own-farm) has every other exotic mod source.
 
 ---
 
@@ -224,12 +224,12 @@ From TikTokAndy's Rogue runs in late September and October:
 
 - **Bulwark is the wall.** "Toxic pharma versus bulwark, and bulwark usually comes out on top," is how he sums up the Dark Zone. A properly built Bulwark, he says, is close to unkillable without focus fire.
 - **Tactical Pharma melts people,** even from the floor below them. Our [Tactical Pharma Season 2 build](/builds/tactical-pharma-season-2-build-ggreborn/) page (GGReborn's build) includes TikTokAndy's variant and his Dark Zone take.
-- **Demolitionist explosives** are the other big threat: Explosive Seeker Mines that he says can one-shot you, and a grenade launcher that stuns and keeps firing. Winter Blossom has since raised the mine's damage by 200% and the M32A1 Grenade Launcher's by 40%.
+- **Demolitionist explosives** are the other big threat: Explosive Seeker Mines that he says can one-shot you, and a grenade launcher that stuns and keeps firing. Winter Blossom bumped the mine's damage up 200% and the M32A1 Grenade Launcher's by 40% after that.
 - **Striker Drones:** manageable, in his view. "All you got to do is shoot the striker drone."
 - **Fast healers:** players with stacked movement speed can simply outrun you.
-- **Guns still work.** His 11-kill solo Rogue run was a P90 and a Lightweight M4, and his [Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) is built for close-range fights. Since Winter Blossom, its Misdirection Insurance only gives shells back when every pellet misses.
+- **Guns still work.** His 11-kill solo Rogue run was a P90 and a Lightweight M4, and his [Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) is built for close-range fights. Winter Blossom did take some bite out of it, though: Misdirection Insurance only refunds shells now when every pellet misses.
 
-For the tanky side of that meta, Nadie plays [Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) in the Dark Zone with three Vanguards behind the shield, and Saiynergy's [Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/) brings the DPS gun along. Both are from before Season 2, which cut the stun of Shockwave Spike from 3.5 to 2 seconds.
+On the tanky side, Nadie runs [Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) in the Dark Zone with three Vanguards behind his shield, while Saiynergy's [Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/) brings a DPS gun along. Both builds predate Season 2, which cut Shockwave Spike's stun from 3.5 to 2 seconds.
 
 ---
 
