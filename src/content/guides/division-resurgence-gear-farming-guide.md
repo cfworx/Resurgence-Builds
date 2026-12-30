@@ -86,7 +86,7 @@ To aim now, use **Targeted Loot** in the [Main Mission Playlist](/guides/divisio
 | Source | What drops |
 |---|---|
 | Legendary missions | Five T2 items or more on 13 of 19 end screens in players' videos ([every run](#what-legendary-runs-paid)). TikTokAndy's solo Precious Cargo ended with "a bunch of T2 gear" |
-| Elite missions | "The best place" for T2, per AgentHuntzman. TikTokAndy says the week's Elite Legendary mission drops T2 guns "quite regularly" |
+| Elite missions | “The best place” for T2, per AgentHuntzman. TikTokAndy says the week's Elite Legendary mission drops T2 guns "quite regularly" |
 | Elite Mission Challenge chests (weekly) | Two a week. The game lists the second one as the reward for two Legendary clears: two T2 pieces, 10,500 Basic Credits, three red items and purple materials ([RogueMadras's screen](https://www.youtube.com/watch?v=TDH3imYJkYo&t=62s)). Died Again Gaming counts two T2 pieces in each chest, so that's four a week, and says regular enemies in the mission can drop T2 as well as the bosses. Ubisoft's notes add High-End Gear and Weapon Selection Crates (Season 1 Phase 3) and one random exotic mod (Season 2 Phase 1) |
 | Main Mission Playlist | A random Main Mission with Targeted Loot for one weapon class or gear piece. Official (Winter Blossom): quality and quantity go up with difficulty and the number of modifiers. On Heroic the Key Rewards list one T2 with two modifiers and two T2 with three, and five solo Heroic runs with three modifiers each paid one or two T2 pieces ([our Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/)) |
 | Weapon Kill daily quests | Official (Season 2 Phase 2): weapons of the quest's weapon type, "with chances of T2 at level 40" |
@@ -100,29 +100,18 @@ To aim now, use **Targeted Loot** in the [Main Mission Playlist](/guides/divisio
 
 ### What Legendary Runs Paid
 
-| Run | Team | T2 items |
-|---|---|---|
-| [Water is Life in 09:57, PerfectGame, December 10](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s) | 4 players | 9: seven High-End (gloves, a mask, two holsters, a rifle, a backpack, a body armor) and two Superior (gloves, an assault rifle) |
-| [Water is Life in 10:34, えむわいけいてぃ, December](https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=645s) | Solo | At least 11, all High-End |
-| [Water is Life in 10:58, GGReborn, December 8](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s) | 2 players | 5 High-End: an LMG, an SMG, a shotgun, a mask and gloves |
-| [Water is Life in 11:03, PYM GameCat, December 7](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) | 2 players | 9: seven High-End (two body armors, five guns) and two Superior |
-| [Water is Life in 12:02, GGReborn, December 9](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s) | 2 players | 8, two of them backpacks |
-| [On The Radio in 07:34, TeckDeckV2, December](https://youtu.be/7cGGTiC-2eo?t=459) | Solo | None, crafting materials only |
-| [On The Radio in 08:55, GGReborn, December](https://youtu.be/i8x3wPCgGXY?t=528) | 4 players | 4 High-End: two weapons, knee pads and a backpack |
-| [On The Radio in 11:09, RogueMadras, December](https://youtu.be/SLX5dBQC9Oo?t=664) | Solo | 3 High-End: an LMG, a holster and a backpack |
-| [On The Radio in 11:47, GGReborn, November 12](https://www.youtube.com/watch?v=m6RW59IND00&t=693s) | 4 players | 5: knee pads, body armor, an LMG, a rifle and one more gun |
-| [On The Radio in 11:59, TeckDeckV2, December](https://youtu.be/7Arpy1n2vTI?t=721) | Solo | None, crafting materials only |
-| [On The Radio in 12:19, PYM GameCat, December](https://youtu.be/SXRubXSBnMU?t=748) | Solo | 9: eight High-End (knee pads, gloves, a holster, a body armor, an LMG, two SMGs, an assault rifle) and a Superior shotgun |
-| [On The Radio in 17:23, TikTokAndy, November 14](https://www.youtube.com/watch?v=4GoB017732U&t=1061s) | 4 players | 10: six High-End and four Superior, gear in five slots plus two guns |
-| [On The Radio in 18:38, Milton Marcelo, December](https://youtu.be/FxK_uikHUqs?t=1135) | Solo | 11: seven High-End and four Superior |
-| [Precious Cargo in 12:41, GGReborn](https://www.youtube.com/watch?v=niOtrLdkPrI&t=743s) | 2 players | 1: a backpack, next to four stacks of materials |
-| [Precious Cargo in 17:29, PYM GameCat, December](https://youtu.be/9BTq0ACwC3k?t=1065) | Solo | 11: ten High-End, a Copperhead among them, and a Superior marksman rifle |
-| [Precious Cargo in 18:49, GGReborn, December](https://www.youtube.com/watch?v=FCOU0EokDXA&t=995s) | Solo | 3 High-End: a holster, gloves and a body armor |
-| [Liberty and Justice for All in 12:02, GGReborn, December](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s) | Solo | 5: knee pads, two body armors, an assault rifle and an LMG |
-| [Take The Castle in 10:23, Demø2x](https://www.youtube.com/watch?v=qFG1it9DFBA&t=622s) | 4 players | 5: a holster, knee pads and three guns |
-| [Wall Street Woes in 14:11, GGReborn](https://www.youtube.com/watch?v=cG0RNbQo75M&t=900s) | Solo | 6: a mask, an assault rifle, two backpacks, knee pads and an LMG |
+**You don't need a squad for it.** Solo clears paid 3 to 11 T2 items here (two with an expired XP bonus paid none), four-player clears 4 to 10. Most of it is gold: 71 of the 85 items in eleven of these runs were High-End, the rest Superior.
 
-**The clears with no gear had one thing in common.** Both of TeckDeckV2's end screens said "XP bonus expired", and they added about 13,700 Field Proficiency where a normal Legendary clear adds about 68,500. See that line, and it's time to farm something else.
+| Mission | T2 items per clear |
+|---|---|
+| Water is Life | 9 ([PerfectGame's squad of four, 09:57](https://www.youtube.com/watch?v=O3MztrCs52c&t=583s)), at least 11 ([えむわいけいてぃ solo, 10:34](https://www.youtube.com/watch?v=Nfg-CZ_26Qo&t=645s)), 5 ([GGReborn's duo, 10:58](https://www.youtube.com/watch?v=ReacXkcaPRI&t=650s)), 9 ([PYM GameCat's duo, 11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s)) and 8 ([GGReborn's duo, 12:02](https://www.youtube.com/watch?v=GPaqzlyVOyk&t=691s)) |
+| On The Radio | 4 ([GGReborn's squad of four, 08:55](https://youtu.be/i8x3wPCgGXY?t=528)), 3 ([RogueMadras solo, 11:09](https://youtu.be/SLX5dBQC9Oo?t=664)), 5 ([GGReborn's squad of four, 11:47](https://www.youtube.com/watch?v=m6RW59IND00&t=693s)), 9 ([PYM GameCat solo, 12:19](https://youtu.be/SXRubXSBnMU?t=748)), 10 ([TikTokAndy's squad of four, 17:23](https://www.youtube.com/watch?v=4GoB017732U&t=1061s)) and 11 ([Milton Marcelo solo, 18:38](https://youtu.be/FxK_uikHUqs?t=1135)). None in TeckDeckV2's two solo clears ([07:34](https://youtu.be/7cGGTiC-2eo?t=459) and [11:59](https://youtu.be/7Arpy1n2vTI?t=721)) |
+| Precious Cargo | 1 ([GGReborn's duo, 12:41](https://www.youtube.com/watch?v=niOtrLdkPrI&t=743s)), 11 ([PYM GameCat solo, 17:29](https://youtu.be/9BTq0ACwC3k?t=1065)) and 3 ([GGReborn solo, 18:49](https://www.youtube.com/watch?v=FCOU0EokDXA&t=995s)) |
+| Liberty and Justice for All | 5 ([GGReborn solo, 12:02](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s)) |
+| Take The Castle | 5 ([Demø2x's squad of four, 10:23](https://www.youtube.com/watch?v=qFG1it9DFBA&t=622s)) |
+| Wall Street Woes | 6 ([GGReborn solo, 14:11](https://www.youtube.com/watch?v=cG0RNbQo75M&t=900s)) |
+
+**The two clears with no gear had one thing in common.** Both of TeckDeckV2's end screens said "XP bonus expired", and they added about 13,700 Field Proficiency where a normal Legendary clear adds about 68,500. See that line, and it's time to farm something else.
 
 **About that Power Score requirement.** AgentHuntzman worked from a recommended 19.2k Power Score for Elite missions in June. Died Again Gaming put Elites at "at least 19.2" in early July, and Heroic missions at about 15,000 to 16,000. The game's own tooltip explains what the number means: below the recommended score, an activity is very hard; above it, it plays at the expected difficulty; far above it, it gets much easier. You can go in under, AgentHuntzman says, but only with your stats close to perfect.
 
