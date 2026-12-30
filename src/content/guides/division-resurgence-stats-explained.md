@@ -96,7 +96,7 @@ These are creator opinions, not game rules, but they come up in almost every bui
 1. **50% crit chance before crit damage.** AgentHuntzman's rule for gun builds. Count your skills: TikTokAndy's Commando reads 51% on the sheet, about 70% with Scanning Pulse and about 90% with Pulse and Tactical Link together ([his build](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/)).
 2. **The stat sheet doesn't show everything.** TikTokAndy points out that his Overwatch backpack talent's extra Skill Damage wasn't counted on the sheet. Some talent bonuses only apply when their condition is met, so test in a fight, not in the menu.
 3. **Recalibrate for the build's job.** AgentHuntzman's example: a build meant to buff, apply pressure and keep uptime should recalibrate for that, and "not turn you into a tank" with comfort stats like extra Armor.
-4. **Power Score isn't build strength.** It tells you whether you meet an activity's recommended level; sets, talents and attributes decide whether the build works. Mods alone inflate it a lot: ten gold gun mods at level 20 add about 3,780. Our [Power Score guide](/guides/division-resurgence-power-score-guide/) has the numbers part by part.
+4. **Power Score isn't build strength.** It checks if you meet an activity's recommended level, while sets, talents and attributes decide if the build holds up. Mods alone pad it heavily: ten level 20 gold gun mods add roughly 3,780 points. Our [Power Score guide](/guides/division-resurgence-power-score-guide/) breaks down every piece.
 
 ## How talent ranks scale: usually 1.4x
 

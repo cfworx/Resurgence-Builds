@@ -99,7 +99,7 @@ Two patterns stand out. First, each model has its own track: on his Aegis healer
 
 The same screens show what each stage costs. On RogueMadras's Lightweight M4, the five stages cost **1, 1, 2, 3 and 4 modules** (11 in all), matching Deadlock's first stage (1), the MP7's second (1) and the MPX's fifth (4). On exotics, that extra sixth stage upgrades the exotic talent itself: on [Milton Marcelo's Scorpio](https://youtu.be/B00zHeQ00sU?t=680), stage 6 takes Septicemia to level 2 for **6 modules**, and resetting the gun from 5/6 gave back all 11 modules spent on it.
 
-**The percentages are totals.** That Scorpio did 5.86k damage without a damage stage, 7.03k at +20%, 8.21k at +40% and 10.55k at +80%, so each damage stage adds the same 20% of the base. The price climbs instead: stages 1 to 3 cost 4 modules together, stages 4 and 5 cost 7. Each damage stage also added about 174 [Power Score](/guides/division-resurgence-power-score-guide/).
+**Those percentages are totals.** That Scorpio hit for 5.86k before any damage stage, 7.03k at +20%, 8.21k at +40% and 10.55k at +80%, so each stage adds 20% of base damage. What climbs is the module bill: stages 1 to 3 cost 4 modules, stages 4 and 5 cost 7. Each damage stage also added about 174 [Power Score](/guides/division-resurgence-power-score-guide/).
 
 ## Where to get them
 

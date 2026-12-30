@@ -28,7 +28,7 @@ faqs:
   - question: "Which mission drops which gear in Division Resurgence?"
     answer: "None of them do anymore. The December 1, 2026 Winter Blossom update removed the loot bias that tied specific Main Missions to certain slots, so older cheat sheets like AgentHuntzman's June list are out of date. If you want a specific weapon class or gear piece, pick one as Targeted Loot in the Main Mission Playlist to bump your odds when you loot."
   - question: "How much Power Score do you need for Elite missions?"
-    answer: "The Elite Mission Challenge recommends 19.2k on Legendary, and Heroic main missions 15.7k. The game's own tooltip says activities are very hard below the recommended score, play at the expected difficulty above it, and get much easier when you're far above it. You can go in under it, AgentHuntzman says, if your stats are close to perfect."
+    answer: "The Elite Mission Challenge asks for 19.2k on Legendary and Heroic main missions ask for 15.7k. The game's tooltip says under target is very hard, above it is expected difficulty, and far above it gets much easier. AgentHuntzman says you can run under it if your stats are close to perfect."
   - question: "Should I upgrade gear before level 40?"
     answer: "Creators split on this. Oldfartsgaming (October) says the materials to take items to level 40 are plentiful, so upgrade freely to 40, then save the hard-to-find purple materials for keepers going from 40 to 50. AgentHuntzman, who ran out of resources in the pre-launch beta, said in April that he upgrades a set once, when it gives him the bonus he needs. Either way, items only go up to 10 levels above your own level, he says."
 ---
@@ -112,7 +112,7 @@ You don't need a full squad to farm Legendary. Solo clears paid 3 to 13 T2 items
 
 Both of TeckDeckV2's empty clears showed "XP bonus expired" on the end screen and gave about 13,700 Field Proficiency instead of the usual 68,500. If you see that line, switch to another farm.
 
-**About that Power Score requirement.** The Elite Mission Challenge recommends 19.2k on Legendary, Heroic main missions 15.7k, and our [Power Score guide](/guides/division-resurgence-power-score-guide/) has the other activities. The game's own tooltip explains what the number means: below the recommended score, an activity is very hard; above it, it plays at the expected difficulty; far above it, it gets much easier. You can go in under, AgentHuntzman says, but only with your stats close to perfect.
+**About that Power Score requirement.** The Elite Mission Challenge asks for 19.2k on Legendary and Heroic main missions ask for 15.7k ([Power Score guide](/guides/division-resurgence-power-score-guide/) for the rest). The tooltip lays it out: under the target is very hard, above it is expected difficulty, far above it gets much easier. AgentHuntzman says you can still go in under if your stats are close to perfect.
 
 On both [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) and [TikTokAndy's November 14 run](https://www.youtube.com/watch?v=4GoB017732U&t=1347s), the weekly Elite Mission Challenge was On The Radio: co-op for 1 to 4 players at a recommended 19.2k Power Score, with two weekly chests (the second takes two Legendary clears). It also turns on **No Respawn**, meaning only teammates can pick you up when you go down, and **Multi-Armored Enemy**, where every fight mixes three armor types so you'll want two damage types on hand (our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) breaks down the bars).
 
@@ -140,10 +140,10 @@ Short version: maxed guns are the key to the T2 door. Our [weapon proficiency gu
 
 This is the part AgentHuntzman says people ignore. Weapon and gear mods add a lot of Power Score, and they stack on top of the item's own:
 
-- **Gold gun mods** at level 20 add 358 to 359 each, magazines 458 to 459, on both guns.
-- **Gold gear mods** at level 20 add 206 to 208 each, purple ones 164.
+- **Gold gun mods** at level 20 add 358 to 359 apiece, with magazines at 458 to 459, across both guns.
+- **Gold gear mods** at level 20 add 206 to 208 each, while purple ones give 164.
 
-That matters because the game compares your Power Score with each activity's recommended score, and good mods come with real stats too. What the rest of your loadout adds is in our [Power Score guide](/guides/division-resurgence-power-score-guide/#what-adds-power-score).
+That matters because missions check your Power Score against the recommended target, and good mods give you real stats on top of it. Check our [Power Score guide](/guides/division-resurgence-power-score-guide/#what-adds-power-score) for what the rest of your gear adds.
 
 Where to get them: Heroic Hostile Nests. His trick is to run the nest again as soon as you finish, instead of leaving: the repeat still pays out the purple rewards he uses to level mods faster, and he credits repeats for the five gold mods he had in June. Ubisoft increased Hostile Nest mod rewards in Season 2 Phase 2, and our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has TikTokAndy's favorite nest.
 

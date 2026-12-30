@@ -14,7 +14,7 @@ faqs:
   - question: "Why does my DPS number look low on my support build in Division Resurgence?"
     answer: "Because, as far as we can tell, the character screen DPS only calculates YOUR bullet damage at YOUR base stats with zero buffs active. It does not factor in the weapon damage you're pumping into teammates through Smart Cover, the vulnerability stacks from Scanning Pulse, or the rate-of-fire buff from Tactical Link. The 142k on your screen is your personal bullet output. Your actual contribution is the 300k your team is outputting because of you. The scoreboard is lying. You are the carry. Act accordingly."
   - question: "Is Power Score useless in Division Resurgence?"
-    answer: "Not useless, but misleading. It adds up what you have equipped, whether those stats help your build or not. GGReborn's two December Demolitionists sat 340 points apart, 26.22k and 26.56k, and the second showed a third more DPS. Use Power Score to see whether you meet an activity's recommendation, and your character stats screen to judge the build."
+    answer: "Not useless, just easy to misread. It adds up everything you've got on, even if the rolls do nothing for your build. GGReborn's two December Demolitionists were only 340 points apart (26.22k vs. 26.56k), yet the second one pushed a third more DPS. Check Power Score to see if you meet a mission's target, and check your character stats screen to see if your build works."
   - question: "Should I stack all Engineering or all Firepower on my build?"
     answer: "Pick ONE and go all in. The absolute worst thing you can do is split 50/50. A skill build with 1,700 Engineering and 400 Firepower beats one with 1,050 of each, because (as far as community testing can tell) the damage formula multiplies your core stat at several stages, and a split stat is smaller at each one. If you're a DPS build, go Firepower. If you're a support or skill build, go Engineering. If you're a tank, go Toughness. There is no such thing as a 'balanced' endgame build. There are only focused builds and weak ones."
   - question: "Why do I keep dying in Legendary missions?"
@@ -184,15 +184,15 @@ The fix: use your Body Armor talent for survivability. Socialite gives +36% Armo
 
 ## Is Power Score Actually Meaningful for Build Quality?
 
-Power Score is a sum, not a review. It tells you whether you meet an activity's recommendation, not whether your build works.
+Power Score adds up your gear without grading it. It shows if you hit a mission's target, while your stats show if the build works.
 
-The number goes up when you equip higher-tier gear with bigger raw stats. It's adding up numbers, not judging them: Ubisoft's Season 2 Phase 1 notes even fixed some mod stats "not counting in the mod's Power Score." It doesn't check whether those stats are the right ones for your build, whether your talents work together or whether your damage type matches the content. What each part adds is in our [Power Score guide](/guides/division-resurgence-power-score-guide/).
+Higher-tier gear with bigger raw rolls pushes the number up. It's pure arithmetic: Ubisoft's Season 2 Phase 1 notes even fixed some mod stats "not counting in the mod's Power Score." It never asks if those rolls fit your build, if your talents pair up or if your damage type fits the fight. Our [Power Score guide](/guides/division-resurgence-power-score-guide/) breaks down every piece.
 
-GGReborn's [two December Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) show the gap. On December 8 the loadout read 26.22k Power Score and 712.90k DPS, on December 10 26.56k and 957.91k, both with the Vector in hand. That's 340 points more, and a third more DPS.
+GGReborn's [two December Demolitionists](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) show how wide the gap gets. On December 8 his loadout sat at 26.22k Power Score and 712.90k DPS; on December 10 it hit 26.56k and 957.91k with the same Vector out. That's 340 more points for a third more DPS.
 
-So look at your stat screen after a swap, not only at the score. A stronger loose piece in place of your fourth set piece costs you the 4-piece bonus.
+Check your stat screen after every swap instead of trusting the score alone. Dropping a loose piece over your fourth set slot kills your 4-piece bonus.
 
-AgentHuntzman's May 15 video on endgame mistakes says it bluntly: "a properly optimized low-score build can outperform a random high score setup." The same video calls switching classes every few days "probably one of the biggest progression traps in the entire game right now," because your farming priorities and gear needs change each time.
+AgentHuntzman's May 15 video on endgame mistakes puts it bluntly: "a properly optimized low-score build can outperform a random high score setup." The same video calls switching classes every few days "probably one of the biggest progression traps in the entire game right now," since every swap resets your farming priorities and gear needs.
 
 **The diagnostic question:** If someone asked you "what does your build do?", could you answer in one sentence? "I stack Engineering and convert it into team weapon damage through Smart Cover" is a build identity. "I have high Power Score" is not.
 

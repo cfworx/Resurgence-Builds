@@ -1,29 +1,29 @@
 ---
-title: "Power Score: What Counts, How to Raise It"
+title: "How Power Score Works and How to Raise It"
 category: "Endgame"
 publishDate: 2026-12-30
 lastUpdated: 2026-12-30T18:30:00Z
 tags: ["endgame", "Season 2", "Winter Blossom"]
-description: "What adds Power Score in The Division Resurgence, the score each activity recommends, and the upgrades that raise your number."
+description: "Every piece that adds to your Power Score in The Division Resurgence, what each activity recommends, and the fastest upgrades to push it up."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-power-score-loadout-28-23k-1200.webp"
-imageAlt: "The loadout screen in The Division Resurgence: 28.23k Power Score, two level 50 guns, a level 50 OS Protocol, six level 50 gear pieces, 1.16m DPS, 9,695 Armor and 126,307 Health"
-shareTitle: "What counts toward Power Score"
-shareText: "Guns, gear, mods, the OS Protocol and your account's progress, each with its number, plus the recommended score of seven activities in Division Resurgence."
+imageAlt: "Loadout screen in The Division Resurgence showing 28.23k Power Score with two level 50 guns, a level 50 OS Protocol, six level 50 gear pieces, 1.16m DPS, 9,695 Armor and 126,307 Health"
+shareTitle: "How Power Score adds up in Division Resurgence"
+shareText: "Breakdown of everything that adds to your Power Score in Division Resurgence, from level 20 mods to OS Protocols, plus the recommended numbers for seven activities."
 faqs:
   - question: "What is Power Score in The Division Resurgence?"
-    answer: "The sum of everything you have equipped plus your account's progress: both guns, six gear pieces, gun, gear and skill mods, the OS Protocol, set bonuses, your specialization tree, SHD Level and Armory Proficiency Level. Missions compare it with their Recommended Power Score."
+    answer: "It's the grand total of everything equipped on your agent plus your account progression: both guns, all six gear pieces, your gun, gear and skill mods, the OS Protocol, set bonuses, your specialization tree, SHD Level and Armory Proficiency Level. Before you launch a mission, the lobby stacks that number up against the activity's Recommended Power Score."
   - question: "What Power Score do you need for Heroic and Legendary missions?"
-    answer: "Heroic main missions recommend 15.7k and the Elite Mission Challenge on Legendary 19.2k. It's a recommendation, not a lock: the Hooligan Game Channel's Demolitionist finished Legendary Precious Cargo in a squad of four at 15.8k."
+    answer: "Heroic main missions ask for 15.7k and the Legendary Elite Mission Challenge asks for 19.2k, though neither number locks you out of the door. On the Hooligan Game Channel, a Demolitionist cleared Legendary Precious Cargo in a squad of four at 15.8k, even after going down a few times along the way."
   - question: "How do you raise your Power Score?"
-    answer: "Start with your mods: ten gold gun mods gain about 1,990 points between level 1 and level 20. Then take a gold OS Protocol to level 50 (1,096 to 2,467), put three Tactical Augmentation stages on both guns and complete your gear and skill mod sets."
+    answer: "Level your mods first, because ten gold gun mods pick up roughly 1,990 points going from level 1 to level 20. After that, push a gold OS Protocol to level 50 (it jumps from 1,096 to 2,467), unlock three Tactical Augmentation stages on both guns and finish your gear and skill mod sets."
   - question: "Do both weapons count toward Power Score?"
-    answer: "Yes, both equipped guns count, whichever one you're holding. GGReborn's loadout showed 25.88k with the Vector 45 ACP in hand and with the Lightweight M4 in hand. DPS, Armor and Health changed with the gun."
+    answer: "Yes, both equipped guns count even while one sits on your back. GGReborn's loadout stayed at 25.88k with either the Vector 45 ACP or the Lightweight M4 out, though DPS, Armor and Health changed with the active gun."
   - question: "How much Power Score does SHD Level 99 give?"
-    answer: "840 points. Milton Marcelo's December screen shows them with 241 of 246 SHD Commendations done."
+    answer: "You get 840 points at SHD Level 99. Milton Marcelo's December screen hits that mark with 241 of 246 SHD Commendations cleared."
 ---
 
-**Power Score adds up what you have equipped and how far your account has come.** Guns, gear, mods and the OS Protocol count, and so do your specialization tree, SHD Level and Armory Proficiency Level. Heroic missions recommend 15.7k, the Elite Mission Challenge on Legendary 19.2k.
+**Power Score adds up your equipped gear and your account progress.** Both guns, six gear pieces, every mod and your OS Protocol count, alongside your specialization tree, SHD Level and Armory Proficiency Level. Heroic missions ask for 15.7k, and the Legendary Elite Mission Challenge asks for 19.2k.
 
 ## Recommended Power Score by activity
 
@@ -37,15 +37,15 @@ faqs:
 | [Elite Mission Challenge](/guides/division-resurgence-endgame-tips/#precious-cargo-legendary), Legendary | 19.2k |
 | [Ambushed](/guides/division-resurgence-ambushed-mission-walkthrough/), Story | 20.7k |
 
-The mission lobby shows your own score next to the recommended one. The game's tooltip explains the gap: below the number an activity is very hard, above it you get the expected difficulty, and far above it everything gets much easier.
+The mission lobby puts your score next to the target. Under it, the game's tooltip warns, an activity is very hard. Clear it for the intended difficulty, or push way past it to make the run much easier.
 
-You can still go in under the number. On the [Hooligan Game Channel](https://youtu.be/bTFSnWw4K9A?t=840), a squad of four finished Precious Cargo on Legendary while the channel's own Demolitionist sat at 15.8k and went down at least three times. The solo Legendary clears in our [endgame tips](/guides/division-resurgence-endgame-tips/) ran at 25.5k to 29.5k.
+You can still queue under the number. On the [Hooligan Game Channel](https://youtu.be/bTFSnWw4K9A?t=840), a squad of four cleared Legendary Precious Cargo while their Demolitionist sat at 15.8k and went down at least three times. Solo Legendary clears in our [endgame tips](/guides/division-resurgence-endgame-tips/) ran 25.5k to 29.5k.
 
-![The Recommended Improvements panel in The Division Resurgence: Yours 15761, Recommended 19200 and the prompt Upgrade Equipment Mods Level](/images/guides/division-resurgence-power-score-recommended-improvements-19200.webp "Under the recommended score, the game names an upgrade. Here it's the mods.")
+![Recommended Improvements panel in The Division Resurgence: Yours 15761, Recommended 19200 and Upgrade Equipment Mods Level](/images/guides/division-resurgence-power-score-recommended-improvements-19200.webp)
 
 ## What adds Power Score
 
-Creators' Season 2 screens give finished parts these scores. Guns and gear are counted without their mods.
+On Season 2 creator screens, maxed parts add these numbers, with guns and gear counted bare:
 
 | Part | Power Score |
 |---|---|
@@ -61,37 +61,39 @@ Creators' Season 2 screens give finished parts these scores. Guns and gear are c
 | **Armory Proficiency Level 100** (8 per level) | 800 |
 | **Gear set**, four pieces | 539 |
 
-All mods together, set bonuses included, bring 9,255 to 9,856 points. That's more than both guns, and more than all six gear pieces.
+Every mod plus its set bonus totals 9,255 to 9,856 points. That's more than both guns combined, and more than all six gear pieces.
 
-## Compare the two cards before you swap
+## Check both cards before you swap
 
-Power Score is a plain sum, so a swap moves your total by the difference between the two cards. PYM GameCat traded a 2,287 MPX for a 2,222 one, moved all five mods across, and the total went from 28,667 to 28,602: exactly 65 down.
+Power Score is straight addition. Swap one item and your total moves by the gap between the two cards. PYM GameCat traded a 2,287 MPX for a 2,222 one, moved all five mods over, and dropped from 28,667 to 28,602, down 65.
 
-- **Move the mods too.** A card leaves out the mods in it, and five gold ones on a gun hold about 1,890 points. When the game asks, pick **Change equipment and transfer mods**.
-- **Read the popup after the swap.** It shows the new total and the change: 26,393 (+513) when GGReborn went from a 1,660 OS Protocol to a 2,173 one.
-- **Both guns count, drawn or not.** GGReborn's total stayed at 25.88k with the Vector 45 ACP in hand and with the Lightweight M4 in hand. DPS, Armor and Health do follow the gun you're holding, as our [stats guide](/guides/division-resurgence-stats-explained/) explains.
+Don't leave your mods behind. Item cards leave slotted mods out, and five gold gun mods carry about 1,890 points, so pick **Change equipment and transfer mods** when prompted. The popup then flashes your new total and swing, like 26,393 (+513) when GGReborn swapped a 1,660 OS Protocol for a 2,173 one.
+
+Both guns count even when one sits on your back. GGReborn stayed at 25.88k holding either the Vector 45 ACP or the Lightweight M4, while DPS, Armor and Health followed the active gun (our [stats guide](/guides/division-resurgence-stats-explained/) explains why).
 
 ## How to raise your Power Score
 
-When the Hooligan Game Channel's Demolitionist went down on Legendary, the game suggested three things: level your equipment mods, level your weapon proficiency and activate Tactical Augmentation.
+When the Hooligan Game Channel's Demolitionist kept dropping on Legendary, the game flagged three upgrades: equipment mods, weapon proficiency and Tactical Augmentation.
 
-- **Level your mods to 20.** A gold gun mod climbs from 159 or 160 at level 1 to 358 or 359 at level 20, and magazines sit 100 points higher. Ten of them gain about 1,990. Our [mod guide](/guides/how-to-farm-purple-gold-mods/#dont-waste-the-loot-upgrade-discipline) covers which ones deserve the materials.
-- **Take one gold OS Protocol to level 50.** That's 1,096 to 2,467, and each Talent Upgrade adds 300 more. Levels cost Algorithm Data, Talent Upgrades cost duplicates of the same [OS Protocol](/database/os-protocols/).
-- **Put three module stages on both guns.** On Milton Marcelo's Scorpio the first three [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/) stages cost 4 modules and added 348 points. Stages 4 and 5 cost 7 and added the same 348.
-- **Complete your sets.** Three gold skill mods of one [set](/database/skill-mod-combos/) add 320 on top of the mods. The fourth piece of a [gear set](/database/gear-set-effects/) takes its bonus from 299 to 539.
-- **Spend all 49 specialization points.** The full tree is worth 1,160, and a reset gives the points back.
-- **Finish weapon proficiency quests.** Each Armory Proficiency Level adds 8, whatever you're carrying. Our [proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/) has the quests.
-- **Collect SHD Commendations.** Milton Marcelo's screen shows 241 of 246 done, [SHD Level 99](/guides/division-resurgence-endgame-tips/#shd-level) and 840 points.
-- **Raise the guns you keep to T2.** GGReborn's level 40 Vector 45 ACP went from 1,598 at T0 to 1,906 at T2. Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/#turning-a-t0-or-t1-weapon-into-t2) explains the kits.
-- **Level your best gear to 50.** Milton Marcelo's level 40 X-TREYME Pro Ribcage shows 1,340, the level 50 copy 1,590.
+Start with mods. A gold gun mod climbs from 159 or 160 at level 1 to 358 or 359 at level 20, with magazines 100 points higher. Ten of them add about 1,990 points (check our [mod guide](/guides/how-to-farm-purple-gold-mods/#dont-waste-the-loot-upgrade-discipline) before spending materials). Next, take one gold [OS Protocol](/database/os-protocols/) to level 50 with Algorithm Data to jump from 1,096 to 2,467. Duplicates add 300 more per Talent Upgrade.
+
+Sets and early weapon modules come next. Three gold skill mods from one [set](/database/skill-mod-combos/) add 320 points, and the fourth piece of a [gear set](/database/gear-set-effects/) lifts its bonus from 299 to 539. On [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/), stop at three stages on both guns first. Milton Marcelo's Scorpio spent 4 modules on stages 1 to 3 for 348 points, then 7 modules on stages 4 and 5 for the same 348.
+
+Account progress travels with every build:
+
+- Spend all 49 specialization points for 1,160 points (resets refund them).
+- Run weapon proficiency quests from our [proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/) for 8 points per Armory Proficiency Level, whatever you carry.
+- Chase SHD Commendations; Milton Marcelo's screen shows 241 of 246 done for [SHD Level 99](/guides/division-resurgence-endgame-tips/#shd-level) and 840 points.
+
+Then push your keepers. Raising GGReborn's level 40 Vector 45 ACP from T0 to T2 moved it from 1,598 to 1,906 ([gear farming guide](/guides/division-resurgence-gear-farming-guide/#turning-a-t0-or-t1-weapon-into-t2)). Leveling armor to 50 helps too: Milton Marcelo's X-TREYME Pro Ribcage goes from 1,340 at level 40 to 1,590 at level 50.
 
 ## When a higher number isn't a better build
 
-GGReborn's two December Demolitionists sat 340 points apart, 26.22k on December 8 and 26.56k on December 10. The second one showed a third more DPS: 957.91k against 712.90k, both with the Vector in hand. In between, GGReborn had [changed the two-piece set and moved the Jackpot pieces](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
+GGReborn's two December Demolitionists sat 340 points apart: 26.22k on December 8 and 26.56k on December 10. Yet the second one put out a third more DPS, 957.91k against 712.90k with the same Vector in hand. Between runs, he'd [changed the two-piece set and moved the Jackpot pieces](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
 
-OS Protocols can mislead the same way. A purple one at level 50 with all five Talent Upgrades shows 2,053 and a gold one with none shows 2,467, yet the purple one's talent has doubled.
+OS Protocols pull the same trick. A level 50 purple with all five Talent Upgrades reads 2,053 next to 2,467 on a gold with none, even though the purple's talent has doubled.
 
-Pick the sets, talents and attributes your build needs, then raise the number on the pieces you keep. If a high score still hits softly, work through [the checks in our hidden mechanics guide](/guides/hidden-mechanics-explained/#the-diagnostic-is-your-build-actually-weak).
+Build around sets, talents and attributes first, then level the pieces you keep. If a big number still hits softly, check [our hidden mechanics guide](/guides/hidden-mechanics-explained/#the-diagnostic-is-your-build-actually-weak).
 
 ## Sources
 
