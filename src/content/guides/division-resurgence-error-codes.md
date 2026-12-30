@@ -60,8 +60,6 @@ Quick answer:
 - **No sound on Android or iOS** has an official Ubisoft workaround. We have the steps below.
 - **Playing on PC (Steam or Ubisoft Connect)?** The phone tricks don't apply. See the [PC section](#playing-on-pc-steam-or-ubisoft-connect) below.
 
-The full list, with verified fixes, is below. This page updates whenever Ubisoft documents a new code or the community confirms a new fix.
-
 ---
 
 ## The Complete Error Code Table
@@ -78,7 +76,8 @@ The full list, with verified fixes, is below. This page updates whenever Ubisoft
 | **Hitbar / damage not registering** | Bullets visibly hit but no damage applies | Full app close and relogin |
 | **Cannot claim DZ Augmentation reward** | Reward stuck in claim screen | Ringleaders TAM reward fixed in 1.1.2.2; file a ticket if still stuck |
 | **Locked Golden OS icon** | OS appears locked but works fine | Visual only, no fix needed |
-| **iOS gamepad UI broken** | Controller binds and overlay disappear | Log into PC client once, return to iOS |
+| **iOS gamepad UI broken** | Controller layout and icon wheel disappear | Blur the touch controls and move their icons in the settings |
+| **Weapon proficiency stuck** | The next level stays locked | Fixed in Season 2 Phase 2; file a ticket if a level is still locked |
 
 ---
 
@@ -215,7 +214,7 @@ Confirmed in the [Patch 1.2.1 notes](/patch-notes/patch-1-2-1/) (May 20) as a kn
 
 ### What to Do
 
-The next hotfix looks like the fix. [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/) (May 29) fixed players not receiving the Shotgun Tactical Augmentation reward for the Dark Zone "Ringleaders" mission, and Ubisoft said the reward would be sent in-game. The same note says Ubisoft was aware of more DZ mission issues. If a DZ reward is still stuck for you, file a support ticket with screenshots instead of waiting it out. (Back when this was unfixed, some players who pressed claim on the bugged version lost the reward, which is why we used to say leave it alone.)
+The next hotfix looks like the fix. [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/) (May 29) fixed players not receiving the Shotgun Tactical Augmentation reward for the Dark Zone "Ringleaders" mission, and Ubisoft said the reward would be sent in-game. The same note says Ubisoft was aware of more DZ mission issues. If a DZ reward is still stuck for you, file a support ticket with screenshots instead of waiting it out.
 
 ---
 
@@ -227,13 +226,21 @@ You equip a Golden OS Protocol and the icon shows as locked in the Character Men
 
 ## iOS Gamepad / Controller UI Broken
 
-Patch 1.2.1 explicitly listed this as still under investigation. Players using controllers on iOS lose the dedicated controller UI and the input wheel after the update. Later patches improved controller navigation (Season 2 Phase 2 lists controller navigation and Steam Deck configuration work). Check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for its current status.
+An update in late April took away the controller layout and the icon wheel, a player reported on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/). [Patch 1.2.1](/patch-notes/patch-1-2-1/) (May 20) listed "Issues with gamepad support on iOS" as under investigation, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) improved controller navigation. Check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for the current status.
 
 ### Community Workaround
 
-Per [Patch 1.2.1 notes coverage](/patch-notes/patch-1-2-1/), logging into the **PC client once** through Ubisoft Connect, then returning to iOS, has cleared the lockout for several players. It's a band-aid until the real fix ships, but it works often enough to be worth trying.
+Blur the touch controls and rearrange their icons in the game's settings. That clears the screen while you play with the pad; it doesn't bring the controller layout back.
 
-You can also blur unused on-screen controls and rearrange icons in the in-game settings if you want a cleaner display while you wait. Not a fix, just a way to play through it.
+---
+
+## Weapon Proficiency Stuck at a Level
+
+You finish a quest, and the next Proficiency level of that gun stays locked. Patch 1.2.1 listed it as under investigation in May. [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) fixed Armory levels "remaining locked despite meeting requirements", so update the game first.
+
+### Community Workaround
+
+Sign in once on the PC version with the same Ubisoft account, then go back to your phone. A player on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1sz5ac4/psa_weapon_proficiency_is_now_fixed/) reported in late April that this unlocked guns that stayed stuck on the phone; another's Warlord was still stuck on iOS. If yours still is, file a support ticket with a screenshot of the finished quest.
 
 ---
 
@@ -315,7 +322,11 @@ Tickets with a screenshot and reproduction steps get triaged faster than tickets
 - [Ubisoft Patch Note 1.1.2.2 (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/)
 - [Ubisoft Patch Note 1.1.2 (April 28, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2508-patch-note---1-1-2-update-28-apr-2026/)
 - [Ubisoft No Audio Android workaround](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2492-why-is-there-no-sound-audio-on-my-android-device/)
+- [Ubisoft Patch Note 1.2.1 (May 20, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2513-patch-note---1-2-1-update-20-may-2026/)
+- [Ubisoft Patch Note, Season 2 Phase 2 (September 16, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [r/thedivisionresurgence Ultimate Bug List (May 19, 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/)
+- [r/thedivisionresurgence: weapon proficiency thread (April 29, 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1sz5ac4/psa_weapon_proficiency_is_now_fixed/)
+- [r/thedivisionresurgence: iOS controller layout thread (April 30, 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/)
 - [r/thedivisionresurgence Error 271581191 fixes thread](https://www.reddit.com/r/thedivisionresurgence/comments/1s9fq67/fixes_for_error_code_271581191/)
 - [r/thedivisionresurgence Connection error thread](https://www.reddit.com/r/thedivisionresurgence/comments/1sdt22h/connection_error/)
 - [Ubisoft Bug Report guidelines](https://www.reddit.com/r/thedivisionresurgence/comments/1s86hpn/the_division_resurgence_bug_report_feedback/)

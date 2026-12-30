@@ -61,7 +61,7 @@ Three of the five points of damage come with the last quest, so a gun you park a
 
 ## Which quests does a weapon ask for?
 
-Ten per model, one after the other. Most ask you to "assist in neutralizing" a number of enemies with that gun, so kills and assists both count. On GGReborn's M1 the level 8 quest was running at 7/100 while levels 9 and 10 sat behind padlocks at zero.
+Ten per model, one after the other. Most ask you to "assist in neutralizing" a number of enemies with that gun, so kills and assists both count. On GGReborn's M1 the level 8 quest was running at 7/100 while levels 9 and 10 sat behind padlocks at zero. A level that stays locked after its quest is done is a [known bug with its own steps](/guides/division-resurgence-error-codes/#weapon-proficiency-stuck-at-a-level).
 
 ![M1 Garand Proficiency tab in The Division Resurgence: quest 7 done at 300/300, quest 8 at 7/100, quests 9 and 10 locked, with the bonus of each level](/images/guides/division-resurgence-m1-garand-proficiency-quests-locked-levels.webp)
 

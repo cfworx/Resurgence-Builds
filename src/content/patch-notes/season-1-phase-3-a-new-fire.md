@@ -4,7 +4,7 @@ version: "Season 1 Phase 3"
 patchDate: "2026-06-24"
 updatedDate: 2026-10-24
 author: "RapidF5"
-summary: "Division Resurgence Season 1 Phase 3 A New Fire patch notes: Scorpio exotic shotgun in Classified Ops Pass 1.3, Applied Demolition buff nearly doubled, Thermobaric Grenades nerf, Dark Zone spawn immunity, inventory bug fixed, Strawberry Milkshake reissue, and Sealed Cache drop rate improvements."
+summary: "Division Resurgence Season 1 Phase 3 patch notes: the Scorpio shotgun, Applied Demolition buff, Thermobaric Grenades nerf and the inventory fix."
 featuredImage: "/images/patch-notes/division-resurgence-season-1-phase-3-a-new-fire-backpack-1200.webp"
 imageAlt: "An agent walking through the Base of Operations hall under American flags in The Division Resurgence, with the title A New Fire"
 shareTitle: "Phase 3 just dropped everything"
