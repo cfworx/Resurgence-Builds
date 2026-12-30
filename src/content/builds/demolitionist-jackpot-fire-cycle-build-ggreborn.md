@@ -25,7 +25,7 @@ faqs:
   - question: "What changed from his December 8 version?"
     answer: "On December 8 his two non-Jackpot pieces were Fire Cycle on the backpack and holster (an AMP24 and a Jaivardhan Thigh Rig), for +12% Skill Critical Damage, with Jackpot on the body armor and gloves. By December 10 Jackpot had moved to the backpack and holster and the body armor and gloves were Mechanical Expert, for +9.6% Skill Duration. His DPS read 957.91k against 712.90k at almost the same Power Score (26.56k against 26.22k), both with the Vector in hand."
   - question: "How do you build a Demolitionist for cooldown?"
-    answer: "Milton Marcelo's version of this build shows -19.63% Skill Cooldown Recovery on the stat sheet. It keeps four Jackpot and two Fire Cycle, wears the Pressing Matter OS Protocol (+20% Skill Cooldown Recovery) and takes Skill Cooldown Recovery rolls on purple skill mods. It soloed Legendary On The Radio in 18:38 without a death."
+    answer: "Keep four pieces of Jackpot and two of Fire Cycle, slot the Pressing Matter OS Protocol (+20% Skill Cooldown Recovery) and stack Skill Cooldown Recovery rolls on purple skill mods. Milton Marcelo's version hits -19.63% Skill Cooldown Recovery on the stat sheet and soloed Legendary On The Radio in 18:38 without dying."
   - question: "How fast does it clear?"
     answer: "Chinatown Rescue on Heroic, solo, with all three of December 10's Main Mission Playlist modifiers on: 06:53 on the Mission Completed screen. Before that he ran Legendary Water is Life twice with another Demolitionist: 10:58 on December 8 and 12:02 on December 9."
 videoId: "dv2QX6U-pWM"
@@ -115,7 +115,7 @@ loadout:
 ---
 **GGReborn opened every card of his Demolitionist on December 10, nine days after Winter Blossom raised the class's skill damage: four pieces of Jackpot, two of Mechanical Expert, Field Mortar on the launcher, Collateral Damage at 4800% Engineering, and a solo Heroic Chinatown Rescue with three modifiers on, finished in 06:53.**
 
-Build by **[GGReborn](/creators/ggreborn/)**. The December 10 video has no commentary, so the numbers come from the game's own screens: the three skills, the OS Protocol, both guns, all six gear pieces, the nine skill mods and Attributes. Two days earlier GGReborn ran the same skills, guns and OS Protocol with Fire Cycle in place of Mechanical Expert; that version is [further down](#his-december-8-version-fire-cycle). Want shorter cooldowns instead? Take [Milton Marcelo's variant](#milton-marcelos-cooldown-variant).
+Build by **[GGReborn](/creators/ggreborn/)**. The December 10 video has no commentary, so the numbers come off his in-game screens: the three skills, OS Protocol, both guns, all six gear pieces, nine skill mods and Attributes. Two days earlier he ran the same skills, guns and OS Protocol with Fire Cycle instead of Mechanical Expert, shown [further down](#his-december-8-version-fire-cycle). If you want shorter cooldowns, jump to [Milton Marcelo's variant](#milton-marcelos-cooldown-variant).
 
 ## Why This One, Why Now
 
@@ -253,7 +253,7 @@ The three combos on GGReborn's cards:
 - **[Cooling System](/database/skill-mod-combos/cooling-system/) (3/3):** +4.0% Skill Health; "Skill Critical Hits reduce Artillery Turret Cooldown by 1.20%," at most once a second.
 - **[Cooling Device](/database/skill-mod-combos/cooling-device/) (3/3):** +6.0% Skill Health; "Explosive Seeker Mine Critical Hits reduce Explosive Seeker Mine Cooldown by 15%," at most once every 3 seconds.
 
-Gold pieces look like what moves a set up a [tier](/database/skill-mod-combos/#tiers). Field Mortar, with two gold mods, gives twice its base bonus (9.60% and 2 seconds). Cooling Device, with one, gives one and a half times (10%). The all-purple Cooling System stays at its base.
+Gold pieces look like what bumps a set up a [tier](/database/skill-mod-combos/#tiers). With two gold mods, Field Mortar doubles its base bonus (9.60% and 2 seconds), while Cooling Device gets one and a half times its base (10%) with one gold mod. The all-purple Cooling System stays at base.
 
 ### His skill mods
 
@@ -369,9 +369,9 @@ ALMERDA's stat sheet in his run reads **27.40k Power Score**, **2.02k Engineerin
 
 ## Milton Marcelo's Cooldown Variant
 
-Want your skills back sooner? [Milton Marcelo](https://youtu.be/FxK_uikHUqs) keeps the December 8 core, four Jackpot and two Fire Cycle, and builds for cooldown. The sheet shows **-19.63% Skill Cooldown Recovery**, against -6.54% on GGReborn's December 10 sheet, and Milton Marcelo puts the wait between two mines at 7 to 8 seconds.
+[Milton Marcelo](https://youtu.be/FxK_uikHUqs) keeps the December 8 core of four Jackpot and two Fire Cycle, then pushes everything into cooldown instead. His stat sheet sits at **-19.63% Skill Cooldown Recovery**, compared with -6.54% on GGReborn's December 10 setup, which he says drops the wait between mines to 7 or 8 seconds.
 
-This version soloed Legendary On The Radio in **18:38** with no deaths. In a four-player Legendary Water is Life (13:58), it dealt 229.72M of the squad's 347.92M damage.
+He cleared Legendary On The Radio solo in **18:38** without dying, and in a four-player Legendary Water is Life (13:58) he put up 229.72M of the squad's 347.92M damage.
 
 ![Milton Marcelo's stat screen in The Division Resurgence with the 1886 rifle in hand, in Spanish: Power Score 27.31k, Engineering 2.17k, DPS 1.48m, 59.16% Skill Critical Chance, 219.05% Skill Critical Damage, -19.63% Skill Cooldown Recovery, 49.22% Skill Radius and 61.36% Skill Intensity](/images/builds/division-resurgence-demolitionist-cooldown-variant-attributes-milton-marcelo.webp "Skill Cooldown Recovery at -19.63% with the 1886 in hand. Frame from Milton Marcelo's video.")
 
@@ -385,11 +385,9 @@ This version soloed Legendary On The Radio in **18:38** with no deaths. In a fou
 | Explosive Seeker Mine | [Applied Demolitions](/database/skill-mod-combos/applied-demolitions/) |
 | Guns | [Vector 45 ACP](/database/weapons/vector-45-acp/) with Torrential Downpour II and Rapid Charge, [1886](/database/weapons/1886/) with Backup Battery II and Last Stand |
 
-All nine skill mods are purple, so you can copy it without a single gold one.
+All nine skill mods are purple, so you don't need a single gold drop to copy it. Six of them roll Skill Cooldown Recovery between -3.26% and -3.98% each: two on the launcher, all three on the turret and one on the mine. Because they multiply instead of adding straight up, -21.48% across those six mods reads as -19.63% on the sheet. Pressing Matter's +20% doesn't show up there at all, same as on ALMERDA's sheet at -3.08%.
 
-- **Roll for cooldown.** Six of the nine skill mods carry Skill Cooldown Recovery, from -3.26% to -3.98% each: two on the launcher, all three on the turret and one on the mine. The rolls multiply, so -21.48% in total shows as -19.63% on the sheet. Pressing Matter's +20% doesn't show there: ALMERDA wears it too, and that sheet shows -3.08%.
-- **Split the turrets.** Milton Marcelo puts two behind cover, well apart, so enemies can't break both at once. They won't fire at anything inside their 5-meter minimum range.
-- **Save hand grenades for rushers.** Glass Cannon costs you 10% Damage Reduction, and a melee hit left Milton Marcelo with 1 HP.
+In play, he puts two turrets behind cover, spaced apart so enemies can't break both at once. Don't expect them to shoot anything inside their 5-meter minimum range. Save hand grenades for rushers too: Glass Cannon costs 10% Damage Reduction, and one melee hit left him at 1 HP.
 
 ## Swaps
 

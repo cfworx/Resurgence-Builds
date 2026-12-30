@@ -97,7 +97,7 @@
     ]
   },
   "thermobaric-grenades": {
-    "usageNotes": "Thermobaric Grenades turns the M32A1 Grenade Launcher into one big shell: a single grenade per load, with 300% to 450% more damage and a 30% wider blast. You need all three pieces for that. Two of them only add 4.0% to 8.0% Rate of Fire, and the launcher keeps its normal grenade count. The pieces come from the Field Grenadier Cache, at 0.36% for each purple one and 0.07% for each gold one. Milton Marcelo's cooldown Demolitionist still runs it: three purple pieces, the Pressing Matter OS Protocol, four Jackpot pieces, two Fire Cycle pieces and -19.63% Skill Cooldown Recovery on the sheet, so the next shell is ready sooner. The build soloed Legendary On The Radio in 18:38 with 249.15M damage and no deaths. With one grenade per load, wait for a pack to bunch up or a boss to stand still before you fire.",
+    "usageNotes": "Thermobaric Grenades turns the M32A1 Grenade Launcher into one big shell: a single grenade per load, 300% to 450% more damage and a 30% wider blast. You need all three mods for that effect, since two only give 4.0% to 8.0% Rate of Fire and leave the grenade count alone. They drop from the Field Grenadier Cache at 0.36% per purple and 0.07% per gold. Even after the nerf, Milton Marcelo's cooldown Demolitionist runs three purple copies with the Pressing Matter OS Protocol, four Jackpot, two Fire Cycle and -19.63% Skill Cooldown Recovery on the sheet to get the next shell back faster. That setup soloed Legendary On The Radio in 18:38 for 249.15M damage without dying. Because you only get one shot per load, hold your fire until enemies clump up or a boss stands still.",
     "metaBuilds": [
       {
         "title": "Milton Marcelo's Cooldown Demolitionist",
