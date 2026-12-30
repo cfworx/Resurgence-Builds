@@ -1,42 +1,39 @@
 ---
 interface Props {
-  attributes: {
-    "Piercing Damage"?: string;
-    "Firepower"?: string;
-    "Toughness"?: string;
-    "Engineering"?: string;
-    [key: string]: string | undefined;
-  };
+  // What a Level 1 copy can roll at each power tier, as the Armory shows it:
+  // { "T1": { "Blast Damage": "111-285", "Firepower": "36-94", ... }, "T2": { ... } }
+  tiers: Record<string, Record<string, string>>;
 }
 
-const { attributes } = Astro.props;
-
-const attributeIcons: Record<string, string> = {
-  "Piercing Damage": `<img src="/images/ui/attributes/piercing-damage.webp" alt="Piercing Damage icon" width="20" height="20" loading="lazy" decoding="async" style="display:block" />`,
-  "Firepower": `<img src="/images/ui/attributes/firepower.webp" alt="Firepower icon" width="20" height="20" loading="lazy" decoding="async" style="display:block" />`,
-  "Toughness": `<img src="/images/ui/attributes/toughness.webp" alt="Toughness icon" width="20" height="20" loading="lazy" decoding="async" style="display:block" />`,
-  "Engineering": `<img src="/images/ui/attributes/engineering.webp" alt="Engineering icon" width="20" height="20" loading="lazy" decoding="async" style="display:block" />`
-};
+const { tiers } = Astro.props;
+const tierKeys = Object.keys(tiers).sort();
+const rows = Object.keys(tiers[tierKeys[0]]);
+const slugOf = (name: string) => name.toLowerCase().replace(/\s+/g, '-');
 ---
 
 <div class="random-attr-container">
   <div class="ra-header">
     <h2 id="randomized-attributes" class="ra-title">Randomized Attributes</h2>
-    <svg class="ra-info" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+    <svg class="ra-info" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
   </div>
-  <div class="ra-list">
-    {Object.entries(attributes).map(([key, value]) => (
-      <div class="ra-row">
-        <div class="ra-label">
-          <span class="ra-icon" set:html={attributeIcons[key] || ''} />
-          {key}
-        </div>
-        <div class={key === 'Piercing Damage' ? 'ra-value highlight' : 'ra-value'}>
-          {value}
-        </div>
-      </div>
-    ))}
-  </div>
+  <table class="ra-table">
+    <thead>
+      <tr>
+        <th scope="col">Level 1 roll</th>
+        {tierKeys.map((t) => <th scope="col" class="ra-value">{t}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((name) => (
+        <tr>
+          <th scope="row">
+            <span class="ra-label"><img src={`/images/ui/attributes/${slugOf(name)}.webp`} alt="" width="20" height="20" loading="lazy" decoding="async" />{name}</span>
+          </th>
+          {tierKeys.map((t) => <td class:list={['ra-value', name.endsWith(' Damage') && `ra-value--${slugOf(name)}`]}>{tiers[t][name]}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
 </div>
 
 <style>
@@ -62,38 +59,47 @@ const attributeIcons: Record<string, string> = {
     color: #fff;
     margin: 0;
   }
-  .ra-info {
-    color: #a0a0a0;
+  .ra-info { color: #a0a0a0; }
+  .ra-table {
+    display: table;
+    width: 100%;
+    margin: 0;
+    font-size: var(--text-base);
   }
-  .ra-list {
+  .ra-table th,
+  .ra-table td {
     padding: var(--sp-3) var(--sp-4);
-    display: flex;
-    flex-direction: column;
-    gap: var(--sp-3);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
   }
-  .ra-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .ra-label {
-    display: flex;
-    align-items: center;
-    gap: var(--sp-3);
-    color: var(--ink);
-    font-size: var(--text-base);
-  }
-  .ra-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .ra-value {
-    color: #a0a0a0;
-    font-size: var(--text-base);
+  .ra-table tbody tr:last-child th,
+  .ra-table tbody tr:last-child td { border-bottom: 0; }
+  .ra-table thead th {
     font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    color: var(--ink-muted);
   }
-  .ra-value.highlight {
-    color: #60a5fa;
+  .ra-table tbody th {
+    font-family: inherit;
+    font-weight: 400;
+    color: var(--ink);
+    white-space: normal;
+  }
+  .ra-label { display: flex; align-items: center; gap: var(--sp-3); }
+  .ra-label img { flex: none; object-fit: contain; }
+  .ra-table .ra-value { text-align: right; white-space: nowrap; }
+  .ra-table td.ra-value { font-family: var(--font-mono); color: var(--ink-muted); }
+  .ra-table td.ra-value--blast-damage { color: #f6896a; }
+  .ra-table td.ra-value--piercing-damage { color: #9fb0ff; }
+  .ra-table td.ra-value--shredding-damage { color: #8fd79f; }
+
+  /* Three columns on a phone: "Shredding Damage | 101-259 | 121-311" has to fit 326px */
+  @media (max-width: 480px) {
+    .ra-table { font-size: var(--text-sm); }
+    .ra-table th,
+    .ra-table td { padding-left: var(--sp-2); padding-right: var(--sp-2); }
+    .ra-table th:first-child { padding-left: var(--sp-4); }
+    .ra-table .ra-value:last-child { padding-right: var(--sp-4); }
+    .ra-label { gap: var(--sp-2); }
   }
 </style>

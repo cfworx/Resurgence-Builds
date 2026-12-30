@@ -19,6 +19,8 @@ faqs:
     answer: "The Scorpio leads with 3 builds, followed by Lady Death and the Warlord at 2 each (both Warlords come from patch 1.1.2.2), then Strawberry Milkshake and The Bighorn at 1 each, though GGReborn carries The Bighorn for show. None of the builds here run Diamondback or Deadlock, even though Deadlock is the easiest pickup at level 25 on the free track of the Run & Gun pass."
   - question: "Which weapon talents are best in Division Resurgence?"
     answer: "In Sync (11 of the 52 weapons) and Torrential Downpour (10) lead by a wide margin, and both feed skill builds. Both only roll as Talent 1, so one gun can't have the two together. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
+  - question: "Which weapon has the highest DPS in Division Resurgence?"
+    answer: "The Enhanced AUG A3P leads the six T2 guns we compared, hitting about 2,630 damage per second on a top Level 1 roll with reloads counted. The Vector 45 ACP (2,580), P90 (2,560) and Lady Death (2,530) sit close behind. Our most-used gun, the Lightweight M4, lands at 2,200 before talents, mods or crits."
   - question: "Is there a weapon tier list for Division Resurgence?"
     answer: "No. Players rank full builds on our build tier list, and this page counts the weapons inside those builds instead of grading individual guns without testing."
 ---
@@ -31,6 +33,7 @@ Every build on this site lists two weapons, giving 52 weapon slots across 26 bui
 > - **Most used class:** SMGs, 21 of 52 slots.
 > - **Most used talents:** [In Sync](/database/weapon-talents/in-sync/) on 11 weapons and [Torrential Downpour](/database/weapon-talents/torrential-downpour/) on 10.
 > - **Most used exotic:** the [Scorpio](/database/exotic-weapons/scorpio/), in 3 builds.
+> - **Highest DPS (six T2 guns):** the [Enhanced AUG A3P](/database/weapons/enhanced-aug-a3p/), with three other SMGs close behind.
 
 ## The most-used weapons
 
@@ -69,6 +72,23 @@ Even though the Armory treats the two Vectors as separate guns, they combine for
 | Rifle | **0** | None |
 
 SMGs win on numbers because skill builds love them: three of the four Tactical Pharma builds and three of the four Aegis Operations builds carry at least one, for the fast hits that trigger Engineering talents. LMGs are rarer than you'd think, and five of the seven LMG slots are in our own designs.
+
+## Which weapon has the highest DPS?
+
+The Enhanced AUG A3P leads the six T2 guns we compared at 2,630 damage per second, with three SMGs right behind it. Every number below uses the best Level 1 roll with reloads counted, before talents, mods or crits:
+
+| Gun | Damage per second |
+|---|---|
+| [Enhanced AUG A3P](/database/weapons/enhanced-aug-a3p/) (SMG) | 2,630 |
+| [Vector 45 ACP](/database/weapons/vector-45-acp/) (SMG) | 2,580 |
+| [P90](/database/weapons/p90/) (SMG) | 2,560 |
+| [Lady Death](/database/exotic-weapons/lady-death/) (exotic SMG) | 2,530 |
+| [M1](/database/weapons/m1/) (rifle) | 2,260 |
+| [Lightweight M4](/database/weapons/lightweight-m4/) (assault rifle) | 2,200 |
+
+All four SMGs outpace the Lightweight M4 by 15% to 19%. The M1 wins a short burst at 7,090 per second until empty, beating the Vector 45 ACP's 6,720. Its 8 rounds vanish in 1.5 seconds, though, and the reload eats 3.2.
+
+One talent can close that gap: Unhinged gives 18% Weapon Damage on both of TikTokAndy's Lightweight M4 builds. Power tier swings just as hard. A T1 P90 drops to 2,140, behind a T2 Lightweight M4, so check [what a tier upgrade takes](/guides/division-resurgence-weapon-proficiency-guide/#how-does-proficiency-open-t2-upgrades).
 
 ## What the top weapons run
 
@@ -141,7 +161,7 @@ Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, R
 | [Diamondback](/database/exotic-weapons/diamondback/) | 0 | Exotic Sealed Caches, the Ops 5: Might and Blight pass |
 | [Deadlock](/database/exotic-weapons/deadlock/) | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
 
-Nine of the 52 slots are exotics. Both Warlords sit in builds from patch 1.1.2.2, and GGReborn says he only carries The Bighorn in his second slot for show. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
+Nine of the 52 slots are exotics. Both Warlords sit in builds from patch 1.1.2.2, and GGReborn carries The Bighorn in the second slot only for show. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
 
 ## Best weapons by specialization
 
@@ -162,7 +182,7 @@ Each class has its own page with skills and builds: start from [which specializa
 
 ## The current patch
 
-Sixteen of the 26 builds are from Season 2 Phase 2 or the Winter Blossom update; ten are older. In the sixteen newer ones the top of the list barely moves: Double Barrel Shotgun 4, Lightweight M4 4, First Wave Vector 45 ACP 3, Scorpio 3, then the Vector 45 ACP, PKM, Military MK46 and Modified USC on 2 each. The Warlord drops out entirely. The newest is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), recorded after the Winter Blossom buff, and it runs the same pair as his Tactical Pharma: a Lightweight M4 and a First Wave Vector.
+Sixteen of the 26 builds are from Season 2 Phase 2 or the Winter Blossom update; ten are older. In the sixteen newer ones the top of the list barely moves: Double Barrel Shotgun 4, Lightweight M4 4, First Wave Vector 45 ACP 3, Scorpio 3, then the Vector 45 ACP, PKM, Military MK46 and Modified USC on 2 each. The Warlord drops out entirely. The newest is [GGReborn's Jackpot Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/), recorded after the Winter Blossom buff, and it runs the same pair as GGReborn's Tactical Pharma: a Lightweight M4 and a First Wave Vector.
 
 Full loadouts for all 26 builds are on the [builds page](/builds/), with player rankings on the [tier list](/tier-list/), stats and talent pools in the [weapons database](/database/weapons/), weapon talent picks counted in [best weapon talents](/guides/division-resurgence-best-weapon-talents/), and the gear sets they wear counted in [best gear sets](/guides/division-resurgence-best-gear-sets/).
 
@@ -170,6 +190,8 @@ Full loadouts for all 26 builds are on the [builds page](/builds/), with player 
 
 - In-game Build-Making Database, Weapon Talent section and Source lists (our screen recording, October 28, 2026): talent text and which weapons roll which talents
 - The builds counted, each with its creator's video or our own sheet: [all 26 on the builds page](/builds/)
+- [GGReborn: That's How to Upgrade Weapons Tier (YouTube)](https://www.youtube.com/watch?v=X7YMhbiyTZs) (T2 damage, fire rate, magazine and reload of the Lightweight M4 at 2:05 and the Enhanced AUG A3P at 2:35; T2 damage of the P90 at 0:45 and the Vector 45 ACP at 7:05, their cards at 5:50 and 7:30. Both cards include proficiency level 4's 5% faster reload: 2.47 and 1.9 seconds, against 2.6 and 2 without it)
+- [GGReborn: How To Increase Weapon Proficiency (YouTube)](https://www.youtube.com/watch?v=RLycRfnUVtU) (Lady Death's T2 damage at 1:00, the M1's stats at 10:06)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Misdirection Insurance on shotguns, Deadlock in the Exotic Sealed Caches, the Exotic Weapon Cache for 1,200 Encrypted Data)
 - [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/) (exotics at 15,000 DZ Credits, Exotic Sealed Caches)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720) (every pass back with no timers)

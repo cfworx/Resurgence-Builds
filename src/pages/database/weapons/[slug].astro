@@ -34,12 +34,15 @@ const { weapon } = Astro.props;
 // Two weapons still carry stat lines from the May data import; those were last checked on Patch 1.1.2.2.
 // Stats read off a weapon card since then carry `statsRead` (where and when they were read) and keep the current label.
 const statsRead: any = weapon.statsRead || null;
+// Armory screens in a creator's video: the stats and the ranges (from: 'armory'), or the ranges alone (rangesRead).
+const armoryRead: any = statsRead?.from === 'armory' ? statsRead : weapon.rangesRead || null;
 const hasOldStats = !statsRead && ['rpm', 'mag', 'accuracy', 'reloadSpeed', 'stability'].some((k) => weapon[k]);
 const lastVerified = hasOldStats ? verifiedPatch('Patch 1.1.2.2') : verifiedPatch();
 const longDay = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 // "an SMG", "an LMG", "an Assault Rifle", "a Shotgun"
 const typeArticle = /^(SMG|LMG|[AEIOU])/.test(weapon.type) ? 'an' : 'a';
+const magArticle = /^(11|18)$|^8/.test(String(weapon.mag)) ? 'an' : 'a';
 
 const slug = weapon.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 // A copy seen in the game with a talent outside this model's Source list (a fixed item, not a roll).
@@ -81,14 +84,22 @@ const usedIn = (await getCollection('builds')).flatMap((b: any) => {
 }).sort((a: any, b: any) => a.title.localeCompare(b.title));
 
 const title = `${weapon.name}: Division Resurgence ${weapon.type}`;
-const description = metaDescription(weapon.summary, `${weapon.name} in The Division Resurgence: the ${pool.length} weapon talents it can roll, its Armory tier and damage type, and the builds that use it.`);
+// The search description names only what this gun's page has (62 of the 86 guns are in no build).
+const onPage = [
+  ...(weapon.rpm && weapon.mag ? [`${weapon.rpm} RPM`, `${weapon.mag}-round magazine`] : []),
+  ...(weapon.randomizedAttributes ? ['damage range'] : []),
+  `the ${pool.length} weapon talents it can roll`,
+  ...(weapon.rpm && weapon.mag ? [] : ['its Armory tier', 'damage type']),
+  ...(usedIn.length ? ['the builds that use it'] : []),
+];
+const description = metaDescription(weapon.summary, `${weapon.name} in The Division Resurgence: ${onPage.slice(0, -1).join(', ')} and ${onPage.at(-1)}.`);
 
 const breadcrumbs = [
   { name: 'Weapons', url: '/database/weapons/' },
   { name: weapon.name, url: '#' }
 ];
 
-// Weapon Attributes box only renders with 4+ populated stats (avoids near-empty stat boxes).
+// Weapon Attributes box only renders with 4+ populated stats (avoids near-empty stat boxes), or with a gun's Armory page.
 // Optimal Range and Movement Speed are shown for stats read off a card (statsRead), not for the May import.
 const cardRange = statsRead ? weapon.optimalRange : undefined;
 const cardMove = statsRead ? weapon.movementSpeed : undefined;
@@ -137,6 +148,9 @@ const itemLd = {
     { '@type': 'PropertyValue', name: 'Weapon Class', value: weapon.type },
     ...(weapon.rpm ? [{ '@type': 'PropertyValue', name: 'RPM', value: String(weapon.rpm) }] : []),
     ...(weapon.mag ? [{ '@type': 'PropertyValue', name: 'Magazine', value: String(weapon.mag) }] : []),
+    ...(weapon.reloadSpeed ? [{ '@type': 'PropertyValue', name: 'Reload Speed', value: String(weapon.reloadSpeed) }] : []),
+    ...Object.entries((weapon.randomizedAttributes || {}) as Record<string, Record<string, string>>).map(([tier, rolls]) => (
+      { '@type': 'PropertyValue', name: `${weapon.dmgType} Damage (Level 1, ${tier})`, value: rolls[`${weapon.dmgType} Damage`] })),
     ...(knownDmgType ? [{ '@type': 'PropertyValue', name: 'Damage Type', value: knownDmgType }] : []),
     ...(armoryTier ? [{ '@type': 'PropertyValue', name: 'Armory Tier', value: `Tier ${armoryTier.slice(1)}` }] : []),
   ]
@@ -175,7 +189,7 @@ const itemLd = {
       <div style="margin-bottom: var(--sp-8);">
         <h2 id="overview" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">Overview</h2>
         <p style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
-          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with a <strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
+          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with {magArticle}{' '}<strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
         </p>
       </div>
 
@@ -230,7 +244,7 @@ const itemLd = {
         </figure>
       )}
 
-      {populatedStatCount >= 4 && (
+      {(populatedStatCount >= 4 || statsRead?.from === 'armory') && (
         <WeaponAttributes
           rpm={weapon.rpm}
           mag={weapon.mag}
@@ -253,7 +267,10 @@ const itemLd = {
       )}
 
       {weapon.randomizedAttributes && (
-        <RandomizedAttributes attributes={weapon.randomizedAttributes} />
+        <RandomizedAttributes tiers={weapon.randomizedAttributes} />
+      )}
+      {armoryRead && (
+        <p class="item-note item-note--block">{weapon.rangesRead ? 'Ranges from' : 'From'} the {weapon.name}'s {armoryRead.screens.map((x: any, i: number) => (<>{i > 0 && ' and '}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.label}</a></>))} in {armoryRead.video}.</p>
       )}
 
       <p class="item-note item-note--block">General loot pool drop (<a href="/guides/division-resurgence-gear-farming-guide/">gear farming guide</a> for tiers; <a href="/database/weapons/#faq">weapons FAQ</a> for rolls).</p>
