@@ -16,7 +16,7 @@ imageAlt: "An agent in sunglasses and a blue bucket hat standing in a clinic in 
 author: "RapidF5"
 shareTitle: "The Field Medic who refuses to heal."
 shareText: "No heals. Just +15% crit damage for every ally within 40 m, -14.4% Damage Reduction on the enemy, and a Swarm that keeps coming back."
-plannerHash: "s=Field+Medic&sc=Tactical+Pharma&n=Malpractice&ms=gs-12&m1=sace&m2=sdu&gs=gs-12&g1=sace&g2=scr&hs=gs-7&h1=sace&h2=sr&cs=gs-12&ct=ba-1&c1=sace&c2=scr&ps=gs-7&pt=bp-2&p1=sdu&p2=sace&ks=gs-12&k1=sace&k2=sdu&w1s=sw-60&w1tr=T2&w1t=wt-36&w1t2=wt-31&w1b1=scd&w1b2=scc&w2s=sw-40&w2tr=T2&w2t=wt-42&w2t2=wt-4&w2b1=sace&w2b2=scd&os=os-11&sm1=smc-75&sm2=smc-78&sm3=smc-80"
+plannerHash: "s=Field+Medic&sc=Tactical+Pharma&n=Malpractice&ms=gs-12&m1=sace&m2=sdu&gs=gs-12&g1=sace&g2=scr&hs=gs-7&h1=sace&h2=sr&cs=gs-12&ct=ba-1&c1=sace&c2=scr&ps=gs-7&pt=bp-2&p1=sdu&p2=sace&ks=gs-12&k1=sace&k2=sdu&w1s=sw-60&w1tr=T2&w1t=wt-36&w1t2=wt-31&w1b1=scd&w1b2=si&w2s=sw-40&w2tr=T2&w2t=wt-42&w2t2=wt-4&w2b1=scd&w2b2=si&os=os-11&sm1=smc-75&sm2=smc-78&sm3=smc-80"
 faqs:
   - question: "What is the Malpractice build in Division Resurgence?"
     answer: "Our own Field Medic Tactical Pharma support build, and it never heals. A PKM with Precise Crit gives every ally within 40 meters +15% Weapon and Skill Critical Damage, Multitasking adds +30% Skill Critical Damage of your own after you damage three enemies within 5 seconds, and an Oxidizing Swarm with Augmented Range inflicts -14.4% Damage Reduction on every enemy it hits from 20 meters or more. Close and Personal then turns each buffed ally within 30 meters into +9% Engineering for you. Gear is 4pc Mechanical Expert plus 2pc Jackpot."
@@ -45,15 +45,15 @@ loadout:
     - Multitasking
     attrs:
     - Skill Critical Damage
-    - Skill Critical Chance
+    - Skill Intensity
   - role: Secondary
     name: Military SA-58
     talents:
     - Rapid Charge
     - Backup Battery
     attrs:
-    - Signature Ability Charge Efficiency
     - Skill Critical Damage
+    - Skill Intensity
   os:
     name: Close and Personal
   mods:
@@ -101,7 +101,7 @@ loadout:
     - Skill Duration
   notes:
   - label: Attributes
-    text: "Signature Ability Charge Efficiency on every piece, plus Skill Duration or Skill Cooldown Recovery (Skill Radius on the holster)."
+    text: "Signature Ability Charge Efficiency on all six gear pieces, plus Skill Duration or Skill Cooldown Recovery (Skill Radius on the holster). Skill Critical Damage + Skill Intensity on both guns."
 ---
 
 A Field Medic who never heals. **Your gun buffs the squad, your Swarm softens the enemy, and every buffed ally makes you stronger.**

@@ -15,8 +15,8 @@ export const attrGuide: Record<string, AttrInfo> = {
   'Weapon Critical Hit Chance': {
     overview: 'Weapon Critical Hit Chance (CHC) is the probability that each bullet scores a critical hit. In Division Resurgence, crits aren\'t just "nice to have." They\'re the foundation of most Firepower builds, and every point of CHC makes your Critical Hit Damage pay off more often.',
     whyItMatters: 'Crit Chance decides how often you crit and Crit Damage decides what each crit is worth, so the two want to rise together. Ubisoft hasn\'t published a cap, and buffs stack on top of your sheet: TikTokAndy\'s character sheet with his Lightweight M4 equipped shows 51%, then 70% with Scanning Pulse up and 90% with Pulse and Tactical Link together. Count your buffs before you spend every roll on more. The Fury Strike gear set adds Crit Chance at 3 pieces and Crit Damage at 4.',
-    howToGet: 'CHC rolls on gear and weapons (TikTokAndy\'s October Double Barrel gear has it on the mask), gear mods can roll it since Season 2 Phase 1, and weapon attachments carry it too. Fury Strike (3pc +10.8%) and Mechanical Enemy (2pc +7.2%) add it as set bonuses, and Assisted Infantry is an OS Protocol with CHC as its main stat. Recalibration rerolls a line at random, so treat it as a gamble, not a transfer.',
-    bestBuilds: 'Every Firepower build in the game wants this. Vanguard Commando with Phalanx Attack 4pc, Bulwark Breacher with Fury Strike 4pc, any build using Killer or Concentrated Fire weapon talents. If your build fires bullets and wants them to hurt, CHC is non-negotiable.',
+    howToGet: 'CHC rolls on gear pieces (TikTokAndy\'s October Double Barrel gear has it on the mask), gear mods can roll it since Season 2 Phase 1, and some optics raise it: the Modified Optics read +7.2%. Don\'t roll a gun for it. Fury Strike (3pc +10.8%) and Mechanical Enemy (2pc +7.2%) add it as set bonuses, and Assisted Infantry is an OS Protocol with CHC as its main stat. Recalibration rerolls a line at random, so treat it as a gamble, not a transfer.',
+    bestBuilds: 'Gun builds: Vanguard Commando with Phalanx Attack 4pc, Bulwark Breacher with Fury Strike 4pc, and builds with the Killer or Concentrated Fire weapon talents.',
   },
   'Weapon Critical Hit Damage': {
     overview: 'Weapon Critical Hit Damage (CHD) determines how hard your crits actually hit. A crit without CHD is just a yellow number that\'s barely bigger than a white one. Stack this once your CHC is at a comfortable level and your crits start deleting health bars instead of tickling them.',
@@ -31,10 +31,10 @@ export const attrGuide: Record<string, AttrInfo> = {
     bestBuilds: 'Bulwark Breacher shield builds that need reliable per-shot damage, LMG sustained DPS builds, any non-crit loadout. Also valuable as a secondary stat on crit builds that already have CHC/CHD covered elsewhere.',
   },
   'All Weapon Damage': {
-    overview: 'All Weapon Damage raises weapon damage whatever the damage type. Since Season 2 Phase 1, weapons roll it where they used to roll Blast, Piercing or Shredding Weapon Damage, which did nothing on a weapon of a different damage type.',
-    whyItMatters: 'It works on any gun, so the roll is never wasted the way a mismatched damage-type bonus used to be. Your weapon\'s own damage type still decides which enemy armor bars it hits hardest.',
-    howToGet: 'Weapons roll it since Season 2 Phase 1, and many Firepower and Toughness OS Protocols carry it as a fixed stat (Augmented Lethality, for one). Separately, the same patch took the damage-type and "All Damage" rolls out of the pool for newly dropped weapon mods, so mods you already own are the only place those old mod rolls survive.',
-    bestBuilds: 'Any weapon build. It is the damage-type-free replacement for the old Blast, Piercing and Shredding rolls.',
+    overview: 'All Weapon Damage raises weapon damage whatever the damage type. Firepower and Toughness OS Protocols carry it as a flat number: a gold one gives +77 at level 1 and +358 at level 50.',
+    whyItMatters: 'It works on any gun, so it isn\'t wasted the way a mismatched damage-type bonus was. Your weapon\'s own damage type still decides which enemy armor bars it hits hardest.',
+    howToGet: 'From an OS Protocol (Augmented Lethality, for one). Ubisoft\'s Season 2 Phase 1 notes name it as the replacement for the damage-type bonuses on weapons, but the guns filmed since then show Weapon Damage. The same patch took the damage-type and "All Damage" rolls out of the pool for newly dropped weapon mods; mods you already own keep theirs.',
+    bestBuilds: 'Gun builds, through the OS Protocol.',
   },
   'Weapon Multi-Shot Chance': {
     overview: 'Weapon Multi-Shot Chance gives each bullet a chance to hit the target twice. TikTokAndy\'s explanation is the simplest one: when it procs, the bullet "actually hits the enemy 2 times instead of 1." More hits means more damage and more progress toward on-hit talents. It\'s RNG-based chaos and it\'s glorious.',
@@ -103,10 +103,10 @@ export const attrGuide: Record<string, AttrInfo> = {
     bestBuilds: 'Field Medic healing builds (Support Station and Healing Hive), Demolitionist AoE builds, Tech Operator drone builds, any Engineering-focused loadout that wants a flat boost to everything their skills do.',
   },
   'All Skill Damage': {
-    overview: 'All Skill Damage raises skill damage whatever the damage type. Since Season 2 Phase 1, weapons roll it where they used to roll Blast, Piercing or Shredding Skill Damage.',
-    whyItMatters: 'Skill builds no longer need a damage-type roll that matches their skills: one stat covers every skill hit.',
-    howToGet: 'It rolls on weapons since Season 2 Phase 1, in place of the old skill damage-type bonuses. Newly dropped weapon mods can\'t roll it.',
-    bestBuilds: 'Engineering skill builds: Demolitionist, Tech Operator and Tactical Pharma setups that lean on skill hits.',
+    overview: 'All Skill Damage raises skill damage whatever the damage type. Ubisoft\'s Season 2 Phase 1 notes name it as the replacement for Blast, Piercing and Shredding Skill Damage on weapons.',
+    whyItMatters: 'One stat covers Blast, Shredding and Piercing skill hits, so a skill build doesn\'t need a roll that matches its damage type.',
+    howToGet: 'No gun or gear piece on camera shows it, and newly dropped weapon mods can\'t roll it. Engineering OS Protocols carry a flat Skill Damage stat instead: +77 at level 1 on a gold one.',
+    bestBuilds: 'Skill builds. Until a gun shows it, roll Skill Critical Damage, Skill Multi-Shot Chance or Skill Intensity.',
   },
   'Skill Multi-Shot Chance': {
     overview: 'Skill Multi-Shot Chance gives your skills a chance to hit more than once per attack. When your Artillery Turret or Striker Drone procs it, the extra hit is another chance to crit and another hit for anything that triggers on skill hits. It\'s RNG on top of RNG, and when it lines up, the DPS goes crazy.',
@@ -136,7 +136,7 @@ export const attrGuide: Record<string, AttrInfo> = {
     overview: 'Skill Blast Damage boosted skill hits of the Blast damage type, the type orange armor is weak to. Season 2 Phase 1 retired it from weapon rolls along with the other damage-type bonuses.',
     whyItMatters: 'A damage-type bonus only helps when the damage type matches, which is the mismatch Ubisoft called frustrating when it replaced these rolls with All Skill Damage. If an old roll still sits on a weapon or weapon mod, it only counts on Blast-type skill hits.',
     howToGet: 'Season 2 Phase 1 removed it from the weapon bonus attribute pool (All Skill Damage replaced it) and from newly dropped weapon mods; mods you already own keep their rolls. For raw explosive power now, look at Skill Intensity, skill crit stats and combos like Thermobaric Grenades, which still multiplies Grenade Launcher damage (Season 1 Phase 3 cut it from +460% to +300%).',
-    bestBuilds: 'Demolitionist explosive builds that still carry old rolls. For new gear, chase All Skill Damage and skill crit instead.',
+    bestBuilds: 'Demolitionist explosive builds that still carry old rolls. For new gear, chase skill crit, Skill Multi-Shot Chance and Skill Intensity instead.',
   },
   'Skill Piercing Damage': {
     overview: 'Skill Piercing Damage boosted skill hits of the Piercing damage type, the type blue armor is weak to. Season 2 Phase 1 retired it from weapon rolls along with the other damage-type bonuses.',
@@ -148,7 +148,7 @@ export const attrGuide: Record<string, AttrInfo> = {
     overview: 'Skill Shredding Damage boosted skill hits of the Shredding damage type, the type green armor is weak to. Season 2 Phase 1 retired it from weapon rolls along with the other damage-type bonuses.',
     whyItMatters: 'Like every damage-type roll, it only helped skills of the matching type, so Ubisoft replaced it with All Skill Damage, which covers every skill hit.',
     howToGet: 'Season 2 Phase 1 removed it from the weapon bonus attribute pool (All Skill Damage replaced it) and from newly dropped weapon mods; mods you already own keep their rolls.',
-    bestBuilds: 'Only Shredding skill hits ever benefited. In GGReborn\'s Tactical Pharma videos the type came from the gun, not the skill, so an old roll needs a Shredding gun. For new gear, chase All Skill Damage instead.',
+    bestBuilds: 'Only Shredding skill hits ever benefited. In GGReborn\'s Tactical Pharma videos the type came from the gun, not the skill, so an old roll needs a Shredding gun. For new gear, chase skill crit, Skill Multi-Shot Chance and Skill Intensity instead.',
   },
   'Received Healing': {
     overview: 'Received Healing (Incoming Healing) increases the healing you receive from skills, talents and allied healers. In a game where not dying is half the battle, this stat turns every heal into a bigger heal. Simple, effective, and massively underrated.',
@@ -165,7 +165,7 @@ export const attrGuide: Record<string, AttrInfo> = {
   'Signature Ability Charge Efficiency': {
     overview: 'Signature Ability Charge Efficiency (SACE) increases the rate at which your Signature Ability charges. Your Signature is your ultimate: M32A1 Grenade Launcher for Demo, Tactical Link for Vanguard, Breach Combo for Bulwark, Healing Swarm or Oxidizing Swarm for Medic, Drone Overload or Defender Drone for Tech Op. Getting it faster means using it more often, and using it more often means more clutch plays.',
     whyItMatters: 'SACE speeds up every charge source you have. The Pulse Feedback combo (also called Scout) grants flat Signature Ability Charge from Pulsed enemies, and Tactical Reinforcement grants +28.8% SACE when you deploy Tactical Link. In endgame content, the team that uses their ultimates most frequently usually wins, and this stat enables that.',
-    howToGet: 'It rolls as a gear attribute and on weapons, and gear mods gained it in Season 2 Phase 1. Fire Cycle (3pc +18%) and Mechanical Expert (4pc +24%) add it as set bonuses, Pulse Feedback gives it as its 2-piece, and the Accelerated Charge body armor talent and the Inspiration and Strategic Assistance OS Protocols grant it too. It\'s a Universal stat, so any build can run it without sacrificing core attribute investment.',
+    howToGet: 'It rolls on gear pieces, and gear mods gained it in Season 2 Phase 1. Don\'t roll a gun for it: none on camera has it. Fire Cycle (3pc +18%) and Mechanical Expert (4pc +24%) add it as set bonuses, Pulse Feedback gives it as its 2-piece, and the Accelerated Charge body armor talent and the Inspiration and Strategic Assistance OS Protocols grant it too. It\'s a Universal stat, so any build can run it without sacrificing core attribute investment.',
     bestBuilds: 'Vanguard support builds running Tactical Link (SACE makes you the ultimate battery for your team), Field Medic builds that need their signature available for emergencies, Demolitionist builds that want their M32A1 up for every boss phase. The value scales with how impactful your Signature is.',
   },
 };
@@ -176,9 +176,9 @@ export const statInteraction: Record<string, string> = {
   'weapon-damage': 'Weapon Damage raises all weapon hits, crits or not. It provides the most consistent damage increase because it does not depend on crit RNG. Stack this on builds that use talents or gear sets with non-crit damage amplification.',
   'weapon-multi-shot-chance': 'Multi-Shot Chance gives a bullet a chance to hit twice. Phalanx Attack\'s 4-piece and Dominating Presence\'s per-enemy bonus both add to it. Each extra hit is another chance to crit and another hit toward on-hit weapon talents.',
   'headshot-damage': 'Headshot Damage amplifies precision shots. It rewards aim skill but has lower overall value in mobile gameplay where headshots are harder to land consistently. Most competitive builds prioritize CHC and CHD over Headshot Damage unless running a Marksman Rifle or Death From Afar.',
-  'weapon-blast-damage': 'Weapon Blast Damage only counted on Blast-type weapon hits, and Blast is what orange armor is weak to. Since Season 2 Phase 1, weapons roll All Weapon Damage instead, so check enemy color bars against your weapon\'s own damage type.',
-  'weapon-piercing-damage': 'Weapon Piercing Damage only counted on Piercing-type weapon hits, and Piercing is what blue armor is weak to. Since Season 2 Phase 1, weapons roll All Weapon Damage instead.',
-  'weapon-shredding-damage': 'Weapon Shredding Damage only counted on Shredding-type weapon hits, and Shredding is what green armor is weak to. Since Season 2 Phase 1, weapons roll All Weapon Damage instead.',
+  'weapon-blast-damage': 'Weapon Blast Damage only counted on Blast-type weapon hits, and Blast is what orange armor is weak to. Guns stopped rolling it in Season 2 Phase 1, so match your gun\'s own damage type to the enemy\'s color bar.',
+  'weapon-piercing-damage': 'Weapon Piercing Damage only counted on Piercing-type weapon hits, and Piercing is what blue armor is weak to. Guns stopped rolling it in Season 2 Phase 1.',
+  'weapon-shredding-damage': 'Weapon Shredding Damage only counted on Shredding-type weapon hits, and Shredding is what green armor is weak to. Guns stopped rolling it in Season 2 Phase 1.',
   'max-health': 'Max Health directly increases your health pool, and every Extra Health effect that grants a percentage of Max Health grows with it. It pairs well with Received Healing: more health means each percentage of healing restores more absolute HP.',
   'armor': 'Armor provides layered survivability alongside Health and Damage Reduction, and creator readings suggest Armor % bonuses scale whatever Armor your gear already gives you. That combination is what makes Bulwark and Vanguard tank builds extremely durable in group content.',
   'damage-reduction': 'Damage Reduction is a percentage-based mitigation stat, and it pairs with Armor and Health for layered survivability. Total damage reduction has been capped at 80% since the June 26, 2026 hotfix, so rolls past the cap are wasted.',
@@ -189,9 +189,9 @@ export const statInteraction: Record<string, string> = {
   'skill-duration': 'Skill Duration extends how long deployed skills stay active. Critical for Support Station healers and any build that relies on persistent skill effects. More duration means fewer redeployments and better cooldown management.',
   'skill-radius': 'Skill Radius expands the area of effect for deployed skills. Important for AoE-focused builds like Demolitionist Artillery Turret or Field Medic Support Station builds where coverage matters.',
   'skill-cooldown-recovery': 'Skill Cooldown Recovery reduces the time between skill uses. It stacks with the Pressing Matter OS Protocol and the Boom-Shakalaka, Mechanical Expert and Mechanical Enemy gear set bonuses. For builds that rely on constant skill cycling, this is often the most impactful Engineering bonus attribute.',
-  'skill-blast-damage': 'Skill Blast Damage only counted on Blast-type skill hits, the type orange armor is weak to. Since Season 2 Phase 1, weapons roll All Skill Damage instead.',
-  'skill-piercing-damage': 'Skill Piercing Damage only counted on Piercing-type skill hits, the type blue armor is weak to. Since Season 2 Phase 1, weapons roll All Skill Damage instead.',
-  'skill-shredding-damage': 'Skill Shredding Damage only counted on Shredding-type skill hits, the type green armor is weak to. Since Season 2 Phase 1, weapons roll All Skill Damage instead.',
+  'skill-blast-damage': 'Skill Blast Damage only counted on Blast-type skill hits, the type orange armor is weak to. Guns stopped rolling it in Season 2 Phase 1.',
+  'skill-piercing-damage': 'Skill Piercing Damage only counted on Piercing-type skill hits, the type blue armor is weak to. Guns stopped rolling it in Season 2 Phase 1.',
+  'skill-shredding-damage': 'Skill Shredding Damage only counted on Shredding-type skill hits, the type green armor is weak to. Guns stopped rolling it in Season 2 Phase 1.',
   'received-healing': 'Received Healing amplifies incoming healing from skills, talents and teammate heals. It is a Universal attribute, so it never competes with a core stat. Tank builds benefit enormously from stacking this alongside Max Health.',
   'damage-to-elites': 'Damage to Elites adds damage against elite enemies, the ones that soak up most of your time in endgame PvE. Universally useful across PvE build types, and worth swapping out for PvP.',
   'signature-ability-charge-efficiency': 'Signature Ability Charge Efficiency makes your Signature Ability charge faster. It is a Universal attribute that benefits all specializations. Vanguard Tactical Link and Field Medic Healing Swarm builds see the biggest uptime improvement from stacking this.',

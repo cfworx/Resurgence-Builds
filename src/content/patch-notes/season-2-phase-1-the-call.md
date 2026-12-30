@@ -13,7 +13,7 @@ faqs:
   - question: "When did Division Resurgence Season 2 Phase 1 go live?"
     answer: "August 5, 2026, the same day the game launched on Steam. The developers posted the full patch notes on the official subreddit a couple of days earlier, and Ubisoft's own 'Season 2 has just begun' article went up on launch day. So yes, your PC friends and your Season 2 grind started on the same Wednesday."
   - question: "Did Season 2 remove Blast, Shredding and Piercing damage?"
-    answer: "No. The damage types still exist, and enemy color bars still care about them. What Season 2 Phase 1 removed is the damage type BONUS attributes (Blast, Shredding and Piercing Weapon or Skill Damage). On weapons they were replaced by All Weapon Damage and All Skill Damage. New weapon mods lost them too, along with All Damage, and gained Weapon Damage, Skill Intensity, Headshot Damage, Weapon Critical Hit Damage and Skill Critical Damage. The notes describe a change to the roll pools, not a conversion of rolls you already own."
+    answer: "No. The damage types still exist, and enemy color bars still care about them. What Season 2 Phase 1 removed is the damage type BONUS attributes (Blast, Shredding and Piercing Weapon or Skill Damage). Ubisoft's notes name All Weapon Damage and All Skill Damage as the replacement on weapons. New weapon mods lost them too, along with All Damage, and gained Weapon Damage, Skill Intensity, Headshot Damage, Weapon Critical Hit Damage and Skill Critical Damage. The notes describe a change to the roll pools, not a conversion of rolls you already own."
   - question: "Did the Double Barrel shotgun get nerfed in Season 2?"
     answer: "Yes, through Commando instead of the gun. Target Acquisition's signature charge dropped from 30% to 5% and its cap from 90% to 20%, and Concerted Strike now triggers on shots instead of hits. Ubisoft said outright it wanted the 'Bullet Back' mechanic to be less reliable on the Double Barrel while keeping it similar for bigger magazines. Creators still run the gun, just with a different engine (see our Double Barrel build)."
   - question: "How long does crafting take after Season 2 Phase 1?"
@@ -34,7 +34,7 @@ Everything below comes from the official patch notes the developers posted on Re
 ## The short version
 
 - **New Classified Ops Pass (50 tiers):** The Bighorn exotic assault rifle and its Tactical Augmentation Module are free. Premium adds the Vintage Elegance apparel set and Antique Weaponry skin. An optional Elite Pass was sold "as an exclusive to The Call" (Ubisoft's wording; an Elite Pass was also offered in Season 1 Phase 3).
-- **Damage type bonus attributes removed:** weapons now roll All Weapon Damage or All Skill Damage instead, and new weapon mods dropped them (plus All Damage) for Weapon Damage, Skill Intensity, Headshot Damage and crit damage stats.
+- **Damage type bonus attributes removed:** Ubisoft names All Weapon Damage and All Skill Damage as the replacement on weapons, and new weapon mods dropped them (plus All Damage) for Weapon Damage, Skill Intensity, Headshot Damage and crit damage stats.
 - **Weapon mod rework:** main stats up 100%, attribute bonuses down 25%, new attribute pool.
 - **Exotic mods rework:** removable, lootable, and sold in weekly Dark Zone crates.
 - **Gear mod pool expanded** with offensive and defensive stats.
@@ -92,7 +92,7 @@ This is the change that quietly rewrites every build guide on the internet. Ubis
 
 > "It was previously possible to get Damage Type bonus attribute on a weapon of a different damage type, which didn't bring any benefits and was frustrating. As such, all damage type bonuses have been removed in favor of 'All Weapon Damage' or 'All Skill Damage'."
 
-In practice: Blast, Shredding and Piercing Weapon or Skill Damage were removed from the pool of bonus attributes for weapons. No more Piercing Damage rolls on a Blast gun. Damage types themselves still matter for enemy color bars, which our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) covers. The notes describe the roll pool, so don't assume a weapon you already own was converted. Check its attributes in the Armory: in [SannoNYC's Vanguard build video](https://www.youtube.com/watch?v=RVgOTMB4B8o), his level 50 Double Barrel still reads Weapon Blast Damage +7.23%.
+In practice: Blast, Shredding and Piercing Weapon or Skill Damage were removed from the pool of bonus attributes for weapons. No more Piercing Damage rolls on a Blast gun. Damage types themselves still matter for enemy color bars, which our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) covers. The notes describe the roll pool, so don't assume a weapon you already own was converted. Check its attributes in the Armory: in [SannoNYC's Vanguard build video](https://www.youtube.com/watch?v=RVgOTMB4B8o), the level 50 Double Barrel still reads Weapon Blast Damage +7.23%. Guns filmed since the patch show plain Weapon Damage, [+4% to +10%](/database/bonus-attributes/#max-rolls).
 
 ## Weapon mod rework
 
@@ -183,7 +183,7 @@ The in-game Build-Making Database still showed Ammo Refill's old text (a 29% cha
 
 ## What this means for your build
 
-- **Recheck every damage stat.** If your guide or loadout says "roll Weapon Blast Damage," that advice is dead. All Weapon Damage is the replacement.
+- **Recheck your damage rolls.** If your guide or loadout says "roll Weapon Blast Damage," that advice is dead. Look for Weapon Damage on newer guns.
 - **Stun Bulwarks got weaker again.** Two stun nerfs in six weeks is a message.
 - **High-RPM weapons lost some of their mod advantage** by design.
 - **Exotic farming got friendlier:** removable mods, DZ mod crates and the Scorpio at the DZ vendor (we track exotic sources in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) and the [exotics database](/database/exotic-weapons/)).
