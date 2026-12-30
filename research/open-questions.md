@@ -51,8 +51,9 @@ Pages: `/guides/how-to-farm-purple-gold-mods/` (the Condemned Subway Station sec
 (the Hostile Nests layer), the Winter Blossom patch notes and roundup (the nest lines). Add the nests to the map once
 they're placed.
 
-- **Where the Condemned Subway Station is.** PYM GameCat's video starts at its entrance. Settles it: the map with its
-  marker.
+- **Where the Condemned Subway Station and the Abandoned Office are.** PYM GameCat's videos start at the entrance
+  (`1yP9iVtBFP8`, `yK0rMbp_pOQ`). The Dark Zone landmark "Abandoned Office" in `src/data/pois.json` is another place.
+  Settles it: the map with their markers.
 - **Ravaged Lounge (Challenging):** its card, boss and map spot.
 - **The Deserted Nightclub pin on our map.** The December stream `oQcXtZj08OM` shows its card, its boss ('Rhino') and its
   marker just west of the Pennsylvania Plaza label (master `guides/division-resurgence-deserted-nightclub-heroic-nest-map`,
@@ -61,13 +62,17 @@ they're placed.
   `oQcXtZj08OM` and The Rikers in `KnxNtS9Di0c`. Settles it: Ubisoft, or a mission text that names the faction.
 - **Can the chest of a repeat hold gold?** The Deserted Nightclub's held purple mods and no gold on December 19
   (`Fr4Kgk8kT4g`, 2:55) and on the repeat of December 22 (`KnxNtS9Di0c`, 2:27). Settles it: more repeats of a Heroic nest.
-- **What a Field Proficiency Cache holds.** PYM GameCat's banner showed a Black Market RPK-74 E and a Machine Gun
-  Extended Magazine before the Nest Cleared screen covered it; Ubisoft's notes say 2 yellow Tier 1 equipment (chance of
-  Tier 2), 2 yellow Equipment Mods, 1 yellow Skill Mod and upgrade resources. RogueMadras opens twelve on screen
-  (`TDH3imYJkYo`, 3:05 to 4:49): each paid that list with one stack of a material, all 24 pieces were T1, and every skill
-  mod was for Demolitionist, the active specialization. The endgame tips and the mod farming guide still need that
-  reading. Open after it: the chance of a T2 piece, and whether the skill mods follow the specialization on other
-  accounts. Settles it: twelve or more caches opened on another specialization.
+- **How often a Field Proficiency Cache holds a T2 piece, and whether its skill mod always follows the specialization.**
+  RogueMadras opened twelve on screen as a Demolitionist (`TDH3imYJkYo`, 3:05 to 4:49): no T2 among the 24 pieces, and
+  every skill mod was for Demolitionist. Settles it: twelve or more caches opened on another specialization.
+
+## Legendary missions
+
+Pages: `/guides/division-resurgence-endgame-tips/`, `/guides/division-resurgence-gear-farming-guide/`.
+
+- **What "XP bonus expired" on a Legendary end screen means, and when the bonus comes back.** TeckDeckV2's two solo
+  clears of On The Radio (`7cGGTiC-2eo` 7:39, `7Arpy1n2vTI` 12:01) paid no gear and a fifth of the usual Field
+  Proficiency. Settles it: the game's own help text, or the same player's next clear with the bonus back.
 
 ## World events
 
