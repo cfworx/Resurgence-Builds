@@ -255,7 +255,7 @@ That's up to +20% fire rate for a whole magazine, and kills stretch it. The numb
 
 Partly. The unique exotic talent is fixed. The game's Recalibrate list ([on PapiKimchi's Deadlock](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6402s)) offers the rest: the two attribute bonuses and the two rolled talents, which come from that exotic's own pool of 18 (each exotic's [database page](/database/exotic-weapons/) lists its pool). Choose well, because the game warns: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed."
 
-The materials are **Exotic Weapon Recalibration Booklets and Manuals**. They drop in the Dark Zone, sit in the bottom tier of the Exotic Sealed Caches, and can be in the Main Mission Playlist's two daily caches since Winter Blossom.
+The materials are **Exotic Weapon Recalibration Booklets and Manuals**. They drop in the Dark Zone, sit in the bottom tier of the Exotic Sealed Caches, and can be in the Main Mission Playlist's two daily caches since Winter Blossom. You can see roll costs and talent odds in our [recalibration guide](/guides/division-resurgence-recalibration-guide/).
 
 ## What is the best exotic weapon in Division Resurgence?
 

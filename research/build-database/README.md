@@ -89,6 +89,9 @@ formulas) is built by `tools/make_workbook.py OUT.xlsx`.
   (`footage`, `database` or `loadouts`).
 - `src/data/roll-exceptions.json` (site data, no research copy): copies seen in the game with a talent outside their model's
   Source list. One so far: the tutorial's blue Military 416 carries Target Acquisition (TeleKey's video, December 6, 2026).
+- `recalibrated-rolls.csv`: 60 items in nine creators' videos whose card shows the recalibration mark (crossed wrench and
+  screwdriver): creator, slot, item, talent or attribute, the line, its value, and the video with the time. The
+  recalibration guide's counts come from this file.
 - `recalibration-fixes.json`: the four guns (First Wave Vector 45 ACP, RPD, M700 Carbon, M700) whose recalibration pulled
   talents from the wrong pool until Season 2 Phase 1 fixed it. Copies recalibrated before then can carry a talent outside
   their pool, as GGReborn's First Wave Vector does with Fully Charged, so the planner shows those as a note, not a warning,

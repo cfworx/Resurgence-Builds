@@ -62,7 +62,7 @@ The blueprint's Weapon Details tab lists what each slot can roll, nine talents a
 
 Five of them had their rank II text open on the stream: Enhancement Trade II (+8.40% Skill Intensity for each 20% of the magazine emptied, up to 4 stacks), In Sync II (+12.60%), Torrential Downpour II (+31.50% Engineering), Rapid Charge II (70 Signature Ability Charge) and Damage Trade II (+8.40% Weapon Damage for each 20% of the magazine emptied).
 
-A bad roll can be fixed. On PapiKimchi's copy the game's Recalibrate list offers the two attribute bonuses and the two rolled talents, never Incessant Chatter, and warns: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed." His screen put the cost at 5,000 credits plus two kinds of materials.
+A bad roll can still be fixed through [recalibration](/guides/division-resurgence-recalibration-guide/). On PapiKimchi's copy, the Recalibrate list offers the two attribute bonuses and two rolled talents, but not Incessant Chatter, and warns: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed." One roll cost 5,000 credits plus two kinds of materials.
 
 ### What Ubisoft's trailer showed
 

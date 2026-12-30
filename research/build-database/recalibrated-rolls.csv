@@ -1,0 +1,61 @@
+creator,slot,item,kind,line,value,where
+GGReborn,mask,"Combat Mask ""Cete""",attribute,Weapon Damage,+4.89%,Lw8_IyC1WJ8 3:38
+GGReborn,mask,Protective Tactical Mask,attribute,Skill Critical Damage,+8.4%,Q92ubR8ab_w 3:01; dv2QX6U-pWM 1:40; i85WYzmiTuw 3:03; FCOU0EokDXA 1:10
+GGReborn,body armor,"Chatzatz Chest (Power Score 1,248)",attribute,Skill Critical Damage,+6.71%,FCOU0EokDXA 1:28; pwpeBjd0NOk
+GGReborn,body armor,"Power Score 1,111",talent,Glass Cannon,rank I,Q92ubR8ab_w 3:17
+GGReborn,backpack,AMP24,talent,Minion Training,rank II,Q92ubR8ab_w 3:42; FCOU0EokDXA 1:35
+GGReborn,gloves,"""Neptune"" Protection Gloves (Phalanx Attack)",attribute,Skill Cooldown Recovery,-4.61%,Lw8_IyC1WJ8 4:55; NBB6j05PvsE
+GGReborn,gloves,"""Kote"" Hand Guards",attribute,Skill Critical Damage,+9.99%,Q92ubR8ab_w 3:55; FCOU0EokDXA 1:49
+GGReborn,gloves,"""Neptune"" Protection Gloves (Mechanical Expert)",attribute,Skill Critical Chance,+5.62%,dv2QX6U-pWM 2:32
+GGReborn,holster,Phalanx Attack,attribute,Skill Duration,+7.43%,Lw8_IyC1WJ8 5:17
+GGReborn,holster,Fire Cycle (Power Score 568),attribute,Skill Intensity,+4.92%,Q92ubR8ab_w 4:08
+GGReborn,holster,Fire Cycle (Power Score 618),attribute,Skill Duration,+7.94%,FCOU0EokDXA 1:59
+GGReborn,holster,Jags Sidearm Mount,attribute,Skill Multi-Shot Chance,+3.38%,dv2QX6U-pWM 2:46
+GGReborn,knee pads,"""Patella""",attribute,Weapon Multi-Shot Chance,+4.37%,Lw8_IyC1WJ8 5:38
+GGReborn,knee pads,Urban Warfare Kneepads,attribute,Skill Multi-Shot Chance,+3.83%,dv2QX6U-pWM 2:56; Q92ubR8ab_w 4:19
+GGReborn,gun,Lady Death,attribute,Max Health,+15.85%,i85WYzmiTuw 4:56; RLycRfnUVtU 4:47
+GGReborn,gun,"First Wave Vector 45 ACP, copy B",attribute,Skill Critical Damage,+10.17%,dv2QX6U-pWM 1:20; cG0RNbQo75M 8:22; FCOU0EokDXA 0:45
+GGReborn,gun,"First Wave Vector 45 ACP, copy A",talent,Fully Charged,rank I,Q92ubR8ab_w 2:42
+GGReborn,gun,Lightweight M4,attribute,Skill Multi-Shot Chance,+7.01%,dv2QX6U-pWM 1:02
+SannoNYC,mask,"Gunny Combat Mask ""Cete""",attribute,Weapon Critical Hit Damage,+9.45%,RVgOTMB4B8o 0:12
+SannoNYC,body armor,Gunny X-TREYME Pro Ribcage,talent,Suppressive Fire,rank II,RVgOTMB4B8o 0:16
+SannoNYC,backpack,Fury All Hazards Nitro Backpack,talent,Emergency Measures,rank II,RVgOTMB4B8o 0:21
+SannoNYC,gloves,Fury Nightclaw Tactical Gloves,attribute,Skill Critical Chance,+5.02%,RVgOTMB4B8o 0:27
+SannoNYC,holster,Fury Serviceman's Holster,attribute,Signature Ability Charge Efficiency,+9.07%,RVgOTMB4B8o 0:30
+SannoNYC,knee pads,Fury Knäskydd Knee Protectors,attribute,Signature Ability Charge Efficiency,+5.77%,RVgOTMB4B8o 0:34
+SannoNYC,gun,Double Barrel Shotgun,talent,Misdirection Insurance,rank I,RVgOTMB4B8o 0:38
+SannoNYC,gun,First Wave Vector 45 ACP,attribute,Armor,+23.05%,RVgOTMB4B8o 0:43
+Demø2x,backpack,AMP24 (Fire Cycle),attribute,Skill Multi-Shot Chance,+4.65%,qFG1it9DFBA 11:39
+Demø2x,gloves,"""Kote"" Hand Guards (Jackpot)",attribute,Skill Critical Chance,+3.78%,qFG1it9DFBA 11:46
+Demø2x,holster,Jaivardhan Thigh Rig (Fire Cycle),attribute,Skill Critical Damage,+7.34%,qFG1it9DFBA 11:50
+Demø2x,knee pads,Urban Warfare Kneepads (Jackpot),attribute,Skill Critical Chance,+4.87%,qFG1it9DFBA 11:54
+Demø2x,gun,Scorpio,attribute,Damage Reduction,+8.25%,qFG1it9DFBA 12:03
+Demø2x,gun,Modified USC,attribute,Skill Multi-Shot Chance,+5.42%,qFG1it9DFBA 12:17
+PYM GameCat,mask,Javelina Mask,attribute,Skill Critical Chance,+5.78%,CdNpjzdaO3U 0:16; -yH8RNiWBKQ 0:43
+PYM GameCat,body armor,Chatzatz Chest,attribute,Skill Critical Chance,+5.77%,CdNpjzdaO3U 0:22
+PYM GameCat,gloves,"""Kote"" Hand Guards",attribute,Skill Critical Chance,+5.9%,CdNpjzdaO3U 0:35
+PYM GameCat,knee pads,Urban Warfare Kneepads,attribute,Skill Critical Chance,+5.22%,CdNpjzdaO3U 0:43
+PYM GameCat,backpack,"""Horo"" CarryBack (T1)",talent,Brainstorm,rank I,CdNpjzdaO3U 0:29; -yH8RNiWBKQ 0:53
+PYM GameCat,holster,Jags Sidearm Mount,attribute,Skill Critical Damage,+9.76%,CdNpjzdaO3U 0:39
+PYM GameCat,gun,"MPX, first copy",attribute,Skill Intensity,+8.11%,HVpqcwlk72Y 0:55; -yH8RNiWBKQ 0:10
+PYM GameCat,gun,"MPX, second copy",attribute,Skill Critical Damage,+18.23%,HVpqcwlk72Y 1:04
+PYM GameCat,gun,Lady Death,talent,In Sync,rank II,CdNpjzdaO3U 2:21
+PYM GameCat,gun,Vector 45 ACP,talent,Torrential Downpour,rank II,CdNpjzdaO3U 2:28
+Banjru,mask,Half mask respirator (Healing Elites),attribute,Weapon Critical Hit Damage,+5.94%,iH97-u0bvqM
+Banjru,holster,Tepes Holster (Self-Propelled Shield),attribute,Weapon Multi-Shot Chance,+4.31%,iH97-u0bvqM
+Banjru,knee pads,Pivot Pads (Healing Elites),attribute,Skill Cooldown Recovery,-4.34%,iH97-u0bvqM
+RogueMadras,gun,Enhanced ACR-E,attribute,Skill Multi-Shot Chance,+9.68%,KgHchn_ZA-c 0:40
+RogueMadras,gun,Lightweight M4,attribute,Skill Multi-Shot Chance,+9.78%,KgHchn_ZA-c 0:45
+RogueMadras,mask,Protective Tactical Mask (Power Score 654),attribute,Skill Critical Chance,+5.44%,KgHchn_ZA-c 3:55
+RogueMadras,body armor,Mechanized Infantry Armor (T0),attribute,Damage to Elites,+4.75%,KgHchn_ZA-c 4:17
+RogueMadras,backpack,AMP24,talent,Prime Engineer,rank II,KgHchn_ZA-c 4:30
+RogueMadras,backpack,"AMP24, second copy",talent,Minion Training,rank I,KgHchn_ZA-c 4:45
+RogueMadras,holster,Jags Sidearm Mount,attribute,Skill Multi-Shot Chance,+4.72%,KgHchn_ZA-c 5:20
+RogueMadras,knee pads,"""Patella"" Knee Cups (Fire Cycle)",attribute,Skill Critical Chance,+5.92%,KgHchn_ZA-c 5:25
+RogueMadras,mask,Protective Tactical Mask (Power Score 677),attribute,Skill Critical Chance,+5.03%,TDH3imYJkYo 3:51
+Milton Marcelo,backpack,AMP24,attribute,Skill Critical Damage,+8.7%,FxK_uikHUqs 17:40
+Milton Marcelo,gun,Vector 45 ACP,attribute,Skill Intensity,+8.55%,FxK_uikHUqs 17:44
+Milton Marcelo,gun,1886,attribute,Skill Critical Damage,+16.32%,FxK_uikHUqs 17:50
+ALMERDA,body armor,Chatzatz Chest (Jackpot),talent,Deep Focus,rank II,zJfuz5jUvUE 14:25
+ALMERDA,gun,PP-19,attribute,Skill Intensity,+8.57%,HIwH5udNtkY 6:00
+TikTokAndy,body armor,"""Big Drum"" Body Armor (Self-Propelled Shield)",talent,Unflinching,rank II,4GoB017732U 57:22
