@@ -204,7 +204,7 @@ All six pieces are level 50, every one T2 except the T1 body armor.
 | Mask | Protective Tactical Mask | Jackpot | Skill Crit Damage +8.4%, Received Healing +8.88% | |
 | Body Armor | Flimsy Body Armor v2 (T1) | Mechanical Expert | Skill Crit Damage +7.27%, Skill Cooldown Recovery -3.62% | Deep Focus |
 | Backpack | Mountain Hiking Pack | Jackpot | Skill Crit Damage +8.56%, Skill Multi-Shot +3.69% | Brainstorm II |
-| Gloves | "Neptune" Protection Gloves | Mechanical Expert | Skill Intensity +3.44%, Skill Crit Chance +5.62% | |
+| Gloves | “Neptune” Protection Gloves | Mechanical Expert | Skill Intensity +3.44%, Skill Crit Chance +5.62% | |
 | Holster | Jags Sidearm Mount | Jackpot | Skill Multi-Shot +3.38%, Armor +7.18% | |
 | Knee Pads | Urban Warfare Kneepads | Jackpot | Skill Intensity +3.89%, Skill Multi-Shot +3.83% | |
 
@@ -291,8 +291,8 @@ Fire Cycle only rolls on Tier 2 gear, and in those two slots exactly one piece e
 |---|---|---|
 | Mask | Rapid Deployment Mask (T0), Timeless Guardian Mask (T1), Protective Tactical Mask (T2) | Protective Tactical Mask |
 | Body armor | Mechanized Infantry Armor (T0), Athena Missile Vest (T1), Chatzatz Chest (T2) | Chatzatz Chest |
-| Gloves | Hybrid FC Gloves (T0), Diamondback Gloves (T1), "Kote" Hand Guards (T2) | "Kote" Hand Guards |
-| Knee pads | "Tay" Protective Pads v1 (T0), Sundown Knee Guards (T1), Urban Warfare Kneepads (T2) | Urban Warfare Kneepads |
+| Gloves | Hybrid FC Gloves (T0), Diamondback Gloves (T1), "Kote" Hand Guards (T2) | “Kote” Hand Guards |
+| Knee pads | “Tay” Protective Pads v1 (T0), Sundown Knee Guards (T1), Urban Warfare Kneepads (T2) | Urban Warfare Kneepads |
 
 That loadout screen read Power Score 26.22k: Firepower 301, Toughness 421, Engineering 3.06k, DPS 712.90k, Armor 9,334 and Health 129,292, with the Vector in hand. During that run his health bar read 129,292 with the Vector out, 150,976 with the M4 and 125,705 with the M32A1 up; his December 10 M4 rolls Max Health +19.72%, which fits the jump. Our [stats guide](/guides/division-resurgence-stats-explained/) covers why the sheet follows the gun in your hands.
 
@@ -330,7 +330,7 @@ His six gear pieces in that video:
 | Mask | Javelina Mask | Fire Cycle | Skill Crit Damage +5.04%, Skill Duration +7.07% | |
 | Body Armor | Chatzatz Chest | Jackpot | Two Engineering gear modules | [Glass Cannon](/database/body-armor-talents/#glass-cannon) (+20% Damage, -10% Damage Reduction) |
 | Backpack | AMP24 | Fire Cycle | Skill Duration +6.88%, Skill Crit Chance +4.38% (TAM 3/4) | [Minion Training](/database/backpack-talents/#minion-training) II (+50% Skill Crit Hit Damage for 12s) |
-| Gloves | "Kote" Hand Guards | Jackpot | Skill Crit Damage +9.99%, Skill Radius +8.97% | |
+| Gloves | “Kote” Hand Guards | Jackpot | Skill Crit Damage +9.99%, Skill Radius +8.97% | |
 | Holster | Jags Sidearm Mount | Jackpot | Engineering gear module | |
 | Knee Pads | Urban Warfare Kneepads | Jackpot | Skill Intensity +3.89%, Skill Multi-Shot +3.83% | |
 

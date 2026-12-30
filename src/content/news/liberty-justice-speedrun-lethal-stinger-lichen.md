@@ -52,7 +52,7 @@ Worth knowing: Ubisoft's September 16 article lists Milky Way as a **Premium Tra
 - If you already own the Phase 2 premium pass, check your pass track first, since Milky Way is listed there.
 - If you shop through the web store, check exactly what the offer contains before you buy.
 
-## "We have a letter for you!"
+## “We have a letter for you!”
 
 Today's other official post, in full: "We have a letter for you! Can we count on you to help us save New York? Gear up at thedivisionresurgence.com." A video is attached. The text doesn't say what the letter is.
 

@@ -62,7 +62,7 @@ The card states that many players are reporting items disappearing from their in
 
 The card notes that it is possible some players may not be able to redeem the reward for the side mission **A Gift** because the reward is not being properly sent to the players' stash. If you ran A Gift and never saw the reward show up, you are not crazy and you are not alone.
 
-### "Aegis Burst" Issue
+### “Aegis Burst” Issue
 
 The community has been calling this one the Aegis Burst. The card says having the **Aegis Operation** sub focus seems to alter damage values while firing. The team is investigating. If you have been wondering why your Aegis numbers look like a slot machine, this is the card to watch.
 
@@ -70,7 +70,7 @@ The community has been calling this one the Aegis Burst. The card says having th
 
 There are actually two cards on the board about this. The first says clan leaders are losing their role after one day of inactivity and that this delay should be increased. The second card, titled "Clan leader inactivity timing seems too short," has no description but is clearly the same topic logged twice. Either way, the message is consistent: the inactivity timer is too tight, and the team is looking at it.
 
-### "Speed" Hack in Speedrun Challenge
+### “Speed” Hack in Speedrun Challenge
 
 The card says the team is currently investigating a possible speed hack where players are able to move faster than intended. Notice the wording: the team has not confirmed it is a hack yet, they are investigating whether it is. Either way, leaderboard integrity is on their radar, which leads into another card we will see in the In Progress list.
 

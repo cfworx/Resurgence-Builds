@@ -44,11 +44,11 @@ Every Phase 3 event still running or still coming as of July 10, straight from U
 
 | Event | Type | Dates (2026) | Ubisoft's one-liner |
 |---|---|---|---|
-| A New Enemy (MM04) | Speedrun | July 10 to 15 | "Race the clock and beat the new threat." |
-| Cleaning Out the Cleaner | Faction event | June 24 to July 21 | "Hunt for rogue sanitation crews across NYC." |
-| Trigger Happy | Weapon training | July 21 to Aug 5 | "Test your aim in this weapon-training event." |
-| Liberty and Justice for All (MM03) | Speedrun | July 24 to 29 | "Speedrun for Liberty. Compete for Justice." |
-| Season 2 Countdown | Daily login | July 27 to Aug 10 | "Log in every day to begin Season 2 with a Head Start" |
+| A New Enemy (MM04) | Speedrun | July 10 to 15 | “Race the clock and beat the new threat.” |
+| Cleaning Out the Cleaner | Faction event | June 24 to July 21 | “Hunt for rogue sanitation crews across NYC.” |
+| Trigger Happy | Weapon training | July 21 to Aug 5 | “Test your aim in this weapon-training event.” |
+| Liberty and Justice for All (MM03) | Speedrun | July 24 to 29 | “Speedrun for Liberty. Compete for Justice.” |
+| Season 2 Countdown | Daily login | July 27 to Aug 10 | “Log in every day to begin Season 2 with a Head Start” |
 
 ### Cosmetic draws
 

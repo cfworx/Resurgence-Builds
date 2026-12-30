@@ -31,7 +31,7 @@ So it's a timed run through the Derelict Store, and the Freemen are the ones blo
 |---|---|---|
 | May 29 to June 2 | OW Nest, Derelict Store (Season 1 Phase 2) | A speedrun with separate solo and team leaderboards. "Rewards are doled out based on your ranking." |
 | September 18 to 21 | Challenging (Season 2 Phase 2) | "There's nothing left to buy at the Derelict Store, but everything to fight for." Finish inside the time limit for rewards |
-| Announced November 13 | Derelict Store flash clearance | "Move through the abandoned store at speed." No dates or rewards in the post |
+| Announced November 13 | Derelict Store flash clearance | “Move through the abandoned store at speed.” No dates or rewards in the post |
 
 > [!WARNING] No dates in the post
 > Ubisoft's announcement doesn't say when the event ends or what it pays. The three timed missions earlier in this phase (Derelict Store, Wall Street Woes and Liberty & Justice For All) each ran Friday to Monday. This one was announced on a Friday, so **Monday, November 16** could be the last day if it follows the same pattern. That's our reading of the calendar, not Ubisoft's word. The in-game Events tab has the real timer.

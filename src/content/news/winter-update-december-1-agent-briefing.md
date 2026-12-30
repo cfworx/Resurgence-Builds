@@ -32,8 +32,8 @@ If you've been grinding the same Season 2 Phase 2 pass since September 16 and wo
 | Date | What | Details from Ubisoft |
 |---|---|---|
 | **Monday, November 30** | Agent Briefing (Winter Showcase 2026) | The next Dev Update Showcase, 6 PM CET on [twitch.tv/thedivisiongame](https://www.twitch.tv/thedivisiongame), and a [YouTube premiere](https://www.youtube.com/watch?v=WtdLpIB02Xc) titled "The Division Resurgence Winter Showcase 2026". "The team will walk you through everything coming in the update." |
-| **Tuesday, December 1** | Winter Update | "The biggest update yet comes to The Division Resurgence on December 1st, 2026." |
-| **Thursday, December 3** | Dev Livestream | "Two days after launch, the team goes live to play the new content with you and answer your questions." |
+| **Tuesday, December 1** | Winter Update | “The biggest update yet comes to The Division Resurgence on December 1st, 2026.” |
+| **Thursday, December 3** | Dev Livestream | “Two days after launch, the team goes live to play the new content with you and answer your questions.” |
 
 For the time-zone math: 6 PM CET on November 30 is **17:00 UTC**, **12 PM Eastern** and **9 AM Pacific**. For the update itself, Ubisoft's November 27 reminder only says "the update itself goes live the next morning". It gives no exact time or time zone, and doesn't say whether there will be maintenance.
 
