@@ -80,7 +80,7 @@ Gear drops constantly while you level, and almost all of it will be replaced. Ag
 - **Max it once,** up to your level cap for upgrades, then stop.
 - **Replace, don't polish.** Swap to new drops instead of feeding old ones.
 
-How far you can go is set by the game. Every item's upgrade screen shows an **Upgrade Cap**, and the Upgrade Station says it in one line: "The Equipment Level cap increases with Character Level." At level 40 the cap is item level 50, which is where AgentHuntzman's "10 levels above your own level" comes from. It starts much lower: a new account at character level 2 read "Upgrade Cap: Level 3" ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=684s)). Whatever your cap is, reaching it is a nice boost in the early stages if you do it once, on the set you're actually wearing.
+How far you can go is set by the game. An item's upgrade screen shows its **Upgrade Cap**, and the Upgrade Station says it in one line: "The Equipment Level cap increases with Character Level." At level 40 the cap is item level 50, which is where AgentHuntzman's "10 levels above your level" comes from. It starts much lower: a new account at character level 2 read "Upgrade Cap: Level 3" ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=684s)). Whatever your cap is, reaching it is a nice boost in the early stages if you do it once, on the set you're actually wearing.
 
 If you do over-upgrade, the damage is smaller than it looks. The upgrade screen says so itself: "Dismantling returns 90% of the materials used for equipment upgrades." You still lose a tenth, so the rule stands, but a piece you outgrow isn't a write-off.
 
@@ -235,6 +235,7 @@ These come from AgentHuntzman's May video on endgame mistakes and GGReborn's Sep
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw) (the Change Specialization screen at 1:10, the Core Attributes popup at 1:37)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (specialization levels, New Agent Training, the recalibration tutorial)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=3210s) (the Copperhead's recalibration list at 53:30)
 - [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (a new PC account: the Events Center at 8:45, the login event at 8:53, the JTF Quartermaster at 10:18, the Upgrade Station at 11:19, the six passes at 11:51, the dismantle refund at 13:04, the Main Mission 2 prompt at 14:08)
 - [OGKWorld: Getting Ready for WAR! | The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=87-4Q5-qpJo) (a new mobile account: the first specialization choice at 8:10, the appearance warning at 12:55)
 - [Ubisoft News: The Division Resurgence amps up specializations (June 12, 2023)](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) (Focuses, damage types, the Armory)

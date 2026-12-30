@@ -241,6 +241,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s) (the Attributes screen at 3:38, with his gear, skill mod and weapon cards from 1:02 to 3:33)
 - [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) (the Attributes screen at 28:39, the recalibration preview at 49:50, his glove mods at 59:29)
 - [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (the Double Barrel's TAM at 3:29, the Attributes screen at 5:59)
+- [GGReborn: How Does Collateral Damage Work With This Build? (YouTube)](https://youtu.be/Q92ubR8ab_w?t=282) (the Tactical Pharma sheet at 4:42)
 - [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U?t=125) (the Attributes screen at 2:05, gear and mods from 0:16 to 2:50)
 - GGReborn (YouTube): [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=200s) (Brains Over Brawn at 3:20, Ambusher at 5:20, Chain Reaction at 7:34) and [How To Increase Weapon Proficiency](https://www.youtube.com/watch?v=RLycRfnUVtU&t=362s) (Steady Hands II at 6:02)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
