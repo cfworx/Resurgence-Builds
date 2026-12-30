@@ -124,7 +124,7 @@ For gun builds, his other rule of thumb is to reach about **50% Critical Hit Cha
 
 Weapons deal one of three damage types: **Blast, Shredding or Piercing**. Ubisoft's 2023 preview says the colored armor bars on enemies show what damage they're weak to, and that this starts to matter at higher-level encounters. Orange armor is weak to Blast, green to Shredding and blue to Piercing (red, light blue and dark blue in videos from before December 2026). Carry two weapons of different damage types and swap to match. Our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) has the full chart.
 
-One Season 2 change to know: since Season 2 Phase 1 (August 5), weapons no longer roll Blast, Shredding or Piercing damage bonuses. Guns filmed since then show plain Weapon Damage, [+4% to +10%](/database/bonus-attributes/#max-rolls). Older videos that tell you to stack a specific damage-type bonus are out of date.
+Since Season 2 Phase 1 (August 5), new guns no longer roll Blast, Shredding or Piercing damage bonuses. Drops filmed since then show Weapon Damage instead, [+4% to +10%](/database/bonus-attributes/#max-rolls), so skip older videos telling you to stack a damage-type roll.
 
 ## 7. Max one OS Protocol that fits
 
@@ -202,7 +202,7 @@ If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Com
 | Less enemy health in the tutorial and the first playthrough of Main Missions 1, 2 and 3 | Season 2 Phase 2, September 16 | A smoother start |
 | Daily XP cap removed "to support longer progression sessions" | Season 2 Phase 2 | Level as long as you like in one sitting |
 | More weapon and gear rewards from replaying Main Missions | Season 2 Phase 2 | Replays are worth more |
-| Blast, Shredding and Piercing bonuses gone from new weapons | Season 2 Phase 1, August 5 | Ignore old advice about damage-type rolls |
+| Blast, Shredding and Piercing bonuses removed from new weapons | Season 2 Phase 1, August 5 | Skip old advice about damage-type rolls |
 | Base crafting time cut from 24 to 15 hours | Season 2 Phase 1 | Keep a craft running |
 | Legendary Agent achievement for reaching level 40 | Season 2 Phase 1 | Bragging rights, officially |
 

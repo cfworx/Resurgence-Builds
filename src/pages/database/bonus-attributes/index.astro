@@ -14,8 +14,8 @@ import { postImage } from '../../../utils/post-images';
 const gameText = (name: string): string | undefined => (inGame.descriptions as Record<string, string>)[name];
 // Not in the Build-Making Database's list, and on none of the item cards in bonus-attribute-rolls.json
 const SHORT_TEXT: Record<string, string> = {
-  'All Weapon Damage': 'Raises Blast, Shredding and Piercing weapon damage alike. Firepower and Toughness OS Protocols carry it as a flat number.',
-  'All Skill Damage': "Raises Blast, Shredding and Piercing skill damage alike. Ubisoft's Season 2 Phase 1 notes name it for weapons, but no gun on camera shows it.",
+  'All Weapon Damage': 'Boosts Blast, Shredding and Piercing gun damage equally. You get it as a flat stat on Firepower and Toughness OS Protocols.',
+  'All Skill Damage': "Boosts Blast, Shredding and Piercing skill damage equally. Ubisoft's Season 2 Phase 1 notes name it for guns, though none of the guns filmed since then show it.",
 };
 // Damage-type attributes: still listed by the in-game database, out of weapon rolls since Season 2 Phase 1
 const damageTypeAttrs: string[] = inGame.listed.filter((n: string) => /(Blast|Piercing|Shredding) Damage$/.test(n));
@@ -56,7 +56,7 @@ const listed = (names: string[], word: string) => `${names.slice(0, -1).join(', 
 const rangeText = (a: string) => {
   const r = ranges[a];
   if (!r) return '';
-  return `Gear piece ${span(r.gear, r.measured)}. ${r.gun === null ? `None of the ${gunCards.length} guns on camera has it` : `Gun ${span(r.gun, r.measured)}`}.`;
+  return `Gear: ${span(r.gear, r.measured)}. ${r.gun === null ? `Never seen across ${gunCards.length} guns in creator videos` : `Guns: ${span(r.gun, r.measured)}`}.`;
 };
 const seenMax = (a: string, gun: boolean) =>
   Math.max(...rollCards.filter((c) => (c.slot === 'gun') === gun).flatMap((c) => c.rolls.filter((r) => r.bonus === a).map((r) => r.value)));
@@ -73,7 +73,7 @@ const creators = [...new Set(rollCards.map((c) => c.by))]
 const barsImage = postImage('/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-501.webp');
 
 const title = 'Bonus Attributes: Max Rolls and Ranges';
-const description = `The roll range of ${Object.keys(ranges).length} bonus attributes in The Division Resurgence, on guns and on gear pieces, and how to read the white bar under each one.`;
+const description = `Max rolls and ranges for ${Object.keys(ranges).length} Division Resurgence bonus attributes on guns and gear, plus how to read the white roll bar.`;
 const breadcrumbs = [
   { name: 'Weapon/Gear Bonus Attributes', url: '/database/bonus-attributes/' }
 ];
@@ -98,7 +98,7 @@ const groups: { pool: string; id: string; cards: Card[]; note?: string }[] = [
   {
     pool: 'Damage type',
     id: 'damage-type-attributes',
-    note: 'Still in the game\'s list, but guns stopped rolling these in Season 2 Phase 1 (August 5, 2026). Older guns keep the rolls they had.',
+    note: 'Still listed in the in-game database, but new guns stopped rolling these on August 5, 2026 (Season 2 Phase 1). Old drops keep what they already had.',
     cards: damageTypeAttrs.map((a) => ({ name: a, slug: toSlug(a), pool: 'Damage type', text: gameText(a) })),
   },
 ];
@@ -114,10 +114,10 @@ const PICKS = [
 
 const faqs = [
   { question: "What are bonus attributes in Division Resurgence?", answer: "Bonus attributes are the secondary stats that roll on gear and weapons next to the core stats. A gear piece shows Firepower, Toughness and Engineering values together, plus two bonus attributes such as Weapon Critical Hit Chance, Skill Intensity or Damage Reduction. We group the attributes by the core stat they feed, but a piece isn't locked to one group: TikTokAndy's Tier 1 body armor with a strong Firepower roll came with Skill Cooldown Recovery next to Weapon Critical Hit Damage." },
-  { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "Gun builds: Weapon Critical Hit Chance and Weapon Critical Hit Damage on gear pieces, Weapon Critical Hit Damage or Weapon Damage on the guns, then Weapon Multi-Shot Chance. Skill damage builds: Skill Critical Damage, Skill Critical Chance and Skill Multi-Shot Chance. Tanks: Damage Reduction, Armor and Max Health on gear, Received Healing on the guns. Support builds: Skill Cooldown Recovery and Skill Duration. Creators' builds carry these bonuses most." },
-  { question: "What is a good bonus attribute roll in The Division Resurgence?", answer: `One whose white bar is at least ${middleBar}% full. That is the middle roll on creators' level 50 guns and gear, ${Math.round(middle * 100)}% of the maximum. A full bar is the maximum: +5% Weapon Damage on a gear piece, +10% on a gun. An empty bar is 40% of the maximum.` },
-  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `None of the ${gunCards.length} guns in creators' videos has it. It rolls on gear pieces, up to about ${one(ranges['Weapon Critical Hit Chance'].gear)}%, and on gear mods since Season 2 Phase 1. Some optics raise it too: the Modified Optics read +7.2%.` },
-  { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, from character level 20. Recalibration changes one line per item, a bonus or a talent, and the new roll is random. The same line can be rolled again, and you keep the old roll until you save the new one. Start with a bonus your build doesn't use, or with the one whose white bar is emptiest." },
+  { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "For gun damage, put Weapon Critical Hit Chance and Weapon Critical Hit Damage on your gear, Weapon Critical Hit Damage or Weapon Damage on your guns, and Weapon Multi-Shot Chance after that. Skill damage builds chase Skill Critical Damage, Skill Critical Chance and Skill Multi-Shot Chance. Tanks stack Damage Reduction, Armor and Max Health on gear with Received Healing on their guns, while support setups lean on Skill Cooldown Recovery and Skill Duration (the rolls that show up most in creator builds)." },
+  { question: "What is a good bonus attribute roll in The Division Resurgence?", answer: `Look for a white bar around ${middleBar}% full or better. On creators' level 50 gear and guns, the typical roll sits right there, at about ${Math.round(middle * 100)}% of the cap. A full bar hits the max (+5% Weapon Damage on gear, +10% on a gun), while an empty bar starts at 40% of it.` },
+  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to about ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1, and a few optics like Modified Optics (+7.2%).` },
+  { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, once you hit character level 20. You can reroll one line on an item, either a bonus attribute or a talent, and the replacement is random. You can keep rerolling that same slot and hold onto your old stat until you choose to save the new one, so start with a dead stat or whichever line has the shortest white bar." },
 ];
 
 const allAttrs: Array<{ name: string; category: string }> = [];
@@ -172,21 +172,21 @@ const itemListLd = {
 
   <!-- The roll ranges and the white bar -->
   <section class="ab-rolls" id="max-rolls" aria-labelledby="ab-rolls-h">
-    <h2 class="ab-h2" id="ab-rolls-h">How high a bonus rolls</h2>
+    <h2 class="ab-h2" id="ab-rolls-h">How high bonus attributes roll</h2>
     <div class="ab-rolls__grid">
       <div>
-        <p>A bonus rolls between 40% and 100% of its maximum. A gun's maximum is twice a gear piece's; level and tier don't change it.</p>
-        <p>The white bar under a bonus shows where yours landed:</p>
+        <p>Every bonus attribute rolls between 40% and 100% of its cap. Guns roll up to double what gear pieces do, and item level or tier won't raise that ceiling.</p>
+        <p>Check the white bar under each line to see how close you got:</p>
         <ul class="ab-bars">
-          <li><i style="--fill: 0%" aria-hidden="true"></i><span>Empty: 40% of the maximum</span></li>
-          <li><i style="--fill: 50%" aria-hidden="true"></i><span>Half full: 70% of the maximum</span></li>
-          <li><i style="--fill: 100%" aria-hidden="true"></i><span>Full: the maximum</span></li>
+          <li><i style="--fill: 0%" aria-hidden="true"></i><span>Empty: 40% of max</span></li>
+          <li><i style="--fill: 50%" aria-hidden="true"></i><span>Half full: 70% of max</span></li>
+          <li><i style="--fill: 100%" aria-hidden="true"></i><span>Full: max roll</span></li>
         </ul>
-        <p>On creators' level 50 items, {overHalf}% of the bonuses fill at least half of the bar, and the middle one fills {middleBar}%. A bonus under half is the one to reroll.</p>
+        <p>Across creators' level 50 loot, {overHalf}% of rolls reach at least half the bar, and the median sits around {middleBar}%. If a roll falls below half, that's the line to reroll.</p>
         {barsImage && (
           <figure class="game-figure game-figure--card">
             <GameImage image={{ ...barsImage, src: barsImage.srcset.at(-1)![1] }} alt="Boom Blood Fang Gloves, Level 40 T0: +6.04% Skill Duration over a white bar that is a bit more than half full, and +4.0% Signature Ability Charge Efficiency over an empty bar." sizes="(max-width: 420px) calc(100vw - 32px), 360px" />
-            <figcaption>One bar a bit over half full, one empty. Video: <a href="https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s">PYM GameCat</a></figcaption>
+            <figcaption>Top bar past halfway, bottom bar empty. Video: <a href="https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s">PYM GameCat</a></figcaption>
           </figure>
         )}
       </div>
@@ -205,9 +205,9 @@ const itemListLd = {
             </tbody>
           ))}
         </table>
-        <p>None of the {gunCards.length} guns in creators' videos carries {listed(gearOnly, 'or')}. Roll those on gear pieces.</p>
-        <p class="ab-rolls__src">~ marks our estimate from the highest rolls on camera: {seenMax('Weapon Critical Hit Chance', false)}% Weapon Critical Hit Chance on a gear piece, {seenMax('Max Health', true)}% Max Health on a gun.</p>
-        <p class="ab-rolls__src">Rolls read from {rollCards.length} item cards in videos by {creators.map((c, i) => <Fragment>{i === 0 ? '' : i === creators.length - 1 ? ' and ' : ', '}<a href={c.url}>{c.by}</a></Fragment>)}.</p>
+        <p>None of the {gunCards.length} guns in creator videos rolled {listed(gearOnly, 'or')}, so look for those on gear instead.</p>
+        <p class="ab-rolls__src">~ marks an estimate based on the highest rolls on camera: {seenMax('Weapon Critical Hit Chance', false)}% Weapon Critical Hit Chance on gear and {seenMax('Max Health', true)}% Max Health on a gun.</p>
+        <p class="ab-rolls__src">Data from {rollCards.length} item cards shown by {creators.map((c, i) => <Fragment>{i === 0 ? '' : i === creators.length - 1 ? ' and ' : ', '}<a href={c.url}>{c.by}</a></Fragment>)}.</p>
       </div>
     </div>
   </section>
@@ -266,10 +266,10 @@ const itemListLd = {
   <section class="ab-facts" aria-labelledby="ab-facts-h">
     <h2 class="ab-h2" id="ab-facts-h">How rolls work</h2>
     <ul class="ab-facts__grid">
-      <li><b>2 per item</b><span>Each gun and gear piece gets 2 different bonuses. A purple T0 piece can come with just 1.</span></li>
+      <li><b>2 per item</b><span>Guns and gear drop with 2 different bonuses, though a purple T0 piece can roll with only 1.</span></li>
       <li><b>Pools mix</b><span>A piece isn't locked to its biggest core stat: Firepower gear can still roll a skill stat.</span></li>
-      <li><b>Reroll one line</b><span>Recalibration changes one line per item, a bonus or a talent. Pick the bonus with the emptiest bar.</span></li>
-      <li><b>Season 2 Phase 1</b><span>Guns stopped rolling Blast, Piercing and Shredding bonuses. On guns filmed since then the line reads Weapon Damage.</span></li>
+      <li><b>Reroll one line</b><span>Recalibration lets you reroll a single bonus or talent per item. Target whichever bar is emptiest.</span></li>
+      <li><b>Season 2 Phase 1</b><span>New guns no longer roll Blast, Piercing or Shredding bonuses. Drops filmed since then roll Weapon Damage instead.</span></li>
     </ul>
     <details class="ab-mods">
       <summary>Mod changes in Season 2 Phase 1</summary>

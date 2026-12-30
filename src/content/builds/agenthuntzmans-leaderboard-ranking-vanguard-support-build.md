@@ -110,7 +110,7 @@ loadout:
     - Weapon Damage
   notes:
   - label: Attributes
-    text: "Engineering cores on all six gear pieces. Skill Duration and Skill Cooldown Recovery on most rolls, with Signature Ability Charge Efficiency on the holster, Weapon Damage on the knee pads, and Armor plus Damage Reduction on the body armor (Socialite's +36% Armor grows with it). Weapon Damage and Skill Intensity on both guns, and a tactical mod on each."
+    text: "Engineering cores across all six gear pieces. Run Skill Duration and Skill Cooldown Recovery on most slots, with Signature Ability Charge Efficiency on the holster, Weapon Damage on the knee pads, and Armor plus Damage Reduction on the chest (Socialite's +36% Armor scales with it). Put Weapon Damage and Skill Intensity on both guns, with a tactical mod on each."
   - label: Recon tree
     text: "Exposed, Foxhole, Entrenched and Target Rich Environment at 3/3, Friendly Hand and Combat Inspiration at 2/2."
 ---

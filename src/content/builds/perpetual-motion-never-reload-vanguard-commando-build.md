@@ -103,7 +103,7 @@ loadout:
     - Weapon Critical Hit Damage
   notes:
   - label: Attributes
-    text: "Weapon Crit Chance + Weapon Crit Damage on all six gear pieces, Weapon Crit Damage + Weapon Damage on both guns. Behind Smart Cover you're at the 80% Damage Reduction cap on paper without a Damage Reduction roll."
+    text: "Weapon Crit Chance + Weapon Crit Damage on all six gear pieces, and Weapon Crit Damage + Weapon Damage on both guns. Behind Smart Cover you already hit the 80% Damage Reduction cap on paper without needing a Damage Reduction roll."
 ---
 
 A Commando that never stops shooting. **Hits refill the magazine, firing piles on Damage Reduction, and every skill works from behind your cover.**
