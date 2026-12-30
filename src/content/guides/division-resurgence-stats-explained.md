@@ -159,7 +159,7 @@ The last six rows are the exceptions. Rescue Signal, Slaughter Fortitude and Ste
 
 ### The odds when you recalibrate a talent
 
-The recalibration screen prints the chance of each talent on its list. On Smakt's T2 Ops Armor, recalibrating away from Recycling, each of the other 11 rank I talents shows a **7.14% chance** (1 in 14), and each rank II talent shows **1.79%** (1 in 56), Recycling II included. So roughly one recalibration in five lands on a rank II talent, and any one rank II talent you want is a 1 in 56 shot. Our [recalibration guide](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want) turns that into rolls and credits.
+The recalibration screen prints the chance of each talent on its list. On Smakt's T2 Ops Armor, recalibrating away from Recycling, each of the other 11 rank I talents shows a **7.14% chance** (1 in 14), and each rank II talent shows **1.79%** (1 in 56), Recycling II included. So roughly one recalibration in five lands on a rank II talent, and any one rank II talent you want is a 1 in 56 shot. Our [recalibration guide](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want) turns those odds into roll counts and credits.
 
 ## How OS Protocols scale
 

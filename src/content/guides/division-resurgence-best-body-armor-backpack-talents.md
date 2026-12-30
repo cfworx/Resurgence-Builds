@@ -136,7 +136,7 @@ In Division Resurgence, every body armor and backpack rolls only 12 of its slot'
 - **Inspiration** rolls on 5 backpacks: **All Hazards Nitro Backpack** (T2: Gunny Johnny, Fury Strike, Quick Draw, One Shot One Kill), **Roamer Pack "Sow"** (T2), **Big Horn Pack** (T1), **Element Outdoors Rucksack** (T0) and **RUSH72 Backpack** (T0).
 - **Minion Training** has the tightest pool among popular backpack picks (4 backpacks): **AMP24** (T2: Fire Cycle, Mechanical Expert), **Roamer Pack "Sow"** (T2), **Rally Point Secure Pack** (T1) and **Trekking Elite Pack** (T0).
 
-A piece that can roll your talent can also get it by [recalibration](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want): on body armor, one roll in eleven brings the talent you want at either rank.
+If a piece has your talent in its pool, you can also chase it through [recalibration](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want). On body armor, about one roll in eleven lands the talent you want at either rank.
 
 You can test any chest, backpack and gear set combination against these exact roll rules in the [Build Planner](/builder/).
 

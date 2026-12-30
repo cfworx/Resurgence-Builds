@@ -4,54 +4,54 @@ category: "Endgame"
 publishDate: 2026-12-30
 lastUpdated: 2026-12-30T20:30:00Z
 tags: ["endgame", "recalibration", "Season 2"]
-description: "How recalibration works in The Division Resurgence: one line per item, what a roll costs, the odds of a rank II talent and what to reroll first."
+description: "How recalibration works in The Division Resurgence: level 20 unlock, roll costs, rank II talent odds and what to reroll first."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-1034.webp"
 imageAlt: "A level 50 T2 Jackpot mask in The Division Resurgence, with a crossed wrench and screwdriver beside its Skill Critical Damage +8.4% bonus"
-shareTitle: "How recalibration works"
-shareText: "One line per item, as many rolls as you can pay for: the odds of a rank II talent, what a roll costs and which lines creators reroll in Division Resurgence."
+shareTitle: "Recalibration costs, odds and what to reroll"
+shareText: "You only get one reroll slot per item in Division Resurgence. Here is what a roll costs, the real odds of a rank II talent and what creators reroll."
 faqs:
   - question: "When do you unlock recalibration in The Division Resurgence?"
-    answer: "At character level 20. Until then the Upgrade Station in the Base of Operations shows its Recalibration card locked."
+    answer: "At character level 20. Before that, the Recalibration card at the Upgrade Station in the Base of Operations stays locked."
   - question: "How many stats can you recalibrate on one item?"
-    answer: "One: a talent or an attribute bonus. The game locks your choice when you confirm it. You can keep rolling that line, and after each roll you decide whether to save the new one."
+    answer: "One, either a talent or an attribute bonus. Confirming that slot locks every other line on the piece, though you can keep rolling it as long as you can pay and choose after each roll whether to save the new result."
   - question: "What are the odds of a rank II talent?"
-    answer: "About one roll in five brings a rank II talent. The one you want has a 2.27% chance per roll on a gun (TikTokAndy's Copperhead) and 1.79% on body armor (Smakt's Ops Armor)."
+    answer: "About one roll in five brings a rank II talent. Hitting the specific one you want is a 2.27% chance per roll on TikTokAndy's Copperhead and 1.79% on Smakt's Ops Armor."
   - question: "Can you recalibrate exotic weapons?"
-    answer: "Yes, except the unique talent. The two attribute bonuses and the two rolled talents can change. One roll on PapiKimchi's Deadlock asked for 5,000 credits and two kinds of materials."
+    answer: "Yes, everything except the unique talent. Both attribute bonuses and both rolled talents can change, though one roll on PapiKimchi's Deadlock cost 5,000 credits and two kinds of materials."
   - question: "Can you recalibrate mods?"
-    answer: "No. Players asked for it on Ubisoft's bug reporter (TDR-652), and Ubisoft set the request to Deprioritized on October 22, 2026."
+    answer: "No. Players asked for it on Ubisoft's bug reporter under TDR-652, and Ubisoft set the request to Deprioritized on October 22, 2026."
   - question: "Where do you get Recalibration Booklets and Manuals?"
     answer: "The Main Mission Playlist's two daily caches can hold them for weapons, gear and exotics. Exotic ones also come from the Dark Zone, weekly missions and Exotic Sealed Caches."
 ---
 
-**Recalibration rerolls one line on a gun or gear piece: a talent or an attribute bonus.** It unlocks at character level 20. You get one line per item, but you can roll it as often as you can pay, and your old line stays until you save a new one.
+**Recalibration lets you reroll one line on a gun or gear piece, either a talent or an attribute bonus.** It unlocks at character level 20. You only get one slot per item, though you can roll it as often as you can pay, and your old line stays unless you save the new one.
 
 ## How to recalibrate
 
-1. Open the item and tap **Recalibrate**, beside **Upgrade**. The Upgrade Station in the Base of Operations has a Recalibration card too.
-2. Tap the eye icon on a line. The game lists each possible result with its chance. Look at both talents of a gun before you choose: TikTokAndy opened [both lists](https://www.youtube.com/watch?v=4GoB017732U&t=2990s) on one Copperhead.
-3. Pick your line. The game asks before it locks the choice: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed."
+1. Open the item and tap **Recalibrate** next to **Upgrade**, or use the Recalibration card at the Upgrade Station in the Base of Operations.
+2. Tap the eye icon on a line to see every roll it can hit and its odds. Check both talent lines on a gun before locking one in, like TikTokAndy did when opening [both lists](https://www.youtube.com/watch?v=4GoB017732U&t=2990s) on a Copperhead.
+3. Pick your line and confirm the lock prompt: "Only one modifier can be selected for Recalibration. Once confirmed, selection cannot be changed."
 4. Roll, compare, then save the new line or keep the old one.
 
-![The lower part of a gun's card in The Division Resurgence: Attribute Bonuses with Weapon Shredding Damage +9.78% and Weapon Piercing Damage +8.15%, the Backup Battery talent, and the buttons Recalibrate and Upgrade](/images/guides/division-resurgence-recalibrate-and-upgrade-buttons.webp "Recalibrate sits beside Upgrade on the item's own page.")
+![The lower part of a gun's card in The Division Resurgence: Attribute Bonuses with Weapon Shredding Damage +9.78% and Weapon Piercing Damage +8.15%, the Backup Battery talent, and the buttons Recalibrate and Upgrade](/images/guides/division-resurgence-recalibrate-and-upgrade-buttons.webp)
 
-The item needs "advanced" quality or better, as the tutorial in [Porps's Portuguese client](https://www.youtube.com/watch?v=FOrckQW_S8c&t=21760s) puts it (our translation). A small crossed wrench and screwdriver marks the line you rerolled: beside a bonus, or under the icon of a talent.
+Your piece needs "advanced" quality or better, translating the tutorial on [Porps's Portuguese client](https://www.youtube.com/watch?v=FOrckQW_S8c&t=21760s). Once rerolled, a crossed wrench and screwdriver marks that line beside a bonus or under a talent icon.
 
-![Part of a backpack's card in The Division Resurgence: the Fire Cycle set bonus (2/4), and the talent Minion Training II with a crossed wrench and screwdriver under its icon, granting +50% Skill Critical Hit Damage for 12 seconds](/images/guides/division-resurgence-recalibrated-talent-mark-minion-training.webp "A rerolled talent carries the mark under its icon.")
+![Part of a backpack's card in The Division Resurgence: the Fire Cycle set bonus (2/4), and the talent Minion Training II with a crossed wrench and screwdriver under its icon, granting +50% Skill Critical Hit Damage for 12 seconds](/images/guides/division-resurgence-recalibrated-talent-mark-minion-training.webp)
 
-## What one roll costs
+## What recalibration costs
 
 | Item | One roll |
 |---|---|
 | T2 body armor, level 40, a talent ([Smakt](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=5141s)) | 1,000 credits and a recalibration item |
 | T1 Deadlock, level 1, an exotic ([PapiKimchi](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6402s)) | 5,000 credits, 5 of one material and 4 of another |
 
-The materials are Recalibration Booklets and Manuals, with separate ones for weapons, gear and each exotic. One gear material is for talents: its [tooltip](https://www.youtube.com/watch?v=i85WYzmiTuw&t=511s) says "Resource used to recalibrate Gear piece Talents." Check yours in the Items tab before you plan a talent reroll.
+The materials are Recalibration Booklets and Manuals, split by weapons, gear and each exotic. Gear talents take their own kind: GGReborn's Items tab shows a [tooltip](https://www.youtube.com/watch?v=i85WYzmiTuw&t=511s) reading "Resource used to recalibrate Gear piece Talents." Check your stash there before chasing a chest or backpack talent.
 
 ## The odds of the talent you want
 
-In the preview, a rank II talent has a quarter of the chance of its rank I version: 2.27% against 9.09% on TikTokAndy's Copperhead, 1.79% against 7.14% on Smakt's body armor.
+A rank II talent has a quarter of its rank I odds: 2.27% against 9.09% on TikTokAndy's Copperhead, and 1.79% against 7.14% on Smakt's Ops Armor.
 
 | Talent you want | Odds |
 |---|---|
@@ -60,51 +60,51 @@ In the preview, a rank II talent has a quarter of the chance of its rank I versi
 | Body armor, either rank | 8.9% a roll: 8 rolls for a 50% chance, 25 for 90% |
 | Body armor, rank II | 1.79% a roll: 39 rolls for a 50% chance, 128 for 90% |
 
-At Smakt's price, 39 rolls cost 39,000 credits plus the materials. So take rank I when it comes. Rank II is [usually 1.4 times rank I](/guides/division-resurgence-stats-explained/#how-talent-ranks-scale-usually-14x): Minion Training gives +36% Skill Critical Hit Damage at rank I and +50% at rank II. Five of the 13 rerolled talents on creators' items are rank I.
+At Smakt's price, 39 rolls run 39,000 credits plus materials just for a coin flip on one rank II chest talent. Take rank I when it drops. Rank II is [usually 1.4 times rank I](/guides/division-resurgence-stats-explained/#how-talent-ranks-scale-usually-14x): Minion Training goes from +36% Skill Critical Hit Damage at rank I to +50% at rank II, and five of the 13 rerolled talents on creators' gear are rank I.
 
-Luck decides the rest. TikTokAndy landed Misdirection Insurance on a [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) on "the third or the fourth roll". On a [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/), TikTokAndy kept rerolling for something better and didn't find it.
+Luck decides how ugly that gets. TikTokAndy pulled Misdirection Insurance on a [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) on "the third or the fourth roll", then kept rolling a [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) without finding anything better.
 
-Before the first roll, check that your item can get the talent at all. Each standard gun has 18 of the 67 talents in its pool, nine per line ([weapon talents](/database/weapon-talents/)). Each body armor and backpack has 12 of its slot's 25 ([body armor talents](/database/body-armor-talents/), [backpack talents](/database/backpack-talents/)).
+Check the talent pool before you roll. Standard guns draw from 18 of the 67 [weapon talents](/database/weapon-talents/), nine per line. Each chest and backpack pulls from 12 of the 25 [body armor talents](/database/body-armor-talents/) or [backpack talents](/database/backpack-talents/).
 
 ## Is the new roll good?
 
-Look at the white bar under the bonus. Empty is 40% of the attribute's maximum, half full is 70%, and full is the maximum. The maximum is the same at each level and tier, and a gun rolls twice as high as a gear piece. Our [bonus attributes database](/database/bonus-attributes/) has the maximum of each attribute.
+Check the white bar under the bonus. Empty is 40% of max, half full is 70%, and full is the cap. Caps stay the same across levels and tiers, with guns rolling twice as high as gear. Every maximum is in our [bonus attributes database](/database/bonus-attributes/).
 
-You don't need a perfect bar. The middle one of 47 rerolled bonuses in creators' videos sits at 87% of its maximum, and seven of them fill less than half of the bar.
+You don't need a full bar. In 47 rerolled bonuses from creators' videos, the middle roll sits at 87% of max, and seven fill less than half the bar.
 
 ## What creators reroll
 
-Sixty rerolled items in nine creators' videos, most of them on skill builds, split like this:
+Sixty recalibrated items from nine creators' videos, mostly skill builds, split by slot.
 
-- **Guns (17):** an attribute bonus 13 times, led by Skill Multi-Shot Chance (4), Skill Critical Damage (3) and Skill Intensity (3). A talent four times.
-- **Body armor and backpacks (14):** the talent nine times, a bonus five times.
-- **Masks, gloves, holsters and knee pads (29):** Skill Critical Chance ten times, Skill Critical Damage four times, Skill Multi-Shot Chance three times. Seven other attributes share the last 12.
+On 17 guns, creators rerolled a bonus 13 times and a talent four times. Skill Multi-Shot Chance led with 4, ahead of Skill Critical Damage (3) and Skill Intensity (3).
 
-Weapon builds do the same with their own stats. [SannoNYC's](https://www.youtube.com/watch?v=RVgOTMB4B8o) mask went to Weapon Critical Hit Damage (+9.45%), the mask of [GGReborn's Vanguard](/builds/bighorn-double-barrel-vanguard-build-ggreborn/) to Weapon Damage (+4.89%).
+Body armor and backpacks went the other way: out of 14 pieces, nine rerolled the talent and five changed a bonus.
 
-That gives you a farming order. Look for a gun that already has both talents, and spend its reroll on a bonus. On body armor and backpacks, the two gear slots with a talent, farm the two bonuses and reroll the talent.
+On 29 masks, gloves, holsters and knee pads, Skill Critical Chance took ten slots, Skill Critical Damage four and Skill Multi-Shot Chance three, with seven other attributes splitting the last 12. Gun builds do the same: [SannoNYC](https://www.youtube.com/watch?v=RVgOTMB4B8o) rolled a mask to +9.45% Weapon Critical Hit Damage, and the mask on [GGReborn's Vanguard](/builds/bighorn-double-barrel-vanguard-build-ggreborn/) went to +4.89% Weapon Damage.
+
+Farm with that split in mind. Keep a gun that already has both talents and fix one bonus. On body armor and backpacks, farm two good bonuses and roll the talent.
 
 ## Before you spend a roll
 
-- **Settle on a build.** AgentHuntzman calls switching your main every few days one of the biggest progression traps and has lost count of the wasted recalibrations ([endgame tips](/guides/division-resurgence-endgame-tips/#a-second-specialization)).
-- **Roll for the build's job.** Our [hidden mechanics guide](/guides/hidden-mechanics-explained/#should-you-recalibrate-for-survivability-or-damage) shows what a Health roll costs you in damage.
-- **Two wrong lines? Farm another copy.** A reroll fixes one of them.
-- **Don't wait for a tier upgrade to fix a line.** GGReborn's P90 and Vector 45 ACP reached T2 with the talents and bonuses they had ([tier upgrades](/guides/division-resurgence-gear-farming-guide/#turning-a-t0-or-t1-weapon-into-t2)).
-- **Get crit chance from your gear.** Neither Weapon nor Skill Critical Chance shows up on a gun in creators' videos.
+Pick a main build first. In our [endgame tips](/guides/division-resurgence-endgame-tips/#a-second-specialization), AgentHuntzman calls switching mains every few days one of the biggest progression traps and has lost count of the wasted recalibrations. Roll for your build's job instead of comfort stats, because our [hidden mechanics guide](/guides/hidden-mechanics-explained/#should-you-recalibrate-for-survivability-or-damage) shows what a Health roll costs you in damage.
+
+If a drop has two bad lines, farm another copy; recalibration fixes one. Don't wait on a [tier upgrade](/guides/division-resurgence-gear-farming-guide/#turning-a-t0-or-t1-weapon-into-t2) either, since GGReborn's P90 and Vector 45 ACP kept their talents and bonuses going to T2. Leave crit chance to your gear, because neither Weapon nor Skill Critical Chance has shown up on a gun in creators' videos.
 
 ## What you can't recalibrate
 
-- **An exotic's unique talent.** Its two rolled talents and two bonuses can change ([exotic weapons](/guides/division-resurgence-exotic-weapons-list-2026/#can-you-recalibrate-exotic-weapons)).
-- **Mods.** Ubisoft set the community's request (TDR-652) to Deprioritized on October 22, 2026.
-- **Blast, Piercing and Shredding Damage bonuses on guns from before Season 2.** Players report a blank field when they try, and Ubisoft lists that report (TDR-75) as Open since October 23, 2026 ([details](/news/bug-reporter-fixes-october-23/)).
+An exotic's unique talent stays fixed, though both rolled talents and both bonuses can change, as covered in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/#can-you-recalibrate-exotic-weapons).
+
+Mods can't be recalibrated. Ubisoft set that community request (TDR-652) to Deprioritized on October 22, 2026.
+
+Pre-Season 2 guns with Blast, Piercing or Shredding Damage bonuses are stuck too. Players get a blank field when trying to roll them, and Ubisoft still lists TDR-75 as Open since October 23, 2026, tracked in our [bug reporter roundup](/news/bug-reporter-fixes-october-23/).
 
 ## Where booklets and manuals come from
 
-- **[Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/):** its two daily caches can hold them for weapons, gear and exotics.
-- **[Dark Zone](/guides/division-resurgence-dark-zone-guide/):** exotic manuals and booklets, since the August 5 update.
-- **Weekly missions:** exotic manuals and booklets, named in Ubisoft's May 20 notes.
-- **[Exotic Sealed Caches](/guides/exotic-sealed-caches/):** three booklets or three manuals for one of seven exotics in 58.7% of openings.
-- **An Agent's Journey**, in the Events Center: the Recalibration Unlock step pays two kinds of blue items, five of each.
+- The [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) gives two daily caches that can drop weapon, gear and exotic booklets and manuals.
+- The [Dark Zone](/guides/division-resurgence-dark-zone-guide/) drops exotic manuals and booklets since the August 5 update.
+- Weekly missions drop exotic manuals and booklets, as listed in Ubisoft's May 20 notes.
+- [Exotic Sealed Caches](/guides/exotic-sealed-caches/) pay three booklets or three manuals for one of seven exotics in 58.7% of openings.
+- An Agent's Journey in the Events Center pays two kinds of blue items, five of each, on its Recalibration Unlock step.
 
 ## Sources
 

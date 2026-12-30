@@ -104,7 +104,7 @@ Every standard weapon rolls **18 of the 67 standard talents**, split across its 
 - **Rapid Charge (21 weapons)** rolls on 7 SMGs, 6 Assault Rifles, 4 Shotguns and 4 LMGs, including **First Wave Vector 45 ACP**, **Modified USC**, **MP7**, **FAMAS** and **Military SA-58** at T2.
 - **Misdirection Insurance (46 weapons)** is the easiest top pick to find, rolling across 46 of the 86 standard guns in every class.
 
-Because recalibration rerolls randomly inside one line's half of a gun's 18-talent pool (9 talents per line on TikTokAndy's November Copperhead preview: 9.09% per rank I talent and 2.27% per rank II talent), verify that your weapon can actually roll the talent in the [weapon talents database](/database/weapon-talents/) before spending resources. How many rolls to plan for is in our [recalibration guide](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want).
+Because recalibration rerolls randomly inside one line's half of a gun's 18-talent pool (9 talents per line on TikTokAndy's November Copperhead preview: 9.09% per rank I talent and 2.27% per rank II talent), verify that your weapon can actually roll the talent in the [weapon talents database](/database/weapon-talents/) before spending resources. Our [recalibration guide](/guides/division-resurgence-recalibration-guide/#the-odds-of-the-talent-you-want) works out how many rolls to budget for.
 
 ## Rank I vs. rank II creator readings
 
