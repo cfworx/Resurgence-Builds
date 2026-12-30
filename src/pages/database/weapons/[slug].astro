@@ -42,6 +42,7 @@ const longDay = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 // "an SMG", "an LMG", "an Assault Rifle", "a Shotgun"
 const typeArticle = /^(SMG|LMG|[AEIOU])/.test(weapon.type) ? 'an' : 'a';
+const magArticle = /^(11|18)$|^8/.test(String(weapon.mag)) ? 'an' : 'a';
 
 const slug = weapon.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 // A copy seen in the game with a talent outside this model's Source list (a fixed item, not a roll).
@@ -188,7 +189,7 @@ const itemLd = {
       <div style="margin-bottom: var(--sp-8);">
         <h2 id="overview" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0; padding-bottom: var(--sp-2); border-bottom: 1px solid rgba(255,255,255,0.08);">Overview</h2>
         <p style="color: var(--ink); line-height: 1.75; font-size: var(--text-base);">
-          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with a <strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
+          The <strong>{weapon.name}</strong> is {typeArticle} <strong>{weapon.type}</strong> in The Division Resurgence{weapon.rpm && weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong> with {magArticle} <strong>{weapon.mag}-round</strong> magazine</>}{weapon.rpm && !weapon.mag && <> that fires at <strong>{weapon.rpm} RPM</strong></>}{knownDmgType && <> and deals <strong>{knownDmgType}</strong> damage</>}.{armoryTier && <> The in-game Armory lists it under Season 1, Tier {armoryTier.slice(1)}{knownDmgType ? ', with the damage type shown next to its name' : ''} (checked October 28, 2026).</>}
         </p>
       </div>
 
