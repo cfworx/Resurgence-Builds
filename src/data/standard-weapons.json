@@ -40,10 +40,12 @@
     "rpm": "600",
     "mag": "30",
     "randomizedAttributes": {
-      "Piercing Damage": "109-281",
-      "Firepower": "30-78",
-      "Toughness": "30-78",
-      "Engineering": "30-78"
+      "T0": {
+        "Piercing Damage": "109-281",
+        "Firepower": "30-78",
+        "Toughness": "30-78",
+        "Engineering": "30-78"
+      }
     }
   },
   {
@@ -104,19 +106,25 @@
     "armoryTier": "T1",
     "dmgType": "Blast",
     "rpm": "750",
+    "mag": "30",
+    "reloadSpeed": "2.30s",
+    "randomizedAttributes": {
+      "T1": {
+        "Blast Damage": "111-285",
+        "Firepower": "36-94",
+        "Toughness": "36-94",
+        "Engineering": "36-94"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "Armory details and a Level 50 T2 copy",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "GGReborn's",
+          "label": "Armory page",
           "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=205s"
-        },
-        {
-          "label": "Milton Marcelo's",
-          "url": "https://www.youtube.com/watch?v=FxK_uikHUqs&t=1110s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -183,15 +191,25 @@
     "armoryTier": "T2",
     "dmgType": "Blast",
     "rpm": "850",
+    "mag": "30",
+    "reloadSpeed": "2.40s",
+    "randomizedAttributes": {
+      "T2": {
+        "Blast Damage": "130-332",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "a Level 50 copy",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "GGReborn's",
-          "url": "https://www.youtube.com/watch?v=dv2QX6U-pWM&t=62s"
+          "label": "Armory page",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=125s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -250,15 +268,38 @@
       "Vector"
     ],
     "rpm": "1200",
+    "mag": "25",
+    "accuracy": "50",
+    "optimalRange": "15m",
+    "movementSpeed": "69",
+    "stability": "50",
+    "randomizedAttributes": {
+      "T0": {
+        "Piercing Damage": "90-233",
+        "Firepower": "30-78",
+        "Toughness": "30-78",
+        "Engineering": "30-78"
+      },
+      "T2": {
+        "Piercing Damage": "131-336",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "a Level 50 copy",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "PYM GameCat's",
-          "url": "https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=13s"
+          "label": "card",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=450s"
+        },
+        {
+          "label": "Power Tier Enhancement tab",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=425s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -284,6 +325,29 @@
         "label": "TeleKey's first-hours video",
         "url": "https://www.youtube.com/watch?v=BwUHynx-D_k&t=548s"
       }
+    },
+    "randomizedAttributes": {
+      "T0": {
+        "Shredding Damage": "101-259",
+        "Firepower": "30-78",
+        "Toughness": "30-78",
+        "Engineering": "30-78"
+      },
+      "T1": {
+        "Shredding Damage": "121-311",
+        "Firepower": "36-94",
+        "Toughness": "36-94",
+        "Engineering": "36-94"
+      }
+    },
+    "rangesRead": {
+      "screens": [
+        {
+          "label": "Power Tier Enhancement tab",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=80s"
+        }
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -364,19 +428,25 @@
       "Double Barrel"
     ],
     "rpm": "200",
+    "mag": "2",
+    "reloadSpeed": "2.60s",
+    "randomizedAttributes": {
+      "T2": {
+        "Blast Damage": "230-590",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "four Level 50 copies",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "GGReborn's",
-          "url": "https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=152s"
-        },
-        {
-          "label": "SannoNYC's",
-          "url": "https://www.youtube.com/watch?v=RVgOTMB4B8o&t=38s"
+          "label": "Armory page",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=185s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -501,15 +571,38 @@
     "dmgType": "Piercing",
     "pageSince": "2026-10-29",
     "rpm": "900",
+    "mag": "50",
+    "accuracy": "50",
+    "optimalRange": "15m",
+    "movementSpeed": "60",
+    "stability": "50",
+    "randomizedAttributes": {
+      "T1": {
+        "Piercing Damage": "99-254",
+        "Firepower": "36-94",
+        "Toughness": "36-94",
+        "Engineering": "36-94"
+      },
+      "T2": {
+        "Piercing Damage": "119-304",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "a Level 50 copy",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "Smakt's",
-          "url": "https://www.youtube.com/watch?v=Y7STYxiUCTc&t=4255s"
+          "label": "card",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=350s"
+        },
+        {
+          "label": "Power Tier Enhancement tab",
+          "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=45s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -545,6 +638,29 @@
           "url": "https://www.youtube.com/watch?v=4GoB017732U&t=2703s"
         }
       ]
+    },
+    "randomizedAttributes": {
+      "T1": {
+        "Piercing Damage": "151-387",
+        "Firepower": "36-94",
+        "Toughness": "36-94",
+        "Engineering": "36-94"
+      },
+      "T2": {
+        "Piercing Damage": "181-464",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
+    "rangesRead": {
+      "screens": [
+        {
+          "label": "Power Tier Enhancement tab",
+          "url": "https://www.youtube.com/watch?v=RLycRfnUVtU&t=52s"
+        }
+      ],
+      "video": "GGReborn's weapon proficiency video"
     }
   },
   {
@@ -555,15 +671,25 @@
     "dmgType": "Blast",
     "pageSince": "2026-10-29",
     "rpm": "725",
+    "mag": "25",
+    "reloadSpeed": "2.10s",
+    "randomizedAttributes": {
+      "T2": {
+        "Blast Damage": "171-439",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
     "statsRead": {
-      "from": "loadouts",
-      "copies": "Armory weapon details",
-      "sources": [
+      "from": "armory",
+      "screens": [
         {
-          "label": "GGReborn's",
+          "label": "Armory page",
           "url": "https://www.youtube.com/watch?v=X7YMhbiyTZs&t=155s"
         }
-      ]
+      ],
+      "video": "GGReborn's weapon tier video"
     }
   },
   {
@@ -960,7 +1086,28 @@
     "type": "Rifle",
     "armoryTier": "T2",
     "dmgType": "Blast",
-    "pageSince": "2026-10-29"
+    "pageSince": "2026-10-29",
+    "rpm": "320",
+    "mag": "8",
+    "reloadSpeed": "3.20s",
+    "randomizedAttributes": {
+      "T2": {
+        "Blast Damage": "518-1.33k",
+        "Firepower": "44-112",
+        "Toughness": "44-112",
+        "Engineering": "44-112"
+      }
+    },
+    "statsRead": {
+      "from": "armory",
+      "screens": [
+        {
+          "label": "Armory page",
+          "url": "https://www.youtube.com/watch?v=RLycRfnUVtU&t=606s"
+        }
+      ],
+      "video": "GGReborn's weapon proficiency video"
+    }
   },
   {
     "id": "sw-90",

@@ -52,7 +52,14 @@
       "Performer",
       "Sentinel Aura",
       "Revitalize"
-    ]
+    ],
+    "powerTierT2": {
+      "damage": "359-359",
+      "firepower": "50-50",
+      "toughness": "50-50",
+      "engineering": "50-50",
+      "source": "GGReborn's T2 Lady Death, Weapon Details: https://www.youtube.com/watch?v=RLycRfnUVtU&t=60s"
+    }
   },
   {
     "name": "Warlord",
