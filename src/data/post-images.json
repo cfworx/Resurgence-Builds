@@ -1212,6 +1212,30 @@
   "small": "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-480.webp",
   "thumb": "/images/guides/division-resurgence-armory-proficiency-level-rewards-list-thumb.webp"
  },
+ "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-1200.webp": {
+  "width": 1200,
+  "height": 587,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-1200.webp"
+   ],
+   [
+    1582,
+    "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-1582.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-480.webp",
+  "thumb": "/images/guides/division-resurgence-attributes-vector-in-hand-skill-stats-thumb.webp"
+ },
  "/images/guides/division-resurgence-ayn-thor-handheld-667.webp": {
   "width": 667,
   "height": 720,
