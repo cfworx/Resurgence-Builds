@@ -140,7 +140,7 @@ Short version: maxed guns are the key to the T2 door. Our [weapon proficiency gu
 
 This is the part AgentHuntzman says people ignore. Weapon and gear mods add a lot of Power Score, and they stack on top of the item's own:
 
-- **Gold gun mods** at level 20 add 358 each, on both guns.
+- **Gold gun mods** at level 20 add 358 to 359 each, magazines 458 to 459, on both guns.
 - **Gold gear mods** at level 20 add 206 to 208 each, purple ones 164.
 
 That matters because the game compares your Power Score with each activity's recommended score, and good mods come with real stats too. What the rest of your loadout adds is in our [Power Score guide](/guides/division-resurgence-power-score-guide/#what-adds-power-score).
@@ -205,6 +205,7 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 - [Hooligan Game Channel: THE UPDATE CHANGED EVERYTHING! (YouTube, post-Winter Blossom)](https://youtu.be/bTFSnWw4K9A?t=840) (19,200 recommended on Legendary at 14:00)
 - [PYM GameCat: Heroic Solo Take The Castle (YouTube, December 2026)](https://youtu.be/Z_zpKblQ4Mk?t=19) (15.7k recommended on Heroic at 0:19)
 - [Milton Marcelo: Sube tu Puntuación de Potencia en The Division Resurgence (YouTube, December 2026; Spanish client)](https://youtu.be/B00zHeQ00sU?t=390) (gear mods at 6:30, gun mods at 7:15)
+- [RogueMadras: Updated Highest DPS Tactical Pharma Build Guide in Season 2 (YouTube)](https://youtu.be/KgHchn_ZA-c?t=340) (a level 20 gold grip at 5:40 and magazine at 5:45)
 - [Died Again Gaming: Gear and Weapon Mods, New Agent Guide (YouTube, June 7, 2026)](https://www.youtube.com/watch?v=uUt10JSnr7Q) (mod slots by tier)
 - [Died Again Gaming: T2 Gear, How To Get End Game Gear (YouTube, June 29, 2026)](https://www.youtube.com/watch?v=hUYSQNVTrDY) (Elite chests, enhancement kits)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY) (Lone Wolf rewards)

@@ -51,9 +51,9 @@ Creators' Season 2 screens give finished parts these scores. Guns and gear are c
 |---|---|
 | **Two T2 guns**, level 50 (2,222 to 3,232 each) | 4,444 to 6,464 |
 | **Six T2 gear pieces**, level 50 | 4,428 to 5,792 |
-| **Ten gold gun mods**, level 20 (358 each, magazines 458) | 3,780 |
+| **Ten gold gun mods**, level 20 (358 to 359 each, magazines 458 to 459) | 3,780 to 3,790 |
 | **Twelve gold gear mods**, level 20 (206 to 208 each) | 2,472 to 2,496 |
-| **Nine gold skill mods**, five upgrades (261 to 290 each) | 2,349 to 2,610 |
+| **Nine gold skill mods**, five upgrades (227 to 290 each) | 2,043 to 2,610 |
 | **Gold OS Protocol**, level 50 (300 more per Talent Upgrade) | 2,467 |
 | **Specialization tree**, all 49 points | 1,160 |
 | **Three gold skill mod sets** (320 each) | 960 |
@@ -61,13 +61,13 @@ Creators' Season 2 screens give finished parts these scores. Guns and gear are c
 | **Armory Proficiency Level 100** (8 per level) | 800 |
 | **Gear set**, four pieces | 539 |
 
-All mods together, set bonuses included, bring 9,561 to 9,846 points. That's more than both guns, and more than all six gear pieces.
+All mods together, set bonuses included, bring 9,255 to 9,856 points. That's more than both guns, and more than all six gear pieces.
 
 ## Compare the two cards before you swap
 
 Power Score is a plain sum, so a swap moves your total by the difference between the two cards. PYM GameCat traded a 2,287 MPX for a 2,222 one, moved all five mods across, and the total went from 28,667 to 28,602: exactly 65 down.
 
-- **Move the mods too.** A card leaves out the mods in it, and five gold ones on a gun hold 1,890 points. When the game asks, pick **Change equipment and transfer mods**.
+- **Move the mods too.** A card leaves out the mods in it, and five gold ones on a gun hold about 1,890 points. When the game asks, pick **Change equipment and transfer mods**.
 - **Read the popup after the swap.** It shows the new total and the change: 26,393 (+513) when GGReborn went from a 1,660 OS Protocol to a 2,173 one.
 - **Both guns count, drawn or not.** GGReborn's total stayed at 25.88k with the Vector 45 ACP in hand and with the Lightweight M4 in hand. DPS, Armor and Health do follow the gun you're holding, as our [stats guide](/guides/division-resurgence-stats-explained/) explains.
 
@@ -75,9 +75,9 @@ Power Score is a plain sum, so a swap moves your total by the difference between
 
 When the Hooligan Game Channel's Demolitionist went down on Legendary, the game suggested three things: level your equipment mods, level your weapon proficiency and activate Tactical Augmentation.
 
-- **Level your mods to 20.** A gold gun mod climbs from 159 at level 1 to 358 at level 20, so ten of them gain about 1,990. Our [mod guide](/guides/how-to-farm-purple-gold-mods/#dont-waste-the-loot-upgrade-discipline) covers which ones deserve the materials.
+- **Level your mods to 20.** A gold gun mod climbs from 159 or 160 at level 1 to 358 or 359 at level 20, and magazines sit 100 points higher. Ten of them gain about 1,990. Our [mod guide](/guides/how-to-farm-purple-gold-mods/#dont-waste-the-loot-upgrade-discipline) covers which ones deserve the materials.
 - **Take one gold OS Protocol to level 50.** That's 1,096 to 2,467, and each Talent Upgrade adds 300 more. Levels cost Algorithm Data, Talent Upgrades cost duplicates of the same [OS Protocol](/database/os-protocols/).
-- **Put three module stages on both guns.** On Milton Marcelo's Scorpio the first three [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/) stages cost 4 modules and added 348 points. The last two cost 7 and added the same 348.
+- **Put three module stages on both guns.** On Milton Marcelo's Scorpio the first three [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/) stages cost 4 modules and added 348 points. Stages 4 and 5 cost 7 and added the same 348.
 - **Complete your sets.** Three gold skill mods of one [set](/database/skill-mod-combos/) add 320 on top of the mods. The fourth piece of a [gear set](/database/gear-set-effects/) takes its bonus from 299 to 539.
 - **Spend all 49 specialization points.** The full tree is worth 1,160, and a reset gives the points back.
 - **Finish weapon proficiency quests.** Each Armory Proficiency Level adds 8, whatever you're carrying. Our [proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/) has the quests.
@@ -107,7 +107,7 @@ Pick the sets, talents and attributes your build needs, then raise the number on
 - [GGReborn: That's How to Upgrade Weapons Tier (YouTube)](https://www.youtube.com/watch?v=X7YMhbiyTZs&t=420s) (the Vector 45 ACP from T0 to T2 at 7:00 to 7:30)
 - [GGReborn: BEST Vanguard DB Spamming Build! (YouTube, October 31, 2026)](https://www.youtube.com/watch?v=NBB6j05PvsE) (a level 20 gold magazine)
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (the loadout at 0:06) and [Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM) (the loadout at 0:05)
-- [RogueMadras: Updated Highest DPS Tactical Pharma Build Guide in Season 2 (YouTube)](https://youtu.be/KgHchn_ZA-c?t=105) (gold OS Protocols with one and two Talent Upgrades at 1:45 and 2:05, the body armor at 4:10, the backpack at 4:30, the gloves at 5:05)
+- [RogueMadras: Updated Highest DPS Tactical Pharma Build Guide in Season 2 (YouTube)](https://youtu.be/KgHchn_ZA-c?t=105) (gold OS Protocols with one and two Talent Upgrades at 1:45 and 2:05, the body armor at 4:10, the backpack at 4:30, the gloves at 5:05, a gold grip and magazine at 5:40 and 5:45)
 - [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=188s) (level 1 gold gun mods at 3:08 to 4:49)
 - [AbahKucingT: That weekly bounty, Week 48 2026 (YouTube, November 26, 2026)](https://youtu.be/v_bv8WO4NUQ?t=355) (a level 1 gold OS Protocol at 5:55)
 - [Hooligan Game Channel: THE UPDATE CHANGED EVERYTHING! (YouTube, post-Winter Blossom)](https://youtu.be/bTFSnWw4K9A?t=840) (15,761 against 19,200 and the three suggestions at 14:00, 15:45 and 21:15, Mission Completed at 23:42)
