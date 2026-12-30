@@ -89,12 +89,21 @@
       {
         "title": "Demolitionist Glass Cannon 333k DPS Fire Cycle",
         "url": "/builds/demolitionist-glass-cannon-build-pveenjoyer/"
+      },
+      {
+        "title": "Milton Marcelo's Cooldown Demolitionist",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/#milton-marcelos-cooldown-variant"
       }
     ]
   },
   "thermobaric-grenades": {
-    "usageNotes": "Thermobaric Grenades is the all-in single-shell conversion for the Grenade Launcher: your magazine drops to one grenade, but that grenade gets a massively expanded blast radius and a damage multiplier in the hundreds of percent. It was the poster child of Demolitionist burst before Phase 3 brought both numbers down. Post-nerf it still deletes packs, but it no longer carries a build by itself. If you ran it as your entire damage plan, the current meta answer is pivoting toward Skill Crit scaling instead of raw shell damage. The one-grenade magazine also changes your Signature economy: every shell is now a committed decision, so pair it with Signature charge generation and treat the launcher like a boss-phase button rather than a rotation filler.",
-    "metaBuilds": [],
+    "usageNotes": "Thermobaric Grenades turns the M32A1 Grenade Launcher into a single big shell: one grenade in the launcher, 300% to 450% more damage by rank and a 30% wider blast. Season 1 Phase 3 cut both: the damage bonus was 460% to 700%, the blast bonus 100%. Milton Marcelo's cooldown Demolitionist still runs it, with three purple pieces and the Pressing Matter OS Protocol, and soloed Legendary On The Radio in 18:38. With one grenade per load, wait for a pack to bunch up or a boss to stand still before you fire.",
+    "metaBuilds": [
+      {
+        "title": "Milton Marcelo's Cooldown Demolitionist",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/#milton-marcelos-cooldown-variant"
+      }
+    ],
     "patchHistory": [
       {
         "label": "Season 1 · Phase 3",
