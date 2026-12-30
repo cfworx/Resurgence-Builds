@@ -99,7 +99,7 @@ The Lightweight M4 and the M1 ("M1 Garand" in its quests) want distance and aim:
 
 The Double Barrel Shotgun's level 4 wants 100 Flinches within 10 meters, and its level 8 a Hit Rate of 30% or more while emptying a magazine, 100 times. The kill quests at levels 6, 7, 9 and 10 add up to 470 enemies, and level 5 wants five Superior mods.
 
-Exotics can have quests of their own. Died Again Gaming's June video names two more: the Strawberry Milkshake wants Anarchy triggered 1,000 times, and the Warlord's level 8 wants 30 agent kills or assists, which means PvP. Scorpio's level 5 quest reads "Trigger Septicemia 1000 times using Scorpio" on the English client ([Hooligan Game Channel](https://youtu.be/bTFSnWw4K9A?t=85); also shown on [Milton Marcelo's Spanish Armory screen](https://youtu.be/B00zHeQ00sU?t=695)). [Deadlock's](/news/deadlock-exotic-what-we-know/) first four are the same as Lady Death's.
+Exotics can have quests of their own. Died Again Gaming's June video names two more: the Strawberry Milkshake wants Anarchy triggered 1,000 times, and the Warlord's level 8 wants 30 agent kills or assists, which means PvP. On [Hooligan Game Channel's English client](https://youtu.be/bTFSnWw4K9A?t=85), Scorpio's level 5 quest reads "Trigger Septicemia 1000 times using Scorpio", matching [Milton Marcelo's Spanish Armory screen](https://youtu.be/B00zHeQ00sU?t=695). [Deadlock's](/news/deadlock-exotic-what-we-know/) first four are the same as Lady Death's.
 
 ## What counts toward a quest?
 

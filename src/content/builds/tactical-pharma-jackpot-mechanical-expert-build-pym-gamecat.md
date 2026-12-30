@@ -200,9 +200,9 @@ Twelve gold Engineering modules at level 20, +65 Engineering each.
 
 ## The Guns
 
-Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so the second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. Mission armor weaknesses rotate: Water is Life's Heroic card showed Shredding on [one run](https://youtu.be/RjUFnYG0fag?t=14) and both Blast and Shredding on [another](https://youtu.be/HVpqcwlk72Y?t=50), while [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18) listed Blast against Ken Ito.
+Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so your second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. Weaknesses rotate, too: Water is Life showed Shredding on [one Heroic run](https://youtu.be/RjUFnYG0fag?t=14) and both Blast and Shredding on [another](https://youtu.be/HVpqcwlk72Y?t=50), while [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18) listed Blast for Ken Ito.
 
-The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later. In solo Legendary Precious Cargo ([10:16](https://youtu.be/9BTq0ACwC3k?t=616) and [15:30](https://youtu.be/9BTq0ACwC3k?t=930)), he swapped twice mid-run (Vector to MPX, then Lady Death to Vector).
+The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later. He did it twice in solo Legendary Precious Cargo, switching the Vector to the MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616) and Lady Death to the Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
 
 **Lady Death** (exotic, level 50 T2, Blast Damage 1.25k, 900 RPM, 32 rounds): Weapon Critical Hit Damage +16.61%, Skill Shredding Damage +7.66%.
 - Breathe Free: moving builds stacks (4 a second, 8 sprinting, up to 40); deploying a skill consumes 10 and grants +15% Skill Damage.
@@ -217,9 +217,9 @@ The swap also works in the middle of a fight. In Legendary On The Radio, the sec
 | Death's Head (magazine) | Reload Speed +24.0% | Skill Critical Damage +8.58%, Weapon Damage +4.29%, Engineering +72 |
 | Lady Death Barrel (barrel) | Optimal Range +18.0% | Skill Critical Damage +8.58%, Headshot Damage +10.30%, Engineering +72 |
 
-**MPX** (level 50 T2, Shredding Damage 1.62k on his build guide card and 1.39k on late-December post-Winter Blossom runs, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
+**MPX** (level 50 T2, Shredding Damage 1.62k in his build guide, 1.39k in late December after Winter Blossom, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
 
-**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k on his build guide card and 1.02k on late-December post-Winter Blossom runs, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
+**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k in his build guide, 1.02k in late December after Winter Blossom, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
 - Torrential Downpour II: 10 hits within 5 seconds grant +31.50% Engineering for 12 seconds. At 1200 RPM that's half a second of fire.
 - Rapid Charge II: 5 hits in 3 seconds grant 70 Signature Ability Charge.
 - Four gold mods (Muzzle Brake, Small Laser Pointer, Reflex Sight, SMG Quick Release Magazine), each with +7.80% Skill Critical Damage and +65 Engineering.
