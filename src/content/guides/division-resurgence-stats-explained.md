@@ -33,9 +33,9 @@ Every gear piece carries Firepower, Toughness and Engineering values in differen
 
 | Attribute | What it powers | Who stacks it | Also called |
 |---|---|---|---|
-| **Firepower** | Weapon damage | Vanguard Commando, Bulwark Breacher, Demolitionist Field Grenadier, any gun build | "firearms," the original Division's (2016) name, still used by some creators |
+| **Firepower** | Weapon damage | Vanguard Commando, Bulwark Breacher, Demolitionist Field Grenadier, any gun build | “firearms,” the original Division's (2016) name, still used by some creators |
 | **Toughness** | Health and survivability (and, on a Toughness medic, healing) | Bulwark Juggernaut, Combat Medicine | |
-| **Engineering** | Skill damage, healing and buffs | Demolitionist HE Munitions, Tech Operator, Tactical Pharma, Vanguard Recon | "electronics," the same habit |
+| **Engineering** | Skill damage, healing and buffs | Demolitionist HE Munitions, Tech Operator, Tactical Pharma, Vanguard Recon | “electronics,” the same habit |
 
 The game sums up all three in its Core Attributes popup on the loadout screen: "Firepower increases the damage of equipped weapons." "Toughness increases Max Health." "Engineering increases the intensity of Skill effects (damage, healing, etc.)." [GGReborn's beginner guide](https://www.youtube.com/watch?v=i85WYzmiTuw&t=97s) shows it, and tapping the Firepower number on his shotgun's card brings up the same sentence.
 

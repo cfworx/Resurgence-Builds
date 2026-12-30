@@ -182,10 +182,10 @@ Demø2x's "The Build That Never Misses" runs a close cousin of this build throug
 |---|---|---|---|---|
 | Mask | Javelina Mask (T2) | Fire Cycle | Skill Multi-Shot Chance +3.89%, Skill Crit Chance +4.74% | |
 | Body Armor | Flimsy Body Armor v2 (T1) | Boom-Shakalaka | Skill Duration +5.53%, Skill Crit Chance +5.52% | Glass Cannon II |
-| Backpack | "Horo" CarryBack (T1) | Boom-Shakalaka | Skill Multi-Shot Chance +2.77%, Skill Crit Damage +9.97% | Intense Performance |
-| Gloves | "Neptune" Protection Gloves (T2) | Fire Cycle | Skill Crit Damage +9.43%, Skill Crit Chance +4.92% | |
+| Backpack | “Horo” CarryBack (T1) | Boom-Shakalaka | Skill Multi-Shot Chance +2.77%, Skill Crit Damage +9.97% | Intense Performance |
+| Gloves | “Neptune” Protection Gloves (T2) | Fire Cycle | Skill Crit Damage +9.43%, Skill Crit Chance +4.92% | |
 | Holster | Jaivardhan Thigh Rig (T2) | Fire Cycle | Skill Crit Chance +4.05%, Skill Multi-Shot Chance +4.49% | |
-| Knee Pads | "Patella" Knee Cups (T2) | Fire Cycle | Skill Duration +7.36%, Skill Crit Damage +8.76% | |
+| Knee Pads | “Patella” Knee Cups (T2) | Fire Cycle | Skill Duration +7.36%, Skill Crit Damage +8.76% | |
 
 Boom-Shakalaka's two pieces add -6.0% Skill Cooldown Recovery; Fire Cycle's four add +12% Skill Crit Damage, +18% Signature Ability Charge Efficiency and +12% Skill Multi-Shot Chance. His sheet: 27.36k Power Score, 933.67k DPS, 131,759 Health, Engineering 2.94k, 61.35% Skill Crit Chance, 184.31% Skill Crit Damage and 34.26% Skill Multi-Shot Chance, holding a G36-C. He doesn't open his weapon talents, OS Protocol or skills, and the video has no commentary, so this is his gear only.
 

@@ -187,7 +187,7 @@ The kill paid **4,000 Basic Credits**, twice a regular target's, with 1,080 Spec
 | Drops and end screen | Three level 40 items, a green OS Protocol, Algorithm Data and materials on most runs | A blue OS Protocol and gear, on Teardown's kill and on all three Stone Cold kills |
 | The claim | 150 DZ Intel, 5,000 credits, Tier 0 gear and green or blue items, OS Protocols among them | 300 DZ Intel, 10,000 credits, a gold OS Protocol, a gold T1 item, three purple T1 items (plus 2,160 SXP and 80 Pass XP on PYM GameCat's Stone Cold claim) |
 | Field Proficiency | About 18,600 to 18,800 per run, 18,116 per claim | 18,726 (Teardown), 19,076 (solo Stone Cold), 19,586 and 19,706 (co-op Stone Cold), 18,116 per claim |
-| Weekly Quests | Kill quests such as Blast Damage kills (15 / 30 / 60) or weapon headshots (10 / 20 / 35) in Weekly Bounties | "Eliminate the Main Target in Weekly Bounties 1 time(s)" (40 points) |
+| Weekly Quests | Kill quests such as Blast Damage kills (15 / 30 / 60) or weapon headshots (10 / 20 / 35) in Weekly Bounties | “Eliminate the Main Target in Weekly Bounties 1 time(s)” (40 points) |
 
 These are level 40 numbers. On hossAIN's level 22 board the gear tiles were purple, the Main Target's row had a purple and a blue OS Protocol tile but no gold one, and the team's Trey kill paid level 23 items.
 

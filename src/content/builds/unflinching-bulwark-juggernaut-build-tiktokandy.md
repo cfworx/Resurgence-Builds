@@ -130,7 +130,7 @@ Base values from the in-game Build-Making Database. His ranked-up talents read h
 | Slot | His piece (all T2) | Set | Rolls | Talent |
 |---|---|---|---|---|
 | Mask | Half mask respirator, level 50 | Fearless Warrior | Armor +11.45%, Damage Reduction +3.31% | |
-| Body armor | "Big Drum" Body Armor, level 50 | Self-Propelled Shield | Skill Duration +4.98%, Damage Reduction +2.46% | Unflinching II |
+| Body armor | “Big Drum” Body Armor, level 50 | Self-Propelled Shield | Skill Duration +4.98%, Damage Reduction +2.46% | Unflinching II |
 | Backpack | Roamer Pack "Sow", level 40 | Fearless Warrior | Damage Reduction +3.26%, Headshot Damage +10.21% | Rock Solid |
 | Gloves | Gustavo Association Gloves, level 40 | Fearless Warrior | Max Health +5.78%, Damage Reduction +3.14% | |
 | Holster | Tepes Holster, level 50 | Fearless Warrior | Weapon Critical Hit Chance +5.76%, Damage Reduction +4.15% | |

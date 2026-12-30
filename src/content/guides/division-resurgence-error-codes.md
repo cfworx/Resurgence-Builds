@@ -123,7 +123,7 @@ If 6000010 hits everyone at the same time and the official [@TheDivMobile](https
 
 ---
 
-## "Network Failure" Popup on Launch
+## “Network Failure” Popup on Launch
 
 This is the one the [Ultimate Bug List on r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/) flagged as Mid to High priority back on May 19. It hits during relaunch and locks you out before you reach character select.
 

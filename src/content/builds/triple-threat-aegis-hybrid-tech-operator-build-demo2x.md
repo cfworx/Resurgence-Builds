@@ -132,7 +132,7 @@ Base values from the in-game Build-Making Database. His ranked-up talents and hi
 | Mask | Javelina Mask | Fire Cycle | Skill Multi-Shot Chance +3.89%, Skill Critical Chance +4.74% | |
 | Body armor | Ops Armor | Fire Cycle | Skill Multi-Shot Chance +2.95%, Skill Critical Damage +9.88% | [Deep Focus](/database/body-armor-talents/#deep-focus) |
 | Backpack | AMP24 | Fire Cycle | Weapon Critical Hit Chance +5.79%, Skill Multi-Shot Chance +4.65% | [Minion Training](/database/backpack-talents/#minion-training) |
-| Gloves | "Kote" Hand Guards | Jackpot | Skill Radius +6.82%, Skill Critical Chance +3.78% | |
+| Gloves | “Kote” Hand Guards | Jackpot | Skill Radius +6.82%, Skill Critical Chance +3.78% | |
 | Holster | Jaivardhan Thigh Rig | Fire Cycle | Skill Critical Chance +5.33%, Skill Critical Damage +7.34% | |
 | Knee pads | Urban Warfare Kneepads | Jackpot | Skill Critical Damage +9.89%, Skill Critical Chance +4.87% | |
 

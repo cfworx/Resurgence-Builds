@@ -51,7 +51,7 @@ sources:
 
 | Ubisoft's statement | Where | Date |
 |---|---|---|
-| Supports PlayStation 5 controllers, Xbox controllers and Backbone controllers | "Controller layout update" news post | March 18, 2026 |
+| Supports PlayStation 5 controllers, Xbox controllers and Backbone controllers | “Controller layout update” news post | March 18, 2026 |
 | You can also play with a Bluetooth controller | Ubisoft News launch article | March 31, 2026 |
 | Connect your controller directly with Bluetooth | The game's official X account | April 5, 2026 |
 | On PC: mouse and keyboard or a controller of your choice | PC FAQ | April 28, 2026 |

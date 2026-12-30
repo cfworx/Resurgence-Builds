@@ -47,11 +47,11 @@ The other headline: **Exotic Sealed Caches**, "a new way to acquire Exotic Weapo
 
 | Dates (2026) | Event | What you do |
 |---|---|---|
-| Sep 16 to Oct 13 | **Trigger Happy** | "Test your aim in this weapons training event" |
-| Sep 18 to 21 | **Challenging: Derelict Store** | "There's nothing left to buy at the Derelict Store, but everything to fight for." Finish inside the time limit |
+| Sep 16 to Oct 13 | **Trigger Happy** | “Test your aim in this weapons training event” |
+| Sep 18 to 21 | **Challenging: Derelict Store** | “There's nothing left to buy at the Derelict Store, but everything to fight for.” Finish inside the time limit |
 | Sep 16 to Oct 26 | **Exotic SHD Keys** | Log in every day for a reward |
 | Oct 2 to 5 | **Wall Street Woes** | Finish the mission inside the time limit |
-| Oct 16 to 19 | **Liberty & Justice For All** | "Compete for justice, speedrun for liberty" |
+| Oct 16 to 19 | **Liberty & Justice For All** | “Compete for justice, speedrun for liberty” |
 
 Rewards across the events include the **Diamondback Tactical Augmentation Module**, Regular and Exclusive SHD Keys, Electronic components and Encrypted Data. The daily login one is the easiest exotic-related reward in the game: open app, collect key, close app, go back to pretending to work.
 

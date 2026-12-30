@@ -211,7 +211,7 @@ Who can play with whom, and whether crossplay can be switched off, is on our [cr
 
 ---
 
-## "But My Device Is on the List and It Still Says Incompatible"
+## “But My Device Is on the List and It Still Says Incompatible”
 
 This is a real and currently unresolved bug. Reddit users on the [r/thedivisionresurgence megathread](https://www.reddit.com/r/thedivisionresurgence/comments/1s8wo47/the_division_resurgence_website_said_that_my/) have reported the Ubisoft compatibility checker contradicting itself, including the case of the Galaxy A16 5G, which actually **is** on Ubisoft's chipset list under MediaTek MT6835V/TZ.
 
