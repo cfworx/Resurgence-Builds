@@ -1,7 +1,7 @@
 {
   "_readme": "Memory for the daily content run. See AUTOMATION.md. Add every source item you evaluate (published or not) so the next run skips it. Dates are UTC.",
-  "lastRun": "2026-12-29",
-  "lastRunSummary": "2026-12-29 morning run: no new official Resurgence news; no post due (newest Dec 28, 1 day old). Opened 2 pull requests: (1) pull request https://github.com/cfworx/Resurgence-Builds/pull/54 (backlog item 5: Holiday Twitch Drops ended Dec 28 removed from division-resurgence-codes, Checked Dec 29; refilled content-backlog.md with 3 ready guide ideas); (2) pull request https://github.com/cfworx/Resurgence-Builds/pull/55 (Video batch 2026-12-29: 4 new English Daily Modifiers and exact English 407 Proxy Authentification Required text on main-mission-playlist-guide from n7Ep9XVqhRc/ljLZKQlhCqA/KK15JN1Tpd0; Level 50 Rank 5/5 Close Quarters Menace card and head-to-head Overwhelming Power sheet comparison on bighorn-double-barrel-vanguard-build-ggreborn and best-os-protocol from Z48_Vxx81LA). Videos: 4 ready, 4 extracts written (Z48_Vxx81LA, n7Ep9XVqhRc, ljLZKQlhCqA, cDaHGQEZBbk; 107 total), 0 skipped, all 4 cleared with vx.py done. Official feeds/browser/search: Steam news OK (nothing new); Help Center patch notes (9 articles, newest Dec 1 Winter Blossom), home, and drop rates (Last Updated 111d) checked in browser (nothing new); ubisoft.com news-updates (newest Dec 2 Horde Experiment), homepage (Horde Experiment banner), news.ubisoft.com, X @TheDivMobile, Ubisoft YouTube (search fallback after RSS 503), bug reporter (1 new Dec 28 Pending Review player report 0/5; newest Ubisoft status change still TDR-799 Done Dec 16), APKMirror (v1.75581.0), SteamDB (Last Record Update Dec 18, changenumber 42389408), Steam discussions (player threads only, no dev replies), twitchdrops.app (no active Resurgence campaign), Reddit/news searches, Backbone (still live), Horde Experiment sign-up (HTTP 200), no public text codes.",
+  "lastRun": "2026-12-30",
+  "lastRunSummary": "2026-12-30 morning run: no new official Resurgence news; post due (newest Dec 28, 2 days old). Opened 2 pull requests: (1) pull request https://github.com/cfworx/Resurgence-Builds/pull/56 (backlog item 5: new Lone Wolf Challenge guide with two cropped in-game screens from SbBkFdVL36M, two-way links on endgame-tips and how-to-farm-purple-gold-mods, moved to Done in content-backlog.md; 2 ready backlog items remain); (2) pull request https://github.com/cfworx/Resurgence-Builds/pull/57 (Video batch 2026-12-30: 6 fixes \u2014 GGReborn full post-Winter Blossom Rampart Tactical Pharma loadout and 18:49 solo Legendary Precious Cargo clear from FCOU0EokDXA; PYM GameCat 17:29 solo Legendary Precious Cargo clear, 12-item haul, double SMG swap, rotating Water is Life Blast+Shredding weakness, and 1.39k/1.02k card readings from 9BTq0ACwC3k and HVpqcwlk72Y; Scorpio Lv 5 English quest text Trigger Septicemia 1000 times using Scorpio and Military SA-58 650 RPM from bTFSnWw4K9A; Main Mission Playlist Normal showcase row from official WtdLpIB02Xc 9:00 via WseBtCUrv2s). Deferred endgame-tips Precious Cargo 4-boss armor rotation update (B54) until PR #56 merges. Videos: 6 ready, 6 extracts written (FCOU0EokDXA, LbojDDQFdWg, bTFSnWw4K9A, HVpqcwlk72Y, 9BTq0ACwC3k, WseBtCUrv2s; 113 total), 0 skipped, all 6 cleared with vx.py done. Sources: Steam news, Help Center patch notes (9 articles, newest Dec 1 Winter Blossom), Help Center home, drop rates (Last Updated 112d), ubisoft.com news-updates (newest Dec 2 Horde Experiment), official homepage banner (Horde Experiment), news.ubisoft.com, X @TheDivMobile, Ubisoft YouTube (search fallback after RSS 503), bug reporter (1 updated Dec 29 Pending Review 5/5 Burgle Call Chip report; newest Ubisoft status change still TDR-799 Done Dec 16), APKMirror (v1.75581.0), SteamDB (Dec 3 build 27067100), Steam discussions, news/community/streaming/searches \u2014 nothing new.",
   "season": {
     "current": "Season 2 Phase 2",
     "liveSince": "2026-09-16",
@@ -48,7 +48,7 @@
       2508,
       2494
     ],
-    "note": "Run 2026-12-29 (browser): 9 articles in Updates & Patch Notes, newest still Dec 1 Winter Blossom patch notes and overview; Help Center home unchanged.",
+    "note": "Run 2026-12-30 (browser): 9 articles in Updates & Patch Notes, newest still Dec 1 Winter Blossom patch notes (2578).",
     "lastChecked": "2026-12-29"
   },
   "subredditPatchPosts": {
@@ -123,7 +123,7 @@
     "latestSeenStatusId": "2115126383202467904",
     "latestSeenDate": "2026-10-27",
     "seen": [
-      "2115126383202467904 Meet Chloé Aguilar, NYC comms expert character file (2026-10-27)",
+      "2115126383202467904 Meet Chlo\u00e9 Aguilar, NYC comms expert character file (2026-10-27)",
       "2113661727141495079 Fun Fact Friday: 34.5 million dismantled (2026-10-23)",
       "2112936959467561123 Season 2 Phase 2 extended (2026-10-21)",
       "2112212178132447234 We have a letter for you! (2026-10-19)",
@@ -188,11 +188,11 @@
   },
   "dropRates": {
     "url": "https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "sourceUpdatedApprox": "2026-09-09",
     "dataFile": "src/data/drop-rates.json",
-    "lastUpdatedLabel": "111d (2026-12-29), consistent with ~2026-09-09",
-    "note": "Run 2026-12-29 (browser): Last Updated 111d, 2%/10%/88% rates and 50/10 pity unchanged.",
+    "lastUpdatedLabel": "112d (2026-12-30), consistent with ~2026-09-09",
+    "note": "Run 2026-12-30 (browser): Last Updated 112d, rates and pity timers unchanged.",
     "lastChecked": "2026-12-29"
   },
   "codesGuide": {
@@ -361,7 +361,7 @@
     },
     "jeu-video": {
       "lastChecked": "2026-12-29",
-      "lastSeen": "2026-09-18 Season 2 Phase 2 mit 50 Pass-Stufen verfügbar (nothing newer)",
+      "lastSeen": "2026-09-18 Season 2 Phase 2 mit 50 Pass-Stufen verf\u00fcgbar (nothing newer)",
       "status": "ok",
       "failStreak": 0,
       "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
@@ -834,6 +834,11 @@
         "date": "2026-12-29",
         "current": 245,
         "source": "Steam API at 05:30 PT, local script"
+      },
+      {
+        "date": "2026-12-30",
+        "current": 250,
+        "source": "Steam API at 05:30 PT, local script"
       }
     ],
     "discord": [
@@ -1087,6 +1092,12 @@
         "members": 18661,
         "online": 2562,
         "source": "Discord invite API, local script"
+      },
+      {
+        "date": "2026-12-30",
+        "members": 18655,
+        "online": 2443,
+        "source": "Discord invite API, local script"
       }
     ],
     "twitch": [
@@ -1113,10 +1124,10 @@
         "name": "Nub_M4ster",
         "latestSeenVideoId": "XjV-qg6GdJA",
         "latestSeenDate": "2026-10-24",
-        "latestSeenTitle": "디비전 리서전스 분쇄속성 무기중 가장 좋은 총?"
+        "latestSeenTitle": "\ub514\ube44\uc804 \ub9ac\uc11c\uc804\uc2a4 \ubd84\uc1c4\uc18d\uc131 \ubb34\uae30\uc911 \uac00\uc7a5 \uc88b\uc740 \ucd1d?"
       },
       "UCc2Gw0goUxR9o0LzE5ES5BQ": {
-        "name": "Андрей Сергеевич",
+        "name": "\u0410\u043d\u0434\u0440\u0435\u0439 \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u0438\u0447",
         "latestSeenVideoId": "8eil9G7aajU",
         "latestSeenDate": "2026-10-19",
         "latestSeenTitle": "Liberty and Justice team run/legendary/Division resurgence"
@@ -1146,7 +1157,7 @@
         "latestSeenTitle": "The Division Resurgence - DOUBLE reward from Main Target - Stone Cold (Weekly bounties)"
       },
       "UCyHyKopedQpbRxovG4WGJiw": {
-        "name": "Demø2x",
+        "name": "Dem\u00f82x",
         "latestSeenVideoId": "ojXBzo968FI",
         "latestSeenDate": "2026-10-21",
         "latestSeenTitle": "ITS JUST NOT FAIR | THE DIVISION RESURGENCE"
