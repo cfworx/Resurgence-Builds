@@ -25,17 +25,7 @@ own yet. Link it both ways with the pages named in its notes.
    videos titled with "Hostile Nest" or a nest's name.
 3. `needs: footage` **Deadlock build** (build). A creator video that opens a full loadout with Deadlock equipped (gear,
    talents, attributes, specialization). Ask the owner for videos titled "Deadlock build".
-4. `needs: footage` **Demolitionist cards for the Jackpot build** (update, not a new post). The December 8 build page
-   (`/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/`) was read from a two-second loadout screen: no
-   attributes, no body armor or backpack talents, no skill mod names, and no Cluster Grenades skill screen. Ask for a
-   Demolitionist video that opens the gear cards and the Combat Skills tab, then fill the page in.
-5. `ready` **Power Score and SHD Level guide** (guide). Every source that raises endgame Power Score: Level 50 gear and
-   weapons, Power Tier Enhancement (T0 to T2), OS Protocol upgrades, Specialization Focus trees (1,160 PS at Level 30),
-   Tactical Augmentation Modules, and SHD Levels (SHD Level 99 = 840 PS in `B00zHeQ00sU`), plus official difficulty
-   thresholds (Challenging 12.3k, Heroic 15.7k, Ambushed 20.7k). Link both ways with
-   `/guides/division-resurgence-endgame-tips/`, `/guides/tactical-augmentation-modules-guide/`, and
-   `/guides/division-resurgence-stats-explained/`.
-6. `ready` **Weapon Power Tier Enhancement and Recalibration guide** (guide). How to upgrade weapons from T0 to T1 and
+4. `ready` **Weapon Power Tier Enhancement and Recalibration guide** (guide). How to upgrade weapons from T0 to T1 and
    T2 while keeping talents and attributes (`X7YMhbiyTZs`, `winter-blossom-update.md`), where Weapon Enhancement Kits
    and Recalibration Booklets/Manuals drop (`division-resurgence-weapon-proficiency-guide.md`,
    `exotic-sealed-caches.md`, `division-resurgence-main-mission-playlist-guide.md`), and how weapon talent pools work
@@ -44,6 +34,8 @@ own yet. Link it both ways with the pages named in its notes.
 
 ## Done
 
+- 2026-12-30: Power Score guide (sprint):
+  https://resurgencebuilds.com/guides/division-resurgence-power-score-guide/
 - 2026-12-30: Lone Wolf Challenge guide (morning run):
   https://resurgencebuilds.com/guides/division-resurgence-lone-wolf-challenge-guide/
 - 2026-12-29: Holiday Twitch Drops ended December 28 update on `/guides/division-resurgence-codes/` (morning run):
@@ -66,6 +58,8 @@ own yet. Link it both ways with the pages named in its notes.
 - 2026-12-14: Encrypted Data and the Encrypted Store guide (morning run, done by hand after the scheduled run hit a usage limit):
   https://resurgencebuilds.com/guides/division-resurgence-encrypted-data-guide/
 - 2026-12-11: Open world activities guide (morning run): https://resurgencebuilds.com/guides/division-resurgence-world-events-guide/
+- 2026-12-10: Demolitionist cards for the Jackpot build, filled in from GGReborn's December 10 video:
+  https://resurgencebuilds.com/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/
 - 2026-12-09: Weekly Bounties guide (written in a session with the owner; moved here on December 11):
   https://resurgencebuilds.com/guides/division-resurgence-weekly-bounties-guide/
 - 2026-12-08: Demolitionist build after the Winter Blossom buff (from GGReborn's December 8 video, in a session with

@@ -28,7 +28,7 @@ faqs:
   - question: "Which mission drops which gear in Division Resurgence?"
     answer: "None of them do anymore. The December 1, 2026 Winter Blossom update removed the loot bias that tied specific Main Missions to certain slots, so older cheat sheets like AgentHuntzman's June list are out of date. If you want a specific weapon class or gear piece, pick one as Targeted Loot in the Main Mission Playlist to bump your odds when you loot."
   - question: "How much Power Score do you need for Elite missions?"
-    answer: "AgentHuntzman was working from a recommended 19.2k in June. The game's own tooltip says activities are very hard below the recommended score, play at the expected difficulty above it, and get much easier when you're far above it. You can go in under it, he says, if your stats are close to perfect. Your Power Score will tell you you're ready long before your build agrees."
+    answer: "The Elite Mission Challenge asks for 19.2k on Legendary and Heroic main missions ask for 15.7k. The game's tooltip says under target is very hard, above it is expected difficulty, and far above it gets much easier. AgentHuntzman says you can run under it if your stats are close to perfect."
   - question: "Should I upgrade gear before level 40?"
     answer: "Creators split on this. Oldfartsgaming (October) says the materials to take items to level 40 are plentiful, so upgrade freely to 40, then save the hard-to-find purple materials for keepers going from 40 to 50. AgentHuntzman, who ran out of resources in the pre-launch beta, said in April that he upgrades a set once, when it gives him the bonus he needs. Either way, items only go up to 10 levels above your own level, he says."
 ---
@@ -112,7 +112,7 @@ You don't need a full squad to farm Legendary. Solo clears paid 3 to 13 T2 items
 
 Both of TeckDeckV2's empty clears showed "XP bonus expired" on the end screen and gave about 13,700 Field Proficiency instead of the usual 68,500. If you see that line, switch to another farm.
 
-**About that Power Score requirement.** AgentHuntzman worked from a recommended 19.2k Power Score for Elite missions in June. Died Again Gaming put Elites at "at least 19.2" in early July, and Heroic missions at about 15,000 to 16,000. The game's own tooltip explains what the number means: below the recommended score, an activity is very hard; above it, it plays at the expected difficulty; far above it, it gets much easier. You can go in under, AgentHuntzman says, but only with your stats close to perfect.
+**About that Power Score requirement.** The Elite Mission Challenge asks for 19.2k on Legendary and Heroic main missions ask for 15.7k ([Power Score guide](/guides/division-resurgence-power-score-guide/) for the rest). The tooltip lays it out: under the target is very hard, above it is expected difficulty, far above it gets much easier. AgentHuntzman says you can still go in under if your stats are close to perfect.
 
 On both [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) and [TikTokAndy's November 14 run](https://www.youtube.com/watch?v=4GoB017732U&t=1347s), the weekly Elite Mission Challenge was On The Radio: co-op for 1 to 4 players at a recommended 19.2k Power Score, with two weekly chests (the second takes two Legendary clears). It also turns on **No Respawn**, meaning only teammates can pick you up when you go down, and **Multi-Armored Enemy**, where every fight mixes three armor types so you'll want two damage types on hand (our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) breaks down the bars).
 
@@ -140,10 +140,10 @@ Short version: maxed guns are the key to the T2 door. Our [weapon proficiency gu
 
 This is the part AgentHuntzman says people ignore. Weapon and gear mods add a lot of Power Score, and they stack on top of the item's own:
 
-- **Weapon mods** at level 20: in June, his were worth roughly 350 to 500 Power Score each, on both weapons.
-- **Gear mods:** one of his added about 200 on its own. A Toughness mod he's still replacing added 89.
+- **Gold gun mods** at level 20 add 358 to 359 apiece, with magazines at 458 to 459, across both guns.
+- **Gold gear mods** at level 20 add 206 to 208 each, while purple ones give 164.
 
-That matters because the game compares your Power Score with each activity's recommended score, and good mods come with real stats too.
+That matters because missions check your Power Score against the recommended target, and good mods give you real stats on top of it. Check our [Power Score guide](/guides/division-resurgence-power-score-guide/#what-adds-power-score) for what the rest of your gear adds.
 
 Where to get them: Heroic Hostile Nests. His trick is to run the nest again as soon as you finish, instead of leaving: the repeat still pays out the purple rewards he uses to level mods faster, and he credits repeats for the five gold mods he had in June. Ubisoft increased Hostile Nest mod rewards in Season 2 Phase 2, and our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has TikTokAndy's favorite nest.
 
@@ -202,7 +202,10 @@ Where to get them: Heroic Hostile Nests. His trick is to run the nest again as s
 - [TikTokAndy: My First Time In The Level 40 Dark Zone (YouTube, September 16, 2026)](https://www.youtube.com/watch?v=lBIQT-SeBZg)
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [GGReborn: Why Your Division Resurgence Gear Build Is Failing You (YouTube, September 29, 2026)](https://www.youtube.com/watch?v=wFqepeXdCTs)
-- [Died Again Gaming: Nightmare Boss Event, Heroic Bosses Drop T2 Gear (YouTube, July 3, 2026)](https://www.youtube.com/watch?v=ZUGova0fSPs) (Power Score for Heroic and Elite missions)
+- [Hooligan Game Channel: THE UPDATE CHANGED EVERYTHING! (YouTube, post-Winter Blossom)](https://youtu.be/bTFSnWw4K9A?t=840) (19,200 recommended on Legendary at 14:00)
+- [PYM GameCat: Heroic Solo Take The Castle (YouTube, December 2026)](https://youtu.be/Z_zpKblQ4Mk?t=19) (15.7k recommended on Heroic at 0:19)
+- [Milton Marcelo: Sube tu Puntuación de Potencia en The Division Resurgence (YouTube, December 2026; Spanish client)](https://youtu.be/B00zHeQ00sU?t=390) (gear mods at 6:30, gun mods at 7:15)
+- [RogueMadras: Updated Highest DPS Tactical Pharma Build Guide in Season 2 (YouTube)](https://youtu.be/KgHchn_ZA-c?t=340) (a level 20 gold grip at 5:40 and magazine at 5:45)
 - [Died Again Gaming: Gear and Weapon Mods, New Agent Guide (YouTube, June 7, 2026)](https://www.youtube.com/watch?v=uUt10JSnr7Q) (mod slots by tier)
 - [Died Again Gaming: T2 Gear, How To Get End Game Gear (YouTube, June 29, 2026)](https://www.youtube.com/watch?v=hUYSQNVTrDY) (Elite chests, enhancement kits)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY) (Lone Wolf rewards)

@@ -213,7 +213,7 @@ All of it is in our [Winter Blossom](/patch-notes/winter-blossom-update/), [Seas
 These come from AgentHuntzman's May video on endgame mistakes and GGReborn's September list of his own:
 
 1. **Class hopping.** It burns the recalibrations and materials you'll want at 40.
-2. **Chasing Power Score.** A higher number isn't a better build; sets, talents and attributes matter more. Our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains why.
+2. **Chasing Power Score.** A higher number isn't a better build; sets, talents and attributes matter more. Our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains why, and our [Power Score guide](/guides/division-resurgence-power-score-guide/) shows what feeds into the number.
 3. **Spreading resources** across several half-builds instead of finishing one.
 4. **Farming without a target.** Know what your build is missing, then go where it drops.
 5. **Spending Phoenix Credits on impulse.** GGReborn's first mistake. Our [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/) lists the free sources and what's worth buying.

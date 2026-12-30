@@ -2610,6 +2610,46 @@
   "small": "/images/guides/division-resurgence-phoenix-credits-gift-store-480.webp",
   "thumb": "/images/guides/division-resurgence-phoenix-credits-gift-store-thumb.webp"
  },
+ "/images/guides/division-resurgence-power-score-loadout-28-23k-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-power-score-loadout-28-23k-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-power-score-loadout-28-23k-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-power-score-loadout-28-23k-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-power-score-loadout-28-23k-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-power-score-loadout-28-23k-480.webp",
+  "thumb": "/images/guides/division-resurgence-power-score-loadout-28-23k-thumb.webp"
+ },
+ "/images/guides/division-resurgence-power-score-recommended-improvements-19200-620.webp": {
+  "width": 620,
+  "height": 263,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-power-score-recommended-improvements-19200-480.webp"
+   ],
+   [
+    620,
+    "/images/guides/division-resurgence-power-score-recommended-improvements-19200-620.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-power-score-recommended-improvements-19200-480.webp",
+  "thumb": "/images/guides/division-resurgence-power-score-recommended-improvements-19200-thumb.webp"
+ },
  "/images/guides/division-resurgence-precious-cargo-four-bosses-880.webp": {
   "width": 880,
   "height": 388,
