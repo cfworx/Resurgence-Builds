@@ -3,6 +3,7 @@ title: "How to Farm Purple and Gold Mods"
 category: "Farming"
 publishDate: 2026-10-24
 lastUpdated: 2026-10-26T12:00:00Z
+reviewed: 2026-12-30
 tags: ["farming", "mods", "Season 2", "Exotic", "build-guide"]
 description: "Farm purple and gold mods in Division Resurgence: Hostile Nests for weapon and gear mods, Dark Zone PvE for skill mods, and the exotic mod sources."
 featuredImage: "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-1200.webp"
@@ -19,7 +20,7 @@ faqs:
   - question: "Where is the best place to farm mods in Division Resurgence?"
     answer: "Hostile Nests. Ubisoft increased their Weapon Mod and Gear Mod rewards in Season 2 Phase 2, and Hostile Nest daily quests pay mods too. TikTokAndy's favorite is a Heroic nest with a named boss that only appears for a limited time; he reports a purple every run. Winter Blossom added two more Heroic nests: PYM GameCat's solo clear of the Condemned Subway Station paid gold weapon mods and gold Tier 1 gear. The best nest is still the one your matchmaking queue actually fills."
   - question: "How do I get gold mods in Division Resurgence?"
-    answer: "Volume, mostly. Ubisoft doesn't publish nest drop rates, but TikTokAndy reports roughly one gold in three runs on that Heroic named-boss nest, and says regular nests rarely give him even purple attachments. Ubisoft's patch notes call that rarity yellow, if you were wondering where the gold went. Gold is just yellow with a better agent."
+    answer: "Fill your Field Proficiency bar: since Winter Blossom, each Field Proficiency Cache holds two yellow (gold) Equipment Mods and one yellow Skill Mod, per Ubisoft's notes. After that it's volume. TikTokAndy reports roughly one gold in three runs on that Heroic named-boss nest, and says regular nests rarely give him even purple attachments. Yellow is Ubisoft's word for the rarity. Gold is just yellow with a better agent."
   - question: "How do I get exotic mods now that exotics don't come with them?"
     answer: "Seven places. Since Season 2 Phase 1: one random exotic mod from the Weekly Quest, one from the Elite Mission Challenge chest, and a weekly crate per exotic at the Dark Zone vendor for 2,500 DZ Credits. Since Season 2 Phase 2: the Classified Ops Pass and Weapon Mod Selections in Exotic Sealed Caches. Since Winter Blossom: drops in the Dark Zone (2% from Challenging bosses, 5% from Heroic bosses, 2% to 10% from landmarks, 1% from Contaminated Loot boxes) and a Random Exotic Mod Cache at the Dark Zone vendor, 500 DZ Credits, up to 5 a week. Seven sources, and somehow you'll still be one mod short."
   - question: "Should I upgrade every mod I find?"
@@ -29,23 +30,24 @@ faqs:
   - question: "Where is the Deserted Nightclub in Division Resurgence?"
     answer: "On the map it sits just west of Pennsylvania Plaza, south of Hudson Yards and the Garment District. It's one of the Heroic Hostile Nests Winter Blossom added (Requires Level 30, recommended Power Score 15.7k), and its boss is 'Rhino'. A duo cleared it on Heroic in 06:20 for 130 Pass XP, gold Tier 1 gear, a gold cache and gold mods. The one-time rewards are gone on a repeat, but the chest at the end still gave PYM GameCat three purple mods."
   - question: "Where do skill mods come from in Season 2?"
-    answer: "The Dark Zone. Its daily quests reward skill mods since Season 2 Phase 2, and Dark Zone PvE lets you target one skill mod set before the run. Dismantle the ones you don't need: Ubisoft's notes say that pays 15, 75 or 750 DZ Credits for blue, purple or yellow, so four yellows cover one 2,500-credit exotic mod crate."
+    answer: "The Dark Zone, mostly. Its daily quests reward them since Season 2 Phase 2, Dark Zone PvE lets you target one skill mod set before the run, and each Field Proficiency Cache holds a yellow one since Winter Blossom. In twelve caches that RogueMadras opened, all of them were for the specialization RogueMadras was wearing. Dismantle the ones you don't need: Ubisoft's notes say that pays 15, 75 or 750 DZ Credits for blue, purple or yellow, so four yellows cover one 2,500-credit exotic mod crate."
 ---
 
-**The short answer: farm Hostile Nests.** Since Season 2 Phase 2 (September 16, 2026), Ubisoft says Hostile Nests give more Weapon Mod and Gear Mod rewards, and Hostile Nest daily quests now pay out weapon and gear mods on top. The richest version of that farm, according to creator TikTokAndy, is a **Heroic Hostile Nest with a named boss** that only appears for a limited time but can be replayed through team matchmaking while it's up. He reports a purple on every run and a gold roughly one run in three. Skill mods come from the Dark Zone: its dailies pay them, and [Dark Zone PvE lets you target one set](#skill-mods-dark-zone-pve-with-targeted-loot). Exotic mods have [their own sources](#exotic-mods-are-their-own-farm). Winter Blossom added two more Heroic nests, the [Condemned Subway Station](#winter-blossoms-new-heroic-nest-condemned-subway-station) and the [Deserted Nightclub](#winter-blossoms-other-new-heroic-nest-deserted-nightclub), and PYM GameCat has soloed both.
+**The short answer: farm Hostile Nests.** Since Season 2 Phase 2 (September 16, 2026), Ubisoft says Hostile Nests give more Weapon Mod and Gear Mod rewards, and Hostile Nest daily quests now pay out weapon and gear mods on top. The richest version of that farm, according to creator TikTokAndy, is a **Heroic Hostile Nest with a named boss** that only appears for a limited time but can be replayed through team matchmaking while it's up. He reports a purple on every run and a gold roughly one run in three. Winter Blossom added two more Heroic nests, the [Condemned Subway Station](#winter-blossoms-new-heroic-nest-condemned-subway-station) and the [Deserted Nightclub](#winter-blossoms-other-new-heroic-nest-deserted-nightclub), and PYM GameCat has soloed both.
+
+**The gold you can count on comes from XP.** Since Winter Blossom each **Field Proficiency Cache** holds two gold mods for your guns or gear and one gold skill mod. Skill mods also come from the Dark Zone: its dailies pay them, and [Dark Zone PvE lets you target one set](#skill-mods-dark-zone-pve-with-targeted-loot). Exotic mods have [their own sources](#exotic-mods-are-their-own-farm).
 
 > [!INFO] Purple, gold or yellow?
-> Ubisoft's patch notes call the top mod rarity yellow: Season 1 Phase 2 lists "Blue/Purple/Yellow Skill Mods," and the Season 2 Phase 1 rework mentions "a yellow mod." Most players, TikTokAndy included, say gold. As far as we can tell it's the same rarity, so this guide says gold.
+> Same rarity. Ubisoft's patch notes say yellow ("Blue/Purple/Yellow Skill Mods"), and most players say gold.
 
 ## Where mods come from in Season 2
-
-Everything in this table comes from Ubisoft's patch notes and its official drop rate article.
 
 | Source | What Ubisoft says it gives | Since |
 |---|---|---|
 | Hostile Nests | Increased Weapon Mod and Gear Mod rewards | Season 2 Phase 2 |
 | Hostile Nest daily quests | Weapon and Gear Mods | Season 2 Phase 2 |
 | Dark Zone daily quests | Skill Mods | Season 2 Phase 2 |
+| Field Proficiency Cache | Two yellow Equipment Mods and one yellow Skill Mod each. At level 40 your Character XP fills the bar ([how fast](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)) | Winter Blossom |
 | Weekly Quest | One random exotic mod | Season 2 Phase 1 |
 | Elite Mission Challenge chest | One random exotic mod | Season 2 Phase 1 |
 | Dark Zone vendor | A random exotic mod crate for each exotic weapon, one per week each, 2,500 DZ Credits | Season 2 Phase 1 |
@@ -55,7 +57,11 @@ Everything in this table comes from Ubisoft's patch notes and its official drop 
 | Exotic Sealed Caches | A Weapon Mod Selection for each exotic, 4.19% each | Season 2 Phase 2 |
 | New Hostile Nests | Three more: Condemned Subway Station (Heroic), Deserted Nightclub (Heroic), Ravaged Lounge (Challenging) | Winter Blossom |
 
-Phase 2 also "added new Random Exotic Mod Caches and expanded Exotic Mod reward sources," without listing where those caches drop. What Ubisoft hasn't published, as far as we can find, is drop rates for Hostile Nests or quests: the official drop rate article covers sealed caches. So any "1 in X" number you hear about nests, including the one below, is somebody's personal tally. Full context is in our [Season 2 Phase 2 patch notes](/patch-notes/season-2-phase-2/).
+![One opened Field Proficiency Cache in The Division Resurgence: a gold skill mod, a T1 backpack, T1 knee pads, two gold mods and green fabric](/images/guides/division-resurgence-field-proficiency-cache-six-rewards.webp "One Field Proficiency Cache. Frame from RogueMadras's video.")
+
+**Pick your specialization before you open caches.** RogueMadras opened [twelve in a row](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) with Demolitionist on, and all twelve gold skill mods were for Demolitionist.
+
+Ubisoft's [official drop rates](/database/drop-rates/) cover sealed caches, not nests or quests. Any "1 in X" number you hear about a nest is somebody's personal tally.
 
 ## The Season 2 mod rework in one minute
 
@@ -86,12 +92,12 @@ He says this nest appears randomly and only for a limited time. When he recorded
 
 ### How he runs it
 
-- **Bring Blast.** He says the enemies are Rikers and recommends Blast damage. Our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) shows how to read an enemy's weakness bar.
+- **Bring Blast.** He says the enemies are Rikers and recommends Blast damage. If the nest's card has an Armor Weakness line, go with that: the [Abandoned Office](#another-heroic-nest-abandoned-office) says Piercing. No such line? Go by the [color of the armor bars](/guides/damage-types-color-bar-weakness-guide/).
 - **Hang back and use cover.** He estimates the enemies hit 50 to 60 percent harder than in a normal nest, says there are more of them spawning from several directions, and calls staying behind cover the best thing you can do. Smart Cover helps, he says.
 - **Don't solo it.** He doesn't recommend going alone unless your build is really good, and argues a team is better anyway: everyone gets rewards, and you can help players who couldn't clear it alone.
 - **Don't panic about deaths.** He says you can respawn in this nest, so dying doesn't end the run.
 - **Kill the boss.** He describes the named boss as a sniper with very little health.
-- **Watch your backpack.** With his backpack full, his loot went to the stash, and he says stash items are deleted after 48 hours if you don't collect them, so empty the stash every session. The game's Packages screen shows the clock: a "Dropped Items" package ten hours old read "Expiration Time: 2 day(s)" in [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s).
+- **Watch your backpack.** With his backpack full, his loot went to the stash (Winter Blossom has since raised the limits to 200 weapon mods, 200 gear mods and 300 skill mods), and he says stash items are deleted after 48 hours if you don't collect them, so empty the stash every session. The game's Packages screen shows the clock: a "Dropped Items" package ten hours old read "Expiration Time: 2 day(s)" in [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s).
 
 His loadout in the video is a Lightweight M4 with Vanguard's Tactical Link doing a lot of the work. He doesn't walk through the full build in this one; he points viewers to his previous day's video for the setup.
 
@@ -105,7 +111,7 @@ Winter Blossom added three Hostile Nests, according to Ubisoft's [patch notes](/
 
 ![The card for the Condemned Subway Station Hostile Nest in The Division Resurgence: Disappears in 20h 30m, Heroic, Requires Level 30, Recommended Power Score 15.7k (Yours: 28.2k), a gold Key Rewards tile, Regular Rewards of 30194 XP, 3600 SXP, 130 Pass XP and 5000 credits with gold T1 and T0 gear tiles and a purple lubricant, and Team Matchmaking and Solo Start buttons, next to the nest's sign at a subway entrance](/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card.webp "The Condemned Subway Station's card. Frame from PYM GameCat's video.")
 
-- **The card:** Heroic, Requires Level 30, Recommended Power Score 15.7k (his read 28.2k), and "Disappears in: 20h 30m", which fits the 24-hour window for Heroic nests [below](#work-the-nest-clock). Key Rewards: one gold tile with a question mark. Regular Rewards: 30,194 XP, 3,600 SXP, 130 Pass XP and 5,000 credits, plus a gold Tier 1 and a gold Tier 0 gear tile and a purple Specialized Maintenance Lubricant. You can start it with Team Matchmaking or Solo Start.
+- **The card:** Heroic, Requires Level 30, Recommended Power Score 15.7k (his read 28.2k), and "Disappears in: 20h 30m", which fits the [24-hour window](#work-the-nest-clock) for Heroic nests. Key Rewards: one gold tile with a question mark. Regular Rewards: 30,194 XP, 3,600 SXP, 130 Pass XP and 5,000 credits, plus a gold Tier 1 and a gold Tier 0 gear tile and a purple Specialized Maintenance Lubricant. You can start it with Team Matchmaking or Solo Start.
 - **The run:** reach the target location, then secure the area, where the tracker adds "Eliminate 'Rhino'" with a health bar (the nest's named boss), then leave the area. He was done in 1:49.
 - **The banners on the way out:** 5,000 Basic Credits, a Specialized Maintenance Lubricant, two Specialized Maintenance Tools and a Field Proficiency Caches item, then a gold Black Market Barrel and a gold Chemical Trap Chipset - Fly Trap, a skill mod.
 
@@ -140,6 +146,13 @@ In PYM GameCat's December 22 video, the nightclub was already cleared: the sign 
 
 The chest says "You have already claimed the reward and cannot claim it again." and pays anyway: a purple Gear Module - Health, a purple Vertical Grip, a purple C79 Scope (3.4x), 500 Basic Credits, two Specialized Maintenance Tools and a Specialized Maintenance Lubricant. [PYM GameCat's December 19 run](https://youtu.be/Fr4Kgk8kT4g?t=175) ended at the same chest with a purple Gear Module - Toughness, a purple Rifle Extended Magazine and 500 Basic Credits. Both runs fit what [TikTokAndy reports](#what-he-says-it-drops) from another Heroic nest: a purple every time.
 
+## Another Heroic nest: Abandoned Office
+
+PYM GameCat soloed this one in [about three and a half minutes](https://youtu.be/yK0rMbp_pOQ). The Dark Zone has a landmark with the same name, so look for the Hostile Nest icon.
+
+- **The card:** Heroic, Requires Level 30, Recommended Power Score 15.7k (PYM GameCat's read 28.8k) and **Armor Weakness: Piercing**, a line that isn't on the Condemned Subway Station's card. The Regular Rewards are the same: 30,194 XP, 3,600 SXP, 130 Pass XP and 5,000 credits.
+- **The chest:** a purple 552 Holo Sight, a purple Reflex Sight, two Specialized Maintenance Tools, a Specialized Maintenance Lubricant and 500 Basic Credits.
+
 ## Work the nest clock
 
 Regular nests run on a timer, and knowing it is most of the farm. This is from Died Again Gaming's June videos, recorded before Season 2 Phase 2 raised nest mod rewards, so the loot may be better now and the timers could have moved too:
@@ -165,9 +178,9 @@ GGReborn's order ([from 10:01](https://youtu.be/pwpeBjd0NOk?t=601)):
 1. **Purple first.** Three purple pieces already switch on the 3-piece bonus. On GGReborn's loadout in this video, the Artillery Turret and Explosive Seeker Mine sets are all purple.
 2. **Gold later,** from the Heroic Enemy Leader at the 47th Street Extraction Zone and the Heroic Q Building. GGReborn calls them a "better opportunity" for gold.
 
-What to expect? PYM GameCat's [two solo runs](https://youtu.be/tG69ELqvxpA) took about 18 minutes, from one Enemy Leader to the next, with the same Targeted Loot pick. They gave 19 skill mods. 13 of them belong to a set, and 8 of those 13 are the same one, Corrosive Strike for the Oxidizing Hive. One of the 19 was gold, and it came from the Heroic leader.
+What to expect? PYM GameCat's [two solo runs](https://youtu.be/tG69ELqvxpA) took about 18 minutes, from one Enemy Leader to the next, with the same Targeted Loot pick. They gave 19 skill mods. 13 of them belong to a set, and 8 of those 13 are the same one, Corrosive Strike for the Oxidizing Hive. One of the 19 was gold, and it came from the Heroic leader. A [third solo run](https://youtu.be/CPQR-xbnIaU?t=355), with the Heroic Q Building cleared twice, brought home two gold ones in 18:41, for the Scanning Pulse and the Chemical Trap. Neither was from the targeted set.
 
-![A Heroic Enemy Leader's loot in The Division Resurgence: a gold Healing Hive skill mod and two gold backpacks, with +150 DZ Credits and +180 DZ Intel](/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod.webp "The one gold skill mod of both runs, Offensive Defense for the Healing Hive. Frame from PYM GameCat's video.")
+![A Heroic Enemy Leader's loot in The Division Resurgence: a gold Healing Hive skill mod and two gold backpacks, with +150 DZ Credits and +180 DZ Intel](/images/guides/division-resurgence-heroic-enemy-leader-loot-gold-skill-mod.webp "The one gold skill mod of the first two runs, Offensive Defense for the Healing Hive. Frame from PYM GameCat's video.")
 
 What three of the leaders pay, and a map with all five, is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/#landmarks-leaders-and-bosses). What each set does is in the [skill mod combos guide](/guides/division-resurgence-best-skill-mod-combos/). Every three weeks, the solo [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) also drops two gold skill mods for whatever specialization you have equipped when you claim them, according to Died Again Gaming.
 
@@ -206,7 +219,7 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 - Run your Hostile Nest daily (weapon and gear mods) and Dark Zone daily (skill mods). First time in the Dark Zone? Our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) covers contamination, extraction and going Rogue.
 - Missing a skill mod set? Play Dark Zone PvE with Targeted Loot on it.
-- Farming gear rather than mods? Targeted loot and where Tier 2 drops are in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
+- Farming gear rather than mods? Pick the slot as Targeted Loot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/); Tier 2 sources are in our [gear farming guide](/guides/division-resurgence-gear-farming-guide/).
 - If the Heroic named-boss nest is up, farm it through team matchmaking until your backpack begs for mercy.
 - Empty your stash.
 
@@ -224,12 +237,16 @@ Our suggestion, built from the official sources above plus the creator tips:
 
 - [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk?t=470) (Targeted Loot in Dark Zone PvE at 7:41 to 8:05, gold skill mods at 10:01 to 10:16, purple first at 10:22)
 - [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA) (the drops of six Enemy Leaders at 1:58 to 19:03, the gold skill mod at 18:58)
+- [PYM GameCat: Dark Zone PvE High-End Mods Farming (Solo), Tactical Pharma Build (YouTube, December 2026)](https://youtu.be/CPQR-xbnIaU?t=355) (the gold skill mods at 5:55 and 16:50, the end screen with 18:41)
+- [PYM GameCat: High-End Mods Farming Location, Abandoned Office (YouTube, December 2026)](https://youtu.be/yK0rMbp_pOQ) (the nest's card at 0:00, the chest at 3:33)
+- [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) (twelve Field Proficiency Caches from 3:05 to 4:49; the cache picture is a frame from it)
 - [PYM GameCat: Heroic Solo, Deserted Nightclub, Tactical Pharma (YouTube, December 22, 2026)](https://www.youtube.com/watch?v=KnxNtS9Di0c) (the cleared nest's card at 0:00, Rhino at 1:40 to 1:58, the chest at 2:25 to 2:29)
 - [PYM GameCat: Heroic Nest, Deserted Nightclub (Gold Mod Farm), Tactical Pharma (YouTube, December 19, 2026)](https://www.youtube.com/watch?v=Fr4Kgk8kT4g) (the chest at 2:55)
 - [PYM GameCat: High-End Mods Farming Location, Condemned Subway Station (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=1yP9iVtBFP8) (the nest's card at 0:00, Rhino at 0:32 to 1:30, the reward banners at 1:55 to 1:59, the end screen at 2:02)
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=32s) (the Transfer Equipment Mods box at 0:33)
 - [Tom Clancy's The Division Resurgence farming and a new mission (YouTube stream, week of December 6, 2026)](https://www.youtube.com/watch?v=oQcXtZj08OM&t=208s) (the Deserted Nightclub card at 3:28, the run from 3:50, Rhino at 8:16, Nest Cleared at 10:17)
-- [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
+- [Ubisoft Help Center: Patch Note, Winter Blossom Update](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (the new nests, the Field Proficiency Cache, the Dark Zone drops, the inventory limits); our [summary](/patch-notes/winter-blossom-update/)
+- [Ubisoft Help Center: Patch Note, Season 2 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/); our [summary](/patch-notes/season-2-phase-2/)
 - [Season 2 Phase 1 patch notes (The Division Wiki mirror of the official developer post)](https://thedivision.fandom.com/wiki/Season_2_Phase_1_-_Patch_Notes)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 2](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2511-patch-note---season-1-phase-2/)
 - [Ubisoft Help Center: Drop rates](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/)
