@@ -89,15 +89,15 @@
     "metaBuilds": []
   },
   "backup-battery": {
-    "usageNotes": "Backup Battery turns a weapon swap into a skill steroid: pull this weapon out and you get +22.50% Engineering for 8 seconds, on an 8-second internal cooldown. In practice it lives on the secondary slot as a 'cast trigger': swap, dump your Artillery Turret or Oxidizing Swarm inside the buff window, swap back. Because the swap itself is the proc, the weapon's own DPS barely matters; players pick whatever secondary has the best stat stick rolls. Two of our published metas, including the rank-1-global Tactical Pharma, use exactly this swap-cast-swap rhythm. Two practical notes: the 8-second internal cooldown matches the buff duration, so a disciplined swap rhythm keeps it live essentially full-time, and because the proc happens on swap rather than on hit, it works even while you're repositioning or breaking line of sight, which are cast windows you'd otherwise waste.",
+    "usageNotes": "Pulling out a gun with Backup Battery gives you +22.50% Engineering for 8 seconds on an 8-second cooldown, so it usually sits in the secondary slot as a cast trigger: swap, drop your Artillery Turret or Oxidizing Swarm, then swap back. PVE Enjoyer's Demolitionist and our Malpractice Field Medic both use it that way. Because the swap itself procs the buff, you don't need to land a shot, which lets you trigger it while repositioning or ducking behind cover. And since the cooldown matches the 8-second duration, a steady swap rhythm keeps it up almost nonstop.",
     "metaBuilds": [
       {
         "title": "Demolitionist Glass Cannon 333k DPS Fire Cycle",
         "url": "/builds/demolitionist-glass-cannon-build-pveenjoyer/"
       },
       {
-        "title": "Tactical Pharma Build (RogueMadras)",
-        "url": "/builds/tactical-pharma-800k-dps-rank-1-global-build/"
+        "title": "Malpractice: No-Heal Tactical Pharma",
+        "url": "/builds/malpractice-no-heal-tactical-pharma-support-build/"
       }
     ]
   },
@@ -144,6 +144,10 @@
       {
         "title": "Tactical Pharma Season 2 (GGReborn)",
         "url": "/builds/tactical-pharma-season-2-build-ggreborn/"
+      },
+      {
+        "title": "Tactical Pharma Build (RogueMadras)",
+        "url": "/builds/tactical-pharma-800k-dps-rank-1-global-build/"
       }
     ]
   },
