@@ -171,7 +171,7 @@ The game's tutorial on [Porps's October 28 stream](https://www.youtube.com/watch
 - The eye icon previews the possible results before you spend anything, each with its chance. On TikTokAndy's Copperhead ([November 14](https://www.youtube.com/watch?v=4GoB017732U&t=3210s)) one talent line offered nine talents, each 9.09% at rank I and 2.27% at rank II, so a rank II result is a quarter as likely.
 - After the roll you choose whether to keep it, and keeping it replaces the old attribute.
 
-So decide which slot is worth it before the first roll, because it's the only one you'll get on that piece. Spend it on what your build is for, not on comfort stats: our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains why.
+So decide which slot is worth it before the first roll: you get one per piece. Spend it on what your build is for, not on comfort stats: our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains why. What a roll costs, the odds and what creators reroll are in our [recalibration guide](/guides/division-resurgence-recalibration-guide/).
 
 ## 13. Read the real numbers: the Build Database
 

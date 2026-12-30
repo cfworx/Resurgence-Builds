@@ -25,15 +25,11 @@ own yet. Link it both ways with the pages named in its notes.
    videos titled with "Hostile Nest" or a nest's name.
 3. `needs: footage` **Deadlock build** (build). A creator video that opens a full loadout with Deadlock equipped (gear,
    talents, attributes, specialization). Ask the owner for videos titled "Deadlock build".
-4. `ready` **Weapon Power Tier Enhancement and Recalibration guide** (guide). How to upgrade weapons from T0 to T1 and
-   T2 while keeping talents and attributes (`X7YMhbiyTZs`, `winter-blossom-update.md`), where Weapon Enhancement Kits
-   and Recalibration Booklets/Manuals drop (`division-resurgence-weapon-proficiency-guide.md`,
-   `exotic-sealed-caches.md`, `division-resurgence-main-mission-playlist-guide.md`), and how weapon talent pools work
-   (`src/data/weapon-talent-sources.json`). Link both ways with `/guides/division-resurgence-weapon-proficiency-guide/`,
-   `/guides/division-resurgence-gear-farming-guide/`, and `/guides/division-resurgence-best-weapon-talents/`.
 
 ## Done
 
+- 2026-12-30: Recalibration guide (sprint; Weapon Power Tier Enhancement is already in the weapon proficiency and gear farming guides):
+  https://resurgencebuilds.com/guides/division-resurgence-recalibration-guide/
 - 2026-12-30: Power Score guide (sprint):
   https://resurgencebuilds.com/guides/division-resurgence-power-score-guide/
 - 2026-12-30: Lone Wolf Challenge guide (morning run):

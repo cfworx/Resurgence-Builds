@@ -59,7 +59,7 @@ One **Tactical Augmentation Module** for each of the same seven exotics: Lady De
 ### Tier B (4.19% each)
 
 - **Weapon Mod Selection** for each of the seven exotics (from the name, a pick of that exotic's mod).
-- **Exotic Weapon Recalibration Booklets (x3)** and **Exotic Weapon Recalibration Manuals (x3)** for each exotic.
+- **Exotic Weapon Recalibration Booklets (x3)** and **Exotic Weapon Recalibration Manuals (x3)** for each exotic, the materials for [rerolling one of its lines](/guides/division-resurgence-recalibration-guide/).
 
 Ubisoft's table lists a booklet and a manual (3 of each) for all seven exotics, Deadlock included: 21 items at 4.19% each, about 88% in total.
 

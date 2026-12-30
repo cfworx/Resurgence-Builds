@@ -2714,6 +2714,50 @@
   "small": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-480.webp",
   "thumb": "/images/guides/division-resurgence-purple-gold-mods-farming-firefight-thumb.webp"
  },
+ "/images/guides/division-resurgence-recalibrate-and-upgrade-buttons-470.webp": {
+  "width": 470,
+  "height": 380,
+  "srcset": [
+   [
+    470,
+    "/images/guides/division-resurgence-recalibrate-and-upgrade-buttons-470.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-recalibrate-and-upgrade-buttons-470.webp",
+  "thumb": "/images/guides/division-resurgence-recalibrate-and-upgrade-buttons-thumb.webp"
+ },
+ "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-1034.webp": {
+  "width": 1034,
+  "height": 582,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-800.webp"
+   ],
+   [
+    1034,
+    "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-1034.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-480.webp",
+  "thumb": "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-thumb.webp"
+ },
+ "/images/guides/division-resurgence-recalibrated-talent-mark-minion-training-440.webp": {
+  "width": 440,
+  "height": 380,
+  "srcset": [
+   [
+    440,
+    "/images/guides/division-resurgence-recalibrated-talent-mark-minion-training-440.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-recalibrated-talent-mark-minion-training-440.webp",
+  "thumb": "/images/guides/division-resurgence-recalibrated-talent-mark-minion-training-thumb.webp"
+ },
  "/images/guides/division-resurgence-safe-codes-artifact-pickup-go-to-database-1200.webp": {
   "width": 1200,
   "height": 650,

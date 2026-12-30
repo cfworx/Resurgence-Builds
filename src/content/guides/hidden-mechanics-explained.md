@@ -172,7 +172,7 @@ That's why a skill build with 1,700 Engineering and 400 Firepower beats one with
 
 Every veteran player has done this. You keep dying in Legendary, so you recalibrate your gloves from Skill Crit Chance to Health. You feel better. You die less. But your clear times get longer, your team carries harder, and you gradually slide from "contributor" to "passenger."
 
-Every recalibration slot spent on comfort (health, armor, damage reduction) is a slot not spent on impact (crit chance, crit damage, skill CDR, weapon damage, skill intensity). The math is unforgiving: a single Health roll on gloves might give you +15,000 HP. That's roughly one extra bullet's worth of survivability. A Skill Crit Chance roll on those same gloves might give you +5% crit chance on every skill activation for the rest of the mission. One saves you once. The other makes you stronger forever.
+A recalibration spent on comfort (health, armor, damage reduction) isn't spent on impact (crit chance, crit damage, skill CDR, weapon damage, skill intensity). On gloves, the same line holds about 4% to 10% Max Health or 2.4% to 6% Skill Critical Chance. Four of the six rerolled gloves in creators' videos went to Skill Critical Chance, none to Max Health ([recalibration guide](/guides/division-resurgence-recalibration-guide/#what-creators-reroll)).
 
 AgentHuntzman calls this choosing "comfort over impact," and he admits he's done it more than once. His rule: the best recalibrations reinforce what your build is for (buffs, pressure, uptime) instead of patching its weaknesses. Survivability, he says, doesn't make you strong. It just keeps you alive longer.
 
