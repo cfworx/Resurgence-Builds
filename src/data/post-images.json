@@ -5834,6 +5834,22 @@
   "small": "/images/site/division-resurgence-404-fast-travel-prompt-480.webp",
   "thumb": "/images/site/division-resurgence-404-fast-travel-prompt-thumb.webp"
  },
+ "/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-501.webp": {
+  "width": 501,
+  "height": 496,
+  "srcset": [
+   [
+    480,
+    "/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-480.webp"
+   ],
+   [
+    501,
+    "/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-501.webp"
+   ]
+  ],
+  "small": "/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-480.webp",
+  "thumb": "/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-thumb.webp"
+ },
  "/images/site/division-resurgence-build-tier-list-firefight-1200.webp": {
   "width": 1200,
   "height": 630,

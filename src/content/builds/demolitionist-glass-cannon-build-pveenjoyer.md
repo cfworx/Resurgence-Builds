@@ -165,7 +165,7 @@ Base values from the in-game Build-Making Database. His ranked-up copies read hi
 ## Before You Copy It
 
 - **These are Season 1 numbers.** Season 2 Phase 2 cut the Explosive Seeker Mine's base cooldown from 18 s to 14 s (his 15.14 s was on the old base) and buffed other Demolitionist tree nodes. He says to max out the tree, so revisit your points.
-- **Two of his weapon rolls are gone.** Skill Shredding Damage on the Warlord and Skill Piercing Damage on the StG 44 no longer roll on weapons since Season 2 Phase 1: All Skill Damage takes that slot. His Quick Release Magazine is a legacy mod too; new mods roll Skill Intensity or Skill Crit Damage.
+- **Two of his weapon rolls are gone.** Skill Shredding Damage on the Warlord and Skill Piercing Damage on the StG 44 no longer roll on weapons since Season 2 Phase 1. On a new copy, roll Skill Critical Damage, Skill Multi-Shot Chance or Skill Intensity. His Quick Release Magazine is a legacy mod too; new mods roll Skill Intensity or Skill Crit Damage.
 - **Gear mods got better:** since Season 2 Phase 1 they can roll Skill Multi-Shot Chance, Skill Intensity and the Skill Crit stats.
 
 ## Swaps

@@ -16,7 +16,7 @@ imageAlt: "Over-the-shoulder view of an agent in a red jacket and blue bucket ha
 author: "RapidF5"
 shareTitle: "Hold the trigger. Never let go."
 shareText: "A Vanguard Commando that never reloads: every 30 hits refill a 100-round magazine, and Smart Cover, Scanning Pulse and Tactical Link all feed the gun from where you stand."
-plannerHash: "s=Vanguard&sc=Commando&n=Perpetual+Motion&ms=gs-3&m1=chc&m2=chd&gs=gs-3&g1=chc&g2=chd&hs=gs-16&h1=chc&h2=chd&cs=gs-3&ct=ba-7&c1=chc&c2=chd&ps=gs-16&pt=bp-12&p1=chd&p2=chc&ks=gs-3&k1=chc&k2=chd&w1s=sw-63&w1tr=T2&w1t=wt-52&w1t2=wt-55&w1b1=chc&w1b2=chd&w2s=sw-51&w2tr=T2&w2t=wt-68&w2t2=wt-5&w2b1=chc&w2b2=chd&os=os-30&sm1=smc-63&sm2=smc-68&sm3=smc-59"
+plannerHash: "s=Vanguard&sc=Commando&n=Perpetual+Motion&ms=gs-3&m1=chc&m2=chd&gs=gs-3&g1=chc&g2=chd&hs=gs-16&h1=chc&h2=chd&cs=gs-3&ct=ba-7&c1=chc&c2=chd&ps=gs-16&pt=bp-12&p1=chd&p2=chc&ks=gs-3&k1=chc&k2=chd&w1s=sw-63&w1tr=T2&w1t=wt-52&w1t2=wt-55&w1b1=chd&w1b2=wd&w2s=sw-51&w2tr=T2&w2t=wt-68&w2t2=wt-5&w2b1=chd&w2b2=wd&os=os-30&sm1=smc-63&sm2=smc-68&sm3=smc-59"
 faqs:
   - question: "What is the Perpetual Motion build in Division Resurgence?"
     answer: "Our own Vanguard Commando design built around one action: holding the trigger. Steady Handed refills the Military MK46's 100-round magazine every 30 hits, Overwhelming Power stacks up to +36% Weapon Damage and adds +50% Damage Reduction once you have been shooting for 2 seconds, and Steady Suppression adds +18% Damage Reduction while firing. All three skills work from where you stand: Smart Cover (Optimized Armor) adds Damage Reduction and puts bullets back, Scanning Pulse (Optimal Awareness) adds Weapon Crit Chance for every enemy it scans within 70 m, and Tactical Link (Bugle Call) adds Rate of Fire, Damage Reduction and Movement Speed. Gear is 4pc Phalanx Attack plus 2pc Fearless Warrior."
@@ -45,8 +45,8 @@ loadout:
     - Steady Handed
     - Steady Suppression
     attrs:
-    - Weapon Critical Hit Chance
     - Weapon Critical Hit Damage
+    - Weapon Damage
   - role: Secondary
     name: Modified USC
     note: for rushers
@@ -54,8 +54,8 @@ loadout:
     - Unhinged
     - Backup Magazine
     attrs:
-    - Weapon Critical Hit Chance
     - Weapon Critical Hit Damage
+    - Weapon Damage
   os:
     name: Overwhelming Power
   mods:
@@ -103,7 +103,7 @@ loadout:
     - Weapon Critical Hit Damage
   notes:
   - label: Attributes
-    text: "Weapon Crit Chance + Weapon Crit Damage everywhere. Behind Smart Cover you're at the 80% Damage Reduction cap on paper without a Damage Reduction roll."
+    text: "Weapon Crit Chance + Weapon Crit Damage on all six gear pieces, and Weapon Crit Damage + Weapon Damage on both guns. Behind Smart Cover you already hit the 80% Damage Reduction cap on paper without needing a Damage Reduction roll."
 ---
 
 A Commando that never stops shooting. **Hits refill the magazine, firing piles on Damage Reduction, and every skill works from behind your cover.**

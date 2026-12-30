@@ -4,23 +4,76 @@ import bonusAttributes from '../../../data/bonus-attributes.json';
 import { verifiedPatch } from '../../../data/site-config';
 import { attrGuide, statInteraction } from '../../../data/bonus-attribute-guides';
 import inGame from '../../../data/bonus-attributes-in-game.json';
+import rollData from '../../../data/bonus-attribute-rolls.json';
+import GameImage from '../../../components/GameImage.astro';
+import { postImage } from '../../../utils/post-images';
 
 // Laid out as cards you can open (Cory, November 5: the old page was one long column of text). Each card shows
 // the stat's own description from the in-game Build-Making Database (checked October 28, 2026); our notes open
 // under it. Ids stay the attribute slugs, so links like #weapon-critical-hit-chance still land on the card.
 const gameText = (name: string): string | undefined => (inGame.descriptions as Record<string, string>)[name];
-// Not in the Build-Making Database's list yet: Season 2 Phase 1 added them to weapon rolls
+// Not in the Build-Making Database's list, and on none of the item cards in bonus-attribute-rolls.json
 const SHORT_TEXT: Record<string, string> = {
-  'All Weapon Damage': 'Raises weapon damage of every damage type. Weapons roll it since Season 2 Phase 1.',
-  'All Skill Damage': 'Raises skill damage of every damage type. Weapons roll it since Season 2 Phase 1.',
+  'All Weapon Damage': 'Boosts Blast, Shredding and Piercing gun damage equally. You get it as a flat stat on Firepower and Toughness OS Protocols.',
+  'All Skill Damage': "Boosts Blast, Shredding and Piercing skill damage equally. Ubisoft's Season 2 Phase 1 notes name it for guns, though none of the guns filmed since then show it.",
 };
 // Damage-type attributes: still listed by the in-game database, out of weapon rolls since Season 2 Phase 1
 const damageTypeAttrs: string[] = inGame.listed.filter((n: string) => /(Blast|Piercing|Shredding) Damage$/.test(n));
 const lastVerified = verifiedPatch('Patch 1.2.1'); // Bump: drop the arg ONLY after re-verifying this page's content in-game (CURRENT_PATCH is a ceiling, not an auto-bump)
 
-const attrCount = bonusAttributes.reduce((n: number, c: any) => n + c.attributes.length, 0);
-const title = `Bonus Attributes: All ${attrCount} Stats Explained`;
-const description = "Every bonus attribute that can roll on your gear in Division Resurgence, organized by Firepower, Toughness, Engineering, and Universal pools. Know your rolls or suffer.";
+// How high each bonus rolls: read from item cards in creators' videos (method: `_about` in the data file).
+// A roll lies between 40% and 100% of the bonus's maximum, and the white bar under it starts at 40%.
+type Roll = { bonus: string; value: number; bar?: number };
+type RollCard = { slot: string; item: string; level?: number; by: string; video: string; at?: string; rolls: Roll[] };
+type Range = { gear: number; gun: number | null; measured: boolean };
+const LOWEST = 0.4;
+const ranges = rollData.ranges as Record<string, Range>;
+const rollCards = rollData.cards as RollCard[];
+const gunCards = rollCards.filter((c) => c.slot === 'gun');
+const top50: number[] = []; // the rolls of the level 50 items, as a share of their maximum
+for (const c of rollCards) {
+  for (const r of c.rolls) {
+    // A frame can cut "Weapon" or "Skill" off the multi-shot name: both have the same maximum
+    const range = ranges[r.bonus === 'Multi-Shot Chance' ? 'Weapon Multi-Shot Chance' : r.bonus];
+    if (!range) continue; // the old damage types
+    const max = c.slot === 'gun' ? range.gun : range.gear;
+    const share = max === null ? 0 : r.value / max;
+    if (share < LOWEST - 0.0005 || share > 1.0005) {
+      throw new Error(`bonus-attribute-rolls.json: ${r.bonus} ${r.value}% on ${c.item} (${c.video}) is outside its range`);
+    }
+    if (c.level === 50) top50.push(share);
+  }
+}
+top50.sort((a, b) => a - b);
+const middle = (top50[Math.floor((top50.length - 1) / 2)] + top50[Math.ceil((top50.length - 1) / 2)]) / 2;
+const barOf = (share: number) => (share - LOWEST) / (1 - LOWEST);
+const middleBar = Math.round(barOf(middle) * 10) * 10;
+const overHalf = Math.round((top50.filter((s) => barOf(s) >= 0.5).length / top50.length) * 100);
+const one = (n: number) => String(Math.round(n * 10) / 10);
+const span = (max: number, measured: boolean, about = 'about ') => `${measured ? '' : about}${one(max * LOWEST)} to ${one(max)}%`;
+const gearOnly = Object.keys(ranges).filter((a) => ranges[a].gun === null);
+const listed = (names: string[], word: string) => `${names.slice(0, -1).join(', ')} ${word} ${names.at(-1)}`;
+const rangeText = (a: string) => {
+  const r = ranges[a];
+  if (!r) return '';
+  return `Gear: ${span(r.gear, r.measured)}. ${r.gun === null ? `Never seen across ${gunCards.length} guns in creator videos` : `Guns: ${span(r.gun, r.measured)}`}.`;
+};
+const seenMax = (a: string, gun: boolean) =>
+  Math.max(...rollCards.filter((c) => (c.slot === 'gun') === gun).flatMap((c) => c.rolls.filter((r) => r.bonus === a).map((r) => r.value)));
+// One link for each creator: the card with the most measured bars, at its time mark
+const seconds = (at: string) => at.split(':').reduce((n, x) => n * 60 + Number(x), 0);
+const barCount = (c: RollCard) => c.rolls.filter((r) => r.bar !== undefined).length;
+const creators = [...new Set(rollCards.map((c) => c.by))]
+  .map((by) => {
+    const own = rollCards.filter((c) => c.by === by);
+    const best = [...own].sort((a, b) => barCount(b) - barCount(a) || Number(!!b.at) - Number(!!a.at))[0];
+    return { by, n: own.length, url: `https://www.youtube.com/watch?v=${best.video}${best.at ? `&t=${seconds(best.at)}s` : ''}` };
+  })
+  .sort((a, b) => b.n - a.n);
+const barsImage = postImage('/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-501.webp');
+
+const title = 'Bonus Attributes: Max Rolls and Ranges';
+const description = `Max rolls and ranges for ${Object.keys(ranges).length} Division Resurgence bonus attributes on guns and gear, plus how to read the white roll bar.`;
 const breadcrumbs = [
   { name: 'Weapon/Gear Bonus Attributes', url: '/database/bonus-attributes/' }
 ];
@@ -45,24 +98,26 @@ const groups: { pool: string; id: string; cards: Card[]; note?: string }[] = [
   {
     pool: 'Damage type',
     id: 'damage-type-attributes',
-    note: 'Still in the game\'s list, but weapons stopped rolling these in Season 2 Phase 1 (they roll All Weapon or All Skill Damage instead). Older weapons keep the rolls they had.',
+    note: 'Still listed in the in-game database, but new guns stopped rolling these on August 5, 2026 (Season 2 Phase 1). Old drops keep what they already had.',
     cards: damageTypeAttrs.map((a) => ({ name: a, slug: toSlug(a), pool: 'Damage type', text: gameText(a) })),
   },
 ];
 const total = groups.reduce((n, g) => n + g.cards.length, 0);
 
-// The quick answer: which stats each kind of build chases (the same picks as the FAQ below)
+// The quick answer: the bonuses that the creators' builds in src/content/builds carry most (the same picks as the FAQ)
 const PICKS = [
-  { label: 'Gun damage', pool: 'Firepower', attrs: ['Weapon Critical Hit Chance', 'Weapon Critical Hit Damage'] },
-  { label: 'Tanks', pool: 'Toughness', attrs: ['Max Health', 'Armor', 'Damage Reduction'] },
-  { label: 'Skill builds', pool: 'Engineering', attrs: ['Skill Intensity', 'Skill Cooldown Recovery'] },
-  { label: 'Any build', pool: 'Universal', attrs: ['Damage to Elites', 'Received Healing'] },
+  { label: 'Gun damage', pool: 'Firepower', attrs: ['Weapon Critical Hit Chance', 'Weapon Critical Hit Damage', 'Weapon Multi-Shot Chance'] },
+  { label: 'Skill damage', pool: 'Engineering', attrs: ['Skill Critical Damage', 'Skill Critical Chance', 'Skill Multi-Shot Chance'] },
+  { label: 'Tanks', pool: 'Toughness', attrs: ['Damage Reduction', 'Armor', 'Max Health'] },
+  { label: 'Support', pool: 'Universal', attrs: ['Skill Cooldown Recovery', 'Skill Duration'] },
 ];
 
 const faqs = [
   { question: "What are bonus attributes in Division Resurgence?", answer: "Bonus attributes are the secondary stats that roll on gear and weapons next to the core stats. A gear piece shows Firepower, Toughness and Engineering values together, plus two bonus attributes such as Weapon Critical Hit Chance, Skill Intensity or Damage Reduction. We group the attributes by the core stat they feed, but a piece isn't locked to one group: TikTokAndy's Tier 1 body armor with a strong Firepower roll came with Skill Cooldown Recovery next to Weapon Critical Hit Damage." },
-  { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "For DPS builds: Weapon Critical Hit Chance and Weapon Critical Hit Damage are king. For tank builds: Max Health, Armor, and Damage Reduction. For skill builds: Skill Intensity and Skill Cooldown Recovery. Universal attributes like Damage to Elites and Received Healing fit any build. The right bonus attributes turn a mediocre build into something that actually melts." },
-  { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, but it's a reroll, not a pick. Creators spend recalibration manuals to reroll one attribute line, and the result is random: TikTokAndy rerolls his mask's Armor line hoping for Skill Critical Damage, says the manuals (his 'books') are at a premium, and Died Again Gaming remembers wasting booklets on rolls that came back useless. Spend them on the line that's furthest from what your build wants." },
+  { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "For gun damage, put Weapon Critical Hit Chance and Weapon Critical Hit Damage on your gear, Weapon Critical Hit Damage or Weapon Damage on your guns, and Weapon Multi-Shot Chance after that. Skill damage builds chase Skill Critical Damage, Skill Critical Chance and Skill Multi-Shot Chance. Tanks stack Damage Reduction, Armor and Max Health on gear with Received Healing on their guns, while support setups lean on Skill Cooldown Recovery and Skill Duration (the rolls that show up most in creator builds)." },
+  { question: "What is a good bonus attribute roll in The Division Resurgence?", answer: `Look for a white bar around ${middleBar}% full or better. On creators' level 50 gear and guns, the typical roll sits right there, at about ${Math.round(middle * 100)}% of the cap. A full bar hits the max (+5% Weapon Damage on gear, +10% on a gun), while an empty bar starts at 40% of it.` },
+  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to about ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1, and a few optics like Modified Optics (+7.2%).` },
+  { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, once you hit character level 20. You can reroll one line on an item, either a bonus attribute or a talent, and the replacement is random. You can keep rerolling that same slot and hold onto your old stat until you choose to save the new one, so start with a dead stat or whichever line has the shortest white bar." },
 ];
 
 const allAttrs: Array<{ name: string; category: string }> = [];
@@ -94,7 +149,7 @@ const itemListLd = {
   {title}
   {description}
   {breadcrumbs}
-  modified="2026-10-28"
+  modified="2026-12-30"
   heading="Bonus Attributes"
   jsonLd={itemListLd}
   lastVerified={lastVerified}
@@ -112,6 +167,48 @@ const itemListLd = {
           </ul>
         </div>
       ))}
+    </div>
+  </section>
+
+  <!-- The roll ranges and the white bar -->
+  <section class="ab-rolls" id="max-rolls" aria-labelledby="ab-rolls-h">
+    <h2 class="ab-h2" id="ab-rolls-h">How high bonus attributes roll</h2>
+    <div class="ab-rolls__grid">
+      <div>
+        <p>Every bonus attribute rolls between 40% and 100% of its cap. Guns roll up to double what gear pieces do, and item level or tier won't raise that ceiling.</p>
+        <p>Check the white bar under each line to see how close you got:</p>
+        <ul class="ab-bars">
+          <li><i style="--fill: 0%" aria-hidden="true"></i><span>Empty: 40% of max</span></li>
+          <li><i style="--fill: 50%" aria-hidden="true"></i><span>Half full: 70% of max</span></li>
+          <li><i style="--fill: 100%" aria-hidden="true"></i><span>Full: max roll</span></li>
+        </ul>
+        <p>Across creators' level 50 loot, {overHalf}% of rolls reach at least half the bar, and the median sits around {middleBar}%. If a roll falls below half, that's the line to reroll.</p>
+        {barsImage && (
+          <figure class="game-figure game-figure--card">
+            <GameImage image={{ ...barsImage, src: barsImage.srcset.at(-1)![1] }} alt="Boom Blood Fang Gloves, Level 40 T0: +6.04% Skill Duration over a white bar that is a bit more than half full, and +4.0% Signature Ability Charge Efficiency over an empty bar." sizes="(max-width: 420px) calc(100vw - 32px), 360px" />
+            <figcaption>Top bar past halfway, bottom bar empty. Video: <a href="https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s">PYM GameCat</a></figcaption>
+          </figure>
+        )}
+      </div>
+      <div>
+        <table class="ab-ranges">
+          <thead><tr><th scope="col">Bonus</th><th scope="col">Gear piece</th><th scope="col">Gun</th></tr></thead>
+          {bonusAttributes.map((c: any) => (
+            <tbody style={`--pool:${POOL[c.category].color}`}>
+              {c.attributes.filter((a: string) => ranges[a]).map((a: string) => (
+                <tr>
+                  <th scope="row"><a href={`#${toSlug(a)}`} data-open={toSlug(a)}>{a}</a></th>
+                  <td>{span(ranges[a].gear, ranges[a].measured, '~')}</td>
+                  <td>{ranges[a].gun === null ? 'Not seen' : span(ranges[a].gun!, ranges[a].measured, '~')}</td>
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+        <p>None of the {gunCards.length} guns in creator videos rolled {listed(gearOnly, 'or')}, so look for those on gear instead.</p>
+        <p class="ab-rolls__src">~ marks an estimate based on the highest rolls on camera: {seenMax('Weapon Critical Hit Chance', false)}% Weapon Critical Hit Chance on gear and {seenMax('Max Health', true)}% Max Health on a gun.</p>
+        <p class="ab-rolls__src">Data from {rollCards.length} item cards shown by {creators.map((c, i) => <Fragment>{i === 0 ? '' : i === creators.length - 1 ? ' and ' : ', '}<a href={c.url}>{c.by}</a></Fragment>)}.</p>
+      </div>
     </div>
   </section>
 
@@ -149,6 +246,7 @@ const itemListLd = {
                   <div class="ab-card__more">
                     <p class="ab-card__lead">{info.overview}</p>
                     <dl>
+                      {ranges[c.name] && <div><dt>Roll range</dt><dd>{rangeText(c.name)}</dd></div>}
                       {info.bestBuilds && <div><dt>Best builds</dt><dd>{info.bestBuilds}</dd></div>}
                       {info.howToGet && <div><dt>How to get it</dt><dd>{info.howToGet}</dd></div>}
                       {info.whyItMatters && <div><dt>Why it matters</dt><dd>{info.whyItMatters}</dd></div>}
@@ -168,10 +266,10 @@ const itemListLd = {
   <section class="ab-facts" aria-labelledby="ab-facts-h">
     <h2 class="ab-h2" id="ab-facts-h">How rolls work</h2>
     <ul class="ab-facts__grid">
-      <li><b>2 per piece</b><span>High-End gear and weapons come with 2 different bonus attributes. Superior gear gets 1.</span></li>
+      <li><b>2 per item</b><span>Guns and gear drop with 2 different bonuses, though a purple T0 piece can roll with only 1.</span></li>
       <li><b>Pools mix</b><span>A piece isn't locked to its biggest core stat: Firepower gear can still roll a skill stat.</span></li>
-      <li><b>Reroll one line</b><span>Recalibration rerolls one attribute at random, so spend manuals on your worst line.</span></li>
-      <li><b>Season 2 Phase 1</b><span>Weapons now roll All Weapon or All Skill Damage instead of Blast, Piercing or Shredding.</span></li>
+      <li><b>Reroll one line</b><span>Recalibration lets you reroll a single bonus or talent per item. Target whichever bar is emptiest.</span></li>
+      <li><b>Season 2 Phase 1</b><span>New guns no longer roll Blast, Piercing or Shredding bonuses. Drops filmed since then roll Weapon Damage instead.</span></li>
     </ul>
     <details class="ab-mods">
       <summary>Mod changes in Season 2 Phase 1</summary>
@@ -227,6 +325,30 @@ const itemListLd = {
   }
   .ab-chip:hover { border-color: var(--pool); color: #fff; }
   @media (pointer: coarse) { .ab-chip { min-height: 44px; } }
+
+  /* How high a bonus rolls: the bar key and a card on the left, the ranges on the right */
+  .ab-rolls { margin: 0 0 var(--sp-8); scroll-margin-top: calc(var(--nav-height, 64px) + 16px); }
+  .ab-rolls__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5) var(--sp-8); }
+  @media (min-width: 60em) { .ab-rolls__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } }
+  .ab-rolls p { margin: 0 0 var(--sp-3); max-width: var(--measure); }
+  .ab-rolls .game-figure { margin: var(--sp-5) 0 0; }
+  .ab-bars { list-style: none; margin: 0 0 var(--sp-4); padding: 0; display: grid; gap: var(--sp-3); }
+  .ab-bars li { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: var(--sp-3); margin: 0; font-size: var(--step--1); line-height: 1.35; color: var(--ink); }
+  /* The game's bar: a white fill between two end marks */
+  .ab-bars i {
+    height: 9px; border: solid #8b8e97; border-width: 0 1px;
+    background: linear-gradient(90deg, #fff var(--fill), transparent var(--fill)) left center / 100% 7px no-repeat, linear-gradient(#5a5d66, #5a5d66) left center / 100% 1px no-repeat;
+  }
+  .ab-ranges { width: 100%; margin: 0 0 var(--sp-4); font-size: var(--step--1); line-height: 1.3; }
+  .ab-rolls :global(.table-scroll) { margin-bottom: 0; }
+  .ab-ranges th, .ab-ranges td { padding: 9px 6px; text-align: left; vertical-align: middle; }
+  .ab-ranges tbody th { border-bottom: 1px solid var(--border); white-space: normal; }
+  .ab-ranges td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ab-ranges tbody th { font-weight: 600; box-shadow: inset 3px 0 0 var(--pool); padding-left: 12px; }
+  .ab-ranges a { color: var(--ink-heading, #fff); text-decoration: none; }
+  .ab-ranges a:hover { color: var(--pool); text-decoration: underline; }
+  @media (pointer: coarse) { .ab-ranges tbody th { padding-top: 0; padding-bottom: 0; } .ab-ranges a { display: flex; align-items: center; min-height: 44px; } }
+  .ab-rolls__src { font-size: var(--step--2); line-height: var(--lh-small); color: var(--ink-muted); }
 
   /* Filter chips */
   .ab-filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-6); }

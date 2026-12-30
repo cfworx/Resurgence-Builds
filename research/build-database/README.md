@@ -93,6 +93,12 @@ formulas) is built by `tools/make_workbook.py OUT.xlsx`.
   talents from the wrong pool until Season 2 Phase 1 fixed it. Copies recalibrated before then can carry a talent outside
   their pool, as GGReborn's First Wave Vector does with Fully Charged, so the planner shows those as a note, not a warning,
   and the weapon pages say so. Site copy: `src/data/recalibration-fixes.json`.
+- `src/data/bonus-attribute-rolls.json` (site data, no research copy, December 30, 2026): the bonus attributes of 49 guns and
+  75 gear pieces read from item cards in creators' videos and screenshots, and the highest roll of 18 bonuses worked out from
+  47 measured white bars (an empty bar is 40% of the maximum, a full bar the maximum). The bonus attributes page and the weapons
+  page's FAQ take their numbers from it. A new card goes in as one line in `cards`; the build
+  stops when a value lies outside its range or a gun carries a bonus whose `gun` is `null`. Still an estimate: Weapon Critical
+  Hit Chance and Max Health (no card on camera shows their bar).
 - `recordings.json`: the source recordings (file name, date, length, resolution, what each one covers).
 - `evidence/`: one image per entry, stitched from the recording so the whole scrolled card is in one picture. These are the
   proof for every value in the JSON and CSV files.
@@ -252,7 +258,9 @@ every field was compared with `src/data/`.
 - **Bonus attribute list vs Season 2 Phase 1.** The database still lists Weapon and Skill Blast, Piercing and Shredding Damage
   and doesn't list All Weapon Damage or All Skill Damage, although Ubisoft's Season 2 Phase 1 notes say the damage-type bonuses
   were removed "in favor of 'All Weapon Damage' or 'All Skill Damage'". Like the Ammo Refill card, the list may predate the
-  patch, or gear may still roll them. The site keeps its pools and shows the six in their own section.
+  patch, or gear may still roll them. The site keeps its pools and shows the six in their own section. December 30, 2026: none
+  of the 49 gun cards and 75 gear cards in `src/data/bonus-attribute-rolls.json` shows All Weapon Damage or All Skill Damage;
+  11 guns read Weapon Damage. All Weapon Damage is a flat stat on 38 Firepower and Toughness OS Protocols.
 - **Release Extra Protection** (Dr. Medic 4-piece, Healing Elites 3-piece) is a set-only stat: it isn't in the Bonus
   Attributes list, so the database never describes it.
 - **Armory scope.** The Armory pages are all labeled Season 1. Weapons added later (if any) would be on other pages; none showed
