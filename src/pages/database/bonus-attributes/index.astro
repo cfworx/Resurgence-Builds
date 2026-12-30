@@ -1,16 +1,18 @@
 ---
+import { getCollection } from 'astro:content';
 import DatabaseLayout from '../../../layouts/DatabaseLayout.astro';
 import bonusAttributes from '../../../data/bonus-attributes.json';
 import { verifiedPatch } from '../../../data/site-config';
-import { attrGuide, statInteraction } from '../../../data/bonus-attribute-guides';
+import { attrLeads } from '../../../data/bonus-attribute-guides';
+import { esc, line, sourceRows, type SourceRow } from '../../../data/bonus-attribute-sources';
 import inGame from '../../../data/bonus-attributes-in-game.json';
 import rollData from '../../../data/bonus-attribute-rolls.json';
 import GameImage from '../../../components/GameImage.astro';
 import { postImage } from '../../../utils/post-images';
 
 // Laid out as cards you can open (Cory, November 5: the old page was one long column of text). Each card shows
-// the stat's own description from the in-game Build-Making Database (checked October 28, 2026); our notes open
-// under it. Ids stay the attribute slugs, so links like #weapon-critical-hit-chance still land on the card.
+// the stat's own description from the in-game Build-Making Database (checked October 28, 2026). `panel()` below
+// makes what opens under it. Ids stay the attribute slugs, so links like #weapon-critical-hit-chance still land on the card.
 const gameText = (name: string): string | undefined => (inGame.descriptions as Record<string, string>)[name];
 // Not in the Build-Making Database's list, and on none of the item cards in bonus-attribute-rolls.json
 const SHORT_TEXT: Record<string, string> = {
@@ -25,7 +27,7 @@ const lastVerified = verifiedPatch('Patch 1.2.1'); // Bump: drop the arg ONLY af
 // A roll lies between 40% and 100% of the bonus's maximum, and the white bar under it starts at 40%.
 type Roll = { bonus: string; value: number; bar?: number };
 type RollCard = { slot: string; item: string; level?: number; by: string; video: string; at?: string; rolls: Roll[] };
-type Range = { gear: number; gun: number | null; measured: boolean };
+type Range = { gear: number; gun: number | null };
 const LOWEST = 0.4;
 const ranges = rollData.ranges as Record<string, Range>;
 const rollCards = rollData.cards as RollCard[];
@@ -50,30 +52,46 @@ const barOf = (share: number) => (share - LOWEST) / (1 - LOWEST);
 const middleBar = Math.round(barOf(middle) * 10) * 10;
 const overHalf = Math.round((top50.filter((s) => barOf(s) >= 0.5).length / top50.length) * 100);
 const one = (n: number) => String(Math.round(n * 10) / 10);
-const span = (max: number, measured: boolean, about = 'about ') => `${measured ? '' : about}${one(max * LOWEST)} to ${one(max)}%`;
+const span = (max: number) => `${one(max * LOWEST)} to ${one(max)}%`;
 const gearOnly = Object.keys(ranges).filter((a) => ranges[a].gun === null);
-const listed = (names: string[], word: string) => `${names.slice(0, -1).join(', ')} ${word} ${names.at(-1)}`;
-const rangeText = (a: string) => {
-  const r = ranges[a];
-  if (!r) return '';
-  return `Gear: ${span(r.gear, r.measured)}. ${r.gun === null ? `Never seen across ${gunCards.length} guns in creator videos` : `Guns: ${span(r.gun, r.measured)}`}.`;
-};
-const seenMax = (a: string, gun: boolean) =>
-  Math.max(...rollCards.filter((c) => (c.slot === 'gun') === gun).flatMap((c) => c.rolls.filter((r) => r.bonus === a).map((r) => r.value)));
+const listed = (names: string[], word: string) => (names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} ${word} ${names.at(-1)}`);
 // One link for each creator: the card with the most measured bars, at its time mark
 const seconds = (at: string) => at.split(':').reduce((n, x) => n * 60 + Number(x), 0);
+const watch = (video: string, at?: string) => `https://www.youtube.com/watch?v=${video}${at ? `&t=${seconds(at)}s` : ''}`;
 const barCount = (c: RollCard) => c.rolls.filter((r) => r.bar !== undefined).length;
 const creators = [...new Set(rollCards.map((c) => c.by))]
   .map((by) => {
     const own = rollCards.filter((c) => c.by === by);
     const best = [...own].sort((a, b) => barCount(b) - barCount(a) || Number(!!b.at) - Number(!!a.at))[0];
-    return { by, n: own.length, url: `https://www.youtube.com/watch?v=${best.video}${best.at ? `&t=${seconds(best.at)}s` : ''}` };
+    return { by, n: own.length, url: watch(best.video, best.at) };
   })
   .sort((a, b) => b.n - a.n);
 const barsImage = postImage('/images/site/division-resurgence-bonus-attribute-bars-blood-fang-gloves-501.webp');
 
+// Mods, module stages and Armory levels (`_about` in the data file). A mod's bonus doesn't roll: at level 20 a gold one
+// gives the same share of a gear piece's maximum for every bonus, and the build stops when a number breaks that share.
+type ModEffect = { bonus: string; value: number; mod: string; exotic?: string; rarity?: string };
+type SkillMod = { bonus: string; value: number; rarity: string; upgrades: number; by: string; video?: string; at?: string; page?: string };
+type Seen = { by: string; label?: string; video: string; at: string };
+type Module = { bonuses: string[]; value: number; guns?: string[]; gear?: string; as?: string; stages?: number };
+const mods = rollData.mods as { gear: Record<string, number>; weapon: Record<string, number>; effects: ModEffect[]; skill: SkillMod[]; seen: Seen[] };
+const SHARE = { gear: 0.52, weapon: 0.78 };
+for (const kind of ['gear', 'weapon'] as const) {
+  for (const [a, value] of Object.entries(mods[kind])) {
+    if (Math.abs(value / ranges[a].gear - SHARE[kind]) > 0.001) throw new Error(`bonus-attribute-rolls.json: ${a} +${value}% on a gold ${kind} mod isn't ${SHARE[kind] * 100}% of ${ranges[a].gear}%`);
+  }
+}
+for (const m of mods.skill) {
+  if (m.value / ranges[m.bonus].gear > 1.0005) throw new Error(`bonus-attribute-rolls.json: ${m.bonus} ${m.value}% on a skill mod is above a gear piece's ${ranges[m.bonus].gear}%`);
+}
+const modSeen = [...new Set(mods.seen.map((s) => s.by))].map((by) => {
+  const own = mods.seen.filter((s) => s.by === by);
+  const to = (s: Seen, text: string) => `<a href="${esc(watch(s.video, s.at))}">${text}</a>`;
+  return own.length === 1 ? to(own[0], by) : `${by} (${own.map((s) => to(s, s.label ?? s.at)).join(', ')})`;
+});
+
 const title = 'Bonus Attributes: Max Rolls and Ranges';
-const description = `Max rolls and ranges for ${Object.keys(ranges).length} Division Resurgence bonus attributes on guns and gear, plus how to read the white roll bar.`;
+const description = `Max rolls, gold mod values and sources for ${Object.keys(ranges).length} Division Resurgence bonus attributes, plus how to read the white roll bar.`;
 const breadcrumbs = [
   { name: 'Weapon/Gear Bonus Attributes', url: '/database/bonus-attributes/' }
 ];
@@ -86,6 +104,68 @@ const POOL: Record<string, { color: string; icon: string }> = {
   Engineering: { color: '#FACC15', icon: 'M12 9a3 3 0 100 6 3 3 0 000-6zM19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z' },
   Universal: { color: '#C4C7CE', icon: 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7L12 3z' },
   'Damage type': { color: '#9CA3AF', icon: 'M4 20L20 4M8 4h12v12' },
+};
+
+// What opens under a card: a lead (bonus-attribute-guides.ts), then rows made from the data: rolls, mods, module
+// stages, Armory levels, everything that gives the bonus (bonus-attribute-sources.ts) and the builds that carry it most
+const plus = (n: number) => `${n < 0 ? '' : '+'}${n}%`;
+const rollLines = (a: string) => {
+  const r = ranges[a];
+  if (!r) return '';
+  return line(span(r.gear), 'Gear pieces') + (r.gun === null ? line('Not seen', `On any of the ${gunCards.length} guns in creator videos`) : line(span(r.gun), 'Guns'));
+};
+const effectName = (e: ModEffect) => (e.exotic ? `${esc(e.mod)} (<a href="/database/exotic-weapons/${toSlug(e.exotic)}/">${e.exotic}</a>)` : esc(e.mod));
+const modLines = (a: string) => {
+  const effects = mods.effects.filter((e) => e.bonus === a);
+  const best = mods.skill.find((m) => m.bonus === a);
+  return [
+    mods.gear[a] ? line(plus(mods.gear[a]), 'Gold gear mod, level 20') : '',
+    mods.weapon[a] ? line(plus(mods.weapon[a]), 'Gold weapon mod, level 20') : '',
+    ...[...new Set(effects.map((e) => e.value))].map((value) => {
+      const same = effects.filter((e) => e.value === value);
+      return line(plus(value), listed(same.map(effectName), 'or') + (same[0].rarity ? `, ${same[0].rarity}` : ''));
+    }),
+    best ? line(plus(best.value), `Best skill mod on camera: ${best.rarity}, ${best.upgrades} upgrade${best.upgrades === 1 ? '' : 's'} (<a href="${best.page ?? esc(watch(best.video!, best.at))}">${best.by}</a>)`) : '',
+  ].join('');
+};
+const moduleLines = (a: string) =>
+  (rollData.modules as Module[])
+    .filter((m) => m.bonuses.includes(a))
+    .map((m) => {
+      const on = m.gear ?? listed(m.guns!.map((g) => `<a href="/database/weapons/${toSlug(g)}/">${g}</a>`), 'and');
+      const stage = `<a href="/guides/tactical-augmentation-modules-guide/#${m.gear ? 'gear' : 'weapon'}-modules">${m.stages === 2 ? 'stages 1 and 2' : 'stage 1'}</a>`;
+      return line(plus(m.value), `${m.as ? `${m.as}: ` : ''}${on}, ${stage}`);
+    })
+    .join('');
+const { armory } = rollData;
+const armoryLine = (a: string) =>
+  armory.bonuses.includes(a)
+    ? line(`up to +${one(armory.perLevel * armory.levels)}%`, `+${armory.perLevel}% for each <a href="/guides/division-resurgence-weapon-proficiency-guide/#what-does-the-armory-proficiency-level-give">Armory Proficiency Level</a>, up to level ${armory.levels}`)
+    : '';
+const builds = (await getCollection('builds')).map((b) => ({
+  id: b.id,
+  title: b.data.title,
+  attrs: [...(b.data.loadout?.gear ?? []), ...(b.data.loadout?.weapons ?? [])].map((i) => i.attrs ?? []),
+}));
+const buildLines = (a: string) =>
+  builds
+    .map((b) => ({ ...b, n: b.attrs.filter((x) => x.includes(a)).length }))
+    .filter((b) => b.n > 1)
+    .sort((x, y) => y.n - x.n || x.title.localeCompare(y.title))
+    .slice(0, 3)
+    .map((b) => line(`${b.n} items`, `<a href="/builds/${b.id}/">${esc(b.title)}</a>`))
+    .join('');
+const panel = (a: string) => {
+  const sources = sourceRows(a);
+  const rows: SourceRow[] = [
+    { label: 'Rolls', html: rollLines(a) },
+    { label: 'Mods', html: modLines(a) },
+    { label: 'Tactical Augmentation Modules', html: moduleLines(a) },
+    { label: 'Armory', html: armoryLine(a) },
+    ...sources,
+    { label: 'Builds that stack it', html: buildLines(a) },
+  ].filter((r) => r.html);
+  return { lead: attrLeads[a] ?? (ranges[a] && !sources.length ? 'No gear set, talent, OS Protocol or skill mod combo adds it.' : undefined), rows };
 };
 
 type Card = { name: string; slug: string; pool: string; text?: string };
@@ -116,7 +196,7 @@ const faqs = [
   { question: "What are bonus attributes in Division Resurgence?", answer: "Bonus attributes are the secondary stats that roll on gear and weapons next to the core stats. A gear piece shows Firepower, Toughness and Engineering values together, plus two bonus attributes such as Weapon Critical Hit Chance, Skill Intensity or Damage Reduction. We group the attributes by the core stat they feed, but a piece isn't locked to one group: TikTokAndy's Tier 1 body armor with a strong Firepower roll came with Skill Cooldown Recovery next to Weapon Critical Hit Damage." },
   { question: "What bonus attributes should I prioritize in Division Resurgence?", answer: "For gun damage, put Weapon Critical Hit Chance and Weapon Critical Hit Damage on your gear, Weapon Critical Hit Damage or Weapon Damage on your guns, and Weapon Multi-Shot Chance after that. Skill damage builds chase Skill Critical Damage, Skill Critical Chance and Skill Multi-Shot Chance. Tanks stack Damage Reduction, Armor and Max Health on gear with Received Healing on their guns, while support setups lean on Skill Cooldown Recovery and Skill Duration (the rolls that show up most in creator builds)." },
   { question: "What is a good bonus attribute roll in The Division Resurgence?", answer: `Look for a white bar around ${middleBar}% full or better. On creators' level 50 gear and guns, the typical roll sits right there, at about ${Math.round(middle * 100)}% of the cap. A full bar hits the max (+5% Weapon Damage on gear, +10% on a gun), while an empty bar starts at 40% of it.` },
-  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to about ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1, and a few optics like Modified Optics (+7.2%).` },
+  { question: "Can guns roll Weapon Critical Hit Chance?", answer: `Doesn't look like it: none of the ${gunCards.length} guns in creator videos has it. You get it from gear pieces (up to ${one(ranges['Weapon Critical Hit Chance'].gear)}%), gear mods since Season 2 Phase 1 (+${mods.gear['Weapon Critical Hit Chance']}% on a gold one at level 20), and a few optics like Modified Optics (+7.2%).` },
   { question: "Can you recalibrate bonus attributes in Division Resurgence?", answer: "Yes, once you hit character level 20. You can reroll one line on an item, either a bonus attribute or a talent, and the replacement is random. You can keep rerolling that same slot and hold onto your old stat until you choose to save the new one, so start with a dead stat or whichever line has the shortest white bar." },
 ];
 
@@ -198,15 +278,14 @@ const itemListLd = {
               {c.attributes.filter((a: string) => ranges[a]).map((a: string) => (
                 <tr>
                   <th scope="row"><a href={`#${toSlug(a)}`} data-open={toSlug(a)}>{a}</a></th>
-                  <td>{span(ranges[a].gear, ranges[a].measured, '~')}</td>
-                  <td>{ranges[a].gun === null ? 'Not seen' : span(ranges[a].gun!, ranges[a].measured, '~')}</td>
+                  <td>{span(ranges[a].gear)}</td>
+                  <td>{ranges[a].gun === null ? 'Not seen' : span(ranges[a].gun!)}</td>
                 </tr>
               ))}
             </tbody>
           ))}
         </table>
         <p>None of the {gunCards.length} guns in creator videos rolled {listed(gearOnly, 'or')}, so look for those on gear instead.</p>
-        <p class="ab-rolls__src">~ marks an estimate based on the highest rolls on camera: {seenMax('Weapon Critical Hit Chance', false)}% Weapon Critical Hit Chance on gear and {seenMax('Max Health', true)}% Max Health on a gun.</p>
         <p class="ab-rolls__src">Data from {rollCards.length} item cards shown by {creators.map((c, i) => <Fragment>{i === 0 ? '' : i === creators.length - 1 ? ' and ' : ', '}<a href={c.url}>{c.by}</a></Fragment>)}.</p>
       </div>
     </div>
@@ -233,8 +312,7 @@ const itemListLd = {
         {g.note && <p class="ab-pool__note">{g.note}</p>}
         <div class="ab-grid">
           {g.cards.map((c) => {
-            const info = attrGuide[c.name];
-            const works = statInteraction[c.slug];
+            const { lead, rows } = panel(c.name);
             return (
               <details class="ab-card" id={c.slug} data-pool-name={g.pool === 'Damage type' ? 'Old damage type' : g.pool}>
                 <summary class="ab-card__top">
@@ -242,16 +320,12 @@ const itemListLd = {
                   {c.text && <span class="ab-card__text">{c.text}</span>}
                   <span class="ab-card__chev" aria-hidden="true"></span>
                 </summary>
-                {info && (
+                {(lead || rows.length > 0) && (
                   <div class="ab-card__more">
-                    <p class="ab-card__lead">{info.overview}</p>
-                    <dl>
-                      {ranges[c.name] && <div><dt>Roll range</dt><dd>{rangeText(c.name)}</dd></div>}
-                      {info.bestBuilds && <div><dt>Best builds</dt><dd>{info.bestBuilds}</dd></div>}
-                      {info.howToGet && <div><dt>How to get it</dt><dd>{info.howToGet}</dd></div>}
-                      {info.whyItMatters && <div><dt>Why it matters</dt><dd>{info.whyItMatters}</dd></div>}
-                      {works && <div><dt>Works with</dt><dd>{works}</dd></div>}
-                    </dl>
+                    {lead && <p class="ab-card__lead"><Fragment set:html={lead} /></p>}
+                    {rows.length > 0 && (
+                      <dl>{rows.map((r) => <div><dt>{r.label}</dt><dd set:html={r.html} /></div>)}</dl>
+                    )}
                   </div>
                 )}
               </details>
@@ -268,20 +342,46 @@ const itemListLd = {
     <ul class="ab-facts__grid">
       <li><b>2 per item</b><span>Guns and gear drop with 2 different bonuses, though a purple T0 piece can roll with only 1.</span></li>
       <li><b>Pools mix</b><span>A piece isn't locked to its biggest core stat: Firepower gear can still roll a skill stat.</span></li>
-      <li><b>Reroll one line</b><span>Recalibration lets you reroll a single bonus or talent per item. Target whichever bar is emptiest.</span></li>
+      <li><b>Reroll one line</b><span><a href="/guides/division-resurgence-recalibration-guide/">Recalibration</a> lets you reroll a single bonus or talent per item. Target whichever bar is emptiest.</span></li>
       <li><b>Season 2 Phase 1</b><span>New guns no longer roll Blast, Piercing or Shredding bonuses. Drops filmed since then roll Weapon Damage instead.</span></li>
     </ul>
-    <details class="ab-mods">
-      <summary>Mod changes in Season 2 Phase 1</summary>
-      <ul>
-        <li>Weapon mods: main stat +100%, attribute bonuses -25%.</li>
-        <li>New weapon mods roll Weapon Damage, Skill Intensity, Headshot Damage, Weapon Critical Hit Damage and Skill Critical Damage instead of damage-type and All Damage rolls. Mods you already own keep theirs.</li>
-        <li>Gear mods lost Elite Enemy and Enemy Leader Resistance, and can now roll Max Health, Armor, Received Healing, weapon and skill crit chance, crit damage and multi-shot, Weapon Damage, Skill Intensity, Headshot Damage and Signature Ability Charge Efficiency.</li>
-      </ul>
-      <p>More on how the core stats, crits and talents fit together in our <a href="/guides/division-resurgence-stats-explained/">stats guide</a>.</p>
-    </details>
+    <p>How core stats, crits and talents fit together is in our <a href="/guides/division-resurgence-stats-explained/">stats guide</a>.</p>
   </section>
 
+  <!-- What mods give: fixed numbers, by rarity and level -->
+  <section class="ab-rolls" id="mod-values" aria-labelledby="mod-values-h">
+    <h2 class="ab-h2" id="mod-values-h">How much do mods add?</h2>
+    <div class="ab-rolls__grid">
+      <div>
+        <p>At level 20, a gold gear mod gives {SHARE.gear * 100}% of a gear piece's best roll, and a gold weapon mod gives {SHARE.weapon * 100}%. Which bonuses a mod carries is random. The numbers aren't: two gold mods of the same level give the same.</p>
+        <ul class="ab-rolls__list">
+          <li><strong>Purple mods</strong> give 80% of what a gold one does.</li>
+          <li><strong>Exotic weapon mods</strong> give 10% more than gold: <a href="/database/exotic-weapons/lady-death/">Lady Death</a>'s optic has +8.58% Weapon Critical Hit Damage at level 20.</li>
+          <li><strong>Level</strong> matters: a gold weapon mod goes from +0.9% Weapon Damage at level 1 to +{mods.weapon['Weapon Damage']}% at level 20.</li>
+          <li><strong>Skill mods</strong> do roll, and upgrades raise the bonus. PYM GameCat's gold one with five upgrades gives <a href={watch('CdNpjzdaO3U', '1:36')}>+9.82% Skill Critical Damage</a>. A gear piece stops at {one(ranges['Skill Critical Damage'].gear)}%.</li>
+        </ul>
+        <p><a href="/patch-notes/season-2-phase-1-the-call/">Season 2 Phase 1</a> (August 5, 2026) set these pools. New weapon mods no longer roll damage-type or All Damage bonuses, and gear mods lost Elite Enemy and Enemy Leader Resistance. Mods you already own keep their bonuses.</p>
+        <p>Each Field Proficiency Cache has held two gold equipment mods since <a href="/patch-notes/winter-blossom-update/">Winter Blossom</a>. For the rest, see <a href="/guides/how-to-farm-purple-gold-mods/">how to farm purple and gold mods</a>.</p>
+      </div>
+      <div>
+        <table class="ab-ranges">
+          <thead><tr><th scope="col">Bonus at level 20</th><th scope="col">Gold gear mod</th><th scope="col">Gold weapon mod</th></tr></thead>
+          {bonusAttributes.map((c: any) => (
+            <tbody style={`--pool:${POOL[c.category].color}`}>
+              {c.attributes.filter((a: string) => mods.gear[a]).map((a: string) => (
+                <tr>
+                  <th scope="row"><a href={`#${toSlug(a)}`} data-open={toSlug(a)}>{a}</a></th>
+                  <td>{plus(mods.gear[a])}</td>
+                  <td>{mods.weapon[a] ? plus(mods.weapon[a]) : 'No'}</td>
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+        <p class="ab-rolls__src" set:html={`Mods shown by ${listed(modSeen, 'and')}.`} />
+      </div>
+    </div>
+  </section>
 
   <!-- One panel for every card's details (the cards still open in place without JavaScript) -->
   <dialog class="ab-sheet" id="ab-sheet" aria-labelledby="ab-sheet-title">
@@ -349,6 +449,8 @@ const itemListLd = {
   .ab-ranges a:hover { color: var(--pool); text-decoration: underline; }
   @media (pointer: coarse) { .ab-ranges tbody th { padding-top: 0; padding-bottom: 0; } .ab-ranges a { display: flex; align-items: center; min-height: 44px; } }
   .ab-rolls__src { font-size: var(--step--2); line-height: var(--lh-small); color: var(--ink-muted); }
+  .ab-rolls__list { list-style: disc; margin: 0 0 var(--sp-3); padding: 0 0 0 var(--sp-5); max-width: var(--measure); }
+  .ab-rolls__list li { margin: 0 0 var(--sp-2); }
 
   /* Filter chips */
   .ab-filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-6); }
@@ -372,7 +474,7 @@ const itemListLd = {
   .ab-pool__n { font-family: var(--font-body, inherit); font-size: var(--step--1); font-weight: 600; color: var(--ink-muted); }
   .ab-pool__note { max-width: 70ch; margin: calc(var(--sp-2) * -1) 0 var(--sp-3); color: var(--ink-muted); font-size: var(--step--1); line-height: var(--lh-small); }
 
-  /* Cards: the stat's in-game description up front, our notes when opened */
+  /* Cards: the stat's in-game description up front, the rows of panel() when opened */
   /* phones: two columns of names (the description is in the panel); wider: the description on the card */
   .ab-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2); }
   @media (min-width: 40em) { .ab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); } }
@@ -409,11 +511,22 @@ const itemListLd = {
   .ab-card[open] .ab-card__chev::before, .ab-card[open] .ab-card__chev::after { background: var(--pool); }
   .ab-card[open] .ab-card__chev::after { transform: rotate(0deg); }
   .ab-card__more { padding: 0 18px 16px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: var(--step--1); line-height: var(--lh-small, 1.55); color: var(--ink); }
-  .ab-card__more p, .ab-card__more dd { max-width: none; }
-  .ab-card__lead { margin: 12px 0; color: #e2e2e8; }
-  .ab-card__more dl { display: grid; gap: 10px; margin: 0; }
-  .ab-card__more dt { margin: 0 0 2px; font-weight: 700; font-size: var(--step--2); color: var(--pool); }
-  .ab-card__more dd { margin: 0; }
+  .ab-card__lead { margin: 12px 0; max-width: none; color: #e2e2e8; }
+  .ab-card__more :global(a) { color: var(--accent); }
+  .ab-card__more dl { margin: 0; }
+  .ab-card__more dl > div { padding: 10px 0; border-top: 1px solid rgba(255, 255, 255, 0.07); }
+  .ab-card__more dt { margin: 0 0 4px; font-weight: 700; font-size: var(--step--2); color: var(--pool); }
+  .ab-card__more dd { margin: 0; max-width: none; }
+  /* The lines come from set:html, so they have no scope of their own */
+  .ab-card__more dd :global(p) { max-width: none; margin: 0 0 6px; }
+  .ab-card__more dd :global(p:last-child) { margin-bottom: 0; }
+  .ab-card__more dd :global(b) { margin-right: 4px; color: #fff; font-variant-numeric: tabular-nums; }
+  .ab-card__more dd :global(strong) { color: #e2e2e8; font-weight: 600; }
+  .ab-card__more dd :global(summary) { display: flex; align-items: center; min-height: 32px; cursor: pointer; font-weight: 600; color: #e2e2e8; }
+  .ab-card__more dd :global(summary::after) { content: '＋'; margin-left: 6px; color: var(--accent); }
+  .ab-card__more dd :global(details[open] > summary::after) { content: '－'; }
+  .ab-card__more dd :global(summary:hover) { color: var(--accent); }
+  @media (pointer: coarse) { .ab-card__more dd :global(summary) { min-height: 44px; } }
   /* Phones: names only, two to a row (after the rules above so these win) */
   @media (max-width: 39.99em) {
     .ab-card__top { min-height: 64px; padding: 12px 30px 12px 14px; justify-content: center; }
@@ -433,13 +546,6 @@ const itemListLd = {
   }
   .ab-facts__grid b { font-family: var(--font-heading); font-size: var(--step-0); font-weight: 800; color: var(--accent); }
   .ab-facts__grid span { font-size: var(--step--1); line-height: 1.45; color: var(--ink); }
-  .ab-mods { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; background: rgba(0, 0, 0, 0.2); }
-  .ab-mods summary { display: flex; align-items: center; min-height: var(--control); padding: 0 var(--sp-4); cursor: pointer; font-weight: 600; color: #e2e2e8; }
-  .ab-mods summary:hover { color: var(--accent); }
-  .ab-mods ul { margin: 0; padding: 0 var(--sp-4) 0 calc(var(--sp-4) * 2); color: var(--ink); font-size: var(--step--1); line-height: 1.55; }
-  .ab-mods li { margin: 0 0 6px; max-width: 75ch; }
-  .ab-mods p { margin: var(--sp-2) var(--sp-4) var(--sp-4); font-size: var(--step--1); color: var(--ink-muted); }
-  .ab-mods a { color: var(--accent); }
 
   /* The details panel: a centered card on wide screens, a sheet from the bottom on phones */
   .ab-sheet { padding: 0; border: 0; background: transparent; color: inherit; max-width: none; max-height: none; width: 100%; height: 100%; }
@@ -468,9 +574,11 @@ const itemListLd = {
   .ab-sheet__body:empty { display: none; }
   .ab-sheet__body .ab-card__more { padding: 0; border: 0; }
   .ab-sheet__body .ab-card__lead { margin-top: 0; font-size: var(--step-0); line-height: 1.5; }
+  .ab-sheet__body .ab-card__more > dl:first-child > div:first-child { padding-top: 0; border-top: 0; }
   @media (min-width: 48em) {
-    .ab-sheet__body dl { display: block; columns: 2; column-gap: var(--sp-6); }
-    .ab-sheet__body dl > div { break-inside: avoid; padding-bottom: var(--sp-4); }
+    .ab-sheet__body dl > div { display: grid; grid-template-columns: 10em minmax(0, 1fr); gap: 0 var(--sp-4); }
+    .ab-sheet__body dd :global(p) { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 0 var(--sp-3); }
+    .ab-sheet__body dd :global(p > span:only-child) { grid-column: 1 / -1; }
   }
   .ab-sheet__ft { display: flex; justify-content: space-between; gap: var(--sp-2); padding: var(--sp-2) var(--sp-3) max(var(--sp-2), env(safe-area-inset-bottom)); border-top: 1px solid rgba(255, 255, 255, 0.07); }
   .ab-sheet__nav {
