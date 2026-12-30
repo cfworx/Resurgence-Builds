@@ -17,13 +17,13 @@ faqs:
   - question: "How do the Daily Modifiers work?"
     answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic with body armor targeted, one modifier lists T1, T1 and T0 body armor, two list T2, T1 and T0, and three list T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. Solo Heroic runs with all three modifiers have paid crafting materials and 7 to 14 level 40 items with one to three T2 among them: GGReborn's December 7 run a T2 assault rifle and a T2 body armor, his December 10 run a T2 body armor, PYM GameCat's Wall Street Woes in 07:15 and Water is Life in 08:04 two T2 body armors each, and PYM GameCat's Take The Castle in 07:10 two T2 body armors and a T2 SMG."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. With all three modifiers on, 15 solo clears also dropped 7 to 13 gold level 40 items each, about nine on average, with one to three T2 pieces and at least one T2 body armor every run."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
     answer: "The lobby recommends 12.3k for Challenging and 15.7k for Heroic, both against level 40 enemies. Those are the game's numbers before modifiers; every modifier you turn on adds 10% to enemy damage and health."
   - question: "Is Heroic locked in the Main Mission Playlist?"
-    answer: "It was locked on GGReborn's screen on December 2, the day after the update, and open on his screen by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
+    answer: "It showed locked for GGReborn on December 2, the day after the update, then open by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
 ---
 
 **The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day. This guide covers how the lobby works, what the modifiers do and what a run actually pays, from the game's own screens.
@@ -62,7 +62,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Her
 
 Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear, which is the next section.
 
-Heroic was locked on GGReborn's screen on December 2, the day after the update, and open by his December 7 video.
+Heroic showed locked on GGReborn's screen on December 2, the day after the update, and was open by December 7.
 
 ## Daily Modifiers
 
@@ -78,7 +78,7 @@ Three modifiers show up each day, and you tick the ones you want. Most are a tra
 | War Tech | Headshots grant x1.2 Weapon Damage on body shots for 5 seconds, up to 5 stacks. | December 10 |
 | Flashbang | Grenades apply Stun for 5 seconds and their Cooldown is reduced by 65%, but they deal -80% Damage. | December 10 |
 | Electronic Grenade | Enemies hit by a Grenade reduce your Signature Ability Cooldown by 10% and Grenade's Cooldown is reduced by 65%, but they deal -80% Damage. | December 3, week of December 6 |
-| Precious Thing | Enemies have -40% Max Health, but you take +25% Incoming Damage. | Week of December 6 |
+| Precious Thing | Enemies have -40% Max Health, but you take +25% Incoming Damage. | Week of December 6; [PYM GameCat's Wall Street Woes lobby](https://youtu.be/KK15JN1Tpd0), December |
 | Twister | Deal x1.5 Blast, Piercing or Shredding Damage. The affected damage type rotates every 10 seconds. | Week of December 6 |
 | Last Stand | Enemies throw a grenade to the Agent when dying. | December 3; [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
 | Improvised Engineer | Every 5 seconds, enemies have a 5% chance of deploying a Cleaner Turret. | [PYM GameCat's Grand Finale run](https://www.youtube.com/watch?v=0wAeaFHJepw&t=1s), December |
@@ -91,7 +91,7 @@ Three modifiers show up each day, and you tick the ones you want. Most are a tra
 | Long Distance Relationship | Deal x1.5 Damage to enemies further than 20 meters, but deal only x0.85% Damage to enemies closer than 20 meters. | [PYM GameCat's Wall Street Woes lobby](https://youtu.be/KK15JN1Tpd0), December |
 | Akimbo | Submachine Guns & Rifles deal x1.5 Weapon Damage, but other weapon types only deal x0.7 Weapon Damage. | [PYM GameCat's Wall Street Woes lobby](https://youtu.be/KK15JN1Tpd0), December |
 
-The dates are the dates of the creator videos that show that modifier in the lobby. Electronic Grenade, Precious Thing and Twister were the day's set in PYM GameCat's Water is Life run, Last Stand, Improvised Engineer and Grand Finale in his Precious Cargo run, and Grand Finale, Restorative Shot and Patience in Sergey Savchenko's lobby. Last Stand was also the third on December 3, beside Headache and Electronic Grenade. Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
+Ubisoft's Winter Showcase showed three from a pre-release build (Blinding Grenade, Seth Guecko and On the Move); the live game's Weakening Blast and Nomad read like their final versions.
 
 **On top of each modifier's own rule, every one you select makes enemies tougher.** The lobby spells it out:
 
@@ -131,30 +131,41 @@ So each modifier you add costs another +10% enemy damage and health and buys a b
 
 Tap the Targeted Loot slot and pick one **weapon class** or one **gear piece**. The card says what you get: "When looting, the chance of obtaining a Light Machine Gun is increased." Ubisoft calls it "our first introduction of targeted loot for equipment", and says quality and quantity go up with difficulty and the number of modifiers.
 
-It works the way it reads. GGReborn ran Heroic with **body armor** targeted on December 7, the Key Rewards row showed three body armor pieces (T2, T2 and T1), and three of the seven items on his end screen were body armor. On December 10 the same setup gave him three body armors out of seven again.
+It holds up in runs. When GGReborn ran Heroic on December 7 with **body armor** targeted, Key Rewards showed three body armor pieces (T2, T2 and T1), and three of the seven end-screen drops were body armor. The same setup dropped three out of seven again on December 10.
 
 ## What a Heroic run pays
 
+Expect about nine gold level 40 items, two of them T2, from a solo Heroic clear with all three modifiers. Across 15 recorded runs, hauls ranged from 7 to 13 gold items.
+
+Don't count on the two T2 pieces listed under Key Rewards. Out of those 15 runs, six gave one T2, three gave two and six gave three. Every lobby on video had body armor targeted, and every clear dropped at least one T2 body armor.
+
+Since the mission is random, the draw changes your clear time far more than your loot:
+
+| Mission and solo time | Gold level 40 items |
+|---|---|
+| Chinatown Rescue, [04:27](https://youtu.be/5vExtgSM2fw?t=270) to [09:54](https://www.youtube.com/watch?v=27seef0kHoc&t=616s) | 7 to 11, one or two T2 |
+| A New Enemy, [04:33](https://youtu.be/UUnQvCAdz2c?t=285) | 7, three T2 |
+| Liberty and Justice for All, [04:46](https://youtu.be/asMNiiZi2uo?t=304) | 7, three T2 |
+| Wall Street Woes, [06:33](https://youtu.be/KK15JN1Tpd0?t=415) and [07:15](https://www.youtube.com/watch?v=2HOWV2mhxQQ&t=457s) | 11 with three T2, 13 with two |
+| Take The Castle, [07:10](https://youtu.be/Z_zpKblQ4Mk?t=442) | 9, three T2 |
+| On The Radio, [07:33](https://youtu.be/gr1YRMvvUlI?t=460) | 9, one T2 |
+| Water is Life, [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) to [09:22](https://youtu.be/grVwRx3jIN8?t=570) | 7 to 11, one to three T2 |
+| Precious Cargo, [11:24](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) | 11, one T2 |
+
+Plan on slower clears unless you're way past the 15.7k recommended Power Score. Thirteen runs are [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#clear-times) (28.8k in the lobby), and the [06:53](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s) and 09:54 Chinatown Rescue clears are [GGReborn's Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
+
 ![The Mission Completed screen in The Division Resurgence after Chinatown Rescue on Heroic in 09:54: 250 Pass XP, a level 40 T2 assault rifle, a T2 body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads, crafting materials, +6800 Specialization XP and +58739 XP](/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown.webp "Chinatown Rescue on Heroic with three modifiers, solo, in 09:54.")
 
-GGReborn's December 7 run is a clear example: **Chinatown Rescue, Heroic, all three modifiers, solo, 09:54.** The end screen paid:
+GGReborn's December 7 Chinatown Rescue clear (09:54) broke down like this:
 
 - **250 Pass XP**
 - **7 level 40 High-End (gold) items:** a **T2** assault rifle, a **T2** body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads
 - **Crafting materials:** fabric in three rarities and metal components
 - **+6,800 Specialization XP** and **+58,739 XP** (the card listed 57,369)
 
-More solo Heroic runs with all three modifiers, all with body armor targeted:
+Gold mods can drop on top: On The Radio (07:33) and Take The Castle (07:10) each gave a gold skill mod and two gold weapon mods.
 
-| Run | Mission | Time | Level 40 items |
-|---|---|---|---|
-| GGReborn, December 7 (Demolitionist) | Chinatown Rescue | 09:54 | 7: a T2 assault rifle, a T2 body armor and five T1 pieces |
-| GGReborn, December 10 ([Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/)) | Chinatown Rescue | 06:53 | 7: a T2 body armor, five T1 pieces (two body armors, an assault rifle, a mask, a backpack) and a T0 backpack |
-| PYM GameCat, December 10 (Tactical Pharma) | Wall Street Woes | 07:15 | 14: two T2 body armors (one with the Jackpot emblem), eleven T1 pieces (among them an LMG, an SMG, a shotgun, a holster, a mask, knee pads and a body armor) and a T0 rifle, plus a gold skill mod |
-| PYM GameCat, week of December 6 (Tactical Pharma) | Water is Life | 08:04 | 10: two T2 body armors (one with the Jackpot emblem), seven T1 pieces (three body armors, a shotgun, an assault rifle, knee pads and a backpack) and a T0 backpack, plus a gold skill mod and a gold weapon mod |
-| [PYM GameCat, December](https://www.youtube.com/watch?v=0wAeaFHJepw&t=699s) (Tactical Pharma) | Precious Cargo | 11:24 | 11: a T2 body armor, eight T1 pieces (two body armors, gloves, knee pads with the Jackpot emblem and four guns) and two T0 pieces (a holster and a mask) |
-
-At level 40 each of the five added 58,389 to 58,829 toward a Field Proficiency Cache, and every one of them turned up at least one T2 body armor with body armor targeted. [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#clear-times) took home three T2 items each from [Take The Castle in 07:10](https://youtu.be/Z_zpKblQ4Mk?t=442), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304) and [Water is Life in 09:22](https://youtu.be/grVwRx3jIN8?t=570). These runs aren't a drop table, so treat them as what good runs look like, not what every run gives.
+At level 40, every run also added 58,319 to 58,829 Field Proficiency, so just over three clears fill a [Field Proficiency Cache](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially).
 
 ## Daily rewards: two chests
 
@@ -168,7 +179,7 @@ The lobby shows two **Daily Rewards** chests, marked "1 time(s)" and "2 time(s)"
 
 Ubisoft's patch notes add what the cache can hold: Weapon Enhancement Kits, Weapon, Gear and Exotic Weapon **Tactical Augmentation Modules**, and Weapon, Gear and Exotic Recalibration Booklets and Manuals. In TikTokAndy's December 3 video both chests read Claimed after two runs.
 
-Encrypted Data is the part worth planning around. The game calls it a "special currency used to purchase items in the Decryption Store", and in TikTokAndy's video that store's Tactical Augmentation Module tab sold an Exotic Weapon TAM Selection Cache for 1,200 and Weapon and Gear modules for 900 and 1,200. Two chests a day is 50 Encrypted Data, or 350 a week, which is his math rather than a number the game shows. Every other way to earn it and what to save it for are in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/). What the modules do is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
+Encrypted Data is the part worth planning around. The game calls it a "special currency used to purchase items in the Decryption Store", and in TikTokAndy's video that store's Tactical Augmentation Module tab sold an Exotic Weapon TAM Selection Cache for 1,200 and Weapon and Gear modules for 900 and 1,200. Two chests a day is 50 Encrypted Data, or 350 a week, which is TikTokAndy's math rather than a number the game shows. Every other way to earn it and what to save it for are in our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/). What the modules do is in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
 
 ## How to run it
 
@@ -177,7 +188,7 @@ Encrypted Data is the part worth planning around. The game calls it a "special c
 3. **Read the day's modifiers before ticking all three.** Each one is +10% enemy damage and health whatever its own rule says, so only take the ones your build can use. A headshot build wants Headache; a skill build may not want Calculated.
 4. **Pick the highest difficulty you clear comfortably.** The lobby shows the Recommended Power Score next to yours.
 5. **Weekly quests count.** A Playlist run ticked up the "Complete Mission Replay on any difficulty" weekly quest in GGReborn's video.
-6. **Open the crate on the way out.** Sergey Savchenko says that in a Playlist run the crate at the end of the mission holds the gear you targeted, body armor if you picked body armor. In his plain Heroic replay of Ambushed the same crate, past the elevator, held 100 Basic Credits and two crafting materials.
+6. **Open the crate on the way out.** Sergey Savchenko says that in a Playlist run the crate at the end of the mission holds the gear you targeted, body armor if you picked body armor. In a plain Heroic replay of Ambushed the same crate, past the elevator, held 100 Basic Credits and two crafting materials.
 
 For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/winter-blossom-update/); for where else T1 and T2 gear comes from, the [gear farming guide](/guides/division-resurgence-gear-farming-guide/); and for the rest of the level 40 routine, our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
@@ -187,10 +198,10 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=540s) (the Activities Playlist card at 4:03, the Normal difficulty card at 9:00, the Heroic lobby at 9:03)
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc) (the Heroic lobby with three modifiers at 0:02, the end screen at 10:16)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
-- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)
+- [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:37)
 - [PYM GameCat: Water is Life, Heroic Solo, 3 Modifiers, Tactical Pharma (YouTube, week of December 6, 2026)](https://www.youtube.com/watch?v=q-ja7rFZyVo) (the lobby with Electronic Grenade, Precious Thing and Twister at 0:00, the end screen at 8:14)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (the lobby with Last Stand, Improvised Engineer and Grand Finale at 0:01, Precious Cargo's end screen at 11:37)
-- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Take The Castle](https://youtu.be/Z_zpKblQ4Mk) (the end screen at 7:22), [Liberty and Justice for All](https://youtu.be/asMNiiZi2uo) (at 5:04), [Water is Life](https://youtu.be/grVwRx3jIN8) (at 9:30) and [On The Radio](https://youtu.be/IC3jkyO9uJM) (at 8:10)
+- PYM GameCat, Heroic Solo (3 Modifiers) runs, end screens (YouTube, December 2026): Chinatown Rescue in [04:27](https://youtu.be/5vExtgSM2fw) (at 4:30) and [04:44](https://youtu.be/eC63Skzyi-0) (at 4:59), [A New Enemy](https://youtu.be/UUnQvCAdz2c) (at 4:45), [Liberty and Justice for All](https://youtu.be/asMNiiZi2uo) (at 5:04), [Wall Street Woes](https://youtu.be/KK15JN1Tpd0) (at 6:55), [Take The Castle](https://youtu.be/Z_zpKblQ4Mk) (at 7:22), [On The Radio](https://youtu.be/gr1YRMvvUlI) (at 7:40), Water is Life in [08:14](https://youtu.be/HVpqcwlk72Y) (at 8:25), [08:41](https://youtu.be/RjUFnYG0fag) (at 8:51) and [09:22](https://youtu.be/grVwRx3jIN8) (at 9:30)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=192s) (the Activities Playlist at 3:12, the Heroic lobby with Grand Finale, Restorative Shot and Patience and one, two and three modifiers ticked at 3:18 to 3:28, Targeted Loot at 3:54, Ambushed's Heroic replay card at 15:30, the crate at 1:02:20)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
 - [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://youtu.be/7ypRPR8uOeE?t=540) (Heroic lobby with `407-Proxy-Authentifizierung erforderlich` at 9:00)

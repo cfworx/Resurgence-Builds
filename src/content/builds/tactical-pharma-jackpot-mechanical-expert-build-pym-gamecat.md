@@ -23,7 +23,7 @@ faqs:
   - question: "How does it reach 91% Skill Critical Chance?"
     answer: "Six of the nine gold skill mods add 33.88%, the rolls on six gear pieces 32.02%, three pieces of Jackpot 10.8% and three gear mods 9.36%. That's 86.06%, and the last 5% is what a sheet starts with. No single piece carries it, which is good news if your holster is still from Season 1."
   - question: "What do Multitasking II and Deep Focus II do?"
-    answer: "Multitasking II, on his Lady Death: dealing damage to 3 enemies within 5 seconds grants +42% Skill Critical Damage for 12 seconds, with an 8 second cooldown (rank I gives +30%). Deep Focus II, on his Chatzatz Chest: +40% Skill Duration and -10% Skill Radius (rank I gives +28%, same penalty)."
+    answer: "Multitasking II on Lady Death gives you +42% Skill Critical Damage for 12 seconds whenever you damage 3 enemies within 5 seconds, on an 8 second cooldown (rank I gives +30%). Deep Focus II on the Chatzatz Chest adds +40% Skill Duration at the cost of -10% Skill Radius, while rank I gives +28% with the same penalty."
   - question: "How does it compare with GGReborn's Tactical Pharma?"
     answer: "Both wear four pieces of Jackpot and run Hereafter Resilience and Enhanced Formula. GGReborn adds two pieces of Fire Cycle, Brains Over Brawn and Chemical Recharge on the trap, at around 69% Skill Crit Chance. PYM GameCat adds two pieces of Mechanical Expert (+9.6% Skill Duration), Tactical Layering and Fly Trap, at 91.06%. Pick by the two spare set pieces in your stash."
 videoId: "-yH8RNiWBKQ"
@@ -122,7 +122,7 @@ loadout:
 
 Build by **PYM GameCat**, from two videos without commentary. The first has an MPX next to Lady Death. The later [full build guide](https://youtu.be/CdNpjzdaO3U) keeps the same six gear pieces, puts a Vector 45 ACP in the MPX's place and opens the gear mods, skill mods and weapon mods.
 
-## His Numbers
+## The Numbers
 
 The sheet [follows the gun in hand](/guides/division-resurgence-stats-explained/#the-attributes-screen). The MPX column is from the first video, the other two from the full build guide.
 
@@ -166,7 +166,7 @@ The skill mods bring more Skill Critical Chance than the rolls on the six gear p
 
 Skill Duration adds up the same way: 5.75% on the chest, 7.04% on the gloves, 9.6% from Mechanical Expert and 6.62% on a trap mod make 29.01%. Deep Focus II (+40%) and Brainstorm (+15%) come on top of that, because gear talents don't show on the Attributes screen.
 
-## His Gear Piece by Piece
+## The Gear Piece by Piece
 
 All six pieces are level 50, every one T2 except the T1 backpack.
 
@@ -174,13 +174,13 @@ All six pieces are level 50, every one T2 except the T1 backpack.
 |---|---|---|---|---|
 | Mask | Javelina Mask | Mechanical Expert | Skill Crit Damage +9.95%, Skill Crit Chance +5.78% | |
 | Body Armor | Chatzatz Chest | Jackpot | Skill Crit Chance +5.77%, Skill Duration +5.75% | Deep Focus II |
-| Backpack | "Horo" CarryBack (T1) | Mechanical Expert | Skill Crit Chance +4.68%, Skill Crit Damage +9.53% | Brainstorm |
-| Gloves | "Kote" Hand Guards | Jackpot | Skill Duration +7.04%, Skill Crit Chance +5.9% | |
+| Backpack | “Horo” CarryBack (T1) | Mechanical Expert | Skill Crit Chance +4.68%, Skill Crit Damage +9.53% | Brainstorm |
+| Gloves | “Kote” Hand Guards | Jackpot | Skill Duration +7.04%, Skill Crit Chance +5.9% | |
 | Holster | Jags Sidearm Mount | Jackpot | Skill Crit Chance +4.67%, Skill Crit Damage +9.76% | |
 | Knee Pads | Urban Warfare Kneepads | Jackpot | Skill Crit Chance +5.22%, Skill Crit Damage +9.64% | |
 
 - **Jackpot (4/4):** (2) Skill Radius +12.0%, (3) Skill Critical Chance +10.8%, (4) Skill Critical Damage +24.0%.
-- **Mechanical Expert (2/4):** (2) Skill Duration +9.6%. He stops at two pieces, so the -9.0% Skill Cooldown Recovery and +24.0% Signature Ability Charge Efficiency bonuses stay grey.
+- **Mechanical Expert (2/4):** (2) Skill Duration +9.6%. The build stops at two pieces, so the -9.0% Skill Cooldown Recovery and +24.0% Signature Ability Charge Efficiency bonuses stay grey.
 - **Deep Focus II:** "Grants +40% Skill Duration but also inflicts -10% Skill Radius." Jackpot's +12% Radius more than covers the penalty.
 - **Brainstorm:** +15% Skill Duration, and another +15% within 20 meters of an ally.
 - **Two Chatzatz Chests:** two Water is Life runs ([December 7](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) and [Heroic](https://youtu.be/grVwRx3jIN8?t=210)) start with a second one that rolls Headshot Damage and Skill Critical Damage. Both times the Skill Critical Chance and Skill Duration one goes back on.
@@ -202,7 +202,7 @@ Twelve gold Engineering modules at level 20, +65 Engineering each.
 
 Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so your second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. Weaknesses rotate, too: Water is Life showed Shredding on [one Heroic run](https://youtu.be/RjUFnYG0fag?t=14) and both Blast and Shredding on [another](https://youtu.be/HVpqcwlk72Y?t=50), while [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18) listed Blast for Ken Ito.
 
-The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later. He did it twice in solo Legendary Precious Cargo, switching the Vector to the MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616) and Lady Death to the Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
+You can make that swap mid-fight, too. In Legendary On The Radio, Tony "Spark Plug" Barr's second armor layer wasn't budging under Blast fire until [a Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the bar started dropping four seconds later. PYM GameCat swapped twice in solo Legendary Precious Cargo: Vector to MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616), then Lady Death to Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
 
 **Lady Death** (exotic, level 50 T2, Blast Damage 1.25k, 900 RPM, 32 rounds): Weapon Critical Hit Damage +16.61%, Skill Shredding Damage +7.66%.
 - Breathe Free: moving builds stacks (4 a second, 8 sprinting, up to 40); deploying a skill consumes 10 and grants +15% Skill Damage.
@@ -217,9 +217,9 @@ The swap also works in the middle of a fight. In Legendary On The Radio, the sec
 | Death's Head (magazine) | Reload Speed +24.0% | Skill Critical Damage +8.58%, Weapon Damage +4.29%, Engineering +72 |
 | Lady Death Barrel (barrel) | Optimal Range +18.0% | Skill Critical Damage +8.58%, Headshot Damage +10.30%, Engineering +72 |
 
-**MPX** (level 50 T2, Shredding Damage 1.62k in his build guide, 1.39k in late December after Winter Blossom, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
+**MPX** (level 50 T2, Shredding Damage 1.62k in the build guide, 1.39k in late December after Winter Blossom, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
 
-**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k in his build guide, 1.02k in late December after Winter Blossom, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
+**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k in the build guide, 1.02k in late December after Winter Blossom, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
 - Torrential Downpour II: 10 hits within 5 seconds grant +31.50% Engineering for 12 seconds. At 1200 RPM that's half a second of fire.
 - Rapid Charge II: 5 hits in 3 seconds grant 70 Signature Ability Charge.
 - Four gold mods (Muzzle Brake, Small Laser Pointer, Reflex Sight, SMG Quick Release Magazine), each with +7.80% Skill Critical Damage and +65 Engineering.
@@ -248,29 +248,46 @@ All nine are gold with five upgrades.
 
 ## Clear Times
 
-Solo unless noted. The Heroic runs are three-modifier runs of the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/): enemies deal 30% more damage and have 30% more health.
+Solo unless noted.
 
-| Mission | Difficulty | Time |
-|---|---|---|
-| Precious Cargo (Elite Mission Challenge) | Legendary, No Respawn | [17:29](https://youtu.be/9BTq0ACwC3k?t=1065) |
-| On The Radio (Elite Mission Challenge) | Legendary, No Respawn | [12:19](https://youtu.be/SXRubXSBnMU?t=748) |
-| Take The Castle | Legendary, No Respawn | [about 13 minutes](https://youtu.be/nKWuakKwGZ4?t=10) |
-| Water is Life (two players) | Legendary | [11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) |
-| Precious Cargo | Heroic | [11:24](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) |
-| Water is Life | Heroic | [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) |
-| On The Radio | Heroic | [07:33](https://youtu.be/gr1YRMvvUlI?t=460) |
-| Take The Castle | Heroic | [07:05](https://youtu.be/3TJUxhiu9fU?t=430) |
-| Wall Street Woes | Heroic | [06:33](https://youtu.be/SPUKUTVeM_E?t=410) |
-| Liberty and Justice for All | Heroic | [04:46](https://youtu.be/asMNiiZi2uo?t=304) |
-| Chinatown Rescue | Heroic | [04:27](https://youtu.be/5vExtgSM2fw?t=270) |
-| Stone Cold ([Weekly Bounty](/guides/division-resurgence-weekly-bounties-guide/), Main Target) | Hard | [03:56](https://youtu.be/cHTASbWjmZE?t=435) |
-| Ziegler (Weekly Bounty, Main Target) | Hard | [02:07](https://youtu.be/Evg-AoCVdNs?t=340) |
-| Teardown (Weekly Bounty, Main Target) | Hard | [01:48](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=247s) |
-| Trey (Weekly Bounty) | Normal | [01:45](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=115s) |
-| Fredrick "Gearhead" Montano (Weekly Bounty) | Normal | [02:25](https://www.youtube.com/watch?v=2x8dTe9CeMw&t=162s) |
-| Arturo "Juggernaut" Paredes (Weekly Bounty) | Normal | [02:37](https://youtu.be/cHTASbWjmZE?t=170) |
+### Legendary
 
-PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby recommends 19.2k.
+| Mission | Time |
+|---|---|
+| Precious Cargo (Elite Mission Challenge, No Respawn) | [17:29](https://youtu.be/9BTq0ACwC3k?t=1065) |
+| Take The Castle (No Respawn) | [about 13 minutes](https://youtu.be/nKWuakKwGZ4?t=10) |
+| On The Radio (Elite Mission Challenge, No Respawn) | [12:19](https://youtu.be/SXRubXSBnMU?t=748) |
+| Water is Life (two players) | [11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) |
+
+PYM GameCat went into On The Radio at 28.8k Power Score against a 19.2k recommendation.
+
+### Heroic, Three Modifiers
+
+These are [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) clears with all three modifiers on, pushing enemy damage and health up 30%. Runs at this setting average [about nine gold level 40 items, two of them T2](/guides/division-resurgence-main-mission-playlist-guide/#what-a-heroic-run-pays).
+
+| Mission | Time |
+|---|---|
+| Precious Cargo | [11:24](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) |
+| Water is Life | [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) |
+| On The Radio | [07:33](https://youtu.be/gr1YRMvvUlI?t=460) |
+| Take The Castle | [07:05](https://youtu.be/3TJUxhiu9fU?t=430) |
+| Wall Street Woes | [06:33](https://youtu.be/KK15JN1Tpd0?t=415) |
+| Liberty and Justice for All | [04:46](https://youtu.be/asMNiiZi2uo?t=304) |
+| A New Enemy | [04:33](https://youtu.be/UUnQvCAdz2c?t=285) |
+| Chinatown Rescue | [04:15](https://youtu.be/n7Ep9XVqhRc?t=284) |
+
+PYM GameCat also ran the solo Speedrun Challenge on Liberty and Justice for All (Challenging) in [02:43](https://youtu.be/_WvYeSqqxhk?t=170), good for rank 16 at the time.
+
+### Weekly Bounties
+
+| [Bounty](/guides/division-resurgence-weekly-bounties-guide/) | Time |
+|---|---|
+| Stone Cold (Main Target, Hard) | [03:56](https://youtu.be/cHTASbWjmZE?t=435) |
+| Ziegler (Main Target, Hard) | [02:07](https://youtu.be/Evg-AoCVdNs?t=340) |
+| Teardown (Main Target, Hard) | [01:48](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=247s) |
+| Arturo “Juggernaut” Paredes (Normal) | [02:28](https://youtu.be/cDaHGQEZBbk?t=160) |
+| Fredrick “Gearhead” Montano (Normal) | [02:25](https://www.youtube.com/watch?v=2x8dTe9CeMw&t=162s) |
+| Trey (Normal) | [01:45](https://www.youtube.com/watch?v=3RXfI8D2F9I&t=115s) |
 
 ## Swaps
 
@@ -289,7 +306,8 @@ PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby r
 - [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) (the loadout and the chest swap at 0:30 to 0:36, the end screen at 11:12)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (Precious Cargo cleared in 11:24 at 11:37)
-- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Water is Life in 08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s), [in 08:41](https://youtu.be/RjUFnYG0fag) (the mission card at 0:14, the MPX at 8:30) and [in 09:22](https://youtu.be/grVwRx3jIN8) (the chest swap at 3:30), [On The Radio in 07:33](https://youtu.be/gr1YRMvvUlI?t=460) and [in 08:03](https://youtu.be/IC3jkyO9uJM?t=490), [Take The Castle in 07:05](https://youtu.be/3TJUxhiu9fU?t=430) and [in 07:10](https://youtu.be/Z_zpKblQ4Mk) (the mission card at 0:18), [Wall Street Woes in 06:33](https://youtu.be/SPUKUTVeM_E?t=410), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304), [Chinatown Rescue in 04:27](https://youtu.be/5vExtgSM2fw?t=270)
-- PYM GameCat's Weekly Bounties: [Trey and Teardown](https://www.youtube.com/watch?v=3RXfI8D2F9I), [Paredes and Ziegler](https://youtu.be/Evg-AoCVdNs), [Juggernaut and Stone Cold](https://youtu.be/cHTASbWjmZE) and [Gearhead](https://www.youtube.com/watch?v=2x8dTe9CeMw)
+- PYM GameCat, Heroic Solo (3 Modifiers) runs (YouTube): [Water is Life in 08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s), [in 08:41](https://youtu.be/RjUFnYG0fag) (the mission card at 0:14, the MPX at 8:30) and [in 09:22](https://youtu.be/grVwRx3jIN8) (the chest swap at 3:30), [On The Radio in 07:33](https://youtu.be/gr1YRMvvUlI?t=460) and [in 08:03](https://youtu.be/IC3jkyO9uJM?t=490), [Take The Castle in 07:05](https://youtu.be/3TJUxhiu9fU?t=430) and [in 07:10](https://youtu.be/Z_zpKblQ4Mk) (the mission card at 0:18), [Wall Street Woes in 06:33](https://youtu.be/KK15JN1Tpd0?t=415), [Liberty and Justice for All in 04:46](https://youtu.be/asMNiiZi2uo?t=304), [A New Enemy in 04:33](https://youtu.be/UUnQvCAdz2c?t=285), [Chinatown Rescue in 04:15](https://youtu.be/n7Ep9XVqhRc?t=284)
+- PYM GameCat's Weekly Bounties: [Trey and Teardown](https://www.youtube.com/watch?v=3RXfI8D2F9I), [Paredes and Ziegler](https://youtu.be/Evg-AoCVdNs), [Juggernaut and Stone Cold](https://youtu.be/cHTASbWjmZE), [Juggernaut in 02:28](https://youtu.be/cDaHGQEZBbk) and [Gearhead](https://www.youtube.com/watch?v=2x8dTe9CeMw)
+- [PYM GameCat: Liberty and Justice for All, Speedrun Challenge (Solo), Tactical Pharma (YouTube)](https://youtu.be/_WvYeSqqxhk) (the replay card on Challenging at 0:00, 02:43 and Ranking 16 at [2:50](https://youtu.be/_WvYeSqqxhk?t=170))
 - The two other sheets under Where the Crit Comes From: [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1719s) (Attributes at 28:39) and [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (Attributes at 5:59)
 - Our [gear set database](/database/gear-set-effects/) for the set bonuses, the [OS Protocols database](/database/os-protocols/) for Tactical Layering, the [skill mod combos database](/database/skill-mod-combos/) for the lowest-tier values and the [weapons database](/database/weapons/) for the talent pools of the SMGs.
