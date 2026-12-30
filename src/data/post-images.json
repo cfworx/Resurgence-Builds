@@ -589,6 +589,46 @@
   "small": "/images/builds/division-resurgence-tactical-pharma-build-pym-gamecat-loadout-480.webp",
   "thumb": "/images/builds/division-resurgence-tactical-pharma-build-pym-gamecat-loadout-thumb.webp"
  },
+ "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-1200.webp": {
+  "width": 1200,
+  "height": 637,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-480.webp"
+   ],
+   [
+    800,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-800.webp"
+   ],
+   [
+    1200,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-1200.webp"
+   ],
+   [
+    1574,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-1574.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-480.webp",
+  "thumb": "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-season-2-attributes-thumb.webp"
+ },
+ "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout-712.webp": {
+  "width": 712,
+  "height": 702,
+  "srcset": [
+   [
+    480,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout-480.webp"
+   ],
+   [
+    712,
+    "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout-712.webp"
+   ]
+  ],
+  "small": "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout-480.webp",
+  "thumb": "/images/builds/division-resurgence-tactical-pharma-build-roguemadras-tactical-layering-loadout-thumb.webp"
+ },
  "/images/builds/division-resurgence-tactical-pharma-season-2-build-ggreborn-loadout-1200.webp": {
   "width": 1200,
   "height": 567,
