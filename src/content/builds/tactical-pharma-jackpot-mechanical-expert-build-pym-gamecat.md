@@ -23,7 +23,7 @@ faqs:
   - question: "How does it reach 91% Skill Critical Chance?"
     answer: "Six of the nine gold skill mods add 33.88%, the rolls on six gear pieces 32.02%, three pieces of Jackpot 10.8% and three gear mods 9.36%. That's 86.06%, and the last 5% is what a sheet starts with. No single piece carries it, which is good news if your holster is still from Season 1."
   - question: "What do Multitasking II and Deep Focus II do?"
-    answer: "Multitasking II, on Lady Death: dealing damage to 3 enemies within 5 seconds grants +42% Skill Critical Damage for 12 seconds, with an 8 second cooldown (rank I gives +30%). Deep Focus II, on the Chatzatz Chest: +40% Skill Duration and -10% Skill Radius (rank I gives +28%, same penalty)."
+    answer: "Multitasking II on Lady Death gives you +42% Skill Critical Damage for 12 seconds whenever you damage 3 enemies within 5 seconds, on an 8 second cooldown (rank I gives +30%). Deep Focus II on the Chatzatz Chest adds +40% Skill Duration at the cost of -10% Skill Radius, while rank I gives +28% with the same penalty."
   - question: "How does it compare with GGReborn's Tactical Pharma?"
     answer: "Both wear four pieces of Jackpot and run Hereafter Resilience and Enhanced Formula. GGReborn adds two pieces of Fire Cycle, Brains Over Brawn and Chemical Recharge on the trap, at around 69% Skill Crit Chance. PYM GameCat adds two pieces of Mechanical Expert (+9.6% Skill Duration), Tactical Layering and Fly Trap, at 91.06%. Pick by the two spare set pieces in your stash."
 videoId: "-yH8RNiWBKQ"
@@ -202,7 +202,7 @@ Twelve gold Engineering modules at level 20, +65 Engineering each.
 
 Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so your second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. Weaknesses rotate, too: Water is Life showed Shredding on [one Heroic run](https://youtu.be/RjUFnYG0fag?t=14) and both Blast and Shredding on [another](https://youtu.be/HVpqcwlk72Y?t=50), while [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18) listed Blast for Ken Ito.
 
-The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later. PYM GameCat swapped twice in solo Legendary Precious Cargo: the Vector to the MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616) and Lady Death to the Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
+You can make that swap mid-fight, too. In Legendary On The Radio, Tony "Spark Plug" Barr's second armor layer wasn't budging under Blast fire until [a Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the bar started dropping four seconds later. PYM GameCat swapped twice in solo Legendary Precious Cargo: Vector to MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616), then Lady Death to Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
 
 **Lady Death** (exotic, level 50 T2, Blast Damage 1.25k, 900 RPM, 32 rounds): Weapon Critical Hit Damage +16.61%, Skill Shredding Damage +7.66%.
 - Breathe Free: moving builds stacks (4 a second, 8 sprinting, up to 40); deploying a skill consumes 10 and grants +15% Skill Damage.
@@ -259,11 +259,11 @@ Solo unless noted.
 | On The Radio (Elite Mission Challenge, No Respawn) | [12:19](https://youtu.be/SXRubXSBnMU?t=748) |
 | Water is Life (two players) | [11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) |
 
-PYM GameCat went into On The Radio with 28.8k Power Score. The lobby recommends 19.2k.
+PYM GameCat went into On The Radio at 28.8k Power Score against a 19.2k recommendation.
 
 ### Heroic, Three Modifiers
 
-These are [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) runs with all three modifiers on: enemies deal 30% more damage and have 30% more health. Runs like these pay [about nine gold level 40 items, two of them T2](/guides/division-resurgence-main-mission-playlist-guide/#what-a-heroic-run-pays).
+These are [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) clears with all three modifiers on, pushing enemy damage and health up 30%. Runs at this setting average [about nine gold level 40 items, two of them T2](/guides/division-resurgence-main-mission-playlist-guide/#what-a-heroic-run-pays).
 
 | Mission | Time |
 |---|---|
@@ -276,7 +276,7 @@ These are [Main Mission Playlist](/guides/division-resurgence-main-mission-playl
 | A New Enemy | [04:33](https://youtu.be/UUnQvCAdz2c?t=285) |
 | Chinatown Rescue | [04:15](https://youtu.be/n7Ep9XVqhRc?t=284) |
 
-In a solo Speedrun Challenge, Liberty and Justice for All on Challenging took PYM GameCat [02:43](https://youtu.be/_WvYeSqqxhk?t=170), rank 16 at the time.
+PYM GameCat also ran the solo Speedrun Challenge on Liberty and Justice for All (Challenging) in [02:43](https://youtu.be/_WvYeSqqxhk?t=170), good for rank 16 at the time.
 
 ### Weekly Bounties
 

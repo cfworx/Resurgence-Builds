@@ -17,13 +17,13 @@ faqs:
   - question: "How do the Daily Modifiers work?"
     answer: "The lobby shows three modifiers that change each day, and you choose how many to turn on. Each one changes a rule, like Headache (+50% Headshot Damage, but enemies get +25% Damage Reduction). The game also makes enemies tougher for each one you select: +10% damage and +10% Max Health with one, +20% with two and +30% with all three. More modifiers also improve the Key Rewards: on Heroic with body armor targeted, one modifier lists T1, T1 and T0 body armor, two list T2, T1 and T0, and three list T2, T2 and T1."
   - question: "What does a Heroic Main Mission Playlist run pay?"
-    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. On top of that, 15 solo Heroic clears with all three modifiers paid 7 to 13 gold level 40 items each, about nine on average. One to three of them were T2, and every run had at least one T2 body armor."
+    answer: "The Heroic card lists 57,369 XP, 6,800 SXP, 250 Pass XP and 8,000 credits. With all three modifiers on, 15 solo clears also dropped 7 to 13 gold level 40 items each, about nine on average, with one to three T2 pieces and at least one T2 body armor every run."
   - question: "How many daily rewards does the Main Mission Playlist give?"
     answer: "Two a day. The lobby shows two Daily Rewards chests, and the game's panel says one Playlist session grants 25 Encrypted Data, 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. After two runs both chests show Claimed."
   - question: "What power score do you need for the Main Mission Playlist?"
     answer: "The lobby recommends 12.3k for Challenging and 15.7k for Heroic, both against level 40 enemies. Those are the game's numbers before modifiers; every modifier you turn on adds 10% to enemy damage and health."
   - question: "Is Heroic locked in the Main Mission Playlist?"
-    answer: "It was locked on GGReborn's screen on December 2, the day after the update, and open there by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
+    answer: "It showed locked for GGReborn on December 2, the day after the update, then open by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
 ---
 
 **The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day. This guide covers how the lobby works, what the modifiers do and what a run actually pays, from the game's own screens.
@@ -62,7 +62,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Her
 
 Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear, which is the next section.
 
-Heroic was locked on GGReborn's screen on December 2, the day after the update, and open by GGReborn's December 7 video.
+Heroic showed locked on GGReborn's screen on December 2, the day after the update, and was open by December 7.
 
 ## Daily Modifiers
 
@@ -131,15 +131,15 @@ So each modifier you add costs another +10% enemy damage and health and buys a b
 
 Tap the Targeted Loot slot and pick one **weapon class** or one **gear piece**. The card says what you get: "When looting, the chance of obtaining a Light Machine Gun is increased." Ubisoft calls it "our first introduction of targeted loot for equipment", and says quality and quantity go up with difficulty and the number of modifiers.
 
-It works the way it reads. GGReborn ran Heroic with **body armor** targeted on December 7, the Key Rewards row showed three body armor pieces (T2, T2 and T1), and three of the seven items on the end screen were body armor. On December 10 the same setup paid three body armors out of seven again.
+It holds up in runs. When GGReborn ran Heroic on December 7 with **body armor** targeted, Key Rewards showed three body armor pieces (T2, T2 and T1), and three of the seven end-screen drops were body armor. The same setup dropped three out of seven again on December 10.
 
 ## What a Heroic run pays
 
-**About nine gold level 40 items, two of them T2.** That's the average of 15 solo Heroic clears with all three modifiers on. The smallest haul was 7 gold items, the biggest 13.
+Expect about nine gold level 40 items, two of them T2, from a solo Heroic clear with all three modifiers. Across 15 recorded runs, hauls ranged from 7 to 13 gold items.
 
-The lobby lists two T2 pieces under Key Rewards, but don't count on two. Six of the 15 runs ended with one, three with two and six with three. Body armor was the Targeted Loot in every lobby these videos show, and every run paid at least one T2 body armor.
+Don't count on the two T2 pieces listed under Key Rewards. Out of those 15 runs, six gave one T2, three gave two and six gave three. Every lobby on video had body armor targeted, and every clear dropped at least one T2 body armor.
 
-The game picks the mission, and that draw decides your time more than your loot:
+Since the mission is random, the draw changes your clear time far more than your loot:
 
 | Mission and solo time | Gold level 40 items |
 |---|---|
@@ -152,20 +152,20 @@ The game picks the mission, and that draw decides your time more than your loot:
 | Water is Life, [08:04](https://www.youtube.com/watch?v=q-ja7rFZyVo&t=494s) to [09:22](https://youtu.be/grVwRx3jIN8?t=570) | 7 to 11, one to three T2 |
 | Precious Cargo, [11:24](https://www.youtube.com/watch?v=0wAeaFHJepw&t=697s) | 11, one T2 |
 
-Expect yours to take longer. Thirteen of the runs are by [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#clear-times), whose lobby shows 28.8k Power Score where the game recommends 15.7k. The Chinatown Rescue clears in [06:53](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s) and 09:54 are by [GGReborn's Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
+Plan on slower clears unless you're way past the 15.7k recommended Power Score. Thirteen runs are [PYM GameCat's Tactical Pharma](/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/#clear-times) (28.8k in the lobby), and the [06:53](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=670s) and 09:54 Chinatown Rescue clears are [GGReborn's Demolitionist](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/).
 
 ![The Mission Completed screen in The Division Resurgence after Chinatown Rescue on Heroic in 09:54: 250 Pass XP, a level 40 T2 assault rifle, a T2 body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads, crafting materials, +6800 Specialization XP and +58739 XP](/images/guides/division-resurgence-main-mission-playlist-heroic-rewards-chinatown.webp "Chinatown Rescue on Heroic with three modifiers, solo, in 09:54.")
 
-GGReborn's December 7 clear of Chinatown Rescue in 09:54, item by item:
+GGReborn's December 7 Chinatown Rescue clear (09:54) broke down like this:
 
 - **250 Pass XP**
 - **7 level 40 High-End (gold) items:** a **T2** assault rifle, a **T2** body armor, two T1 body armors, a T1 mask, a T1 holster and T1 knee pads
 - **Crafting materials:** fabric in three rarities and metal components
 - **+6,800 Specialization XP** and **+58,739 XP** (the card listed 57,369)
 
-Gold mods can come on top. On The Radio in 07:33 and Take The Castle in 07:10 each paid a gold skill mod and two gold weapon mods.
+Gold mods can drop on top: On The Radio (07:33) and Take The Castle (07:10) each gave a gold skill mod and two gold weapon mods.
 
-At level 40 each of these runs also added 58,319 to 58,829 Field Proficiency, so a little over three runs fill a [Field Proficiency Cache](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially).
+At level 40, every run also added 58,319 to 58,829 Field Proficiency, so just over three clears fill a [Field Proficiency Cache](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially).
 
 ## Daily rewards: two chests
 
