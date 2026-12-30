@@ -308,7 +308,7 @@ PYM GameCat's two solo runs use his [Tactical Pharma build](/builds/tactical-pha
 
 ### Lone Wolf Challenge
 
-For the full stage-unlock breakdown, Tactical Boost cards, 21-day buff rotation and Floor 20 creator builds, see our [Lone Wolf Challenge guide](/guides/division-resurgence-lone-wolf-challenge-guide/).
+We cover the stage unlocks, Tactical Boost cards, 21-day buffs and Floor 20 builds in our [Lone Wolf Challenge guide](/guides/division-resurgence-lone-wolf-challenge-guide/).
 
 - **The format:** Ubisoft's launch article calls it "a series of training stages that increase in difficulty" (and describes its sibling, the Legendary Challenge, as "a random main mission set to Ultimate difficulty level"). TikTokAndy counts 20 floors with up to six stars each, 120 stars in all. Officially, it refreshes every three weeks (the Season 1 Phase 2 notes fixed it to refresh on that schedule, and [patch 1.2.1](/patch-notes/patch-1-2-1/) fixed the reset schedule again), and since a [June 26 hotfix](/news/server-hotfix-june-26-2026/) the timer starts as soon as an enemy takes damage, even if the doors are still closed.
 - **There's a leaderboard:** TikTokAndy says his floor 20 run (his video calls it "Lone Star Stage 20") placed third in NA, and he didn't know the leaderboard existed until someone told him.
