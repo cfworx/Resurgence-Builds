@@ -9,10 +9,10 @@ author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-best-weapon-talents-agent-smg-fire-1200.webp"
 imageAlt: "Division Resurgence agent in a blue cap and goggles firing a submachine gun with bright muzzle flash against shattered windows in blue light"
 shareTitle: "Which weapon talents our 26 builds run"
-shareText: "We counted 97 standard weapon talent picks across 52 weapon slots on 26 Division Resurgence build sheets. In Sync leads with 11 slots, Torrential Downpour has 10."
+shareText: "We tallied 97 standard weapon talent picks across 26 Division Resurgence builds (52 weapon slots). In Sync leads on 11 guns, with Torrential Downpour right behind at 10."
 faqs:
   - question: "What is the best weapon talent in Division Resurgence?"
-    answer: "In Sync. It fills 11 weapon slots in 10 of the 26 builds on this site, ahead of Torrential Downpour with 10 slots in 9 builds. In Sync goes on the primary weapon (10 of 11 picks), because gun hits and skill hits feed each other for up to +18% Weapon Damage and +18% Skill Damage at rank I. Torrential Downpour goes on the secondary (9 of 10 picks) for +22.50% Engineering after 10 hits in 5 seconds. For pure gun builds, Precise Crit (5 slots), Unhinged (4), Performer (4) and Misdirection Insurance (4) lead."
+    answer: "In Sync leads the 26 builds on this site, showing up in 11 weapon slots across 10 builds, just ahead of Torrential Downpour (10 slots in 9 builds). Almost every In Sync pick sits on a primary gun (10 of 11) so gun and skill hits keep each other up for +18% Weapon Damage and +18% Skill Damage at rank I, while Torrential Downpour usually goes on the secondary (9 of 10) for +22.50% Engineering after 10 hits in 5 seconds. Pure gun builds lean on Precise Crit (5 slots), Unhinged (4), Performer (4) and Misdirection Insurance (4) instead."
   - question: "Can a weapon roll In Sync and Torrential Downpour together?"
     answer: "No. Every standard gun rolls one Talent 1 and one Talent 2 from separate pools: 39 standard talents only roll as Talent 1 and 28 only roll as Talent 2, with zero overlap. Both In Sync and Torrential Downpour sit in Talent 1, which is why skill builds put In Sync on their primary weapon and Torrential Downpour on their secondary weapon."
   - question: "What is the most common two-talent weapon roll in Division Resurgence?"
@@ -23,7 +23,7 @@ faqs:
     answer: "Yes. Every exotic weapon carries its own fixed exotic talent (such as Scorpio's Septicemia or The Bighorn's Big Game Hunter) plus two rolled standard weapon talents on top."
 ---
 
-A standard gun in Division Resurgence can roll 67 weapon talents, and the 26 builds on this site use 35 of them. **Two do most of the work: In Sync and Torrential Downpour fill 21 of the 97 picks.** Gun builds go for Precise Crit, Unhinged, Performer and Misdirection Insurance instead.
+Out of the 67 standard weapon talents in Division Resurgence, the 26 builds on this site use 35. **In Sync and Torrential Downpour do most of the work, taking up 21 of the 97 talent picks**, while pure gun builds go for Precise Crit, Unhinged, Performer and Misdirection Insurance.
 
 > [!INFO] The short version
 > - **Top weapon talents:** [In Sync](/database/weapon-talents/in-sync/) on 11 guns (10 builds) and [Torrential Downpour](/database/weapon-talents/torrential-downpour/) on 10 (9 builds), ahead of [Rapid Charge](/database/weapon-talents/rapid-charge/) (6), [Last Stand](/database/weapon-talents/#last-stand) (5) and [Precise Crit](/database/weapon-talents/precise-crit/) (5).

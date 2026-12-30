@@ -89,7 +89,7 @@
     "metaBuilds": []
   },
   "backup-battery": {
-    "usageNotes": "Backup Battery turns a weapon swap into a skill steroid: pull this weapon out and you get +22.50% Engineering for 8 seconds, on an 8-second internal cooldown. In practice it lives on the secondary slot as a 'cast trigger': swap, dump your Artillery Turret or Oxidizing Swarm inside the buff window, swap back. PVE Enjoyer's Demolitionist and our Malpractice Field Medic both keep it on the second gun for exactly that. The swap itself is the trigger, so the gun never has to hit anything: it works while you're repositioning or breaking line of sight, which are cast windows you'd otherwise waste. The cooldown runs as long as the buff, so a steady swap rhythm keeps it up nearly full-time.",
+    "usageNotes": "Pulling out a gun with Backup Battery gives you +22.50% Engineering for 8 seconds on an 8-second cooldown, so it usually sits in the secondary slot as a cast trigger: swap, drop your Artillery Turret or Oxidizing Swarm, then swap back. PVE Enjoyer's Demolitionist and our Malpractice Field Medic both use it that way. Because the swap itself procs the buff, you don't need to land a shot, which lets you trigger it while repositioning or ducking behind cover. And since the cooldown matches the 8-second duration, a steady swap rhythm keeps it up almost nonstop.",
     "metaBuilds": [
       {
         "title": "Demolitionist Glass Cannon 333k DPS Fire Cycle",

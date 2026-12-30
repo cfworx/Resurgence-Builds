@@ -12,11 +12,11 @@ shareTitle: "What the builds actually shoot"
 shareText: "We counted every weapon in 26 Division Resurgence builds. The Lightweight M4 leads, the Double Barrel and the First Wave Vector follow, and SMGs fill 21 of 52 slots."
 faqs:
   - question: "What is the best weapon in Division Resurgence?"
-    answer: "Going by what the builds run, the Lightweight M4: it sits in 6 of the 26 builds on this site, across four creators (GGReborn, TikTokAndy, RogueMadras and Saiynergy). The Double Barrel Shotgun and the First Wave Vector 45 ACP follow with 4 each."
+    answer: "Going by what our 26 builds run, the Lightweight M4 leads in 6 builds across four creators (GGReborn, TikTokAndy, RogueMadras and Saiynergy), ahead of the Double Barrel Shotgun and the First Wave Vector 45 ACP at 4 each."
   - question: "What is the best SMG in Division Resurgence?"
-    answer: "The First Wave Vector 45 ACP (T2), in 4 builds. The PPSH-41 follows with 3 and the Vector 45 ACP (T0) with 2. Four of the six Vectors carry Torrential Downpour for Engineering. SMGs are also the most common class overall at 21 of 52 weapon slots."
+    answer: "The First Wave Vector 45 ACP (T2) leads in 4 builds, ahead of the PPSH-41 (3) and the T0 Vector 45 ACP (2), with four of those six Vectors carrying Torrential Downpour for Engineering. SMGs are also the biggest weapon class overall, filling 21 of 52 slots."
   - question: "What is the best exotic weapon in Division Resurgence?"
-    answer: "In the builds, the Scorpio: 3 builds carry it. The Warlord (both times on the older 1.1.2.2 patch) and Lady Death are in 2 each, and The Bighorn and Strawberry Milkshake in 1 each, though GGReborn keeps The Bighorn for show. No build here runs the Diamondback or Deadlock. Deadlock is the easiest to get: level 25 on the free track of the Run & Gun pass."
+    answer: "The Scorpio leads with 3 builds, followed by Lady Death and the Warlord at 2 each (both Warlords come from patch 1.1.2.2), then Strawberry Milkshake and The Bighorn at 1 each, though GGReborn carries The Bighorn for show. None of the builds here run Diamondback or Deadlock, even though Deadlock is the easiest pickup at level 25 on the free track of the Run & Gun pass."
   - question: "Which weapon talents are best in Division Resurgence?"
     answer: "In Sync (11 of the 52 weapons) and Torrential Downpour (10) lead by a wide margin, and both feed skill builds. Both only roll as Talent 1, so one gun can't have the two together. Gun builds lean on Precise Crit, Last Stand and, on the Double Barrel, Misdirection Insurance, which Winter Blossom limited on shotguns. Check a weapon's database page before recalibrating: every standard weapon rolls 18 of the 67 weapon talents, and the other 49 cannot roll on it."
   - question: "Is there a weapon tier list for Division Resurgence?"
@@ -55,7 +55,7 @@ Twenty of the 26 builds come from creators; six are our own designs.
 
 Fourteen more weapons show up once each, from the [Enhanced ACR-E](/database/weapons/enhanced-acr-e/) to the [Hunting M44](/database/weapons/hunting-m44/), the only marksman rifle in any build.
 
-The two Vectors are separate guns in the Armory. Together they fill 6 slots, as many as the Lightweight M4, and that one is the primary in all six of its builds: nobody carries it as a spare.
+Even though the Armory treats the two Vectors as separate guns, they combine for 6 slots, tying the Lightweight M4. Nobody carries the Lightweight M4 as a spare: it's the primary in all 6 of its builds.
 
 ## By weapon class
 
@@ -141,7 +141,7 @@ Skill builds stack Engineering and skill damage (In Sync, Torrential Downpour, R
 | [Diamondback](/database/exotic-weapons/diamondback/) | 0 | Exotic Sealed Caches, the Ops 5: Might and Blight pass |
 | [Deadlock](/database/exotic-weapons/deadlock/) | 0 | Run & Gun pass (free track level 25, premium level 5), Exotic Sealed Caches |
 
-Nine of the 52 slots are exotics. Both Warlords are in builds from the 1.1.2.2 patch, and GGReborn carries The Bighorn as a second gun for show, by GGReborn's own account. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
+Nine of the 52 slots are exotics. Both Warlords sit in builds from patch 1.1.2.2, and GGReborn says he only carries The Bighorn in his second slot for show. The Encrypted Store's Exotic Weapon Cache (1,200 Encrypted Data) guarantees an exotic too; our [Encrypted Data guide](/guides/division-resurgence-encrypted-data-guide/) has how to save for it. Stats and talents for each one are in the [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/), and the odds in the [Exotic Sealed Caches guide](/guides/exotic-sealed-caches/).
 
 ## Best weapons by specialization
 
