@@ -196,3 +196,4 @@ The in-game Build-Making Database still showed Ammo Refill's old text (a 29% cha
 - [Ubisoft News: Season 2 Phase 1, limited-time speedrunning events, new Classified Ops Pass, play free on Steam](https://news.ubisoft.com/en-us/article/7MMMG14zd82UNs7zcmOv6t/the-division-resurgence-season-2-phase-1-limitedtime-speedrunning-events-new-classified-ops-pass-play-free-on-steam)
 - [Ubisoft: Now available on Steam](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
+- [SannoNYC: The Division Resurgence Vanguard Build (YouTube)](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=38s) (a level 50 Double Barrel with a Weapon Blast Damage roll at 0:38)

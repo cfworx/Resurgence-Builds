@@ -153,8 +153,8 @@ Oldfartsgaming says upgrading a decent OS Protocol that fits his build as far as
 
 ### A second specialization
 
-- **Oldfartsgaming:** he capped Demolitionist, then started leveling Tech Operator (which he says overlaps a lot with his Engineering setup) and tried Bulwark, running his dailies on them while keeping his main for harder missions. He says the extra levels give skill points and push his SHD level, and that after 40 the game encourages you to go broad.
-- **AgentHuntzman's counterpoint:** switching your *main* every few days is, in his words, one of the biggest progression traps, because your farming priorities, gear requirements and stat needs change each time, and he has more wasted recalibrations than he can count. Level a second specialization on the side if you like, but commit your materials to one.
+- **Oldfartsgaming** capped Demolitionist, then started leveling Tech Operator (an easy overlap because both lean on Engineering) and tried Bulwark, running dailies on those two while keeping the main build for harder missions. Those extra levels grant skill points and raise your SHD level, and after level 40 the game rewards going wider.
+- **AgentHuntzman** pushes back on swapping too often: constantly switching your *main* is "one of the biggest progression traps," because your farming targets, gear needs and stat priorities reset every time. AgentHuntzman has lost count of the wasted [recalibrations](/guides/division-resurgence-recalibration-guide/). Level a second specialization on the side if you want, but commit your upgrade materials to one.
 - **Official:** Ubisoft's August 5 PC launch press release describes "the flexibility to switch roles at any time." Our [specialization guide](/guides/which-specialization-to-pick/) covers what each one does.
 
 Oldfartsgaming also notes it took him a while to see how his specialization's skill stacks feed each other, and investing in the nodes that fuel them made a big difference. It's worth reading your skill tree tooltips closely before you spend points.

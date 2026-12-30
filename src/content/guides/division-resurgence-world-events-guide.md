@@ -127,3 +127,4 @@ Our take: world events are the filler between the things on a timer. Nest on coo
 - [AgentHuntzman: My dailies 101 (YouTube, April 19, 2026)](https://www.youtube.com/watch?v=FrZXSqcRTFU) (10 world events a day, Electronics Components)
 - [Died Again Gaming: How to Farm, New Agent Guide to Level Up Fast (YouTube, June 4, 2026)](https://www.youtube.com/watch?v=OLJPNceH_jo) (the daily cap and the nest loop)
 - [Died Again Gaming: Unlock 20% Damage, New Agent Guide to Proficiency (YouTube, June 15, 2026)](https://www.youtube.com/watch?v=p64B2L1FWDg) (rifles and marksman rifles for open world activities)
+- [PYM GameCat: Dark Zone PvE Solo, Gold Mod Farming (YouTube, December 2026)](https://youtu.be/tG69ELqvxpA?t=730) (the Daily Quests tab at 12:10)

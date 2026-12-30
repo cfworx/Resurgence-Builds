@@ -145,7 +145,7 @@ The catch: **Rogue agents can cut the rope** and take what's on it. TikTokAndy g
 
 ![The Division Resurgence's Dark Zone map: 5 Enemy Leaders, 12 landmarks, 8 extraction zones, 4 Safe Rooms and 13 gates, with contaminated areas in purple](/images/guides/division-resurgence-dark-zone-map-enemy-leaders-landmarks-extraction-zones.webp "Skulls: Enemy Leaders. Fists: landmarks. Arrows: extraction zones. Houses: Safe Rooms. Doors: gates. Frame from PYM GameCat's video.")
 
-The Q Building is the one TikTokAndy keeps coming back to; in his September 19 build video he points out you can get "a free farm on heroic" there. Its card on the Dark Zone PvE map, in AgentHuntzman's December video, reads Suggested Agents 1-4 Players, Key Rewards of two gold tiles (one of them T1 gear), and Regular Rewards of 36,233 XP, 4,280 SXP, 160 Pass XP and two Dark Zone currencies (150 and 120). The game's description: "Landmarks are dangerous hostile locations that are occupied by enemy factions. They often contain valuable loot that can only be acquired after securing the place." The pickups at his Heroic clear: a purple Police M4, a gold Breathe-Easy Mask, a purple Element Outdoors Rucksack and four skill mod pieces (two purple, two blue).
+The Q Building is the landmark TikTokAndy keeps coming back to; the September 19 build video calls it "a free farm" on Heroic. Its card on the Dark Zone PvE map, in AgentHuntzman's December video, reads Suggested Agents 1-4 Players, Key Rewards of two gold tiles (one of them T1 gear), and Regular Rewards of 36,233 XP, 4,280 SXP, 160 Pass XP and two Dark Zone currencies (150 and 120). The game's description: "Landmarks are dangerous hostile locations that are occupied by enemy factions. They often contain valuable loot that can only be acquired after securing the place." The pickups at his Heroic clear: a purple Police M4, a gold Breathe-Easy Mask, a purple Element Outdoors Rucksack and four skill mod pieces (two purple, two blue).
 
 ![The Q Building - Heroic landmark card on the Dark Zone PvE map in The Division Resurgence: Remaining Time 03:28, Suggested Agents 1-4 Players, two gold Key Rewards tiles (one T1 gear), Regular Rewards of 36233 XP, 4280 SXP, 160 Pass XP and 150 and 120 of two Dark Zone currencies, the landmark description and a Track button](/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card.webp "Q Building, the Heroic landmark, on the Dark Zone PvE map. Frame from AgentHuntzman's video.")
 
@@ -222,12 +222,12 @@ Weekly quests can ask for Dark Zone PvE as well. [PYM GameCat's December list](h
 
 From TikTokAndy's Rogue runs in late September and October:
 
-- **Bulwark is the wall.** "Toxic pharma versus bulwark, and bulwark usually comes out on top," is how he sums up the Dark Zone. A properly built Bulwark, he says, is close to unkillable without focus fire.
+- **Bulwark is the wall.** TikTokAndy sums up the Dark Zone as "Toxic pharma versus bulwark, and bulwark usually comes out on top." Taking down a properly built one takes four teammates focusing fire, and even then, "maybe."
 - **Tactical Pharma melts people,** even from the floor below them. Our [Tactical Pharma Season 2 build](/builds/tactical-pharma-season-2-build-ggreborn/) page (GGReborn's build) includes TikTokAndy's variant and his Dark Zone take.
-- **Demolitionist explosives** are the other big threat: Explosive Seeker Mines that he says can one-shot you, and a grenade launcher that stuns and keeps firing. Winter Blossom bumped the mine's damage up 200% and the M32A1 Grenade Launcher's by 40% after that.
-- **Striker Drones:** manageable, in his view. "All you got to do is shoot the striker drone."
+- **Demolitionist explosives** are the other big threat. TikTokAndy warns of Explosive Seeker Mines that can one-shot you and a grenade launcher that stuns and keeps firing, and Winter Blossom raised the mine's damage by 200% and the M32A1 Grenade Launcher's by 40% after that.
+- **Striker Drones** are manageable: "All you've got to do is shoot the Striker drone."
 - **Fast healers:** players with stacked movement speed can simply outrun you.
-- **Guns still work.** His 11-kill solo Rogue run was a P90 and a Lightweight M4, and his [Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) is built for close-range fights. Winter Blossom did take some bite out of it, though: Misdirection Insurance only refunds shells now when every pellet misses.
+- **Guns still work.** TikTokAndy's 11-kill solo Rogue run used a P90 and a Lightweight M4, and the [Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) is made for close fights. Winter Blossom took some bite out of it, though, since Misdirection Insurance only refunds shells now when every pellet misses.
 
 On the tanky side, Nadie runs [Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) in the Dark Zone with three Vanguards behind his shield, while Saiynergy's [Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/) brings a DPS gun along. Both builds predate Season 2, which cut Shockwave Spike's stun from 3.5 to 2 seconds.
 
@@ -274,6 +274,7 @@ On the tanky side, Nadie runs [Involuntary Nap Time](/builds/involuntary-nap-tim
 - [Oldfartsgaming: 7 Things I Wish I Knew Before Endgame (YouTube, October 11, 2026)](https://www.youtube.com/watch?v=7JtJCeEE8NI)
 - [Died Again Gaming: Catching Up Before Weekly Reset, DAG LIVE (YouTube, October 25, 2026)](https://www.youtube.com/watch?v=tn4ME4MVGyY)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (the activity list)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=1346s) (the activity list's Dark Zone card at 22:26, the Dark Zone Restrictions tip at 22:28)
 - [Willspot: Bulwark Shot My Body, 400K Tank Medic Got Revenge 1v4 (YouTube, June 22, 2026)](https://www.youtube.com/watch?v=MZwNM-je8AM) (the Smuggler's announcement)
 - In-game, the Dark Zone PvE introduction (Winter Blossom): [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0) (the mode's tutorial pages at 1:00 to 1:05: the 20 minutes, the 15-item bag, dropped loot and the Smuggling Ring Operative; the landmark list at 1:32)
 - In-game, a regular Dark Zone run: [hossAIN: Dark Zone Battle, Intense Combat & Loot Hunt (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=uws098Ws32k) (the lobby's level range at 0:05, the 0/15 counter and contamination from 13% at 0:58 to 97% at 7:20, ISAC's warning at 7:32)

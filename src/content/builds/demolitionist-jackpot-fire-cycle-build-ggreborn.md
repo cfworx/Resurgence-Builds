@@ -410,5 +410,6 @@ The Open in Build Planner button at the top loads his December 10 gear, sets, ta
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI), the Fire Cycle version: loadout screen at 0:06, the launcher at 2:36, the boss at 8:02, the end screens at 10:50.
 - [GGReborn: DEMOLITIONIST Duo Legendary (YouTube, December 9, 2026)](https://www.youtube.com/watch?v=GPaqzlyVOyk), the second Water is Life run: his HUD at 2:01 and the end screen at 11:31.
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc&t=616s), the 09:54 Heroic Chinatown Rescue.
+- [GGReborn: How Does Collateral Damage Work With This Build? (YouTube)](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=617s), one Collateral Damage proc on five enemies at 10:17.
 - [Winter Blossom patch notes](/patch-notes/winter-blossom-update/) for the skill changes.
 - Our [gear set database](/database/gear-set-effects/), [weapon talent database](/database/weapon-talents/), [skill mod combos](/database/skill-mod-combos/) and [OS Protocols database](/database/os-protocols/), recorded from the game's Build-Making Database, for the set bonuses, talent text and which weapons and pieces can roll what.

@@ -64,7 +64,7 @@ The low numbers are a clue: TDR-30 through TDR-66 were filed in the tracker's fi
 | TDR-608 | AFK Conflict | Under Review | October 22 |
 | TDR-635 | Shots not registering on a player running away | Under Review | October 22 |
 
-**Mod recalibration** is the one players wanted most. The request asked to reroll a single attribute on a mod, the way you already can on weapons and gear. Deprioritized isn't "never," but it isn't on the way either, so keep farming mods the old-fashioned way ([our mod farming guide](/guides/how-to-farm-purple-gold-mods/)).
+**Mod recalibration** is the one players wanted most. The request asked to reroll a single attribute on a mod, the way you already can on [weapons and gear](/guides/division-resurgence-recalibration-guide/). Deprioritized isn't "never," but it isn't on the way either, so keep farming mods the old-fashioned way ([our mod farming guide](/guides/how-to-farm-purple-gold-mods/)).
 
 **Legacy attributes (TDR-75)** affects anyone with an old weapon roll. Season 2 Phase 1 removed Blast, Piercing and Shredding damage bonuses from weapon rolls in favor of All Weapon Damage and All Skill Damage. The report says weapons that still carry one of those old rolls show a blank field when you try to recalibrate it, so you can't fix a mismatched roll. Ubisoft set it to Open on October 23. Our [build planner](/builder/) flags those removed rolls for the same reason.
 

@@ -87,7 +87,7 @@ TikTokAndy's back-of-the-envelope math, the day after his first trip into the le
 | Copperhead | First stage: +30% Signature Ability Charge Efficiency and +40% Horizontal Stability; then the same four Damage stages | [TikTokAndy, November 14](https://www.youtube.com/watch?v=4GoB017732U&t=3375s), on screen |
 | Modified USC | First stage: +20% Weapon Critical Hit Damage and +20% Skill Critical Damage; then the same four Damage stages | [GGReborn](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=154s), on screen |
 | P90 | First stage: +30% Reload Speed and +20% Accuracy; the fourth stage reads +60% Damage, in line with the other tracks | [Smakt's Armory screen](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=4291s), with 3 of 5 unlocked |
-| An SMG | First stage: Magazine Size +45 and vertical stability +40, as he read them, "and so on and so forth" from there | Died Again Gaming, May 28 |
+| An SMG | First stage: Magazine Size +45 and vertical stability +40, then "so on and so forth" | Died Again Gaming, May 28 |
 | Another weapon | First stage: +30% Signature Ability Charge Efficiency, then damage | Died Again Gaming, May 28 |
 | MP7 | +10% Skill Intensity from one module; the second stage reads +20% Damage | TikTokAndy, October 10; [PapiKimchi, December 10](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6336s), on screen |
 | MPX | Fifth stage: +80% Damage (4 modules) | [ZinedammzyRamzy, December 2](https://youtu.be/7ypRPR8uOeE?t=660), on screen |
@@ -192,3 +192,6 @@ Clan credits are the slowest but steadiest route, which is why GGReborn put "not
 - [RogueMadras: UPDATED! Highest DPS Tactical Pharma Build Guide In Season 2 (YouTube)](https://youtu.be/KgHchn_ZA-c?t=430) (Lightweight M4 full 5-stage track and 1/1/2/3/4 module costs from 7:10 to 7:31)
 - [Milton Marcelo: Sube tu Puntuación de Potencia en The Division Resurgence (YouTube, December 2026; Spanish client)](https://youtu.be/B00zHeQ00sU?t=680) (Scorpio 6-stage track, stage 6 Septicemia level 2 for 6 modules, 11-module refund on reset, and damage and Power Score at stages 0, 2, 3 and 5, from 11:20 to 13:15)
 - [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://youtu.be/7ypRPR8uOeE?t=660) (MPX stage 5 at 11:00)
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U&t=3340s) (the Military MK46's track at 55:40, the Copperhead's at 56:15, the gear slots at 57:14)
+- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=209s) (the Double Barrel's track at 3:29, the gear slots at 4:18)
+- [Smakt: HUGE NEW DIVISION RESURGENCE BUILD (YouTube)](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=4291s) (the P90's track at 1:11:31)
