@@ -24,6 +24,8 @@ faqs:
     answer: "The December 1, 2026 patch raised three skills: the M32A1 Grenade Launcher by 40%, the Artillery Turret by 130% and the Explosive Seeker Mine by 200%, which takes the mine's level 40 hit from 2,281 to 6,845. HE Munitions' Cluster Grenades went from 15% to 40% of base grenade damage, with a tighter spread."
   - question: "What changed from his December 8 version?"
     answer: "On December 8 his two non-Jackpot pieces were Fire Cycle on the backpack and holster (an AMP24 and a Jaivardhan Thigh Rig), for +12% Skill Critical Damage, with Jackpot on the body armor and gloves. By December 10 Jackpot had moved to the backpack and holster and the body armor and gloves were Mechanical Expert, for +9.6% Skill Duration. His DPS read 957.91k against 712.90k at almost the same Power Score (26.56k against 26.22k), both with the Vector in hand."
+  - question: "How do you build a Demolitionist for cooldown?"
+    answer: "Keep four pieces of Jackpot and two of Fire Cycle, slot the Pressing Matter OS Protocol (+20% Skill Cooldown Recovery) and stack Skill Cooldown Recovery rolls on purple skill mods. Milton Marcelo's version hits -19.63% Skill Cooldown Recovery on the stat sheet and soloed Legendary On The Radio in 18:38 without dying."
   - question: "How fast does it clear?"
     answer: "Chinatown Rescue on Heroic, solo, with all three of December 10's Main Mission Playlist modifiers on: 06:53 on the Mission Completed screen. Before that he ran Legendary Water is Life twice with another Demolitionist: 10:58 on December 8 and 12:02 on December 9."
 videoId: "dv2QX6U-pWM"
@@ -47,7 +49,6 @@ loadout:
   weapons:
   - role: Primary
     name: Lightweight M4
-    note: "Level 50 · In Sync I, Revitalize I"
     talents:
     - In Sync
     - Revitalize
@@ -56,7 +57,6 @@ loadout:
     - Skill Multi-Shot Chance
   - role: Secondary
     name: First Wave Vector 45 ACP
-    note: "Level 50 · Torrential Downpour II, Rapid Charge I"
     talents:
     - Torrential Downpour
     - Rapid Charge
@@ -115,7 +115,7 @@ loadout:
 ---
 **GGReborn opened every card of his Demolitionist on December 10, nine days after Winter Blossom raised the class's skill damage: four pieces of Jackpot, two of Mechanical Expert, Field Mortar on the launcher, Collateral Damage at 4800% Engineering, and a solo Heroic Chinatown Rescue with three modifiers on, finished in 06:53.**
 
-Build by **[GGReborn](/creators/ggreborn/)**. The December 10 video has no commentary: it opens the loadout, the three skills, the OS Protocol, both guns, all six gear pieces, the nine skill mods and the Attributes screen, then runs the mission. Its numbers here are the ones on those screens, checked against the game's Build-Making Database. Two days earlier he ran the same skills, guns and OS Protocol with Fire Cycle in place of Mechanical Expert; that version is [further down](#his-december-8-version-fire-cycle).
+Build by **[GGReborn](/creators/ggreborn/)**. The December 10 video has no commentary, so the numbers come off his in-game screens: the three skills, OS Protocol, both guns, all six gear pieces, nine skill mods and Attributes. Two days earlier he ran the same skills, guns and OS Protocol with Fire Cycle instead of Mechanical Expert, shown [further down](#his-december-8-version-fire-cycle). If you want shorter cooldowns, jump to [Milton Marcelo's variant](#milton-marcelos-cooldown-variant).
 
 ## Why This One, Why Now
 
@@ -247,13 +247,13 @@ Our read on the pair: a 1200 RPM SMG gets to 10 hits fast, which keeps Torrentia
 
 ![The M32A1 Grenade Launcher card in The Division Resurgence: Duration 33.86s, Explosion Radius 7.23m, Base Damage 3,546, Cooldown 37.38s, Grenade capacity 6 shots, three skill mods (two gold, one purple) and the Field Mortar combo at 3/3, +9.3% Armor and 19.20% Weapon Damage to enemies hit by the launcher for 20 seconds with 4 more seconds of Artillery Turret](/images/builds/division-resurgence-demolitionist-jackpot-build-field-mortar-skill-card.webp "The launcher's card with Field Mortar at 3/3. Frame from his video.")
 
-The three combos, as his cards read them:
+The three combos on GGReborn's cards:
 
 - **[Field Mortar](/database/skill-mod-combos/field-mortar/) (3/3):** +9.3% Armor; "Increases 19.20% Weapon Damage to enemies hit by M32A1 Grenade Launcher for 20 second(s) and extends the duration of Artillery Turret by 4 second(s)."
 - **[Cooling System](/database/skill-mod-combos/cooling-system/) (3/3):** +4.0% Skill Health; "Skill Critical Hits reduce Artillery Turret Cooldown by 1.20%," at most once a second.
 - **[Cooling Device](/database/skill-mod-combos/cooling-device/) (3/3):** +6.0% Skill Health; "Explosive Seeker Mine Critical Hits reduce Explosive Seeker Mine Cooldown by 15%," at most once every 3 seconds.
 
-Field Mortar reads twice the database card (9.60% and 2 seconds) and Cooling Device one and a half times it (10%), while the all-purple Cooling System reads exactly the card. That's the pattern in our [skill mod combo tiers](/database/skill-mod-combos/#tiers) note: gold pieces move a set up.
+Gold pieces look like what bumps a set up a [tier](/database/skill-mod-combos/#tiers). With two gold mods, Field Mortar doubles its base bonus (9.60% and 2 seconds), while Cooling Device gets one and a half times its base (10%) with one gold mod. The all-purple Cooling System stays at base.
 
 ### His skill mods
 
@@ -367,6 +367,28 @@ ALMERDA's stat sheet in his run reads **27.40k Power Score**, **2.02k Engineerin
 | Skill Radius | 12.00% |
 | Skill Cooldown Recovery | -3.08% |
 
+## Milton Marcelo's Cooldown Variant
+
+[Milton Marcelo](https://youtu.be/FxK_uikHUqs) keeps the December 8 core of four Jackpot and two Fire Cycle, then pushes everything into cooldown instead. His stat sheet sits at **-19.63% Skill Cooldown Recovery**, compared with -6.54% on GGReborn's December 10 setup, which he says drops the wait between mines to 7 or 8 seconds.
+
+He cleared Legendary On The Radio solo in **18:38** without dying, and in a four-player Legendary Water is Life (13:58) he put up 229.72M of the squad's 347.92M damage.
+
+![Milton Marcelo's stat screen in The Division Resurgence with the 1886 rifle in hand, in Spanish: Power Score 27.31k, Engineering 2.17k, DPS 1.48m, 59.16% Skill Critical Chance, 219.05% Skill Critical Damage, -19.63% Skill Cooldown Recovery, 49.22% Skill Radius and 61.36% Skill Intensity](/images/builds/division-resurgence-demolitionist-cooldown-variant-attributes-milton-marcelo.webp "Skill Cooldown Recovery at -19.63% with the 1886 in hand. Frame from Milton Marcelo's video.")
+
+| Slot | Milton Marcelo's pick |
+|---|---|
+| OS Protocol | [Pressing Matter](/database/os-protocols/pressing-matter/) at level 50: +24.00% Skill Intensity, +20% Skill Cooldown Recovery |
+| Body armor | Athena Missile Vest with Glass Cannon II |
+| Backpack | AMP24 with Minion Training II |
+| M32A1 Grenade Launcher | [Thermobaric Grenades](/database/skill-mod-combos/thermobaric-grenades/): one grenade, +300% damage, +30% radius |
+| Artillery Turret | [Optimized](/database/skill-mod-combos/#optimized) |
+| Explosive Seeker Mine | [Applied Demolitions](/database/skill-mod-combos/applied-demolitions/) |
+| Guns | [Vector 45 ACP](/database/weapons/vector-45-acp/) with Torrential Downpour II and Rapid Charge, [1886](/database/weapons/1886/) with Backup Battery II and Last Stand |
+
+All nine skill mods are purple, so you don't need a single gold drop to copy it. Six of them roll Skill Cooldown Recovery between -3.26% and -3.98% each: two on the launcher, all three on the turret and one on the mine. Because they multiply instead of adding straight up, -21.48% across those six mods reads as -19.63% on the sheet. Pressing Matter's +20% doesn't show up there at all, same as on ALMERDA's sheet at -3.08%.
+
+In play, he puts two turrets behind cover, spaced apart so enemies can't break both at once. Don't expect them to shoot anything inside their 5-meter minimum range. Save hand grenades for rushers too: Glass Cannon costs 10% Damage Reduction, and one melee hit left him at 1 HP.
+
 ## Swaps
 
 - **No Lightweight M4:** the only other assault rifle that rolls both In Sync and Revitalize is the Classic FAL. Outside assault rifles, the PPSH-41, Copperhead and PP-19 (SMGs) and the PKM, Stoner LAMG, MG5 and Black Market RPK-74 E (LMGs) roll both too.
@@ -381,6 +403,7 @@ The Open in Build Planner button at the top loads his December 10 gear, sets, ta
 ## Sources
 
 - [ALMERDA: BUILD DEMOLIDOR CHUVA DE ESTALINHOS 2.0 (YouTube)](https://youtu.be/zJfuz5jUvUE?t=780), the Pressing Matter variant: Take The Castle Elite Mission Challenge lobby at [0:05](https://youtu.be/zJfuz5jUvUE?t=5), loadout overview at [13:00](https://youtu.be/zJfuz5jUvUE?t=780), Attributes panel from [13:05](https://youtu.be/zJfuz5jUvUE?t=785) to [13:15](https://youtu.be/zJfuz5jUvUE?t=795), Field Mortar at [13:25](https://youtu.be/zJfuz5jUvUE?t=805), Area Denial at [13:40](https://youtu.be/zJfuz5jUvUE?t=820), Pressing Matter at [13:50](https://youtu.be/zJfuz5jUvUE?t=830), weapons at [13:55](https://youtu.be/zJfuz5jUvUE?t=835) and [14:05](https://youtu.be/zJfuz5jUvUE?t=845), and gear pieces from [14:20](https://youtu.be/zJfuz5jUvUE?t=860) to [14:45](https://youtu.be/zJfuz5jUvUE?t=885).
+- [Milton Marcelo: ¿Cuál domina el META hoy? (YouTube, December 2026; Spanish client)](https://youtu.be/FxK_uikHUqs?t=1125), the cooldown variant: loadout at [0:10](https://youtu.be/FxK_uikHUqs?t=10), the mine's cooldown at [2:01](https://youtu.be/FxK_uikHUqs?t=121), turret placement from [3:09](https://youtu.be/FxK_uikHUqs?t=189), Water is Life scoreboard at [16:30](https://youtu.be/FxK_uikHUqs?t=990), Pressing Matter at [16:35](https://youtu.be/FxK_uikHUqs?t=995), all nine skill mods from [17:10](https://youtu.be/FxK_uikHUqs?t=1030) to 17:30, gear and guns from [17:35](https://youtu.be/FxK_uikHUqs?t=1055), Attributes at [18:45](https://youtu.be/FxK_uikHUqs?t=1125) and the end screens of On The Radio from [18:55](https://youtu.be/FxK_uikHUqs?t=1135).
 - [GGReborn: THE BEST Demolitionist Build (YouTube)](https://youtu.be/HXw72y6Fqp8), the Rampart vs. Collateral Damage variant: Rampart card at [0:40](https://youtu.be/HXw72y6Fqp8?t=40), Collateral Damage at [0:45](https://youtu.be/HXw72y6Fqp8?t=45), weapons from [2:25](https://youtu.be/HXw72y6Fqp8?t=145), Torrential Downpour II at [3:05](https://youtu.be/HXw72y6Fqp8?t=185), Minion Training II on the AMP24 at [4:25](https://youtu.be/HXw72y6Fqp8?t=265), and the two stat screens at [5:45](https://youtu.be/HXw72y6Fqp8?t=345) and [6:05](https://youtu.be/HXw72y6Fqp8?t=365).
 - [GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide! (YouTube, December 2026)](https://youtu.be/pwpeBjd0NOk), the damage and duration setups: sets at [0:52](https://youtu.be/pwpeBjd0NOk?t=52), skill mods from [2:42](https://youtu.be/pwpeBjd0NOk?t=162), OS Protocols from [6:35](https://youtu.be/pwpeBjd0NOk?t=395), farming from [7:41](https://youtu.be/pwpeBjd0NOk?t=461), gold skill mods at [10:01](https://youtu.be/pwpeBjd0NOk?t=601) and the duration setup at [10:52](https://youtu.be/pwpeBjd0NOk?t=652).
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM), read frame by frame from the video file. Loadout at 0:05, skills at 0:10 to 0:50, the OS Protocol at 0:58, the M4 at 1:02 and the Vector at 1:20, gear at 1:40 to 3:10, skill mods at 3:12 to 3:33, Attributes at 3:38, the Playlist lobby at 3:54 and the end screen at 11:10.

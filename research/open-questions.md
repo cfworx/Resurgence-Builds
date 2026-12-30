@@ -248,7 +248,7 @@ patch notes and roundup.
   with a +30% extended magazine read 130), but Afflicted Gamer's level 46 T2 copy reads MAG 40 on its inventory card
   (`9RCwrW1yPsA` at 4:53). The site shows only the card's RPM for loadout copies, so nothing on a page depends on it yet.
 - **Unrecorded weapon stats and handling for build swap picks:** magazine sizes for RPD, Black Market RPK-74 E, Black
-  Market AK-74, Custom 416 G3 and M700 Carbon; fire rates for Converted SMG-9 A2, M8A1 and Mk16; RPM and magazine size
+  Market AK-74, Custom 416 G3 and M700 Carbon; fire rates for Converted SMG-9 A2 and Mk16; RPM and magazine size
   for Stoner LAMG (StG 44 is on file at 600 RPM and 30 rounds); and in-game handling comparison for Stoner LAMG and
   StG 44 alongside the Lightweight M4. Pages:
   `/builds/perpetual-motion-never-reload-vanguard-commando-build/`,

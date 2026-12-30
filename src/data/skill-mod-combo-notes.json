@@ -89,12 +89,21 @@
       {
         "title": "Demolitionist Glass Cannon 333k DPS Fire Cycle",
         "url": "/builds/demolitionist-glass-cannon-build-pveenjoyer/"
+      },
+      {
+        "title": "Milton Marcelo's Cooldown Demolitionist",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/#milton-marcelos-cooldown-variant"
       }
     ]
   },
   "thermobaric-grenades": {
-    "usageNotes": "Thermobaric Grenades is the all-in single-shell conversion for the Grenade Launcher: your magazine drops to one grenade, but that grenade gets a massively expanded blast radius and a damage multiplier in the hundreds of percent. It was the poster child of Demolitionist burst before Phase 3 brought both numbers down. Post-nerf it still deletes packs, but it no longer carries a build by itself. If you ran it as your entire damage plan, the current meta answer is pivoting toward Skill Crit scaling instead of raw shell damage. The one-grenade magazine also changes your Signature economy: every shell is now a committed decision, so pair it with Signature charge generation and treat the launcher like a boss-phase button rather than a rotation filler.",
-    "metaBuilds": [],
+    "usageNotes": "Thermobaric Grenades turns the M32A1 Grenade Launcher into one big shell: a single grenade per load, 300% to 450% more damage and a 30% wider blast. You need all three mods for that effect, since two only give 4.0% to 8.0% Rate of Fire and leave the grenade count alone. They drop from the Field Grenadier Cache at 0.36% per purple and 0.07% per gold. Even after the nerf, Milton Marcelo's cooldown Demolitionist runs three purple copies with the Pressing Matter OS Protocol, four Jackpot, two Fire Cycle and -19.63% Skill Cooldown Recovery on the sheet to get the next shell back faster. That setup soloed Legendary On The Radio in 18:38 for 249.15M damage without dying. Because you only get one shot per load, hold your fire until enemies clump up or a boss stands still.",
+    "metaBuilds": [
+      {
+        "title": "Milton Marcelo's Cooldown Demolitionist",
+        "url": "/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/#milton-marcelos-cooldown-variant"
+      }
+    ],
     "patchHistory": [
       {
         "label": "Season 1 · Phase 3",
