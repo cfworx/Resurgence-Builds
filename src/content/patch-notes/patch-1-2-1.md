@@ -68,7 +68,7 @@ Ubisoft closed the notes with five known bugs.
 
 | Under investigation in 1.2.1 | What happened later |
 |---|---|
-| "Outpost Annihilation" side mission won't progress | Fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), June 24 |
+| “Outpost Annihilation” side mission won't progress | Fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), June 24 |
 | Some purchases don't arrive in-game | Season 1 Phase 3 fixed "some purchase issues" for the pass and store |
 | Tactical Augmentation reward from the Dark Zone quest can't be claimed | [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/), May 29, fixed the shotgun module from "Ringleaders" |
 | Weapon proficiency gets blocked in some cases | [Season 2 Phase 2](/patch-notes/season-2-phase-2/), September 16, fixed Armory levels staying locked ([still stuck?](/guides/division-resurgence-error-codes/#weapon-proficiency-stuck-at-a-level)) |

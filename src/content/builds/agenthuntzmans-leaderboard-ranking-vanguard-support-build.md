@@ -126,7 +126,7 @@ Base values from the in-game Build-Making Database.
 
 ## How to Play
 
-1. **Smart Cover where the squad fights.** Everyone behind it gets Weapon Damage from your Engineering (about 24% of it, by community testing), and Foxhole Fortifies them: health on hit equal to 450% of your Engineering for 3 s.
+1. **Smart Cover where the squad fights.** Everyone behind it gets Weapon Damage from your Engineering (24% of it on AgentHuntzman's skill card), and Foxhole Fortifies them: health on hit equal to 450% of your Engineering for 3 s.
 2. **Scanning Pulse the pack.** Exposed makes pulsed enemies take +10% damage, and each one feeds the team 8 Signature charge.
 3. **Police M4 to proc, then swap.** 10 hits in 5 s for Torrential Downpour, 5 in 3 s for Rapid Charge's 50 Signature charge.
 4. **Run the P90 dry and reload.** Every empty reload is a Fully Charged stack, up to 3.
