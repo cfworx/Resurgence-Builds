@@ -200,9 +200,9 @@ Twelve gold Engineering modules at level 20, +65 Engineering each.
 
 ## The Guns
 
-Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so the second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. The mission card names the weakness: Shredding for [Water is Life](https://youtu.be/RjUFnYG0fag?t=14), where the MPX comes out for the finale, and Blast for [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18), where Lady Death is in hand against Ken Ito.
+Lady Death deals Blast, the MPX Shredding and the Vector Piercing, so your second gun depends on the [armor color](/guides/damage-types-color-bar-weakness-guide/) in front of you. Weaknesses rotate, too: Water is Life showed Shredding on [one Heroic run](https://youtu.be/RjUFnYG0fag?t=14) and both Blast and Shredding on [another](https://youtu.be/HVpqcwlk72Y?t=50), while [Take The Castle](https://youtu.be/Z_zpKblQ4Mk?t=18) listed Blast for Ken Ito.
 
-The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later.
+The swap also works in the middle of a fight. In Legendary On The Radio, the second armor layer of Tony "Spark Plug" Barr hadn't moved under Blast fire. [A Shredding SMG replaced the Vector](https://youtu.be/SXRubXSBnMU?t=558), and the layer began to fall four seconds later. He did it twice in solo Legendary Precious Cargo, switching the Vector to the MPX at [10:16](https://youtu.be/9BTq0ACwC3k?t=616) and Lady Death to the Vector at [15:30](https://youtu.be/9BTq0ACwC3k?t=930).
 
 **Lady Death** (exotic, level 50 T2, Blast Damage 1.25k, 900 RPM, 32 rounds): Weapon Critical Hit Damage +16.61%, Skill Shredding Damage +7.66%.
 - Breathe Free: moving builds stacks (4 a second, 8 sprinting, up to 40); deploying a skill consumes 10 and grants +15% Skill Damage.
@@ -217,9 +217,9 @@ The swap also works in the middle of a fight. In Legendary On The Radio, the sec
 | Death's Head (magazine) | Reload Speed +24.0% | Skill Critical Damage +8.58%, Weapon Damage +4.29%, Engineering +72 |
 | Lady Death Barrel (barrel) | Optimal Range +18.0% | Skill Critical Damage +8.58%, Headshot Damage +10.30%, Engineering +72 |
 
-**MPX** (level 50 T2, Shredding Damage 1.62k, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
+**MPX** (level 50 T2, Shredding Damage 1.62k in his build guide, 1.39k in late December after Winter Blossom, 850 RPM, 30 rounds): Skill Critical Damage +19.66%, Skill Intensity +8.11%. In Sync (+9% each way) and Multitasking (+30%) are at rank I.
 
-**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
+**Vector 45 ACP** (level 50 T2, Piercing Damage 1.20k in his build guide, 1.02k in late December after Winter Blossom, 1200 RPM, 25 rounds): Headshot Damage +17.1%, Skill Critical Damage +16.7%.
 - Torrential Downpour II: 10 hits within 5 seconds grant +31.50% Engineering for 12 seconds. At 1200 RPM that's half a second of fire.
 - Rapid Charge II: 5 hits in 3 seconds grant 70 Signature Ability Charge.
 - Four gold mods (Muzzle Brake, Small Laser Pointer, Reflex Sight, SMG Quick Release Magazine), each with +7.80% Skill Critical Damage and +65 Engineering.
@@ -252,6 +252,7 @@ Solo unless noted. The Heroic runs are three-modifier runs of the [Main Mission 
 
 | Mission | Difficulty | Time |
 |---|---|---|
+| Precious Cargo (Elite Mission Challenge) | Legendary, No Respawn | [17:29](https://youtu.be/9BTq0ACwC3k?t=1065) |
 | On The Radio (Elite Mission Challenge) | Legendary, No Respawn | [12:19](https://youtu.be/SXRubXSBnMU?t=748) |
 | Take The Castle | Legendary, No Respawn | [about 13 minutes](https://youtu.be/nKWuakKwGZ4?t=10) |
 | Water is Life (two players) | Legendary | [11:03](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=672s) |
@@ -283,6 +284,8 @@ PYM GameCat went into Legendary On The Radio with 28.8k Power Score. The lobby r
 - [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U) (loadout at [0:05](https://youtu.be/CdNpjzdaO3U?t=5), gear and gear mods 0:16 to 1:19, skill mods [1:24](https://youtu.be/CdNpjzdaO3U?t=84) to 1:55, the Chemical Trap card at 1:57, Attributes at [2:05](https://youtu.be/CdNpjzdaO3U?t=125) and 2:14, the guns and their mods [2:21](https://youtu.be/CdNpjzdaO3U?t=141) to 2:50)
 - [PYM GameCat: The Division Resurgence Tactical Pharma Build & Tactics (No Commentary)](https://www.youtube.com/watch?v=-yH8RNiWBKQ) (gear at 0:43 to 1:08, Attributes at 1:18, skills at 1:32)
 - [PYM GameCat: Legendary Solo, On The Radio, Tactical Pharma (YouTube)](https://youtu.be/SXRubXSBnMU) (the lobby at 0:00, the weapon swap at [9:18](https://youtu.be/SXRubXSBnMU?t=558), the end screen at [12:28](https://youtu.be/SXRubXSBnMU?t=748))
+- [PYM GameCat: Legendary Solo, Precious Cargo, Tactical Pharma (YouTube, post-Winter Blossom)](https://youtu.be/9BTq0ACwC3k) (mid-run MPX and Vector swaps at [10:16](https://youtu.be/9BTq0ACwC3k?t=616) and [15:30](https://youtu.be/9BTq0ACwC3k?t=930), Mission Completed in 17:29 at [17:45](https://youtu.be/9BTq0ACwC3k?t=1065))
+- [PYM GameCat: Heroic Solo (3 Modifiers) Water is Life, Tactical Pharma (YouTube, post-Winter Blossom)](https://youtu.be/HVpqcwlk72Y) (Mission Replay card with Blast and Shredding weaknesses and weapon cards at [0:50](https://youtu.be/HVpqcwlk72Y?t=50), clear in 08:14 at 8:25)
 - [PYM GameCat: Legendary Solo, Take The Castle (No Respawn), Tactical Pharma Build (YouTube)](https://youtu.be/nKWuakKwGZ4) (briefing at [0:10](https://youtu.be/nKWuakKwGZ4?t=10) to Mission Completed at [13:20](https://youtu.be/nKWuakKwGZ4?t=800))
 - [PYM GameCat: Water is Life Legendary Duo, Tactical Pharma Build (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=zZoiQIa6Ru4&t=30s) (the loadout and the chest swap at 0:30 to 0:36, the end screen at 11:12)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Grand Finale, Tactical Pharma (YouTube, December 2026)](https://www.youtube.com/watch?v=0wAeaFHJepw) (Precious Cargo cleared in 11:24 at 11:37)

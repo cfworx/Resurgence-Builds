@@ -52,10 +52,11 @@ The picture at the top of this page is the lobby on Heroic with all three modifi
 
 ## Difficulties
 
-The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Heroic both put you against level 40 enemies:
+The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Heroic put you against level 40 enemies, and Ubisoft's November 30 Winter Showcase build showed Normal at enemy level 40 too:
 
 | Difficulty | Recommended Power Score | XP | SXP | Pass XP | Credits |
 |---|---|---|---|---|---|
+| Normal (showcase build) | 5.4k | 36,233 | 4,280 | 160 | 4,000 |
 | Challenging | 12.3k | 48,311 | 5,720 | 210 | 6,000 |
 | Heroic | 15.7k | 57,369 | 6,800 | 250 | 8,000 |
 
@@ -183,7 +184,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 ## Sources
 
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update 1/Dec/2026](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/)
-- [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=543s) (the Activities Playlist card at 4:03, the lobby at 9:03)
+- [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc&t=540s) (the Activities Playlist card at 4:03, the Normal difficulty card at 9:00, the Heroic lobby at 9:03)
 - [GGReborn: Highest Modifier Playlist! & Solo Demo (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=27seef0kHoc) (the Heroic lobby with three modifiers at 0:02, the end screen at 10:16)
 - [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=232s) (the Activities Playlist at 3:52, the lobby with War Tech, Flashbang and Headache at 3:54 to 4:00, the end screen at 11:10)
 - [PYM GameCat: Heroic Solo (3 Modifiers) Tactical Pharma Build (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=2HOWV2mhxQQ) (the lobby with all three modifiers at 0:00, the Wall Street Woes end screen at 7:20)

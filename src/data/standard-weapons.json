@@ -156,7 +156,18 @@
     "name": "Military SA-58",
     "type": "Assault Rifle",
     "armoryTier": "T2",
-    "dmgType": "Piercing"
+    "dmgType": "Piercing",
+    "rpm": "650",
+    "statsRead": {
+      "from": "loadouts",
+      "copies": "Level 40 T2 High-End copy (5 weapon mods slotted)",
+      "sources": [
+        {
+          "label": "Hooligan Game Channel's",
+          "url": "https://youtu.be/bTFSnWw4K9A?t=1165"
+        }
+      ]
+    }
   },
   {
     "id": "sw-6",
