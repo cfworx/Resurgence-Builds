@@ -76,8 +76,8 @@ Quick answer:
 | **Hitbar / damage not registering** | Bullets visibly hit but no damage applies | Full app close and relogin |
 | **Cannot claim DZ Augmentation reward** | Reward stuck in claim screen | Ringleaders TAM reward fixed in 1.1.2.2; file a ticket if still stuck |
 | **Locked Golden OS icon** | OS appears locked but works fine | Visual only, no fix needed |
-| **iOS gamepad UI broken** | Controller layout and icon wheel disappear | Blur the touch controls and move their icons in the settings |
-| **Weapon proficiency stuck** | The next level stays locked | Fixed in Season 2 Phase 2; file a ticket if a level is still locked |
+| **iOS gamepad UI broken** | Controller layout and icon wheel vanish | Blur touch controls and move icons in settings |
+| **Weapon proficiency stuck** | Next level stays locked | Fixed in Season 2 Phase 2; file a ticket if still stuck |
 
 ---
 
@@ -226,21 +226,21 @@ You equip a Golden OS Protocol and the icon shows as locked in the Character Men
 
 ## iOS Gamepad / Controller UI Broken
 
-An update in late April took away the controller layout and the icon wheel, a player reported on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/). [Patch 1.2.1](/patch-notes/patch-1-2-1/) (May 20) listed "Issues with gamepad support on iOS" as under investigation, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) improved controller navigation. Check the official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for the current status.
+A player on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/) reported that a late April update broke the controller layout and icon wheel. [Patch 1.2.1](/patch-notes/patch-1-2-1/) (May 20) listed "Issues with gamepad support on iOS" as under investigation, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) improved controller navigation. Check Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) for current status.
 
 ### Community Workaround
 
-Blur the touch controls and rearrange their icons in the game's settings. That clears the screen while you play with the pad; it doesn't bring the controller layout back.
+Blur the touch controls and move their icons in settings. It won't bring the controller layout back, just clears the screen while you play on a pad.
 
 ---
 
 ## Weapon Proficiency Stuck at a Level
 
-You finish a quest, and the next Proficiency level of that gun stays locked. Patch 1.2.1 listed it as under investigation in May. [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) fixed Armory levels "remaining locked despite meeting requirements", so update the game first.
+You finish a Proficiency quest, and the next level stays locked. Patch 1.2.1 flagged it in May, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (September 16) fixed Armory levels "remaining locked despite meeting requirements", so update first.
 
 ### Community Workaround
 
-Sign in once on the PC version with the same Ubisoft account, then go back to your phone. A player on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1sz5ac4/psa_weapon_proficiency_is_now_fixed/) reported in late April that this unlocked guns that stayed stuck on the phone; another's Warlord was still stuck on iOS. If yours still is, file a support ticket with a screenshot of the finished quest.
+Log into the PC client once with the same Ubisoft account, then go back to your phone. A player on [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1sz5ac4/psa_weapon_proficiency_is_now_fixed/) reported in late April that it unlocked stuck guns on mobile, while another's Warlord stayed stuck on iOS. If yours stays locked, file a support ticket with a screenshot of the finished quest.
 
 ---
 
