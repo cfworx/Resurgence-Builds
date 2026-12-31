@@ -161,9 +161,16 @@
     return { list, byKey, has: (n) => byKey.has(key(n)) };
   }
   const GEAR_ATTRS = attrPool(DATA.bonusAttributes);
-  const WEAPON_ATTRS = attrPool(DATA.weaponBonusAttributes && DATA.weaponBonusAttributes.categories);
+  /* Guns: the bonuses that item cards show on one, then a last group (unseen: true) with those no gun has shown yet */
+  const GUN_LISTS = DATA.weaponBonusAttributes || {};
+  const UNSEEN = arr(GUN_LISTS.categories).find((c) => c && c.unseen) || {};
+  const WEAPON_ATTRS = attrPool(GUN_LISTS.categories);
+  const isUnseen = (n) => { const r = WEAPON_ATTRS.byKey.get(key(n)); return !!r && r.cat === UNSEEN.category; };
+  const GUN_ROLLS = WEAPON_ATTRS.list.filter((r) => !isUnseen(r.name));
+  /* Highest roll of an attribute, [gear piece, gun]; the lowest is 40% of it */
+  const RANGES = new Map(Object.entries(DATA.bonusRanges || {}).map(([n, r]) => [key(n), r]));
   const REMOVED_WEAPON_ATTRS = new Map();
-  for (const r of arr(DATA.weaponBonusAttributes && DATA.weaponBonusAttributes.removed)) {
+  for (const r of arr(GUN_LISTS.removed)) {
     for (const n of arr(r && r.attributes)) REMOVED_WEAPON_ATTRS.set(key(n), str(r.note));
   }
 
@@ -236,7 +243,7 @@
     const n = Math.round(parseFloat(s) * 100) / 100;
     return Number.isFinite(n) && Math.abs(n) <= 9999 ? n : null;
   }
-  const normVal = (attr, v) => (v == null ? null : NEGATIVE.has(key(attr)) ? -Math.abs(v) : v);
+  const normVal = (attr, v) => (v == null ? null : NEGATIVE.has(key(attr)) ? -Math.abs(v) : Math.abs(v));
   const linkNum = (v) => String(Math.round(v * 100) / 100);
   function fmt(n, pct) {
     const r = Math.round(n * 100) / 100;
@@ -500,6 +507,11 @@
     return counts;
   }
 
+  /* These two multiply on the game's sheet: each source takes its share off what is left. The other
+     percentages add up. Proof: the stats guide (Damage Reduction) and the mechanics guide (cooldown). */
+  const MULTIPLIES = new Set(['Damage Reduction', 'Skill Cooldown Recovery']);
+  const stack = (a, b) => (a + b < 0 ? -1 : 1) * (100 - ((100 - Math.abs(a)) * (100 - Math.abs(b))) / 100);
+
   /* Each stat collects { pct, flat } ranges, the rolls without a value, and where it all came from.
      Talent effects are conditional, so they are not added. */
   function computeStats(st) {
@@ -527,7 +539,8 @@
       }
       const bucket = part.pct ? 'pct' : 'flat';
       const cur = r[bucket] || { min: 0, max: 0 };
-      r[bucket] = { min: cur.min + part.min, max: cur.max + part.max };
+      const join = part.pct && MULTIPLIES.has(name) ? stack : (a, b) => a + b;
+      r[bucket] = { min: join(cur.min, part.min), max: join(cur.max, part.max) };
       r.sources.push({ src, text: fmtRange(part.min, part.max, part.pct) });
     };
 
@@ -606,10 +619,10 @@
 
     // Attributes: offense stats from the other offense tree, and rolls that aren't current
     const picked = [];
-    for (const s of SLOTS) for (const x of st.gear[s.id].attrs) if (x.a) picked.push({ a: x.a, where: s.label.toLowerCase(), weapon: false });
+    for (const s of SLOTS) for (const x of st.gear[s.id].attrs) if (x.a) picked.push({ a: x.a, v: x.v, where: s.label.toLowerCase(), weapon: false });
     st.w.forEach((w) => {
       const wp = getWeapon(w.id);
-      if (wp) for (const x of w.attrs) if (x.a) picked.push({ a: x.a, where: wp.name, weapon: true });
+      if (wp) for (const x of w.attrs) if (x.a) picked.push({ a: x.a, v: x.v, where: wp.name, weapon: true });
     });
     const offCat = stat === 'Firepower' ? 'Engineering' : stat === 'Engineering' ? 'Firepower' : '';
     const off = new Map();
@@ -623,6 +636,12 @@
       if (x.weapon && !WEAPON_ATTRS.has(x.a)) {
         const note = REMOVED_WEAPON_ATTRS.get(key(x.a));
         infos.push([B(x.a), ` on the ${x.where} ${note || "isn't in our weapon attribute list"}.`]);
+      }
+      if (x.weapon && isUnseen(x.a)) infos.push([B(x.a), ` on the ${x.where}: not seen on a gun yet.`]);
+      const range = RANGES.get(key(x.a));
+      const top = range ? range[x.weapon ? 1 : 0] : 0;
+      if (top && x.v != null && (x.v / top > 1.005 || x.v / top < 0.395)) {
+        infos.push([B(x.a), ` ${fmt(x.v, true)} on the ${x.where}: ${x.weapon ? 'guns' : 'gear pieces'} roll ${fmtRange(Math.min(top, top * 0.4), Math.max(top, top * 0.4), true)}.`]);
       }
     }
     if (off.size) {
@@ -994,7 +1013,7 @@
               h('span', { class: 'stat-row__val' }, total, extra ? h('span', { class: 'stat-row__more' }, (total ? ' ' : '') + extra) : null)),
             h('ul', { class: 'stat-src' },
               r.sources.map((s) => h('li', null, h('span', null, s.src), h('span', null, s.text))),
-              capOf(r) != null ? h('li', { class: 'stat-src__cap' }, h('span', null, 'Sum before the cap'), h('span', null, fmtRange(r.pct.min, r.pct.max, true))) : null));
+              capOf(r) != null ? h('li', { class: 'stat-src__cap' }, h('span', null, 'Total before the cap'), h('span', null, fmtRange(r.pct.min, r.pct.max, true))) : null));
         })));
     }
     box.replaceChildren(...nodes);
@@ -1563,6 +1582,9 @@
       const x = attrs[i];
       input.disabled = !x.a;
       if (doc.activeElement !== input) input.value = x.v == null ? '' : linkNum(x.v);
+      const range = x.a ? RANGES.get(key(x.a)) : null;
+      const top = range ? range[list === WEAPON_ATTRS ? 1 : 0] : null;
+      input.placeholder = top ? `max ${Math.round(top * 10) / 10}` : 'Value';
       input.removeAttribute('aria-invalid');
       hint.textContent = x.a && NEGATIVE.has(key(x.a)) ? 'Shows as a negative number in game.' : '';
       hint.hidden = !hint.textContent;
@@ -2196,7 +2218,7 @@
       const ps = weaponPoolOf(wp);
       const talents = ps ? pickSome([...ps].filter((id) => WT.get(id)), 2) : [];
       w.t = [str(talents[0] || ''), str(talents[1] || '')];
-      w.attrs = pickSome(WEAPON_ATTRS.list, 2).map((r) => ({ a: r.name, v: null }));
+      w.attrs = pickSome(GUN_ROLLS, 2).map((r) => ({ a: r.name, v: null }));
     });
     // Gear: each pull loads the reels differently. Most pulls weight two sets (plus the odd wild one), some
     // lean on one set, and some are pure chaos, so set bonuses land some of the time, not every time.
@@ -2406,7 +2428,7 @@
     const guns = [...STD.items, ...EXO.items];
     const W = {
       guns: names(guns), gunLines: pickSome(guns, 24).map(weaponLine), talents: names(WT.items),
-      gunAttrs: WEAPON_ATTRS.list.map((r) => short(r.name)), os: names(OSP.items),
+      gunAttrs: GUN_ROLLS.map((r) => short(r.name)), os: names(OSP.items),
       osLines: pickSome(OSP.items, 20).map((x) => [x.rarity, x.specialization].filter(Boolean).join(' · ')),
       mods: names(MODS.items), modLines: pickSome(MODS.items, 20).map((m) => `2pc ${bonusText(m.bonus2)}`),
       skills: [...new Set(MODS.items.map((m) => str(m.skill)).filter(Boolean))], sets: names(SETS.items),
