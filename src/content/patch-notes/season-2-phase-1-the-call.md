@@ -24,7 +24,7 @@ faqs:
     answer: "Yes. Exotic mods can now be unequipped from exotic weapons, and they can be looted: one random exotic mod from the Weekly Quest, one random from the Elite Mission Challenge chest, and a weekly exotic mod crate per exotic weapon at the Dark Zone vendor for 2,500 DZ Credits each."
 ---
 
-Season 2 is here, and it arrived the same day the game launched on Steam: **Wednesday, August 5, 2026**. Phase 1 is called **The Call**, and under the new Classified Ops Pass and the free Bighorn assault rifle sits a deep rework of the game's systems. Damage type bonus rolls are gone, weapon mods were rebuilt from the stat pool up, exotic mods are now loot, base crafting time dropped nine hours, and the Commando Double Barrel shotgun finally got the nerf the Dark Zone was praying for.
+Season 2 landed on **Wednesday, August 5, 2026**, the same day the game launched on Steam. Phase 1, **The Call**, brings a new Classified Ops Pass and the free Bighorn assault rifle, plus a heavy overhaul of the game's core systems. Damage type bonus rolls are gone, weapon mods have a rebuilt stat pool, exotic mods drop as loot, base crafting time is down nine hours, and the Commando Double Barrel shotgun finally caught the nerf the Dark Zone wanted.
 
 Everything below comes from the official patch notes the developers posted on Reddit (mirrored on The Division Wiki) and Ubisoft's Season 2 articles.
 
@@ -158,7 +158,7 @@ The Double Barrel didn't die, it changed engines. Creators rebuilt it around Mis
 | Recycling (body armor talent) | 1s cooldown, refills 4.5% | 5s cooldown, refills 20% of the magazine (tooltip fixed in English) |
 | Marksman Rifle ammo reserve | 120 | 200 |
 
-The in-game Build-Making Database still showed Ammo Refill's old text (a 29% chance of recovering 1 ammo at the lowest tier) when we checked on October 28, 2026. TikTokAndy's live tooltip on September 30 already showed the 4-bullet version (at 7% on that set), so trust the patch notes on that one.
+When we checked the in-game Build-Making Database on October 28, 2026, it still listed Ammo Refill's old text: a 29% chance to recover 1 ammo at the lowest tier. TikTokAndy's live tooltip already showed the 4-bullet version on September 30 (at 7% on that set), so go with the patch notes here.
 
 ### Other balancing
 

@@ -37,7 +37,7 @@ faqs:
 
 ![Deadlock's talents on its inventory card in The Division Resurgence, Level 20, T1: Incessant Chatter, 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine', then Steady Suppression II, 'Grants +25% Damage Reduction while firing', and Tactical Reload II](/images/news/division-resurgence-deadlock-incessant-chatter-talents.webp "Afflicted Gamer's level 20 Deadlock: the exotic talent on top, two rolled talents below.")
 
-The game names it on the weapon card. On Afflicted Gamer's **level 20** copy, in a December 1 mission video:
+Afflicted Gamer's **level 20** copy shows the full text on its weapon card in a December 1 mission video:
 
 > **Incessant Chatter:** Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.
 
@@ -47,7 +47,7 @@ In practice:
 - **The bonus lasts the whole magazine.** It ends when the magazine is empty, not on a timer, and with 60 rounds that's a long burst.
 - **Kills keep it going.** Each kill puts 10% of the current magazine back, which stretches the buffed magazine further.
 
-The numbers are the same at level 1 as at level 20: Deadlock's blueprint in the Armory and PapiKimchi's level 1 copy, on the December 10 stream, read exactly the same text as the level 20 card. The blueprint also explains why every copy has it: "Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon."
+Level doesn't change the talent numbers. Deadlock's Armory blueprint and PapiKimchi's level 1 copy from the December 10 stream both match the level 20 card word for word, because the game ties exotic talents to the blueprint: "Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon."
 
 ### The two rolled talents
 
