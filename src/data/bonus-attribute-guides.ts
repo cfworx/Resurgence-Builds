@@ -28,7 +28,7 @@ export const attrLeads: Record<string, string> = {
   // Toughness
   'Max Health': `Pair it with Armor. Low Armor means "you will still die very fast" no matter your Health, as ${link('https://www.youtube.com/watch?v=phHiYGujrRQ', 'AgentHuntzman warns')}.`,
   Armor: `On TikTokAndy's ${link(M4_BUILD, 'Lightweight M4 Commando')}, five stacks of Precise Support II lifted his Armor from about 10,000 to about 14,000.`,
-  'Damage Reduction': `Ubisoft capped this at 80% in the ${link('/news/server-hotfix-june-26-2026/', 'June 26, 2026 hotfix')}, even if your sheet reads higher. Put extra rolls into Armor or Max Health.`,
+  'Damage Reduction': `Bonuses ${link('/guides/division-resurgence-stats-explained/#health-armor-and-the-80-cap', 'multiply instead of adding up')}, so two 5% sources give you 9.75%. Ubisoft capped the total at 80% in the ${link('/news/server-hotfix-june-26-2026/', 'June 26, 2026 hotfix')} even if your sheet reads higher, so put extra rolls into Armor or Max Health.`,
   // Engineering
   'Skill Critical Chance': `You start at 5%. On ${link('/builds/tactical-pharma-season-2-build-ggreborn/', 'Tactical Pharma')}, GGReborn targets about 72 to 80% once Skill Critical Damage passes 200%. Tampishach runs 53% on ${link('/builds/tech-aegis-engineering-build-tampishach/', 'Tech Aegis')}.`,
   'Skill Critical Damage': `Skill crits start at +50% damage. PYM GameCat's ${link('/builds/tactical-pharma-jackpot-mechanical-expert-build-pym-gamecat/', 'Jackpot Tactical Pharma')} reads 184.98% holding Lady Death and 213.38% with the First Wave Vector 45 ACP.`,
