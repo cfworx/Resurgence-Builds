@@ -17,7 +17,7 @@ faqs:
   - question: "Is Power Score useless in Division Resurgence?"
     answer: "No, it's just easy to misread. It adds up every roll you have on, useful or not. GGReborn's two December Demolitionists sat 340 points apart (26.22k vs. 26.56k), yet the second pushed a third more DPS. Use Power Score for mission requirements, and check your character stats screen to judge the build."
   - question: "Should I stack all Engineering or all Firepower on my build?"
-    answer: "Stack the one your build runs on: Firepower for guns, Engineering for skills and healing, Toughness for a tank. Creators commit to one. PYM GameCat's Field Medic runs 2.33k Engineering against 245 Firepower, while GGReborn's Vanguard runs 2.40k Firepower against 417 Engineering."
+    answer: "Stack the one your build runs on: Firepower for guns, Engineering for skills and Aegis healing, Toughness for a tank or a Combat Medicine healer. Creators commit to one. PYM GameCat's Field Medic runs 2.33k Engineering against 245 Firepower, while GGReborn's Vanguard runs 2.40k Firepower against 417 Engineering."
   - question: "Does RPM actually matter more than damage per bullet?"
     answer: "Yes, when your weapon talents count hits. Torrential Downpour needs 10 hits within 5 seconds: a P90 at 900 RPM fires its tenth shot in 0.6 seconds, while the M1 rifle at 320 RPM takes 1.7 seconds. For a single-headshot talent like Ex Machina, fire rate matters much less."
   - question: "When should I stop stacking Skill Cooldown Recovery?"
@@ -111,7 +111,7 @@ No. Pick one core stat and put it on all six gear pieces, like these three build
 | [Banjru's Bulwark](https://www.youtube.com/watch?v=iH97-u0bvqM) (tank) | 516 | **2.40k** | 405 |
 | [PYM GameCat's Field Medic](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=77s) (skills) | 245 | 381 | **2.33k** |
 
-Firepower scales gun damage, Toughness scales Health and Engineering scales skills, healing included. Talents and OS Protocols multiply off that base: Torrential Downpour gives +22.5% Engineering, and [Tactical Layering](/database/os-protocols/tactical-layering/) adds +15% per deployed skill, up to 3 stacks. A percentage of 2.33k does a lot more work than the same percentage of 1k. Builds here, as AgentHuntzman puts it, "don't reward balance. They reward focus."
+Firepower scales gun damage, Toughness scales Health and Engineering scales skills, an Aegis drone's healing included. Combat Medicine heals off its Health instead: 0.46% of it on AgentHuntzman's medic in May, so Toughness does both jobs. Talents and OS Protocols multiply off that base: Torrential Downpour gives +22.5% Engineering, and [Tactical Layering](/database/os-protocols/tactical-layering/) adds +15% per deployed skill, up to 3 stacks. A percentage of 2.33k does a lot more work than the same percentage of 1k. Builds here, as AgentHuntzman puts it, "don't reward balance. They reward focus."
 
 For quick loot sorting, Oldfartsgaming reads the icon first: red for an offensive build, blue for a tank, Engineering for a skill build like the Demolitionist in his video. Once the core matches, check the set and secondary rolls before spending purple materials.
 

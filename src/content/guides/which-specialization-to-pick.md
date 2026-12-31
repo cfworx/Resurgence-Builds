@@ -189,7 +189,7 @@ When it works, however, nobody looks cooler.
 | **Demolitionist**: explosives | Engineering (HE Munitions), Firepower (Field Grenadier) | 118k to 151k | Legendary On The Radio, 18:38 (Milton Marcelo) | Seeker Mines can one-shot you (TikTokAndy) | Medium |
 | **Bulwark**: tank | Toughness (Juggernaut), Firepower (Breacher) | 336k to 469k | Survives Legendary, brings no damage (TikTokAndy) | Usually comes out on top (TikTokAndy) | Very low |
 | **Field Medic**: heals or Corrosive damage | Toughness (Combat Medicine), Engineering (Tactical Pharma) | 334k (Combat Medicine), 118k to 147k (Tactical Pharma) | Legendary Liberty and Justice for All, 12:02 (GGReborn) | Tactical Pharma: second to Bulwark (TikTokAndy) | High (ingratitude) |
-| **Tech Operator**: drones that shoot or heal | Engineering (both) | 77k to 137k | Elite missions (LtFoe) | Beaten by shooting the Striker Drone (TikTokAndy) | High (drone betrayal) |
+| **Tech Operator**: drones that shoot or heal | Engineering (both) | 77k to 137k | Elite missions, LtFoe says | Beaten by shooting the Striker Drone (TikTokAndy) | High (drone betrayal) |
 
 ---
 
@@ -241,7 +241,8 @@ All five specializations have at least four builds on this site, most of them fr
 ## Sources
 
 - [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/) and [Winter Blossom](/patch-notes/winter-blossom-update/) patch notes, each with its link to Ubisoft's text
-- Build pages, each with its video: [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) (Precious Cargo), [Demolitionist Jackpot](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) (On The Radio), [Unflinching Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) (Legendary without a damage dealer) and [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) (Elite missions solo)
+- Build pages, each with its video: [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) (Precious Cargo), [Demolitionist Jackpot](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) (On The Radio) and [Unflinching Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) (Legendary without a damage dealer)
+- LtFoe's Discord submission with 30+ screenshots, June 2026, on the [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) page ("I can just run an Elite mission solo using the durable setup")
 - [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://www.youtube.com/watch?v=tjo7oBeX3Fk) (Health turned into healing)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (the Focus training screen, specialization levels and difficulty stars, the activity list)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s) (the Tech Operator's stars at 1:10)
