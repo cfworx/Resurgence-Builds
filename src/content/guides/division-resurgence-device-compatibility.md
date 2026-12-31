@@ -31,10 +31,10 @@ faqs:
     answer: "Update your OS, clear your store cache, restart, and try again. If it still fails, file a support ticket through the in-game Support button with your exact device model and chipset."
 ---
 
-If you are trying to figure out whether your phone, tablet, or PC can actually run **The Division Resurgence**, this is the page. We pulled the requirements straight from Ubisoft, the App Store, and the official PC store listing, then cross-checked them against what players are reporting in the wild.
+To play **The Division Resurgence**, you need an iPhone or iPad with an A12 Bionic chip or newer, a Windows 11 PC, or an Android phone or tablet on Ubisoft's supported list with Android 6 and at least 4 GB of RAM.
 
 > [!INFO] Update (October 2026)
-> The full PC launch happened on August 5, 2026: the game is now free on Steam as well as Ubisoft Connect, with full cross-play and cross-progression through your Ubisoft Connect account. On Steam you'll be prompted to install a light version of the Ubisoft Connect launcher. The PC sections below are updated; our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) has the full setup.
+> The game launched in full on PC on August 5, 2026, and it's free on both Steam and Ubisoft Connect with cross-play and cross-progression tied to your Ubisoft Connect account. Steam installs a lightweight Ubisoft Connect launcher along with it; our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) walks through the setup.
 
 ## Quick Answer
 
@@ -75,7 +75,7 @@ The entire iPad Pro lineup back to the original 11-inch and the 3rd gen 12.9-inc
 **What does not work on iOS:**
 
 - iPhone X (the non-S one), iPhone 8 series, and anything older. A11 Bionic and below are out.
-- iPad models with chips older than A12.
+- Any iPad older than an A12 chip. Ubisoft's page still lists the 10.5-inch iPad Pro (A10X), but the App Store won't let it install.
 
 A few things worth knowing if you are on iOS:
 
@@ -87,31 +87,53 @@ A few things worth knowing if you are on iOS:
 
 ## Android: Bring Your Receipts
 
-Android is messier because there are 1,500-plus device models in the official list. Ubisoft's [compatibility page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) organizes everything by chipset, not by brand, which is the cleanest way to do it. The two non-negotiable requirements are **Android 6 or higher** and **4 GB of RAM**.
+Android is a lot messier. As of December 31, 2026, Ubisoft's [compatibility page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) holds more than 4,500 device entries sorted by chipset instead of brand. Whatever phone you use, you'll need at least **Android 6** and **4 GB of RAM**.
 
-Here are the chipset families that have at least some supported devices on the list, with a few representative phones called out:
+### Qualcomm Snapdragon
 
-### Qualcomm Snapdragon (The Bulk of the List)
+Snapdragon support runs from the 400 series (starting at the Snapdragon 425, MSM8917) all the way up to the **Snapdragon 8 Elite Gen 5 (SM8850)**.
 
-Supported Snapdragon silicon ranges from older 600-series parts up through the brand-new **Snapdragon 8 Elite Gen 5 (SM8850)**. A few notable inclusions:
+On the flagship side, that covers the Samsung Galaxy S22, S23, S24, S25 and S26 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 and 5 series, Asus ROG Phone 3, 5, 6, 7 and 9, and the Red Magic 5G, 7, 7 Pro, 9, 10 Air, 10 Pro and 11 Pro+.
 
-- **Flagship tier:** Samsung Galaxy S22 / S23 / S24 / S25 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 / 5 series, Asus ROG Phone 3 through ROG Phone 9, Red Magic 5G through Red Magic 11 Pro+.
-- **Mid-range:** Pixel 4a, Pixel 5, OnePlus Nord series, POCO X3 / X5 / X6, Redmi Note 10 Pro and up, motorola edge / razr lines, Nothing Phone (1) / (2) / (3).
-- **Older but still on the list:** Snapdragon 845 phones like the OnePlus 6, Pixel 3 (via SDM845 entries), older Xiaomi Mi 8 family, Galaxy Note 9, Galaxy S9+.
+Mid-range picks on the list include the Pixel 4a and Pixel 5, OnePlus Nord series, POCO X3, X5 and X6, Redmi Note 10 Pro and up, motorola edge and razr lines, and Nothing Phone (1), (2) and (3).
+
+A few older flagships made the cut too, including Snapdragon 845 phones like the OnePlus 6 and 6T, Xiaomi Mi 8, Galaxy Note 9 and Galaxy S9+, plus the Snapdragon 855 Pixel 4 and 4 XL. The Pixel 3 didn't make the list.
 
 ### Samsung Exynos
 
-Supported Exynos parts run from the **Exynos 8895** (Galaxy Note 8 era) up through the **Exynos 9825** (Note 10 family) and **Exynos 990** (S20 series). Many Exynos-based S21 and S22 models are listed under their Snapdragon SoC equivalents because of how Samsung splits regions.
+| Samsung Galaxy | Exynos chip on Ubisoft's list |
+|---|---|
+| S26, S26+ | s5e9965 |
+| Z Flip7 | s5e9955 |
+| S24, S24+, S24 FE, S25 FE, Z Flip7 FE | s5e9945 |
+| S22, S22+, S22 Ultra, S23 FE | s5e9925 |
+| S21 5G, S21+ 5G, S21 Ultra 5G, S21 FE 5G | 2100 |
+| S20, S20+ 5G, S20 Ultra 5G, S20 FE, Note 20, Note 20 Ultra 5G | 990 |
+| Note 10, Note 10 5G, Note 10+, Note 10+ 5G, F62, M62 | 9825 |
+| S10, S10 5G, S10e, S10+ | 9820 |
+| S9+, Note 9, Note 10 Lite | 9810 |
+| Note 8 | 8895 |
+| A57 5G | s5e8865 |
+| A56 5G, Tab S10 FE, Tab S10 FE 5G, Tab S10 FE+, Tab S10 FE+ 5G | s5e8855 |
+| A37 5G, A55 5G, M56 5G | s5e8845 |
+| A26 5G, A35 5G, A54 5G, F54 5G, M35 5G, Jump4, Tab S9 FE, Tab S9 FE 5G, Tab S9 FE+, Tab S9 FE+ 5G, Tab S10 Lite, Tab S10 Lite 5G, Tab Active5, Tab Active5 5G | s5e8835 |
+| A25 5G, A26 5G, A33 5G, A53 5G, M33 5G, M34 5G | s5e8825 |
+| M14 5G, Wide8 | s5e8535 |
+| A51 5G, A71 5G | 980 |
+| A51, F41, M31, M31s | 9611 |
+| A40s | 7904 |
 
 ### Google Tensor
 
 Every Pixel from the **Pixel 6** generation through the **Pixel 10** generation is on the list, including the Fold, Pro XL, and a-series variants. Google Pixel Tablet is also supported.
 
-Ubisoft's official list stops at Tensor G5 and the Pixel 10 series (checked December 17, 2026), though UNCUT MOBILE ran the game on a **Pixel 11 Pro XL** (Tensor G6) at about 40-45 FPS on an on-screen performance overlay with Shadow Quality on High and VFX Quality on Very High ([video](https://youtu.be/jOhzS0RwXGQ?t=50)).
+As of December 31, 2026, Ubisoft's list stops at Tensor G5 and the Pixel 10 series. Even so, [UNCUT MOBILE's test](https://youtu.be/jOhzS0RwXGQ?t=50) ran the game on a **Pixel 11 Pro XL** (Tensor G6) at roughly 40-45 FPS on an on-screen overlay, with Shadow Quality on High and VFX Quality on Very High.
 
 ### MediaTek Dimensity and Helio
 
 A long list of Dimensity-powered phones from Infinix, TECNO, Redmi, POCO, OPPO, Realme, and others are supported. Includes recent budget hitters like the **Galaxy A16 5G** (yes, it is on the list under the MT6835V chipset entry, even though some players reported the official checker failing).
+
+On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). At [0:10](https://youtu.be/J7OfXX56skw?t=10), the settings screen shows FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing and Volumetric Lighting off.
 
 ### HiSilicon Kirin
 
@@ -246,7 +268,7 @@ What to try:
 - [Season 1-3 Roadmap](/news/season-1-2-3-roadmap/)
 
 **Sources:**
-- [Ubisoft Help Center: The Division Resurgence Compatible Device List](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/)
+- [Ubisoft Help Center: The Division Resurgence Compatible Device List](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) (checked December 31, 2026)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), All You Need to Know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/)
 - [Steam: The Division Resurgence store page](https://store.steampowered.com/app/3749720/The_Division_Resurgence/)
 - [App Store: The Division Resurgence](https://apps.apple.com/us/app/the-division-resurgence/id1606349410)
@@ -258,3 +280,5 @@ What to try:
 - [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)
 - [UNCUT MOBILE: The Division Resurgence on Google Pixel 11 Pro XL, Tensor G6 (YouTube)](https://youtu.be/jOhzS0RwXGQ) (graphics settings at [0:50](https://youtu.be/jOhzS0RwXGQ?t=50), performance overlay at 40-45 FPS from [0:50](https://youtu.be/jOhzS0RwXGQ?t=50) to [5:15](https://youtu.be/jOhzS0RwXGQ?t=315))
 - [Retro Game Testing: Tom Clancy's The Division Resurgence on AYN Thor, Retroid Pocket 5/6 & Flip 2 and AYN Odin 2 Portal (YouTube, April 1, 2026)](https://www.youtube.com/watch?v=g4asgpLn-rw) (six Android handhelds)
+- [Brutuz Mobile: The Division Resurgence on a POCO X7 Pro (YouTube, December 2026, in Portuguese)](https://youtu.be/J7OfXX56skw) (settings at 0:10, overlay from 0:00 to 15:40, the 35 FPS low at 12:25)
+- [POCO: POCO X7 Pro specs](https://www.mi.com/global/product/poco-x7-pro/specs/) (the chip)
