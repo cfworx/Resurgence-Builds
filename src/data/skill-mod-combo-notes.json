@@ -18,11 +18,19 @@
     ]
   },
   "anchored": {
-    "usageNotes": "Anchored is the sustain layer for Breach Combo brawlers: every Breach Combo hit restores Shield Health and Health equal to 4.20% of Max Health. That per-hit trigger means the more aggressively you breach into packs, the faster your shield regenerates, the opposite incentive of turtling. Nadie's Involuntary Nap Time Juggernaut runs it (Saiynergy's Breacher takes Positive Feedback instead), and stacking Max Health makes each 4.20% tick restore a meaningful chunk. It's the difference between a shield that needs cover rotations and a shield that repairs itself mid-push. Note the double restore: Shield Health and body Health tick together, so the set keeps working even after your shield breaks, often with enough sustain to walk the broken shield back to cover instead of dying with it.",
+    "usageNotes": "Anchored heals both Shield Health and Health for 4.20% of your Max Health every time Breach Combo lands a hit. On TikTokAndy's loadout screen, 469,379 Health puts that at about 19,700 a hit, and his three purple pieces with five upgrades each read 4.20% (gold pieces push it higher). In that same November video, Breach Combo runs for 22.28 seconds on a 37.51-second cooldown. Because its card names Weapon Damage as the damage source, the 2-piece +2.0% to +4.0% Weapon Damage bonus applies to those hits too. All three Juggernaut tank builds on the site run it (Nadie's Involuntary Nap Time, Banjru's, and TikTokAndy's), while Saiynergy's Breacher goes with Positive Feedback instead. You only get the heal on contact, so hanging back wastes the set.",
     "metaBuilds": [
       {
         "title": "Involuntary Nap Time: Bulwark Juggernaut",
         "url": "/builds/involuntary-nap-time-bulwark-juggernaut-build/"
+      },
+      {
+        "title": "Bulwark Juggernaut Tank (Banjru)",
+        "url": "/builds/bulwark-juggernaut-tank-dps-build-banjru/"
+      },
+      {
+        "title": "Unflinching Bulwark Juggernaut (TikTokAndy)",
+        "url": "/builds/unflinching-bulwark-juggernaut-build-tiktokandy/"
       }
     ]
   },

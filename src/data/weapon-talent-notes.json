@@ -85,7 +85,7 @@
     ]
   },
   "surgical": {
-    "usageNotes": "Surgical stacks +7% Weapon Critical Hit Damage per headshot, five deep, for a ceiling of +35% CHD as long as you keep landing heads. It rewards deliberate aim on stable platforms: marksman rifles, rifles and accurate ARs hold stacks far better than spray weapons that rarely tag the head. Don't mix it up with Surgical Engineering, the OS Protocol our Jackpot Striker and Tech Aegis builds talk about; none of our published builds runs this weapon talent right now, so treat it as a tooltip pick rather than a proven one. Uptime is the skill check: each headshot buff lasts 5 seconds, so a string of misses lets the stacks fall away. Marksman players who pace their shots between clean headshots will hold max stacks far longer than spray-and-pray users ever will.",
+    "usageNotes": "Landing a headshot with Surgical adds +7% Weapon Critical Hit Damage, stacking five times to +35%. The buff lasts 5 seconds, so drifting onto body shots lets your stacks fall off. The game's Source list has 12 weapons across assault rifles, rifles, shotguns, and marksman rifles, leaving SMGs and LMGs out. Critical Hit Damage only pays off on crits, so bring Critical Hit Chance from the rest of your build. Precise Crit gives allies within 40 meters +15% after ten hits anywhere on the body, which puts Surgical at more than double if you can land five headshots. Don't mix it up with Surgical Engineering, the OS Protocol that stacks Skill Critical Damage on RogueMadras's Tactical Pharma build. None of the published builds on the site runs this weapon talent.",
     "metaBuilds": []
   },
   "backup-battery": {
@@ -181,5 +181,43 @@
         "url": "/builds/lightweight-m4-commando-vanguard-build-tiktokandy/"
       }
     ]
+  },
+  "last-stand": {
+    "usageNotes": "Hits from behind cover with Last Stand give you +24% Skill Duration for 10 seconds. It rolls as Talent 2, and five published builds run it. TikTokAndy pairs it with Torrential Downpour on the Vector 45 ACP for both his Misdirection Commando and Aegis healer. On the Commando, you fire that gun from cover first so both buffs are active before Tactical Link goes out. Noise Complaint opens with the same pair on the L86 LSW, and GGReborn runs Last Stand with Precise Crit on his team Double Barrel and the Four-Shell build's G36-C. If you stay out of cover, it won't trigger. The Main Mission Playlist also has a daily modifier called Last Stand where dying enemies throw a grenade at you.",
+    "metaBuilds": [
+      {
+        "title": "Misdirection Double Barrel Commando (TikTokAndy)",
+        "url": "/builds/misdirection-double-barrel-commando-build-tiktokandy/"
+      },
+      {
+        "title": "Aegis Team Healer Tech Op (TikTokAndy)",
+        "url": "/builds/aegis-team-healer-tech-operator-build-tiktokandy/"
+      },
+      {
+        "title": "Noise Complaint: Demolitionist Radius Build",
+        "url": "/builds/noise-complaint-skill-radius-demolitionist-build/"
+      },
+      {
+        "title": "Team or Solo Double Barrel Vanguard (GGReborn)",
+        "url": "/builds/bighorn-double-barrel-vanguard-build-ggreborn/"
+      },
+      {
+        "title": "Four-Shell Double Barrel (GGReborn)",
+        "url": "/builds/four-shell-double-barrel-vanguard-build-ggreborn/"
+      }
+    ]
+  },
+  "still-alive": {
+    "usageNotes": "Still Alive restores 30% of your missing Health on a kill, with a 10-second cooldown. Because it works off missing Health, it heals most when you're low. At a quarter Health, one kill gives back 22.5% of your maximum. TikTokAndy pairs rank II (42% of missing Health) with Misdirection Insurance on his Double Barrel and calls it 'one of the necessary talents' for that build, especially solo. GGReborn took the same pair through a solo Legendary run in September. A reload talent in that slot works too, though TikTokAndy says it's 'a little more squishy.' SannoNYC runs rank I with Performer II on a First Wave Vector 45 ACP. It needs a kill, so it won't bail you out against a boss with no adds left.",
+    "metaBuilds": [
+      {
+        "title": "Misdirection Double Barrel Commando (TikTokAndy)",
+        "url": "/builds/misdirection-double-barrel-commando-build-tiktokandy/"
+      }
+    ]
+  },
+  "tactical-reload": {
+    "usageNotes": "Tactical Reload gives you +2.60% Skill Cooldown Recovery for 10 seconds every time you reload, up to five stacks. On Afflicted Gamer's level 20 Deadlock, rank II bumps that to +3.50% per stack. Unlike Take a Breath, the card only asks for a reload rather than an empty magazine.",
+    "metaBuilds": []
   }
 }
