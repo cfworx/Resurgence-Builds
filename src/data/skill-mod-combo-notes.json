@@ -18,7 +18,7 @@
     ]
   },
   "anchored": {
-    "usageNotes": "Anchored turns Breach Combo into a heal: each hit restores Shield Health and Health equal to 4.20% of your Max Health. At the 469,379 Health on TikTokAndy's loadout screen that's about 19,700 a hit. All three Juggernaut tanks on the site run it: Nadie's Involuntary Nap Time, Banjru's and TikTokAndy's. Saiynergy's Breacher takes Positive Feedback instead. TikTokAndy's three purple pieces, with five upgrades each, read exactly 4.20%, and gold pieces push it higher. In the same November video that Breach Combo lasts 22.28 seconds on a 37.51-second cooldown. Its card names Weapon Damage as the damage source, so the 2-piece's +2.0% to +4.0% Weapon Damage counts for those hits as well. The heal pays per hit, so get in somebody's face: a Bulwark at the back of the room heals nobody.",
+    "usageNotes": "Anchored heals both Shield Health and Health for 4.20% of your Max Health every time Breach Combo lands a hit. On TikTokAndy's loadout screen, 469,379 Health puts that at about 19,700 a hit, and his three purple pieces with five upgrades each read 4.20% (gold pieces push it higher). In that same November video, Breach Combo runs for 22.28 seconds on a 37.51-second cooldown. Because its card names Weapon Damage as the damage source, the 2-piece +2.0% to +4.0% Weapon Damage bonus applies to those hits too. All three Juggernaut tank builds on the site run it (Nadie's Involuntary Nap Time, Banjru's, and TikTokAndy's), while Saiynergy's Breacher goes with Positive Feedback instead. You only get the heal on contact, so hanging back wastes the set.",
     "metaBuilds": [
       {
         "title": "Involuntary Nap Time: Bulwark Juggernaut",
