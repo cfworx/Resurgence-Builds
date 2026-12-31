@@ -8,16 +8,17 @@ pvp: true
 lastUpdated: 2026-10-28T00:00:00Z
 patch: "1.1.2.2"
 tags: ["Field Medic", "Combat Medicine", "Healing Elites", "Self-Propelled Shield", "Pummeling Shield", "Nadie", "Tank", "Healer", "Build"]
-description: "Nadie's Muscular Nurse: rank 7 Asia Combat Medicine tank-medic. 334k HP, 15.7k Armor, Pummeling Shield OS, Healing Elites 4pc. You are the wall that heals."
+description: "Nadie's Muscular Nurse, rank 7 in Asia: a Combat Medicine tank-medic with 334k Health, 15.7k Armor, Healing Elites 4pc and Pummeling Shield."
 author: "RapidF5 (via Nadie)"
 featuredImage: "/images/builds/muscular-nurse-combat-medicine-build-nadie-hero.webp"
-imageAlt: "Division Resurgence Muscular Nurse Combat Medicine build by Nadie showing 24.41k Power Score with Healing Elites gear and Pummeling Shield OS Protocol"
+imageAlt: "The Division Resurgence regional leaderboard for Field Medic Combat Medicine Power Score, with nadie highlighted in rank 7 at 25,344"
 shareTitle: "The nurse that eats boss attacks for breakfast"
 shareText: "Nadie's rank 7 Asia Combat Medicine build. 334k HP. 15.7k Armor. Throw healing stations, tank the boss, recount the history of mankind with the trigger held down."
 sources:
   - 'Nadie (Asia Server, Rank 7 Combat Medicine). Discord submission with in-game screenshots, leaderboard proof, and gameplay video, June 2026.'
   - 'Nadie, The Muscular Nurse Gameplay Walkthrough (YouTube), June 2026. The video was set to private by October 29, 2026.'
   - 'In-game Division Resurgence Build Database, verified June 2026.'
+  - '<a href="https://youtu.be/tjo7oBeX3Fk?t=108">AgentHuntzman, Main Stats Are LYING To You</a>, May 27, 2026 (healing from Max Health).'
   - '<a href="https://www.youtube.com/watch?v=OLJPNceH_jo">Died Again Gaming, How to Farm, New Agent Guide</a>, June 4, 2026 (gold OS Protocol odds).'
   - '<a href="https://www.youtube.com/watch?v=tn4ME4MVGyY">Died Again Gaming, Catching Up Before Weekly Reset (DAG LIVE)</a>, October 25, 2026 (the weekly gold OS Protocol).'
 plannerHash: "s=Field+Medic&sc=Combat+Medicine&n=The+Muscular+Nurse&ms=gs-14&m1=dr&m2=arm&gs=gs-14&g1=mhp&g2=dr&hs=gs-14&h1=dr&h2=rh&cs=gs-15&ct=ba-13&c1=rh&c2=scr&ps=gs-14&pt=bp-21&p1=scc&p2=dr&ks=gs-15&k1=arm&k2=scc&w1s=sw-49&w1tr=T2&w1t=wt-55&w1t2=wt-38&w1b1=sms&w1b1v=8.46&w1b2=rh&w1b2v=22.23&w2s=sw-62&w2tr=T2&w2t=wt-44&w2t2=wt-12&w2b1=mhp&w2b1v=18.62&w2b2=arm&w2b2v=12.76&os=os-54&sm1=smc-83&sm2=smc-86&sm3=smc-89"
@@ -25,11 +26,11 @@ faqs:
   - question: "What is the best Combat Medicine Field Medic build in Division Resurgence?"
     answer: "Nadie's Muscular Nurse is a top-10 Asia server Combat Medicine build running 4pc Healing Elites, 2pc Self-Propelled Shield, and Pummeling Shield OS Protocol. It produces 334k Health, 15.7k Armor, and 20% base Damage Reduction before any talent procs fire. The build tanks Elite Mission bosses while keeping the entire squad alive with healing stations."
   - question: "Does Combat Medicine scale off Toughness or Engineering?"
-    answer: "Toughness, from our understanding. This is the single biggest mistake on Combat Medicine builds. The tooltips imply Engineering affects heal output, but that doesn't seem to hold for the Combat Medicine subclass. Toughness is the stat to stack. Nadie stacks 2,410 Toughness for 334k Health, and that Health pool directly drives the healing output."
+    answer: "Nadie stacks Toughness, though Engineering shows up in the tooltips too. Toughness raises Max Health, and AgentHuntzman's May 2026 Toughness medic showed 0.46% of Health converting into healing, with Healing Intensity stacking on top. The game's Core Attributes popup does say Engineering raises the intensity of Skill effects, healing included. Nadie went all in on 2,410 Toughness for 334k Health."
   - question: "Is Pummeling Shield good on a Field Medic?"
     answer: "Yes, with an asterisk. The Extra Health proc triggers when you get hit at max health, which a healing station keeps you at constantly. The stun proc triggers every 10 hits while you have Extra Health, but since the June 26, 2026 hotfix it has a 10-second cooldown and only lasts 1.5 seconds (down from 2). So a Field Medic with an M60 still stays topped up and still stuns things, just one nap every 10 seconds instead of a stun-lock. The OS Protocol is not Bulwark-exclusive."
   - question: "Can I solo Elite Missions with this build?"
-    answer: "Yes, but slowly. Nadie's DPS is 66k, not a damage build. Elite Mission bosses take a long time at that DPS (call it 15-20 minutes, give or take your patience). The trade-off is that you will not die. If patience is not a problem, this build clears everything in the game."
+    answer: "Plan on long boss fights if you run solo, since Nadie's sheet sits at 66k DPS. This setup is built to tank and keep a squad alive, backed by 334k Health, 15.7k Armor, and Damage Reduction that climbs with every heal. Bringing even one teammate who deals damage makes bosses drop a lot faster."
   - question: "What weapons does The Muscular Nurse use?"
     answer: "Primary: Enhanced AUG A3P (the Tier 2 AUG, an SMG) with Steady Suppression and Precise Support II for team-oriented play. Secondary: Military M60 E4 (the Tier 2 M60, an LMG) with Sadistic Shield II and Conceited II for solo boss tanking. Both are standard weapons, no exotics required, and both are the only AUG and M60 whose talent pools hold these talents."
   - question: "How does this build compare to Involuntary Nap Time?"
@@ -110,7 +111,7 @@ loadout:
     - Skill Critical Chance
   notes:
   - label: Attributes
-    text: "Damage Reduction on the mask, gloves, holster and backpack, next to Armor, Max Health, Received Healing or Skill Crit Chance. Received Healing and Skill Cooldown Recovery on the chest, Armor and Skill Crit Chance on the knee pads. The AUG rolls Received Healing and Skill Multi-Shot, the M60 Max Health and Armor. Stack Toughness: as far as we can tell, Combat Medicine heals don't scale with Engineering, whatever the tooltip implies."
+    text: "Damage Reduction on the mask, gloves, holster and backpack, next to Armor, Max Health, Received Healing or Skill Crit Chance. Received Healing and Skill Cooldown Recovery on the chest, Armor and Skill Crit Chance on the knee pads. The AUG rolls Received Healing and Skill Multi-Shot, the M60 Max Health and Armor. Stack Toughness: it raises Max Health, and on AgentHuntzman's Toughness medic in May 2026 the heals came from Health."
 ---
 A Field Medic who tanks the boss too. **Every heal stacks Damage Reduction, full Health keeps Pummeling Shield's Extra Health coming, and the Support Station picks up anyone who drops.**
 
@@ -159,3 +160,4 @@ Base values from the in-game Build-Making Database. Their ranked-up copies read 
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).
 - [June 26, 2026 server hotfix](/news/server-hotfix-june-26-2026/); patch notes: [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
 - Died Again Gaming on gold OS Protocols: [How to Farm, New Agent Guide](https://www.youtube.com/watch?v=OLJPNceH_jo) (June 4, 2026), [Catching Up Before Weekly Reset](https://www.youtube.com/watch?v=tn4ME4MVGyY) (October 25, 2026).
+- [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://youtu.be/tjo7oBeX3Fk?t=108), on healing from Max Health.

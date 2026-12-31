@@ -7,7 +7,7 @@ tags: ["device-compatibility", "supported-devices", "pc-requirements", "iphone",
 description: "The Division Resurgence system requirements from Ubisoft: minimum iPhone and Android specs, supported devices, PC specs, storage and controllers."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-device-compatibility-guide-hero.jpg"
-imageAlt: "Division Resurgence device compatibility guide showing iPhone, Android, and PC platform support for May 2026"
+imageAlt: "An agent in a red flannel shirt and a blue bucket hat looking at the phones in the lit window of a MOST 24 store on a snowy New York street"
 shareTitle: "Can your phone actually run it?"
 shareText: "The full device compatibility list for Division Resurgence. Check before you rage at a failed install."
 faqs:
@@ -45,7 +45,7 @@ The official store links and install sizes are on the [download page](/guides/di
 - **Minimum Android:** Android 6. Your specific phone or tablet has to be on Ubisoft's compatibility list. ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/))
 - **Storage (mobile):** about **10.5 GB** for the game, and Ubisoft recommends **17 GB free** on your device. ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/))
 - **Internet:** required. "As it includes multiplayer, an internet connection is required to play the game," so there's no offline mode. ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2466-what-kind-of-internet-connection-is-required-to-play-the-game/))
-- **PC:** Windows 11, free on **Steam and Ubisoft Connect**, around **17 GB** installed (Ubisoft recommends at least **30 GB free**, on an SSD per the Ubisoft Store spec sheet). ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/))
+- **PC:** Windows 11, free on **Steam and Ubisoft Connect**, around **17 GB** installed (Ubisoft recommends at least **30 GB free**, and its PC specs ask for an SSD). ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/))
 - **Cross-play and cross-progression:** Fully supported between iOS, Android, and PC (Steam included), as long as you use the same Ubisoft Connect account and the same regional server. ([Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/))
 
 ---
@@ -79,8 +79,7 @@ The entire iPad Pro lineup back to the original 11-inch and the 3rd gen 12.9-inc
 
 A few things worth knowing if you are on iOS:
 
-- Apple devices run the game through the **Metal graphics API only**, while Android can use Vulkan or OpenGL. That is a real engine-level limitation, not a setting you can change.
-- The iOS controller UI broke in the late April update, and Ubisoft's 1.2.1 notes (May 20) listed iOS gamepad support as under investigation. Later patches improved controller navigation. Workarounds are in our [error codes guide](/guides/division-resurgence-error-codes/), and Ubisoft's official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) is the place to check current status.
+- A [player reported](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/) a broken iOS controller layout after the late April 2026 update, and Ubisoft's May 20 Patch 1.2.1 notes put iOS gamepad support under investigation. Season 2 Phase 2 improved controller navigation, our [error codes guide](/guides/division-resurgence-error-codes/) has a workaround, and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) shows what's still open.
 - No game sound? Ubisoft's [help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2493-why-is-there-no-sound-audio-on-my-ios-device/) says it may be silent mode. Turn it off with the side switch or, on a device without one, in the Control Center.
 
 ---
@@ -147,25 +146,31 @@ A handful of specific **Intel and AMD Chromebook configurations** are on the lis
 
 Yes, a chunk of the list is industrial scanners, kiosk displays, and budget tablets from brands you have never heard of. If your phone is from PRITOM, Hytera, Zebra, Honeywell, or Datalogic, you can probably play.
 
-**Important reality check:** Ubisoft says directly that "this list may not include all compatible models and may be updated if required." Some players have reported their device passing the website checker but failing the install, and a few have had the opposite happen. If you hit that, file a [support ticket through the in-game Support button](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/) so Ubisoft can flag it.
+### Vulkan or OpenGL?
+
+Try both and stick with whichever runs smoother and cooler on your phone. Android players report both as graphics API options in the game, and one Poco F7 owner [compared them side by side](https://www.reddit.com/r/thedivisionresurgence/comments/1wxq4pc/vulkan_vs_opengl/) in October 2026.
+
+### What If My Phone Isn't on the List?
+
+It might still work, because Ubisoft says "this list may not include all compatible models and may be updated if required." If the compatibility list and the installer disagree about your phone, file a [support ticket through the in-game Support button](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/) so Ubisoft can flag it.
 
 ---
 
 ## PC: Official Specs and Caveats
 
-PC early access launched April 28, 2026, on Ubisoft Connect, and the full PC launch landed on August 5, 2026, on Steam and Ubisoft Connect. Here is the spec table directly from the [Ubisoft Store listing](https://store.ubisoft.com/ie/the-division-resurgence/62e7cc7251f14849aaca73c8.html):
+PC early access launched April 28, 2026, on Ubisoft Connect, and the full PC launch landed on August 5, 2026, on Steam and Ubisoft Connect. Ubisoft's [game page](https://www.ubisoft.com/en-gb/games/the-division-resurgence) lists four spec tiers:
 
 | Tier | OS | CPU | GPU | RAM | Storage | Target |
 |---|---|---|---|---|---|---|
-| **Minimum** | Windows 11 | Intel i5-8400 / AMD Ryzen 5 3400G | Intel UHD 630 / AMD Vega 11 (integrated) | 8 GB dual channel | 30 GB SSD | 1080p Low, 30 FPS |
-| **Recommended** | Windows 11 | Intel i5-8400 / AMD Ryzen 5 5500 | Nvidia GTX 1650 (4 GB) / AMD RX 5500 (4 GB) / Intel Arc A380 (6 GB) | 8 GB dual channel | 30 GB SSD | 1080p High, 60 FPS |
-| **High** | Windows 11 | Intel i5-10400 / AMD Ryzen 5 5500 | Nvidia GTX 1660 (6 GB) / AMD RX 5500 XT (8 GB) / Intel Arc A580 (8 GB) | 8 GB dual channel | 30 GB SSD | 2K High, 60 FPS |
-| **Ultra** | Windows 11 | Intel i7-8700K / AMD Ryzen 5 3600 | Nvidia GTX 1660 Ti (6 GB) / AMD RX 5600 XT (6 GB) / Intel Arc A750 (8 GB) | 8 GB dual channel | 30 GB SSD | 4K Very High, 60 FPS |
+| **Minimum** | Windows 11 | Intel i5-8400 / AMD Ryzen 5 3400G | Intel UHD 630 / AMD Vega 11 (integrated) | 8 GB dual channel | 30 GB SSD | 1080p, 30 FPS |
+| **Recommended** | Windows 11 | Intel i5-8400 / AMD Ryzen 3 3100 | Nvidia GTX 1650 (4 GB) / AMD RX 5500 (4 GB) / Intel Arc A380 (6 GB) | 8 GB dual channel | 30 GB SSD | 1080p, 60 FPS |
+| **High** | Windows 11 | Intel i5-10400 / AMD Ryzen 5 5500 | Nvidia GTX 1660 (6 GB) / AMD RX 5500 XT (8 GB) / Intel Arc A580 (8 GB) | 8 GB dual channel | 30 GB SSD | 2K, 60 FPS |
+| **Ultra** | Windows 11 | Intel i7-8700K / AMD Ryzen 5 3600 | Nvidia GTX 1660 Ti (6 GB) / AMD RX 5600 XT (6 GB) / Intel Arc A750 (8 GB) | 8 GB dual channel | 30 GB SSD | 4K, 60 FPS |
 
 A few things to flag:
 
-- The [Steam store page](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) lists the same Minimum and Recommended tiers, with one difference: it names an **AMD Ryzen 3 3100** (not a Ryzen 5 5500) as the Recommended AMD CPU, and it asks for DirectX 11. Steam doesn't list the High or Ultra tiers.
-- The actual game install is around **17 GB**. Ubisoft asks you to keep at least **30 GB free** (on an SSD, per the Ubisoft Store spec sheet) for headroom, updates, and cache. If you try to run this off a spinning hard drive, do not call us.
+- The [Steam store page](https://store.steampowered.com/app/3749720/The_Division_Resurgence/) lists the same Minimum and Recommended tiers and asks for DirectX 11. It has no High or Ultra tier.
+- The actual game install is around **17 GB**. Ubisoft recommends at least **30 GB free**, and its specs ask for an SSD. If you try to run this off a spinning hard drive, do not call us.
 - Windows 11 is required across all tiers. **Windows 10 is not officially supported.**
 - The PC version is on **Steam and Ubisoft Connect**. On Steam you install it like any other game and get prompted to add a light version of the Ubisoft Connect launcher. Ubisoft only lists those two PC storefronts; no Epic Games Store version has been announced.
 - Purchases made on Steam go through the Steam shop, but they're tied to the Ubisoft Connect account you were logged into, so they follow you to mobile.
@@ -182,33 +187,24 @@ Officially supported, confirmed by Ubisoft:
 - **PlayStation 5 (DualSense) controllers** on iOS and Android. ([Ubisoft news](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update))
 - **Xbox controllers** on iOS and Android.
 - **Backbone controllers** on iOS and Android. There is even a [Backbone partnership reward set](/guides/division-resurgence-codes/) you can claim in the Backbone app.
-- **Mouse and keyboard** on PC, and on Android per an earlier patch.
+- **Mouse and keyboard** on PC.
 - **Steam Deck controls** got a configuration pass in Season 2 Phase 2, alongside better controller navigation and Android back-button behavior.
 
 *As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.*
 
-If thumbs on glass keep losing you fights, these are the three pads Ubisoft names. We play on a fourth, a GameSir G8 Plus over Bluetooth: [our review](/reviews/gamesir-g8-plus-division-resurgence/) has photos of it running the game, and the [controller guide](/guides/division-resurgence-controller-guide/) compares the options. The links below go to Amazon, and yes, we get a cut:
+We play on a GameSir G8 Plus over Bluetooth ([our review](/reviews/gamesir-g8-plus-division-resurgence/) has photos of it running the game, and our [controller guide](/guides/division-resurgence-controller-guide/) compares the options). If thumbs on glass keep losing you fights, these are the three pads Ubisoft names (all Amazon affiliate links):
 
 - [DualSense wireless controller](https://www.amazon.com/dp/B0CQKLS4RP?tag=resurgencebuilds-20)
 - [Xbox wireless controller](https://www.amazon.com/dp/B08DF248LD?tag=resurgencebuilds-20)
 - [Backbone One, USB-C](https://www.amazon.com/dp/B0CCT2LWT8?tag=resurgencebuilds-20): this model plugs into Android phones with a USB-C port and iPhone 15 or newer.
 
-Less officially supported but worth knowing:
-
-- Mouse and keyboard on iOS broke in late April and was still intermittent when we last checked. If precision aiming on iOS matters to you, hold off until Ubisoft locks down the input layer again.
-- The Android manual cover input has been disappearing for some players after a single use. Reopening the touch customization screen brings it back temporarily.
-
 ---
 
 ## Emulators (BlueStacks, LDPlayer, MuMu): Allowed but on Your Own
 
-Ubisoft put out a clear, official statement on this. From the [Emulator FAQ](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/):
+Yes, Ubisoft's [emulator FAQ](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/) says flat out: "You are allowed to play The Division Resurgence using an emulator." Grab the game from an official store like Google Play and sign in with Ubisoft Connect so your progress carries over, just know that Ubisoft won't help if the emulator crashes.
 
-> "You are allowed to play The Division Resurgence using an emulator. Ensure you are downloading the game from an official source (Google Play Store on Android for example) for an optimal gaming experience and avoid downloading malicious content. Moreover, make sure to connect to your Ubisoft Connect account to keep your progression across all platforms."
-
-> "Please note that we cannot guarantee your playing experience on emulator. If you encounter issues or bugs while playing on emulator our teams will not be able to provide assistance."
-
-Translation: it is not against the rules, your progress carries over through Ubisoft Connect, but if it crashes you are on your own. Now that the proper **PC client is free on Steam and Ubisoft Connect**, there's little reason to emulate on a Windows PC that meets the specs: you get cleaner performance and actual support. Our [emulator comparison](/guides/division-resurgence-pc-emulator-comparison/) covers the cases where an emulator still makes sense.
+With the **PC client free on Steam and Ubisoft Connect**, there isn't much point emulating on a Windows rig that meets the specs, since the native client gets actual support. Our [emulator comparison](/guides/division-resurgence-pc-emulator-comparison/) covers the setups where an emulator still makes sense.
 
 ---
 
@@ -233,9 +229,9 @@ Who can play with whom, and whether crossplay can be switched off, is on our [cr
 
 ---
 
-## “But My Device Is on the List and It Still Says Incompatible”
+## My Device Is on the List but Says Incompatible: What Now?
 
-This is a real and currently unresolved bug. Reddit users on the [r/thedivisionresurgence megathread](https://www.reddit.com/r/thedivisionresurgence/comments/1s8wo47/the_division_resurgence_website_said_that_my/) have reported the Ubisoft compatibility checker contradicting itself, including the case of the Galaxy A16 5G, which actually **is** on Ubisoft's chipset list under MediaTek MT6835V/TZ.
+This tripped people up at launch in spring 2026. An [r/thedivisionresurgence thread](https://www.reddit.com/r/thedivisionresurgence/comments/1s8wo47/the_division_resurgence_website_said_that_my/) caught Ubisoft's compatibility checker contradicting itself on phones like the Galaxy A16 5G, which **is** on Ubisoft's chipset list under MediaTek MT6835V/TZ.
 
 What to try:
 
@@ -248,7 +244,7 @@ What to try:
 
 ## Handhelds and Other Devices
 
-- **Steam Deck** and other handheld PCs run the Windows client. Valve hasn't rated the game for Steam Deck: the Steam page said "Unknown" on December 23, 2026, and it lists Windows 11 as the minimum OS. Ubisoft's Season 2 Phase 2 patch notes mention an improved "Steam Deck control configuration." Earlier, players who installed Windows on their Deck reported it works.
+- **Steam Deck** and other handheld PCs run the Windows client. Valve hasn't rated the game for Steam Deck: the Steam page said "Unknown" on December 23, 2026, and it lists Windows 11 as the minimum OS. Ubisoft's Season 2 Phase 2 patch notes mention an improved "Steam Deck control configuration." On a Steam Deck OLED, Deck Wizard held a locked 60 FPS and FreddysGamingBenchmarks hit 71 to 91 FPS uncapped; both videos and their settings are in the [Steam Deck section](/guides/division-resurgence-steam-pc-guide/#steam-deck) of our PC guide.
 - **Android gaming handhelds.** These run the Android version, so Ubisoft's Android list still applies. In a launch-week test (April 1, 2026), Retro Game Testing ran it on six handhelds at Medium graphics: the AYN Thor, Retroid Pocket 6 and AYN Odin 2 Portal hovered around 60 FPS, while the Retroid Pocket 5, Retroid Pocket Flip 2 and Anbernic RG 477V sat near 45, with Retro Game Testing noting the game locks Snapdragon 865 chips at 45. All six recognized the built-in controls as a controller and showed button prompts on the HUD. That's one creator's test on an early build, not Ubisoft's word, so settings may have changed since. [Watch the test](https://www.youtube.com/watch?v=g4asgpLn-rw).
 - **Android tablets** run the Android version as well, so the same device list counts. A creator's test on a **[Xiaomi Pad 8](https://www.amazon.com/dp/B0FKWC87RF?tag=resurgencebuilds-20)** after Xiaomi's HyperOS 4 update plays Liberty and Justice for All with the touch controls, and Xiaomi's Game Turbo panel, opened in Performance mode during the opening cutscene, read 60 FPS ([video](https://www.youtube.com/watch?v=jEaExLmkw_M)). The specs, reviewers' verdicts and every Xiaomi tablet on Ubisoft's list are in our [Xiaomi Pad 8 guide](/guides/division-resurgence-xiaomi-pad-8/).
 - **Chromebooks:** only the Intel and AMD models Ubisoft has named, listed above.
@@ -267,14 +263,18 @@ What to try:
 - [Season 2 Phase 2 Patch Notes](/patch-notes/season-2-phase-2/)
 - [Season 1-3 Roadmap](/news/season-1-2-3-roadmap/)
 
-**Sources:**
+## Sources
+
 - [Ubisoft Help Center: The Division Resurgence Compatible Device List](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) (checked December 31, 2026)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect), All You Need to Know](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/)
 - [Steam: The Division Resurgence store page](https://store.steampowered.com/app/3749720/The_Division_Resurgence/)
 - [App Store: The Division Resurgence](https://apps.apple.com/us/app/the-division-resurgence/id1606349410)
 - [Ubisoft: Play Resurgence on PC: All You Need to Know](https://www.ubisoft.com/en-gb/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know)
-- [Ubisoft Store: The Division Resurgence Early Access](https://store.ubisoft.com/ie/the-division-resurgence/62e7cc7251f14849aaca73c8.html)
+- [Ubisoft: The Division Resurgence game page, with the PC specs](https://www.ubisoft.com/en-gb/games/the-division-resurgence)
 - [Ubisoft Help Center: Can I play this on an emulator?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/)
+- [Ubisoft Help Center: How much storage space do I need on my device?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/)
+- [Ubisoft Help Center: What kind of internet connection is required to play the game?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2466-what-kind-of-internet-connection-is-required-to-play-the-game/)
+- [Ubisoft Help Center: Why is there no sound/audio on my iOS device?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2493-why-is-there-no-sound-audio-on-my-ios-device/)
 - [Ubisoft News: Controller Layout Update](https://www.ubisoft.com/en-ca/game/the-division/resurgence/news-updates/1wetWFRDXzvICd2JuTQwBO/controller-layout-update)
 - [Ubisoft Help Center: Main FAQ Index](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)
 - [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)
@@ -282,3 +282,4 @@ What to try:
 - [Retro Game Testing: Tom Clancy's The Division Resurgence on AYN Thor, Retroid Pocket 5/6 & Flip 2 and AYN Odin 2 Portal (YouTube, April 1, 2026)](https://www.youtube.com/watch?v=g4asgpLn-rw) (six Android handhelds)
 - [Brutuz Mobile: The Division Resurgence on a POCO X7 Pro (YouTube, December 2026, in Portuguese)](https://youtu.be/J7OfXX56skw) (settings at 0:10, overlay from 0:00 to 15:40, the 35 FPS low at 12:25)
 - [POCO: POCO X7 Pro specs](https://www.mi.com/global/product/poco-x7-pro/specs/) (the chip)
+- Player reports on r/thedivisionresurgence: [the compatibility checker](https://www.reddit.com/r/thedivisionresurgence/comments/1s8wo47/the_division_resurgence_website_said_that_my/) and [the iOS controller layout](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/) (spring 2026), [Vulkan vs OpenGL](https://www.reddit.com/r/thedivisionresurgence/comments/1wxq4pc/vulkan_vs_opengl/) (October 4, 2026)

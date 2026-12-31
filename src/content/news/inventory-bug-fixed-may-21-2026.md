@@ -4,115 +4,68 @@ publishDate: "2026-05-23T23:59:59Z"
 updatedDate: 2026-10-24
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-inventory-bug-fixed-may-2026-hero.webp"
-imageAlt: "Division Resurgence in-game inventory screen showing a Warlord exotic assault rifle with a large red TRASHED stamp overlaid, representing the inventory wipe bug that deleted player weapons and gear"
-description: "Ubisoft fixed the disappearing inventory index error, Strawberry Milkshake falls short, and Phase 3 is next in this 48-hour Resurgence brief."
+imageAlt: "The Warlord's item card in The Division Resurgence inventory, edited with a red Trashed stamp and two joke buttons, Complain and File A Bug Report"
+description: "Ubisoft fixed the bug that deleted items from Division Resurgence inventories on May 21, 2026: the cause, the credits and how to report lost gear."
 tags: ["News", "Patch Notes", "Phase 2", "Strawberry Milkshake", "Aegis", "Dark Zone", "Bugs"]
 shareTitle: "The inventory bug fix is in"
 shareText: "The disappearing loot bug got a server-side fix. Here's the full breakdown, plus the Strawberry Milkshake vs. Pestilence debate."
 
 faqs:
   - question: "Did Ubisoft fix the disappearing inventory bug in Division Resurgence?"
-    answer: "Yes. Per the dev team's Reddit update, a May 21 server-side patch addressed the 'index out of bounds' error behind the inventory wipes. In non-developer terms: the inventory system was trying to reach a storage slot that didn't exist, and your god-rolled Lady Death fell into the digital void. Season 1 Phase 3 (June 24) shipped one more fix for items disappearing from inventory, so the demon needed a second exorcism. Previously lost items are handled through support tickets, so include screenshots and dates."
+    answer: "Yes. According to the dev team's Reddit update, a May 21 server-side patch fixed the out-of-bounds index behind the inventory wipes. The inventory system was reaching for a storage slot that didn't exist, swallowing gear like your god-rolled Lady Death. Season 1 Phase 3 on June 24 shipped one more fix for vanishing items, and if you already lost gear, file a support ticket with screenshots and dates."
   - question: "Will I get my lost items back from the inventory bug?"
-    answer: "Every player got the patch 1.2.1 blanket compensation: 500,000 Basic Credits and 750 Phoenix Credits. For specific lost items, submit a ticket through Player Support (the in-game support icon). Community reports on success rates were mixed: some players got items restored, others got a standard reply. If you lost a max-rolled Warlord, our condolences, and our suggestion to submit that ticket with screenshots."
+    answer: "Every player received Patch 1.2.1's blanket payout of 500,000 Basic Credits and 750 Phoenix Credits. To try getting a specific missing item back, open a ticket through the in-game Player Support icon and attach screenshots with the date."
   - question: "Is it safe to play Division Resurgence now or will my items disappear again?"
-    answer: "As far as we can tell, yes. The May 21 server fix went after the index-out-of-bounds bug, and Season 1 Phase 3 (June 24) shipped another fix for items disappearing from inventory. Ubisoft noted back in May that other issues could look similar, so if something vanishes, contact Player Support with screenshots. Live service games will always find new ways to surprise you. That's the deal we signed up for."
+    answer: "Ubisoft patched this bug three times: in Patch 1.2.1 on May 20, with the May 21 server fix, and again in Season 1 Phase 3 on June 24. The team also warned that other issues could look similar, so if anything else disappears, send screenshots to Player Support right away."
 ---
 
-## Ubisoft Names the Boss: Inventory-Wipe Bug Was an Index-Out-of-Bounds Error
-**Plus Everything Else From a Quiet 48 Hours**
+Ubisoft pushed a server-side fix on May 21, 2026 for the bug wiping items out of Division Resurgence inventories, tracing it on Reddit to an out-of-bounds index. [Patch 1.2.1](/patch-notes/patch-1-2-1/) had already targeted the bug a day earlier, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) shipped one more fix on June 24.
 
 > [!INFO] Update (October 2026)
-> The inventory fix mostly held, though Season 1 Phase 3 (June 24) shipped one more fix for disappearing items, and patch 1.1.2.2 (May 29) fixed the Shotgun Tactical Augmentation reward from the Dark Zone "Ringleaders" mission. Correction: crafting took 24 hours at the time, not the 2 hours we first wrote (Season 2 Phase 1 later cut the base to 15). The PvP complaints got answers too: the [June 26 hotfix](/news/server-hotfix-june-26-2026/) capped damage reduction at 80% and trimmed the Pummeling Shield stun, and [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) nerfed Commando's Target Acquisition (aimed at Double Barrel builds) and Bulwark's Shockwave Spike stun.
-
-It’s been a weird couple of days in Manhattan. Patch 1.2.1 cleaned up a lot of Phase 2’s launch issues, and a quiet server-side patch 24 hours later went after the final boss of Season 1: **the disappearing inventory bug.** 
-
-Meanwhile, the community has gotten its hands on the new [exotic LMG](/database/exotic-weapons/), Aegis is sparking fierce [build debates](/guides/which-specialization-to-pick/), and the Dark Zone PvP meta is as salty as ever. Here is your unfiltered 48-hour news brief.
+> Correction: crafting took 24 hours in May 2026, not the 2 hours we first wrote.
 
 ---
 
-## LEAD STORY: The Inventory Bug Was an "Index-Out-of-Bounds" Error
+## The Inventory Bug Was an Index-Out-of-Bounds Error
 
-The symptom was terrifying: log in, open your inventory, and watch your god-rolled Lady Death simply cease to exist. 
+Log in, check your bag, and your god-rolled Lady Death is just gone. The [dev team's update](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/) blamed "an issue with the index being out of bounds." In plain terms, the inventory reached for a storage slot that didn't exist.
 
-The cause, according to an [official update from the dev team](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/), was an **Index-Out-of-Bounds** error. In non-developer terms: the inventory bag was trying to access a slot that didn't exist in the database, dropping your hard-earned items into the digital void in transit. 
+The May 21 server patch listed three fixes:
 
-On **May 21**, Ubisoft pushed a server-side patch to address the root cause:
-- Fixed the inventory bag not returning all item slots to the client.
-- Fixed the inventory bag not saving all items into the database.
-- Fixed items randomly disappearing.
+- The inventory bag not returning all item slots to the client
+- The inventory bag not saving all items into the database
+- Items randomly disappearing
 
-### The Catch: No Retroactive God Rolls
-While the bleed has stopped, the healing hasn't finished for everyone. The 500k Basic Credit and 750 Phoenix Credit blanket payout was nice, but **there is no automatic compensation for specific lost items.** 
+Patch 1.2.1 had described the same problem as gear vanishing at random, "generally when the inventory is full."
 
-If you lost a max-rolled Warlord last week, you'll need a support ticket for it. As one player put it: *"If they are not able at all to recovery our lost items, they need to rethink the compensation."*
+## Can You Get Lost Items Back?
 
----
-
-## STRAWBERRY MILKSHAKE: The Pestilence Comparisons
-
-With the tooltip finally fixed to show the accurate numbers (2.40% Weapon Damage DoT over 4.50 seconds), the community math guys got to work. The verdict? Underwhelming.
-
-Players are reporting the Anarchy DoT ticking for ~38 damage per tick, and comparisons to The Division 2's Pestilence (not flattering ones) are all over the subreddit. 
-
-**The Playbook:** Do not spend your hard-earned recalibration materials on this weapon yet. Ubisoft said in the 1.2.1 notes that it is "looking into how this may be addressed," which is an acknowledgment, not a promised buff. Farm your Weekly Mission Exotic Manuals, stockpile the materials, and wait for an actual change.
+Ubisoft mailed every player 500,000 Basic Credits and 750 Phoenix Credits with Patch 1.2.1. Individual missing items take a support ticket, so tap the in-game support button and include screenshots along with the date.
 
 ---
 
-## OFFICIAL COMMS
+## Strawberry Milkshake: The Pestilence Comparisons
 
-Aside from the inventory fix, it's been a quieter 48 hours on the official channels. The developer account u/TDResurgence on Reddit made two community comments:
-1. Confirming they love a "Fashion Friday" idea.
-2. Confirming the **DZ Tactical Augmentation reward bug** is known and under investigation, with no ETA yet.
-
-By our rough count they post a major communication every 5 to 10 days, so we expect the next major roadmap or patch update in **late May or early June**.
+RogueGold and DJ Tickle both compared the new [exotic LMG](/database/exotic-weapons/strawberry-milkshake/) to Pestilence from The Division 2 ([their videos are in our May roundup](/news/community-sentiment-phase-2/)). Patch 1.2.1 fixed its Anarchy tooltip so it shows the real debuff: 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks. As for the perks players called underwhelming, Ubisoft said it was "looking into how this may be addressed."
 
 ---
 
-## WHAT THE COMMUNITY IS ACTUALLY GRINDING
+## What Ubisoft Changed After May 2026
 
-If you look past the bug reports, the endgame players are hyper-focused on three things right now:
-
-### 1. Cracking the Aegis / Tech Operator Code
-Players keep picking Aegis apart in [specialization](/guides/which-specialization-to-pick/) threads. They're finding that drone DPS only holds up in Legendary content if you max out Engineering and Skill Multi-Shot.
-*   **The Math:** community testing suggests Skill Multi-Shot scales the 3-second Aegis burst into multiple damage instances. 
-*   **The Reality:** even with optimized gear, players report Striker drones popping almost instantly in Legendary content to molotovs and sniper fire. Many are pivoting back to Tactical Pharma for reliable AoE and survivability.
-
-(Season 1 Phase 3 later corrected Aegis Burst, which Ubisoft said was dealing more damage than expected at regular intervals, so this math changed in June.)
-
-### 2. The Gold OS Protocol Drought
-The RNG on Gold OS Protocols is breaking spirits. Regulars are reporting streaks of purple drops even from weekly bounties. Save your Phoenix Credits for augmentations; outside the OS Protocol Sealed Cache, gold OS drops come down to weekly bounty luck. (Season 1 Phase 3 later raised that cache's Tier S rate to 2% with a guaranteed Tier S at 50 pulls.)
-
-### 3. Crafting vs. Drops
-Community reports say maxing your crafting bench to level 10 gives roughly a 25% chance at gold gear, but the 24-hour base craft timer (clan bonuses could cut it by up to 54% at the time) and heavy RNG on talents mean world drops are still king. Treat the bench as a side hustle, not a god-roll machine. (Season 2 Phase 1 later cut the base timer to 15 hours, set the clan reduction to 50%, and reworked crafting levels so purples show up earlier.)
+| In May 2026 | What came later |
+|---|---|
+| Strawberry Milkshake perks | Season 1 Phase 3 (June 24): LVL2 talents, Shredding shown in the Armory, an updated copy for each one owned |
+| Aegis Burst | Season 1 Phase 3 corrected Aegis damage that was higher than intended "at regular intervals" |
+| Gold OS Protocols | Season 1 Phase 3: Tier S in the OS Protocol Sealed Cache up from 0.5% to 2%, guaranteed at 50 pulls instead of 90 |
+| Crafting | [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) (August 5): 15 hours instead of 24, clan reduction down from 54% to 50% |
+| Bulwark and Double Barrel in PvP | [June 26 hotfix](/news/server-hotfix-june-26-2026/): damage reduction capped at 80%, shorter Pummeling Shield stun. Season 2 Phase 1: shorter Shockwave Spike stun, weaker Target Acquisition |
+| Dark Zone "Ringleaders" reward | [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/) (May 29) sent out the missing Shotgun Tactical Augmentation |
 
 ---
 
-## KNOWN ISSUES (As of May 23)
+## Derelict Store Speedrun and Phase 3
 
-Don't adjust your routers; these are the live issues players were reporting as of May 23:
-*   **DZ Leaders Not Dropping Loot:** Reports of boss kills resulting in zero drops (no chipsets, no equipment).
-*   **Asia & PC Connection Issues:** Players report persistent disconnects since the Phase 2 update, and Ubisoft has scheduled an [Asian server relocation](/news/asian-server-maintenance-may-26-2026/) for May 26 to cut latency. See the [error codes guide](/guides/division-resurgence-error-codes/) for troubleshooting steps.
-*   **Aegis Ultimate Recast Bug:** If your first Aegis ultimate shield is still active, popping a second ultimate fails to fire. 
-*   **Civilians in Need:** The bottled-water civilian encounters feel so rare you have a better chance of finding a Gold OS Protocol.
-
----
-
-## THE PVP META FRUSTRATION CYCLE
-
-The Dark Zone remains a terrifying place. The current complaints revolve entirely around **Bulwark Tanks** and the **Double-Barrel Shotgun**. 
-
-When a player with 150k health and 5,000 armor can still be two-tapped by a shotgunner, or when a Bulwark shield absorbs an entire magazine without flinching, the PvP balance is going to be called into question. Expect Bulwark to be the loudest complaint until Phase 3. 
-
----
-
-## COMING UP: DERELICT STORE SPEEDRUN
-
-Take a breath, because next week the grind continues. 
-*   **OW Nest Speedrun (Derelict Store):** Starts May 29 through June 2. 
-*   **Phase 3:** Drops in June, bringing the new Scorpio [exotic](/database/exotic-weapons/), the Freemen apparel set, and the Boombox weapon skin. 
-
-Patch 1.2.1 and the May 21 server patch were the dev team's response to the roughest week of the game's life. The bleeding has stopped, but the community is still licking its wounds. **Phase 3 is the real next test.** See you in the Dark Zone.
+The Derelict Store speedrun ran May 29 to June 2, 2026, and [the store reopened in September and November](/news/derelict-store-flash-clearance-barons-pride/). Season 1 Phase 3 landed on June 24 with the Scorpio [exotic shotgun](/database/exotic-weapons/scorpio/), the Freemen Apparel Set, and the Boombox weapon skin.
 
 ---
 
@@ -123,3 +76,4 @@ Patch 1.2.1 and the May 21 server patch were the dev team's response to the roug
 - [Ubisoft Mobile Help Center, Patch Note 1.1.2.2 (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/)
 - [Ubisoft Mobile Help Center, Season 1 Phase 3 Patch Notes](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/)
 - [Season 2 Phase 1 patch notes (official dev post on r/thedivisionresurgence)](https://www.reddit.com/r/thedivisionresurgence/comments/1ve9ccz/season_2_phase_1_patch_notes/)
+- [Ubisoft News: Season 1 Phase 2, with the speedrun dates (May 12, 2026)](https://news.ubisoft.com/en-us/article/1ukeTnWBDV4vJfLjei6w4W/play-the-division-resurgence-season-1-phase-2-today-a-new-battle-pass-speed-run-events-dark-zone-quest)

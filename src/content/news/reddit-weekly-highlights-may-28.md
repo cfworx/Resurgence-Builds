@@ -106,7 +106,7 @@ A 470-word conspiracy thesis. The author mapped out the entire Phoenix Credits t
 
 Key evidence: the vendor still let you *buy*, just not *sell*. If it was a real bug, both should have gone down. Therefore, conspiracy. The comments alternate between "you might be onto something" and "you need to log off."
 
-For the record, it was a bug: Ubisoft's [patch 1.2.1 notes](/news/division-resurgence-news-may-20-2026/) the next day listed the fix for vendors not showing sellable items. Case closed, corkboard retired.
+For the record, it was a bug: Ubisoft's [patch 1.2.1 notes](/patch-notes/patch-1-2-1/) the next day listed the fix for vendors not showing sellable items. Case closed, corkboard retired.
 
 ---
 

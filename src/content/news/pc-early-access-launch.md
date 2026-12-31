@@ -27,7 +27,7 @@ The Division Resurgence launched on PC in Early Access on April 28, 2026 through
 ## Key Details
 - **Download client:** Ubisoft Connect only at launch; Steam arrived on August 5
 - **File size:** approximately 17 GB
-- **Frame rate:** Ubisoft's PC specs range from 1080p Low at 30 FPS up to 4K Very High at 60 FPS on Windows 11 ([full table](/guides/division-resurgence-device-compatibility/))
+- **Frame rate:** Ubisoft's PC specs range from 1080p at 30 FPS up to 4K at 60 FPS on Windows 11 ([full table](/guides/division-resurgence-device-compatibility/))
 - **Input:** full mouse-and-keyboard and native controller support; switch the on-screen layout between "Keyboard/Mouse Exclusive UI" and "Controller UI" in Generic Settings, under External Device UI
 - **PvP matchmaking:** Cross-platform at launch. Season 2 Phase 1 later added a crossplay selector and mobile-only Dark Zone instances
 - **Account linking:** Players signed in as a mobile guest should link their Ubisoft Connect account before playing on PC to preserve progress
@@ -47,7 +47,7 @@ Before April 28, running the game on a computer meant using an Android emulator.
 
 - [Roadmap: PC launch, story expansion and more, Ubisoft News](https://news.ubisoft.com/en-us/article/9ZzMWcx5ADnaxAiOO3e0w/the-division-resurgence-roadmap-pc-launch-story-expansion-and-more) (April 28, 2026)
 - [PC Early Access & Game Roadmap, Ubisoft](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/5LqRsprrdgtEnUmStmBi0d/pc-early-access-game-roadmap) (April 28, 2026)
-- [The Division Resurgence on the Ubisoft Store](https://store.ubisoft.com/ie/the-division-resurgence/62e7cc7251f14849aaca73c8.html) (PC specs)
+- [The Division Resurgence game page, Ubisoft](https://www.ubisoft.com/en-gb/games/the-division-resurgence) (PC specs)
 - [Can I play this on an emulator? Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/)
 - [Play on PC (Steam or Ubisoft Connect): All You Need to Know, Ubisoft Help Center](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/)
 - [Now Available on Steam, Ubisoft](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam) (August 5, 2026)

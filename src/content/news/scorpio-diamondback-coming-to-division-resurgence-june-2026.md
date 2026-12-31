@@ -134,7 +134,7 @@ Image credit on the leak screenshot: the r/thedivisionresurgence post titled "So
 - [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/): prep your class before Phase 3
 - [Division Resurgence Exotic Weapons List 2026](/guides/division-resurgence-exotic-weapons-list-2026/): complete tier list and guide to all exotics
 - [Exotic Weapons Database](/database/exotic-weapons/): every current exotic with stats and talents
-- [Patch 1.2.1 Notes](/news/division-resurgence-news-may-20-2026/): the May 20 patch breakdown
+- [Patch 1.2.1 Notes](/patch-notes/patch-1-2-1/): the May 20 patch breakdown
 
 ---
 
