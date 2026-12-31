@@ -6,6 +6,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
+import Byline from '../../components/Byline.astro';
 import { getCollection } from 'astro:content';
 import { TIERS, snapshotItems, snapshotUpdated, voteCount, type Tier } from '../../utils/votes';
 import { CLASSES, LISTS, CLASS_TIERS_PUBLISHED as PUBLISHED, classTierRows, classTiersCheckedLong as checkedLong, joinNames as sentence } from '../../data/class-tier-lists';
@@ -31,7 +32,7 @@ const unranked = rows.filter((r) => r.tier === null).map((r) => r.name);
 
 const breadcrumbItems = [{ name: 'Tier Lists', url: '/tier-list/' }, { name: 'Class Tier List', url: '/tier-list/classes/' }];
 const title = 'The Division Resurgence Class and Specialization Tier List';
-const description = 'Every Division Resurgence specialization ranked: where Vanguard, Demolitionist, Field Medic, Bulwark and Tech Operator land across published tier lists.';
+const description = 'Every Division Resurgence specialization ranked: where Vanguard, Demolitionist, Field Medic, Bulwark and Tech Operator land on published tier lists.';
 const lastVote = snapshotUpdated('build');
 const modified = lastVote && lastVote > PUBLISHED ? lastVote : PUBLISHED;
 const siteUrl = 'https://resurgencebuilds.com';
@@ -162,6 +163,7 @@ const faqs = [
     </section>
 
     <p class="tl-related"><a href="/guides/which-specialization-to-pick/">Which specialization to pick</a> compares all five classes.</p>
+    <p class="tl-related"><Byline updated={new Date(modified).toISOString()} /></p>
   </div>
 </BaseLayout>
 

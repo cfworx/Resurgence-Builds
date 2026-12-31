@@ -3,6 +3,7 @@ import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import SectionTag from '../components/SectionTag.astro';
 import DbArticle from '../components/DbArticle.astro';
+import Byline from '../components/Byline.astro';
 import { DATABASE_UPDATED } from '../data/site-config';
 
 interface Props {
@@ -52,12 +53,15 @@ const columnProps = contents ? {
     <h1 class="db-heading heading-accent">{heading}</h1>
     {subheading && <p class="db-subheading">{subheading}</p>}
 
+    <div class="db-stamps">
     {lastVerified && (
       <div class="db-verified">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
         <span>Last verified for <strong>{lastVerified}</strong></span>
       </div>
     )}
+    <Byline updated={articleMeta.modifiedDate} />
+    </div>
 
     <slot />
 
@@ -572,6 +576,13 @@ const columnProps = contents ? {
     border-radius: 999px;
   }
 
+  .db-stamps {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-3) var(--sp-4);
+    margin-bottom: var(--sp-6);
+  }
   .db-verified {
     display: inline-flex;
     align-items: center;
@@ -583,7 +594,6 @@ const columnProps = contents ? {
     border: 1px solid rgba(109, 170, 69, 0.25);
     padding: 6px 14px;
     border-radius: 999px;
-    margin-bottom: var(--sp-6);
     letter-spacing: 0.02em;
   }
   /* keep the patch name on one line ("Season 2 · Phase 2" left a lone "2" at 360px) */

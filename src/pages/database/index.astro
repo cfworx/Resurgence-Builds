@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
+import Byline from '../../components/Byline.astro';
 
 import osProtocols from '../../data/os-protocols.json';
 import skillModCombos from '../../data/skill-mod-combos.json';
@@ -25,7 +26,7 @@ import { verifiedPatch } from '../../data/site-config';
 const lastVerified = verifiedPatch();
 
 const title = "The Division Resurgence Wiki and Database";
-const description = `Division Resurgence wiki and database: every OS Protocol, weapon, gear set, talent, skill mod and drop rate, updated for the Winter Blossom patch notes.`;
+const description = `Division Resurgence wiki and database: every OS Protocol, weapon, gear set, talent, skill mod and drop rate, with the Winter Blossom patch changes.`;
 
 const breadcrumbs = [
   { name: 'Database', url: '/database/' }
@@ -155,6 +156,8 @@ const faqs = [
 ];
 
 const siteUrl = 'https://resurgencebuilds.com';
+// Last change to this hub page itself (section cards and counts), not to the item pages.
+const hubUpdated = '2026-12-23';
 const articleLd = {
   '@type': 'Article',
   headline: title,
@@ -164,8 +167,7 @@ const articleLd = {
   publisher: { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Resurgence Builds' },
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteUrl}/database/` },
   datePublished: '2026-05-30',
-  // Last change to this hub page itself (section cards and counts), not to the item pages.
-  dateModified: '2026-12-23',
+  dateModified: hubUpdated,
   image: { '@type': 'ImageObject', url: `${siteUrl}/images/resurgence-builds-official-logo.png`, width: 1024, height: 1024 },
 };
 ---
@@ -176,9 +178,12 @@ const articleLd = {
     <SectionTag label="Database" />
     <h1 class="heading-accent" style="font-size: var(--text-4xl); margin-bottom: var(--sp-3);">The Division Resurgence Wiki and Database</h1>
 
-    <div style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: var(--text-xs); color: #6DAA45; background: rgba(109, 170, 69, 0.1); border: 1px solid rgba(109, 170, 69, 0.25); padding: 6px 14px; border-radius: 999px; margin-bottom: var(--sp-6); letter-spacing: 0.02em;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3) var(--sp-4); margin-bottom: var(--sp-6);">
+    <div style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: var(--text-xs); color: #6DAA45; background: rgba(109, 170, 69, 0.1); border: 1px solid rgba(109, 170, 69, 0.25); padding: 6px 14px; border-radius: 999px; letter-spacing: 0.02em;">
       <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
       <span>Last verified for <strong>{lastVerified}</strong> · {checkedNow} of {totalItems} entries</span>
+    </div>
+    <Byline updated={hubUpdated} />
     </div>
 
     <div class="db-index-grid">
