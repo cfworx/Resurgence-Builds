@@ -3,7 +3,7 @@ title: "Division Resurgence Season 1-3 Roadmap for 2026"
 publishDate: "2026-04-28"
 updatedDate: 2026-12-22
 author: "RapidF5"
-description: "The full Division Resurgence seasonal roadmap. Phase 3 details, PC launch in Season 2, and new story missions in Season 3."
+description: "The Division Resurgence Season 1 to 3 roadmap: what Ubisoft planned in April 2026, when each update shipped, and what's been said about Season 3."
 tags: ["Roadmap", "Season 1", "Season 2", "Season 3"]
 featuredImage: "/images/news/division-resurgence-season-1-2-3-roadmap-hero.jpg"
 imageAlt: "A Division Resurgence agent checking a map on a snowy New York street for the Season 1, 2, and 3 content roadmap"
@@ -19,7 +19,7 @@ faqs:
     answer: "Ubisoft hasn't announced an end date or a multi-year promise, so anyone quoting you a number is guessing. What we do know: the public roadmap runs through Season 3 'this winter', and after extending Season 2 Phase 2 on October 21, Ubisoft shipped the Winter Blossom update on December 1, 2026 with a new main mission, Main Mission Playlist, three Hostile Nests, a pass rework and the Horde Experiment live test (December 8 to 23). Resurgence is still in its first year. The future looks promising, assuming the inventory stays intact."
 ---
 
-Ubisoft published the full seasonal roadmap on April 28. New seasons land every **four months**; phases within a season arrive every **six weeks**.
+Ubisoft laid out its seasonal roadmap on April 28, 2026. The goal was a new season every **four months** and a new phase every **six weeks**.
 
 > [!INFO] Update (December 2026)
 > Here's how it played out: Phase 2 went live in May, [Phase 3 "A New Fire"](/patch-notes/season-1-phase-3-a-new-fire/) on June 24, and [Season 2 "The Call"](/patch-notes/season-2-phase-1-the-call/) on August 5 together with the full PC launch on Steam and Ubisoft Connect. Season 2 Phase 2 (September 16) was [extended on October 21](/news/season-2-phase-2-extended/) "until we are ready to release a much bigger update later this year", and the [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026 with no season, phase or version number. Season 3 still has no announced date.

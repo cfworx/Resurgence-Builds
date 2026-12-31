@@ -251,7 +251,7 @@ Until Phase 3 lands, screenshot your inventory, plan your recalibrations and lea
 
 **Related Reading:**
 - [Damage Types & Color Bar Guide](/guides/damage-types-color-bar-weakness-guide/): the damage type system that changes how you build
-- [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/): and why to switch before buying from the DZ vendor
+- [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/): all five specializations broken down by role
 - [Hidden Mechanics Explained](/guides/hidden-mechanics-explained/): 7 systems the game never tells you about
 - [Safe Codes Master List](/guides/division-resurgence-safe-codes/): the mapped encrypted crate locations and codes
 
