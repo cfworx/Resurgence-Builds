@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-12-12
 lastUpdated: 2026-12-12T18:00:00Z
 tags: ["device-compatibility", "supported-devices", "android", "tablets"]
-description: "Does The Division Resurgence run on the Xiaomi Pad 8? Ubisoft's device list includes it, a test run plays a full mission on it, and reviewers call it the value pick."
+description: "Does The Division Resurgence run on the Xiaomi Pad 8? It's on Ubisoft's device list, and a test run plays a full mission on it with touch controls."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1200.webp"
 imageAlt: "The Division Resurgence on Liberty Island shown on a tablet screen, an agent in cover with the touch controls on screen and the Statue of Liberty behind, beside the title Xiaomi Pad 8 and a crop of Xiaomi's Game Turbo panel reading 60 FPS in Performance mode"
@@ -18,7 +18,7 @@ faqs:
   - question: "Is the Xiaomi Pad 8 a good tablet for games?"
     answer: "Reviewers think so. Notebookcheck rated it 87% and found no limits for gaming and only moderate throttling under long loads, Expert Reviews measured 16 hours 49 minutes in its video playback test, and Tech Advisor calls it the value pick among Android tablets."
   - question: "Which other Xiaomi tablets run The Division Resurgence?"
-    answer: "Ubisoft's list also names the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro and Pad Mini, and the Redmi Pad, Redmi Pad SE, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad Pro and REDMI K Pad."
+    answer: "Ubisoft's list also names the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro, Pad Mini and Mi Pad 3, and the Redmi Pad, Redmi Pad SE, Redmi Pad SE 4G, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad Pro and REDMI K Pad."
 ---
 
 **Yes, The Division Resurgence runs on the Xiaomi Pad 8.** Ubisoft's own compatible device list names it, a creator's test after Xiaomi's HyperOS 4 update plays a whole mission on it with the touch controls, and reviewers rate it among the best Android tablets for the money. Here's what the test shows, the specs that matter for the game, and what to know before you buy.
@@ -82,7 +82,7 @@ For a shooter on a tablet, the parts that count are the chip, the touch sampling
 
 ## Every Xiaomi and Redmi tablet on Ubisoft's list
 
-As of December 12, 2026, grouped by chip the way Ubisoft lists them:
+As of December 31, 2026, grouped by chip the way Ubisoft lists them:
 
 | Tablet | Chip on Ubisoft's list |
 |---|---|
@@ -94,18 +94,20 @@ As of December 12, 2026, grouped by chip the way Ubisoft lists them:
 | Xiaomi Pad 6S Pro 12.4 | QTI SM8550 |
 | Xiaomi Pad 6 Pro, Pad 6 Max 14 | QTI SM8475 |
 | Xiaomi Pad 6, Pad 5 Pro | Qualcomm SM8250 |
+| Xiaomi Pad 5 Pro 5G | Qualcomm SM8250Pro |
 | Xiaomi Pad 5 | Qualcomm SM8150 |
 | Xiaomi Pad Mini, REDMI K Pad | Mediatek MT8799 |
-| Redmi Pad 2 Pro | QTI SM7635 |
-| Redmi Pad Pro | Qualcomm SM7435 |
+| Xiaomi Mi Pad 3 | Mediatek MT8176A |
+| Redmi Pad 2 Pro, Pad 2 Pro 5G | QTI SM7635 |
+| Redmi Pad Pro, Pad Pro 5G | Qualcomm SM7435 |
 | Redmi Pad SE | QTI SM6225 |
-| Redmi Pad SE 4G | Mediatek MT8786 |
-| Redmi Pad 2 (Wi-Fi + Cellular) | Mediatek MT8775 |
+| Redmi Pad SE 4G | Mediatek MT8786V/CA |
+| Redmi Pad 2 (Wi-Fi + Cellular) | Mediatek MT8781V/CA |
 | Redmi Pad | Mediatek MT6789 |
 
 ## Sources
 
-- [Ubisoft Help Center: The Division Resurgence compatible device list](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) (checked December 12, 2026: the Xiaomi Pad 8 under QTI SM8735, the minimums of 4 GB of RAM and Android 6)
+- [Ubisoft Help Center: The Division Resurgence compatible device list](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) (checked December 31, 2026: the Xiaomi Pad 8 under QTI SM8735, the minimums of 4 GB of RAM and Android 6)
 - [Ubisoft Help Center: How much storage space do I need on my device?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/)
 - [Xiaomi: Xiaomi Pad 8 specs](https://www.mi.com/global/product/xiaomi-pad-8/specs/)
 - [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty Island with the touch controls at 4:05)

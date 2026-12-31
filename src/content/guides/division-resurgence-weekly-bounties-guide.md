@@ -3,7 +3,7 @@ title: "Weekly Bounties Guide: Targets and Rewards"
 category: "Endgame"
 publishDate: 2026-12-09
 lastUpdated: 2026-12-09T18:00:00Z
-reviewed: 2026-12-23
+reviewed: 2026-12-31
 tags: ["endgame", "Winter Blossom", "Season 2", "os-protocol", "farming"]
 description: "How Weekly Bounties work in Division Resurgence: targets, armor weaknesses, the Main Target and its gold OS Protocol, kill rewards and the rotation."
 author: "RapidF5"
@@ -22,13 +22,13 @@ faqs:
   - question: "How do I find Weekly Bounty targets?"
     answer: "If a target reads Unknown location, its card lists two open world activities to finish first. On hossAIN's board, Frag Man wanted 2 Supply Runs and 2 Outpost Restorations and Trey 2 Supply Runs and 2 Arms Deal Disruptions. When the second activity was done, a Target Updated banner came up and the target's location and a Hunt button appeared."
   - question: "What do Weekly Bounties reward?"
-    answer: "In PYM GameCat's December runs, a Normal target paid 2,000 Basic Credits and 1,080 Specialization XP on the kill, and most kills added three level 40 items, a green OS Protocol (and a blue one on his December 22 Trey run), Algorithm Data and crafting materials. The Main Target is on Hard and paid 4,000 Basic Credits on the kill. The claim on the board is the big one: across AbahKucingT's, Banjru's and PYM GameCat's videos, four Main Target claims paid four different gold OS Protocols (Explosive Round, Surgical Engineering, Explosive Charge and Happy Survival), each with 300 DZ Intel, 10,000 credits, a gold T1 item and three purple T1 items."
+    answer: "In PYM GameCat's December runs, a Normal target paid 2,000 Basic Credits and 1,080 Specialization XP on the kill, and most kills added three level 40 items, a green OS Protocol (and a blue one on the December 22 Trey run), Algorithm Data and crafting materials. The Main Target is on Hard and paid 4,000 Basic Credits on the kill. The claim on the board is the big one: across AbahKucingT's, Banjru's and PYM GameCat's videos, four Main Target claims paid four different gold OS Protocols (Explosive Round, Surgical Engineering, Explosive Charge and Happy Survival), each with 300 DZ Intel, 10,000 credits, a gold T1 item and three purple T1 items."
   - question: "When do Weekly Bounties reset?"
-    answer: "On Sundays, according to AgentHuntzman, and the cards agree: their 'Target resets in' countdowns pointed to five Sundays in a row, from November 29 to December 27, 2026."
+    answer: "On Sundays, according to AgentHuntzman, and the cards agree: their 'Target resets in' countdowns pointed to six Sundays in a row, from November 29, 2026 to January 3, 2027."
   - question: "Can you do Weekly Bounties solo?"
     answer: "Yes. The card's dropdown has Solo and Co-op (Join Team), and PYM GameCat clears Normal targets solo in under three minutes. Main Targets are on Hard, and PYM GameCat has soloed all three: Teardown in 1:48, Ziegler in 2:07 and Stone Cold in 3:56. Two co-op teams of four took about five minutes on Stone Cold. The Team Finder lists Weekly Bounties as an objective if you want help."
   - question: "What damage type should I bring to Weekly Bounties?"
-    answer: "Match whatever your own target card shows under Enemy Armor Weakness Type, and check it before every run. During December 20 to 27, 2026, Stone Cold's card listed Blast and Piercing for PYM GameCat but Piercing and Shredding for TikTokAndy, while Gearhead shifted from Blast and Shredding the week before to Blast and Piercing."
+    answer: "Match whatever your own target card shows under Enemy Armor Weakness Type, and check it before every run. Frag Man's card showed three different pairs in December 2026: Blast and Shredding, then Piercing and Shredding, then Blast and Piercing. Two players can see different ones in the same week, too: from December 20 to 27, Stone Cold's card listed Blast and Piercing for PYM GameCat but Piercing and Shredding for TikTokAndy."
 ---
 
 **Weekly Bounties are Division Resurgence's weekly manhunt:** three named targets, a fourth Main Target that opens up once they're down, and a reward board you have to remember to claim. The last claim is the prize: a gold OS Protocol, a different one in each of the four claims AbahKucingT, Banjru and PYM GameCat recorded.
@@ -45,7 +45,7 @@ faqs:
 
 Open the map screen. Its tabs read **Map, Missions, Weekly Bounties, Weekly Quests and Daily Quests**. The Weekly Bounties tab lists three targets, each with a location and its Possible Rewards, and a **Main Target** whose counter fills as you take the other three down. Ubisoft's [Season 2 Phase 1 notes](/patch-notes/season-2-phase-1-the-call/) brought new Weekly Bounty mission sets, and [the names on the board](#who-has-been-on-the-list) change from week to week.
 
-![The Weekly Bounties board in The Division Resurgence: Trey (Chelsea) and the target above him marked ELIMINATED with Replay buttons, Fredrick "Gearhead" Montano (Wall Street Woes) marked ELIMINATED with a Claim button, and the Main Target at 3/3 with Unknown location, four reward tiles and a Reveal button](/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board.webp "Three targets down and the Main Target ready to reveal. Frame from AbahKucingT's video.")
+![The Weekly Bounties board in The Division Resurgence: Trey (Chelsea) and the target above marked ELIMINATED with Replay buttons, Fredrick "Gearhead" Montano (Wall Street Woes) marked ELIMINATED with a Claim button, and the Main Target at 3/3 with Unknown location, four reward tiles and a Reveal button](/images/guides/division-resurgence-weekly-bounties-main-target-reveal-board.webp "Three targets down and the Main Target ready to reveal. Frame from AbahKucingT's video.")
 
 ## Step 1: find the target
 
@@ -81,6 +81,7 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 
 | Week | Target | Location | Weak to |
 |---|---|---|---|
+| December 27 to January 3 | Frag Man | Clinton-Rikers Compound | Blast, Piercing |
 | December 20 to 27 | Fredrick "Gearhead" Montano | Wall Street Woes | Blast, Piercing |
 | December 20 to 27 | Trey | Chelsea | Piercing, Shredding |
 | December 20 to 27 | Stone Cold (Main Target) | New York | Blast, Piercing (PYM GameCat); Piercing, Shredding (TikTokAndy) |
@@ -98,7 +99,7 @@ The card shows the weakness as icons: an orange burst for **Blast**, green claw 
 | November 22 to 29 | Stone Cold (Main Target) | New York | Piercing |
 | November 8 to 15 | Stone Cold (Main Target) | New York | Piercing, Shredding |
 
-The same target in the same spot can shift from week to week: Gearhead went from Blast and Shredding to Blast and Piercing on December 20, and Ziegler moved from Shredding alone to Blast and Piercing two weeks later. It can even vary between players in the same week. On December 24 (2 d 22 h left), PYM GameCat's Stone Cold card listed Blast and Piercing, while TikTokAndy's (2 d 0 h left) listed Piercing and Shredding. Always check your own card before picking your guns.
+The same target in the same spot can shift from week to week: Frag Man went from Blast and Shredding (December 6) to Piercing and Shredding (December 13) to Blast and Piercing (December 27), Gearhead from Blast and Shredding to Blast and Piercing on December 20, and Ziegler from Shredding alone to Blast and Piercing two weeks later. It can even vary between players in the same week. On December 24 (2 d 22 h left), PYM GameCat's Stone Cold card listed Blast and Piercing, while TikTokAndy's (2 d 0 h left) listed Piercing and Shredding. Always check your own card before picking your guns.
 
 Loaded in with the wrong gun? You can still change it: on December 20, PYM GameCat swapped an [MPX](/database/weapons/mpx/) (Shredding) for a [Vector 45 ACP](/database/weapons/vector-45-acp/) (Piercing) inside Gearhead's instance ([0:11](https://youtu.be/TVIpX41E7zw?t=11)).
 
@@ -108,16 +109,16 @@ PYM GameCat's solo runs on Normal show what a regular target looks like:
 
 - **Gearhead** (late November and December 20): through Wall Street Woes to the NYSE and on to Trinity Church's Cemetery, where Gearhead is. 2:25, then 2:30.
 - **Juggernaut** (weeks of December 6 to 13 and December 20 to 27): into the underground water supply hub where Water is Life takes place, through the filter room, valve room, lounge, Bio-Diesel Room and Napalm Room. 2:47, then 2:37 on December 24, and a fastest clear of 2:28.
-- **Frag Man** (week of December 6 to 13): into an apartment, through the basement and across the shops along the street, to a fight on a burning street. 2:51.
+- **Frag Man** (weeks of December 6 to 13 and December 27 to January 3): into an apartment, through the basement and across the shops along the street, to a fight on a burning street, which flashes **"WARNING! No Respawn Zone"** ([1:55](https://youtu.be/KpDglxr-8aA?t=115)). 2:51 on December 9.
 - **Trey** (weeks of December 6 to 13 and December 20 to 27): up a rope onto the Chelsea rooftops, in through a window and down through an office building, then "Take the elevator to the rooftop" for the fight with Trey (which flashes **"WARNING! No Respawn Zone"** on entry). 1:45, then 1:53 on December 22.
 
-On the kill, Juggernaut and Frag Man each paid **2,000 Basic Credits, 1,080 Specialization XP and 80 Pass XP** (the November Gearhead run paid 3,240 Specialization XP), and the screen added "Objective completed: Obtained Target Investigation Results". PYM GameCat's Trey run in the week of December 6 and his December 20 Gearhead run paid the same credits and Specialization XP with no Pass XP line and no gear (Trey's end screen listed only two Worn Fabric, Gearhead's nothing at all), while his December 22 Trey run paid a full grid again: a gold Tier 0 SMG, two purple Tier 0 gear pieces, both a blue and a green OS Protocol, Algorithm Data and materials. Either way, the kill is your step toward the Main Target: after hossAIN's team took down Trey, the tracker read "Ziegler: Obtained Target Investigation Results 1/3", and PYM GameCat's third kill brought up "Teardown: Obtained Target Investigation Results 3/3" (or "Stone Cold: Obtained Target Investigation Results 3/3" after Juggernaut on December 24). The notice names the Main Target before the board reveals it.
+On the kill, Juggernaut and Frag Man each paid **2,000 Basic Credits, 1,080 Specialization XP and 80 Pass XP** (the November Gearhead run paid 3,240 Specialization XP), and the screen added "Objective completed: Obtained Target Investigation Results". PYM GameCat's Trey run in the week of December 6 and the December 20 Gearhead run paid the same credits and Specialization XP with no Pass XP line and no gear (Trey's end screen listed only two Worn Fabric, Gearhead's nothing at all), and the Frag Man kill in the week of December 27 had no Pass XP line either ([2:05](https://youtu.be/KpDglxr-8aA?t=125)). The December 22 Trey run paid a full grid again: a gold Tier 0 SMG, two purple Tier 0 gear pieces, both a blue and a green OS Protocol, Algorithm Data and materials. Either way, the kill is your step toward the Main Target: after hossAIN's team took down Trey, the tracker read "Ziegler: Obtained Target Investigation Results 1/3", and PYM GameCat's third kill brought up "Teardown: Obtained Target Investigation Results 3/3" (or "Stone Cold: Obtained Target Investigation Results 3/3" after Juggernaut on December 24). The notice names the Main Target before the board reveals it.
 
 ![Mission Completed after Take down Frag Man on Normal in 2:51 in The Division Resurgence: 80 Pass XP, level 40 Tier 0 gloves, mask and rifle, Algorithm Data, a green OS Protocol and crafting materials, Specialization Level 30 Max and a progress bar at +18606](/images/guides/division-resurgence-weekly-bounties-frag-man-mission-completed.webp "What one Normal target paid: Frag Man, solo. Frame from PYM GameCat's video.")
 
 Frag Man's drops, as the game named them on the way out: a gold **"Lochy" Hand Savers**, a purple **[M700](/database/weapons/m700/)**, a purple **Guardrail VI Facerig** and a green **Overclocking** OS Protocol, plus Standard Fabric, Standard Metal Components, Worn Fabric and Specialized Algorithm Data. Juggernaut's end screen had the same shape (gold knee pads or a gold Tier 2 Vector 45 ACP, two purple level 40 pieces, a green OS Protocol, Algorithm Data and materials), and the protocol of the November Gearhead run was a green **Seasoned Veteran**. The board lists blue and green OS Protocol tiles among a target's Possible Rewards: those runs came out green, and PYM GameCat's December 22 Trey run dropped one of each.
 
-At max level each run also fills **Field Proficiency**, the bar that pays out [Field Proficiency Caches](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially): PYM GameCat's regular runs added between 18,566 and 18,776 each against a bar of 187,156 (and the Hard Main Targets added 18,726 on Teardown and 19,076 on Stone Cold), so about ten targets per cache. The Teardown kill was the one that filled it, and the cache came with the kill rewards.
+At max level each run also fills **Field Proficiency**, the bar that pays out [Field Proficiency Caches](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially): PYM GameCat's regular runs added between 18,566 and 18,776 each against a bar of 187,156 (and the Hard Main Targets added 18,726 on Teardown and 19,076 on Stone Cold), so about ten targets per cache. Two kills filled it on video, Teardown's and Frag Man's in the week of December 27 ([2:05](https://youtu.be/KpDglxr-8aA?t=125)), and both times the cache came with the kill rewards.
 
 ## Step 4: claim it on the board
 
@@ -191,14 +192,14 @@ The kill paid **4,000 Basic Credits**, twice a regular target's, with 1,080 Spec
 
 These are level 40 numbers. On hossAIN's level 22 board the gear tiles were purple, the Main Target's row had a purple and a blue OS Protocol tile but no gold one, and the team's Trey kill paid level 23 items.
 
-OS Protocols are what creators farm here. AgentHuntzman said in April that he runs the bounties for blue and purple protocols with a chance of gold. PVE Enjoyer says a day or two of them got him several copies of the purple [Pressing Matter](/builds/demolitionist-glass-cannon-build-pveenjoyer/), and LtFoe names them as the source of the blue [Brains Over Brawn](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/). A gold such as [Pummeling Shield](/builds/muscular-nurse-combat-medicine-build-nadie/) is the Main Target's job, and that gold is a random one, so the one you want can take a while. Every protocol's stats are in our [OS Protocols database](/database/os-protocols/).
+OS Protocols are what creators farm here. In April, AgentHuntzman ran the bounties for blue and purple protocols with a chance of gold. PVE Enjoyer reports several copies of the purple [Pressing Matter](/builds/demolitionist-glass-cannon-build-pveenjoyer/) after a day or two of them, and LtFoe names them as the source of the blue [Brains Over Brawn](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/). A gold such as [Pummeling Shield](/builds/muscular-nurse-combat-medicine-build-nadie/) is the Main Target's job, and that gold is a random one, so the one you want can take a while. Every protocol's stats are in our [OS Protocols database](/database/os-protocols/).
 
 ## Solo or co-op
 
 - **Solo works on Normal, and on the Hard Main Target too.** PYM GameCat clears regular targets alone in under three minutes, and took Teardown down solo in 1:48, Ziegler in 2:07 and Stone Cold in 3:56.
 - **For a team,** pick Co-op (Join Team) on the card, or open the Team Finder: Weekly Bounties is one of its objectives, next to Main Mission, World Events, PVP, Hostile Nest and Legendary Instance, with Refresh, Create Team and Quick Join buttons.
 - **World Level:** joining a team can bring up "The current World Level does not match with your Team Level anymore. Do you agree to decrease your World Level accordingly?" hossAIN's three-player team then took Trey down on Normal in 17:12.
-- **Stack the weekly quests.** PYM GameCat's "Assist in killing 15 enemy personnel with Blast Damage in Weekly Bounties on any difficulty" moved on to 30 and then 60 as each step filled, his December 22 Trey run progressed "Get 10 / 20 / 35 headshot(s) using weapons in Weekly Bounties on any difficulty", and AbahKucingT had the same quest for assault rifles. Bring the right weapon and the bounty pays twice.
+- **Stack the weekly quests.** PYM GameCat's "Assist in killing 15 enemy personnel with Blast Damage in Weekly Bounties on any difficulty" moved on to 30 and then 60 as each step filled, the December 22 Trey run progressed "Get 10 / 20 / 35 headshot(s) using weapons in Weekly Bounties on any difficulty", and AbahKucingT had the same quest for assault rifles. Bring the right weapon and the bounty pays twice.
 
 ## Replays
 
@@ -206,6 +207,7 @@ Once a reward is claimed, the row gets a **Replay** button and a new list. A reg
 
 ## Who has been on the list
 
+- **December 27 to January 3** (PYM GameCat's card): Frag Man (Clinton-Rikers Compound).
 - **December 20 to 27** (PYM GameCat's and TikTokAndy's boards): Fredrick "Gearhead" Montano (Wall Street Woes), Trey (Chelsea) and Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), with **Stone Cold** (New York) as the Main Target.
 - **December 13 to 20** (PYM GameCat's board): Gearhead, Frag Man (Clinton-Rikers Compound) and Arturo "Juggernaut" Paredes (Underground Water Distribution Facility), with **Ziegler** (Spring Blossom Greenhouse) as the Main Target.
 - **December 6 to 13** (PYM GameCat's): Juggernaut, Frag Man and Trey, with **Teardown** (Liberty Island).
@@ -214,10 +216,11 @@ Once a reward is claimed, the row gets a **Replay** button and a new list. A reg
 - **On or before November 20** (GGReborn's): Trey, Juggernaut and Frag Man, with **Teardown**.
 - **November 8 to 15** (Banjru's): Frag Man, Gearhead and Juggernaut, with **Stone Cold**.
 
-The November and December boards show four regular targets (Trey, Gearhead, Frag Man and Juggernaut) and three Main Targets (Teardown, Ziegler and Stone Cold) in changing combinations, and kamokurii's June board, from before Season 2, had two other regular targets: **Granados** and **Deadeye**. AgentHuntzman says the reset comes on Sundays, and the countdowns on the cards pointed to five Sundays in a row, November 29 to December 27.
+The November and December boards show four regular targets (Trey, Gearhead, Frag Man and Juggernaut) and three Main Targets (Teardown, Ziegler and Stone Cold) in changing combinations, and kamokurii's June board, from before Season 2, had two other regular targets: **Granados** and **Deadeye**. AgentHuntzman says the reset comes on Sundays, and the countdowns on the cards pointed to six Sundays in a row, November 29 to January 3.
 
 ## Sources
 
+- [PYM GameCat: Weekly Bounty, Frag Man, Tactical Pharma (YouTube, December 2026)](https://youtu.be/KpDglxr-8aA) (the card at 0:00, the route at 0:05 to 1:50, the No Respawn Zone warning at 1:55, the kill rewards with the Field Proficiency Cache at 2:05 to 2:15)
 - [PYM GameCat: Weekly Bounties Boss 3 & 4 (Solo), Tactical Pharma (YouTube, December 24, 2026)](https://youtu.be/cHTASbWjmZE) (Juggernaut end screen at 2:50, December 20 to 27 board at 3:00 and 7:30, Stone Cold's Blast and Piercing card at 3:05, Stone Cold solo clear in 3:56 at 7:15, Happy Survival claim at 7:35, +300 DZ Intel and +2,160 Specialization XP feed at 7:39)
 - [TikTokAndy: Double OS Protocol Boss Loot (YouTube, December 2026)](https://youtu.be/3TZQappAu5I?t=50) (the December 20 to 27 board at 0:35, Stone Cold's Piercing and Shredding card at 0:50)
 - [PYM GameCat: Weekly Bounty, Arturo "Juggernaut" Paredes, Tactical Pharma (YouTube, December 2026)](https://youtu.be/cDaHGQEZBbk) (the 2:28 end screen at 2:40)
