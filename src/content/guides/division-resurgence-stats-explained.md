@@ -68,7 +68,7 @@ By what they do, the stats fall into three groups:
 |---|---|---|
 | **Weapon** | Weapon damage, Critical Hit Chance and Damage, Headshot Damage, Rate of Fire, Reload Speed, Magazine Size, Optimal Range, Accuracy, Stability, Multi-Shot Chance, damage to elites | Gun builds |
 | **Skill** | Skill damage, Skill Intensity, Duration, Radius, Cooldown Recovery, Skill Critical Chance and Damage, Skill Multi-Shot, Signature Ability Charge Efficiency | Skill and healer builds |
-| **Defensive** | Health, Armor, Damage Reduction, Healing Intensity, Received Healing, Movement Speed | Tanks and medics |
+| **Defensive** | Health, Armor, Damage Reduction, Healing Intensity, Received Healing, Movement Speed | Tanks, medics, and anyone who has died recently |
 
 ### What the less obvious ones mean
 
