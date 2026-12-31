@@ -505,7 +505,13 @@
     "id": "wt-56",
     "name": "Still Alive",
     "description": "Kills restore 30% of missing Health. Talent Cooldown: 10 seconds.",
-    "verifiedInGame": "2026-10-28"
+    "verifiedInGame": "2026-10-28",
+    "upgradedName": "Still Alive II",
+    "upgradedDescription": "Kills restore 42% of missing Health. Talent Cooldown: 10 seconds.",
+    "upgradedSource": {
+      "label": "TikTokAndy, who reads out the card of the Double Barrel (YouTube, September 30, 2026)",
+      "url": "https://www.youtube.com/watch?v=ITIJB2nj3zg"
+    }
   },
   {
     "id": "wt-57",
@@ -545,7 +551,13 @@
     "id": "wt-61",
     "name": "Tactical Reload",
     "description": "Reloading grants +2.60% Skill Cooldown Recovery for 10 seconds, up to 5 stacks.",
-    "verifiedInGame": "2026-10-28"
+    "verifiedInGame": "2026-10-28",
+    "upgradedName": "Tactical Reload II",
+    "upgradedDescription": "Reloading grants +3.50% Skill Cooldown Recovery for 10 seconds, up to 5 stacks.",
+    "upgradedSource": {
+      "label": "Afflicted Gamer's level 20 Deadlock (YouTube, December 1, 2026, 0:24)",
+      "url": "https://www.youtube.com/watch?v=2vph3yoXPsA&t=24s"
+    }
   },
   {
     "id": "wt-62",
