@@ -20,7 +20,7 @@ faqs:
   - question: "Should I stack crit chance or crit damage first?"
     answer: "Crit chance first. AgentHuntzman's rule is at least 50% Critical Hit Chance before you invest everything into Critical Hit Damage, because a thousand percent crit damage at one percent crit chance only matters once every hundred shots. Remember that skills and buffs add crit chance during fights: TikTokAndy's Commando sits at 51% on the sheet and about 90% with Scanning Pulse and Tactical Link up."
   - question: "What's the difference between a talent and its II version?"
-    answer: "The II version is the same effect at a higher rank, and in most cases we've checked it's about 1.4 times the base value. Ubisoft's own Season 2 Phase 2 notes give the cleanest example: the Strained talent is 10% at tier 1 and 14% at tier 2. The game's own recalibration preview shows most talents following that pattern, for example Misdirection Insurance at 30% and Misdirection Insurance II at 42%. A few step up more or less: Slaughter Fortitude, Slaughter Healing and Steady Handed by 1.5 times, Rock Solid by about 1.33, so check the tooltip before you do the math."
+    answer: "The II version is the same effect at a higher rank, and in most cases it's about 1.4 times the base value. Ubisoft's own Season 2 Phase 2 notes give the cleanest example: the Strained talent is 10% at tier 1 and 14% at tier 2. The game's own recalibration preview shows most talents following that pattern, for example Misdirection Insurance at 30% and Misdirection Insurance II at 42%. A few step up more or less: Rescue Signal, Slaughter Fortitude, Slaughter Healing and Steady Handed by 1.5 times, Rock Solid by about 1.33, Tactical Reload by about 1.35, so check the tooltip before you do the math."
 ---
 
 Your stat sheet in The Division Resurgence is long, and half of it sounds the same. Three core stats run your build: **Firepower** raises weapon damage, **Toughness** raises Max Health and **Engineering** scales your skills. Everything else is crit, multi-shot, uptime and defense, with damage reduction capped at 80%.
@@ -152,11 +152,12 @@ The best evidence is the game's own recalibration preview, which lists a weapon'
 | Steady Handed | +1.20% Accuracy and Stability per stack | +1.80% (both ranks on the preview) | 1.5x |
 | Slaughter Healing | +7% Incoming Healing per stack | +10.50% (the preview) | 1.5x |
 | Rock Solid (backpack) | +15% Damage Reduction | +20% (TikTokAndy's Healing Roamer Pack "Sow", November 14, where his rank I pack reads +15%; Banjru's Shield Roamer Pack "Sow" reads +20% too) | about 1.33x |
+| Tactical Reload | +2.60% Skill Cooldown Recovery per stack | +3.50% ([Afflicted Gamer's level 20 Deadlock](https://www.youtube.com/watch?v=2vph3yoXPsA&t=24s), December 1) | about 1.35x |
 | Ammo Supply | 54% chance | 65% (TikTokAndy's tooltip, September 16) | 1.2x |
 
 Not every number in a talent climbs. Unflinching II keeps its 70% chance and 2 second cooldown, Precise Support II keeps +40% Rescue Efficiency, and timers can move the other way: Backup Magazine II reloads your other weapon after 3 seconds, where rank I waits 4, and the preview shows both. AgentHuntzman shows the same thing on another talent in the Build Database: Blood for Blood's bonus damage goes from 0.50% of max Health to 0.70% at level two.
 
-The last six rows are the exceptions. Rescue Signal, Slaughter Fortitude and Steady Handed show both ranks on the same in-game screen, so they really do step up 1.5 times; Slaughter Healing's rank II on that screen is 1.5 times our rank I; and Rock Solid shows +15% and +20% on two of TikTokAndy's own backpacks, and +20% again on Banjru's. Ammo Supply is still one creator tooltip against our capture, so we're re-checking it. So when you see a II talent on a drop, expect about 40% more of whatever the base version does, then check the tooltip. Our database lists base (rank I) text, and each weapon talent page shows the game's own rank II text where we've seen it.
+The last seven rows are the exceptions. Rescue Signal, Slaughter Fortitude and Steady Handed show both ranks on the same in-game screen, so they really do step up 1.5 times; Slaughter Healing's rank II on that screen is 1.5 times our rank I; and Rock Solid shows +15% and +20% on two of TikTokAndy's own backpacks, and +20% again on Banjru's. Tactical Reload and Ammo Supply each rest on one creator's card. So when you see a II talent on a drop, expect about 40% more of whatever the base version does, then check the tooltip. Our database lists base (rank I) text, and each weapon talent page shows the game's own rank II text where we've seen it.
 
 
 ### The odds when you recalibrate a talent
@@ -246,6 +247,7 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s) (the Double Barrel's TAM at 3:29, the Attributes screen at 5:59)
 - [GGReborn: How Does Collateral Damage Work With This Build? (YouTube)](https://youtu.be/Q92ubR8ab_w?t=282) (the Tactical Pharma sheet at 4:42)
 - [PYM GameCat: Full Build Guide, Tactical Pharma (YouTube)](https://youtu.be/CdNpjzdaO3U?t=125) (the Attributes screen at 2:05, gear and mods from 0:16 to 2:50)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24, with Tactical Reload II)
 - GGReborn (YouTube): [5 Mistakes Almost Every Tactical Pharma Player Makes](https://www.youtube.com/watch?v=ke1hPFTdUec&t=200s) (Brains Over Brawn at 3:20, Ambusher at 5:20, Chain Reaction at 7:34) and [How To Increase Weapon Proficiency](https://www.youtube.com/watch?v=RLycRfnUVtU&t=362s) (Steady Hands II at 6:02)
 - [@TheDivMobile: June 26, 2026 server hotfix](https://x.com/TheDivMobile/status/2070483985642197252) (80% damage reduction cap)
 - [Ubisoft Help Center: Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/) (Applied Demolition values)

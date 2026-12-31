@@ -127,7 +127,7 @@ Three Strawberry Milkshake specific fixes:
 
 1. The exotic was incorrectly showing damage as "Piercing" instead of "Shredding" in the Armory. Fixed.
 2. The weapon was dropping with Level 1 talents instead of Level 2 talents like every other exotic. Fixed.
-3. **Reissue:** the dev team is sending an additional updated Strawberry Milkshake to every player who had unlocked it before this patch (one per copy you owned). Check your in-game mail.
+3. **Reissue:** the dev team is sending an additional updated Strawberry Milkshake to every player who had unlocked it before this patch (one per copy you owned).
 
 ---
 
@@ -270,7 +270,6 @@ A few quick reads on how this patch moves the meta:
 - [Patch 1.1.2.2 Notes Breakdown](/patch-notes/patch-1-1-2-2/)
 - [Scorpio and Diamondback Leak](/news/scorpio-diamondback-coming-to-division-resurgence-june-2026/)
 - [Steam PC Guide for the 2026 Launch](/guides/division-resurgence-steam-pc-guide/)
-- [Reddit Weekly Highlights: June 16 Edition](/news/reddit-weekly-highlights-june-16/)
 - [Involuntary Nap Time Bulwark Juggernaut Build](/builds/involuntary-nap-time-bulwark-juggernaut-build/)
 - [Muscular Nurse Combat Medicine Build](/builds/muscular-nurse-combat-medicine-build-nadie/)
 - [Exotic Weapons List 2026](/guides/division-resurgence-exotic-weapons-list-2026/)

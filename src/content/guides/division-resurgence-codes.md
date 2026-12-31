@@ -34,7 +34,7 @@ If you have a code, redeem it at [redeem.ubisoft.com/thedivisionresurgence](http
 
 | Reward | Status | How to get it |
 |---|---|---|
-| Public redeem code | **None released** | N/A |
+| Public redeem code | **None released** | Nothing to redeem |
 | Backbone bundle: Ericht Chest System, Small Laser Pointer, Maxillan Respirator | Offer still up on December 29, no end date given | Claim it in the Backbone app, which emails you a code ([steps](#how-to-claim-the-backbone-bundle)) |
 | Horde Experiment sign-up gift: Empty File weapon spray, Grey Puffer Jacket | Sign-up page still open on December 29, 2026 | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/) |
 | For Division 2 players: Trekking Elite Pack, Legacy Jacket, Washington D.C. Cap | Ubisoft: "available for a limited time", no end date given | Play Division 2 on the same Ubisoft account, then claim in the Events tab |
@@ -216,7 +216,8 @@ Different issue. Open the in-game **Support** button, file a ticket with your tr
 - [Season 1 to 3 Roadmap](/news/season-1-2-3-roadmap/)
 - [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/)
 
-**Sources:**
+## Sources
+
 - [Official Ubisoft Redemption Page](https://redeem.ubisoft.com/thedivisionresurgence/)
 - [Ubisoft Division Resurgence Launch Community Update](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/0OaDLfM9lS5xceFt1lRDA/resurgence-launch-community-update)
 - [Ubisoft Mobile Help Center for Division Resurgence](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)

@@ -54,7 +54,7 @@ RogueGold and DJ Tickle both compared the new [exotic LMG](/database/exotic-weap
 
 | In May 2026 | What came later |
 |---|---|
-| Strawberry Milkshake perks | Season 1 Phase 3 (June 24): LVL2 talents, Shredding shown in the Armory, an updated copy for each one owned |
+| Strawberry Milkshake perks | Season 1 Phase 3 (June 24): LVL2 talents, Shredding shown in the Armory, an updated copy promised for each one owned |
 | Aegis Burst | Season 1 Phase 3 corrected Aegis damage that was higher than intended "at regular intervals" |
 | Gold OS Protocols | Season 1 Phase 3: Tier S in the OS Protocol Sealed Cache up from 0.5% to 2%, guaranteed at 50 pulls instead of 90 |
 | Crafting | [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) (August 5): 15 hours instead of 24, clan reduction down from 54% to 50% |

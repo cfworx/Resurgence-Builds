@@ -208,8 +208,12 @@ patch notes and roundup.
 - **The other 12 encrypted crates.** The developers said 33 and the New York City Collector commendation asks for 33;
   the community map lists 21. Page: `/guides/division-resurgence-safe-codes/`.
 - **Do SHD crates refill after opening?** The FAQ was taken out. Can SHD crate 12 (Chelsea courtyard, blue barriers)
-  be reached now? Page: `/guides/division-resurgence-shd-crate-locations/` (and the crate 12 note in `pois.json` and
-  `map-sources/game-checks.json`). Settles it: a revisit after opening; a recording at crate 12.
+  be reached now? The barrier line comes from the footage of November 20, 2026 (`creator-readings.json`, topic
+  "Collectibles: SHD crates"). Page: `/guides/division-resurgence-shd-crate-locations/` (and the crate 12 note in
+  `pois.json` and `map-sources/game-checks.json`). Settles it: a revisit after opening; a recording at crate 12.
+- **What the other reward stages of the ECHO and Mysteries collections pay.** One stage of each was recorded. Pages:
+  `/guides/division-resurgence-echo-locations/`, `/guides/division-resurgence-collectibles-guide/`. Settles it: the
+  Rewards ring of both with each stage opened.
 
 ## Specializations, attributes and new players
 

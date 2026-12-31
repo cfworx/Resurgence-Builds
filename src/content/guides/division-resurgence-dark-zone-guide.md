@@ -149,7 +149,7 @@ The Q Building is the landmark TikTokAndy keeps coming back to; the September 19
 
 ![The Q Building - Heroic landmark card on the Dark Zone PvE map in The Division Resurgence: Remaining Time 03:28, Suggested Agents 1-4 Players, two gold Key Rewards tiles (one T1 gear), Regular Rewards of 36233 XP, 4280 SXP, 160 Pass XP and 150 and 120 of two Dark Zone currencies, the landmark description and a Track button](/images/guides/division-resurgence-dark-zone-pve-q-building-heroic-landmark-card.webp "Q Building, the Heroic landmark, on the Dark Zone PvE map. Frame from AgentHuntzman's video.")
 
-**Red pillars of light** mark a landmark where a fight is already underway, going by community answers in our [June 16 Reddit roundup](/news/reddit-weekly-highlights-june-16/).
+**Red pillars of light** mark a landmark where a fight is already underway, going by the answers in [u/Minimum-Ad4294's Reddit thread](https://www.reddit.com/r/thedivisionresurgence/comments/1tym4d0/what_are_these_red_pillars_in_dark_zone/) (June 6).
 
 **Bosses**, per AllThings.How, are named enemies with backup troops. Their chests hold three or four items and spawn extra guards nearby, and everyone who deals enough damage shares the reward, so strangers will join your boss fight. Our map marks five **DZ Enemy Leader** spots (switch that layer on; it's off by default). When one goes down the game names who did it ("DZ Enemy Leader neutralized by ..."), the tracker switches to "Open DZ Enemy Leader cache", and the chest is labeled **Boss Loot**. It comes back on a timer like a landmark: right after a duo opened one in a December run, the tracker read "Enemy Leader cache claimed, Resets in: 09:55", so about ten minutes.
 

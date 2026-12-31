@@ -4,30 +4,30 @@ category: "General"
 publishDate: 2026-11-20
 lastUpdated: 2026-11-20T18:00:00Z
 tags: ["shd-crates", "collectibles", "chipsets", "phoenix-credits", "exploration", "interactive-map", "commendations"]
-description: "Where to find all 13 SHD crates in Division Resurgence, how to climb to each one, and what they give: a purple chipset, 40 Phoenix Credits and 5,000 credits."
+description: "All 13 SHD crate locations in Division Resurgence, with the climbs and the loot: a purple chipset, 40 Phoenix Credits and 5,000 credits from each."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-shd-crate-locations-in-game-map-1200.webp"
 imageAlt: "The in-game map of Midtown Manhattan in Division Resurgence, with safe house icons in Clinton, Hell's Kitchen, Hudson Yards and Chelsea, the Base of Operations and the purple Dark Zone"
 shareTitle: "All 13 SHD crates, and how to climb to them"
-shareText: "Every SHD crate in Division Resurgence with a map pin and the climb to reach it. Each one gave a purple chipset, 40 Phoenix Credits and 5,000 credits."
+shareText: "Every SHD crate in Division Resurgence with a map pin and the climb to reach it. Each one gives a purple chipset, 40 Phoenix Credits and 5,000 credits."
 faqs:
   - question: "How many SHD crates are in Division Resurgence?"
     answer: "13, all in the open world of Midtown Manhattan. Five of them sit within a few blocks of the NYC Base of Operations, so start there."
   - question: "What do SHD crates give?"
-    answer: "In the footage we checked, every crate gave a purple chipset part for the agent's specialization, 40 Phoenix Credits and 5,000 credits, plus a few basic materials such as Standard Fabric. Opening them also counts toward the exploration commendations."
+    answer: "A purple chipset part for your specialization, 40 Phoenix Credits and 5,000 credits, plus a few basic materials such as Standard Fabric. Opening them also counts toward the exploration commendations."
   - question: "Why can't I reach SHD crate 12?"
     answer: "Players have reported since April that the blue barriers in that Chelsea courtyard block the climb."
 ---
 
 SHD crates are orange agent caches with the SHD logo, hidden around Midtown, usually on a roof, a gantry or a stack of containers. There are **13**. None of them is a parkour puzzle: look for the ladder, the van, the forklift or the crate you can climb next to it.
 
-Every crate is pinned on our [interactive map](/division-resurgence-interactive-map/): turn on the SHD Crates layer, or open the Checklist tab and tap a number to fly to it. We checked all 13 pins against in-game footage of each crate. Fast travel to the nearest safe house or the Base of Operations first, since five crates are within a few blocks of it.
+All 13 are pinned on our [interactive map](/division-resurgence-interactive-map/). Fast travel to the nearest safe house or the Base of Operations first, since five crates are within a few blocks of it.
 
-![The in-game map in Division Resurgence, zoomed out over Midtown with the safe houses and the Dark Zone](/images/guides/division-resurgence-shd-crate-locations-in-game-map.webp "The in-game map of Midtown. Our map adds a pin for each SHD crate.")
+![The in-game map in Division Resurgence, zoomed out over Midtown with the safe houses and the Dark Zone](/images/guides/division-resurgence-shd-crate-locations-in-game-map.webp)
 
 ## What's inside
 
-In the footage we checked, each crate gave:
+Each crate gives:
 
 - a **purple chipset part** for your specialization (break spares down to upgrade other chipsets)
 - **40 Phoenix Credits**
@@ -37,8 +37,6 @@ In the footage we checked, each crate gave:
 Opening them also moves the exploration commendations along, which pay out on their own.
 
 ## All 13 SHD crates
-
-The numbers match the pins and the checklist on our map.
 
 ### SHD Crate 01: East of Hell's Kitchen, past the main junction
 
@@ -86,7 +84,7 @@ Near the eastern edge of the open world, at the outpost with military trucks and
 
 ### SHD Crate 12: Chelsea, the courtyard through the columns
 
-Walk through the columns into the courtyard near crate 13. Players have reported since April that the blue barriers block the climb, so this crate could not be reached. [Show on the map](/division-resurgence-interactive-map/#poi=shd_crate-shd-crate-12)
+Walk through the columns into the courtyard near crate 13. The crate is at the east end, between the buildings, but players have reported since April that blue barriers block the climb. [Show on the map](/division-resurgence-interactive-map/#poi=shd_crate-shd-crate-12)
 
 ### SHD Crate 13: Chelsea, behind the liquor store near the fountain park
 
@@ -101,4 +99,9 @@ A sensible order is the Base of Operations cluster first (9, 6, 5, 8, 7, then 10
 - [Interactive map](/division-resurgence-interactive-map/) with the SHD crate checklist
 - [All 24 ECHO locations](/guides/division-resurgence-echo-locations/)
 - [Artifacts, audio logs and comms](/guides/division-resurgence-collectibles-guide/)
-- [Safe codes for every encrypted crate](/guides/division-resurgence-safe-codes/)
+- [Safe codes for encrypted crates](/guides/division-resurgence-safe-codes/)
+
+## Sources
+
+- In-game footage of all 13 crates and the game's own map, checked November 20, 2026
+- [The Division Wiki (Fandom): interactive map of New York City](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (crate numbers and positions, CC BY-SA 3.0)

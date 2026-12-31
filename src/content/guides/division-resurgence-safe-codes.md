@@ -260,7 +260,8 @@ The developers put the number of encrypted crates at **33** on their April 2026 
 - [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/)
 - [Winter Blossom patch notes](/patch-notes/winter-blossom-update/)
 
-**Sources:**
+## Sources
+
 - [Reddit: Here are 21 collectible encrypted crates (patrikjuvonen)](https://www.reddit.com/r/thedivisionresurgence/comments/1sgjzpf/here_are_21_collectible_encrypted_crates/), the community's list and the commendations
 - [The Division Wiki (Fandom): interactive map of New York City](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (community map, CC BY-SA; crate numbers, locations, clue names and the position of each Cryptic Clue; last revised July 15, 2026)
 - [YouTube: Shiv, All Secret Encrypted Crates Locations (May 9, 2026)](https://www.youtube.com/watch?v=ljFeKCV0ZII)

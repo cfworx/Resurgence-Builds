@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-11-20
 lastUpdated: 2026-11-20T18:00:00Z
 tags: ["collectibles", "artifacts", "audio-logs", "mysteries", "freemen", "comms", "interactive-map", "exploration"]
-description: "Every artifact and audio log collection in Division Resurgence, with the 5 Mysteries and 11 Freemen comms in full: districts, the game's descriptions and map pins."
+description: "Division Resurgence collectibles: every artifact and audio log collection, with the 5 Mysteries and 11 Freemen comms listed by district and map pin."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-collectibles-guide-mysteries-screen-1200.webp"
 imageAlt: "The Mysteries page of the Collectibles screen in Division Resurgence, showing the Medicinal Plants Book in Chelsea with the rewards ring at 5/5 and the list Black Jade Cat, Wishbone, Handmade dreamcatcher, Medicinal Plants Book and Antique bird call"
@@ -14,30 +14,26 @@ faqs:
   - question: "How many collectibles are in Division Resurgence?"
     answer: "Our map tracks 53 artifacts, 58 audio logs, 24 ECHOs, 13 SHD crates and 21 encrypted crates. A few audio logs and three ECHOs only play inside missions, so they have no open-world pin."
   - question: "Where are the 5 Mysteries artifacts?"
-    answer: "Antique bird call in Times Square, Black Jade Cat in Clinton, Handmade dreamcatcher in Hudson Yards, Wishbone in Tenderloin and Medicinal Plants Book in Chelsea. We measured all five pins against the game's own map."
+    answer: "Antique bird call in Times Square, Black Jade Cat in Clinton, Handmade dreamcatcher in Hudson Yards, Wishbone in Tenderloin and Medicinal Plants Book in Chelsea."
   - question: "Where are the 11 Freemen comms?"
     answer: "Seven are in the open world (Heated Debate, Pecking Order, Voluntary Resignation, Fighting for Scraps, Vandals, Homemade Weapon and Backed into a Corner). The other four play inside missions: Know-how in On The Radio, and Incompetent, Glad To Be Freemen and Rust Bucket in Precious Cargo."
   - question: "How do I find a collectible I'm close to?"
     answer: "Track it. From the Collectibles screen or the map, tracking an uncollected item puts a ring on the in-game map and a distance on your HUD, and the game says when you have reached the target."
 ---
 
-Division Resurgence fills Midtown with things to pick up: artifacts (objects and notes, in themed collections), audio logs (recorded comms, sorted by who is talking), ECHOs and crates. This guide covers the artifact and audio log collections, with the two sets people ask about most listed in full: the **5 Mysteries** and the **11 Freemen comms**.
+Division Resurgence hides artifacts, audio logs, ECHOs, and crates all over Midtown. The [interactive map](/division-resurgence-interactive-map/) lists 53 artifacts (objects and notes in nine themed collections), 58 audio logs (recorded comms in seven sets, sorted by who's talking), 24 ECHOs, 13 SHD crates, and 21 encrypted crates, and keeps count of the ones you've found.
 
-Everything here is pinned on our [interactive map](/division-resurgence-interactive-map/). Its Checklist tab lists every collectible by collection, so you can tick them off and fly to the next one.
-
-![The Mysteries page of the Collectibles screen in Division Resurgence, with the Medicinal Plants Book selected](/images/guides/division-resurgence-collectibles-guide-mysteries-screen.webp "The Collectibles screen: each item shows its district, a description, and the collection's reward ring.")
+![The Mysteries page of the Collectibles screen in Division Resurgence, with the Medicinal Plants Book selected](/images/guides/division-resurgence-collectibles-guide-mysteries-screen.webp)
 
 ## How collecting works
 
-Each collection has a Rewards ring on the Collectibles screen that fills as you find items, and pays out in stages. The Mysteries stage we saw paid 10 Phoenix Credits, 2,000 credits and five each of two crafting materials. Each artifact also drops a little loot when you pick it up: +1,000 Basic Credits, +1 Standard Metal Components and +1 Standard Fabric on the Mysteries pickups we saw.
+Each collection has a Rewards ring on the Collectibles screen that fills as you find items, and pays out in stages. One Mysteries stage pays 10 Phoenix Credits, 2,000 credits and five each of two crafting materials. The Mysteries artifacts also drop a little loot when you pick them up: +1,000 Basic Credits, +1 Standard Metal Components and +1 Standard Fabric.
 
 To find one, track it. The in-game map draws a ring around the tracked item and your HUD counts down the distance until "You have reached the target".
 
-![The in-game map in Division Resurgence with a tracked artifact ringed in orange in Clinton, and Tracking Artifact 21m in the corner](/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map.webp "A tracked artifact on the in-game map, 21 meters away. This one is the Antique bird call.")
+![The Antique bird call tracked on the in-game map in Division Resurgence, ringed in orange, with Tracking Artifact 21m in the corner](/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map.webp)
 
 ## Mysteries (5 artifacts)
-
-District and description are as the game shows them (long ones shortened).
 
 | Artifact | District | In the game's words | Where |
 |---|---|---|---|
@@ -45,7 +41,7 @@ District and description are as the game shows them (long ones shortened).
 | Antique bird call | Times Square | Vintage Victorian bird call whistle. Reproduces the song of a Yellow-billed magpie. | [On the map](/division-resurgence-interactive-map/#poi=artifact-antique-bird-call) |
 | Handmade dreamcatcher | Hudson Yards |  | [On the map](/division-resurgence-interactive-map/#poi=artifact-handmade-dreamcatcher) |
 | Wishbone | Tenderloin | A wishbone from a turkey. Good luck for the person. Not the chicken. | [On the map](/division-resurgence-interactive-map/#poi=artifact-wishbone) |
-| Medicinal Plants Book | Chelsea | This kind of book, exposing how common plants can help with lesser harms, regained massive popularity. | [On the map](/division-resurgence-interactive-map/#poi=artifact-medicinal-plants-book) |
+| Medicinal Plants Book | Chelsea | This kind of book, exposing how common plants can help with lesser harms, regained massive popularity ... | [On the map](/division-resurgence-interactive-map/#poi=artifact-medicinal-plants-book) |
 
 ## Freemen comms (11 audio logs)
 
@@ -108,4 +104,9 @@ These audio logs play inside missions, so pick them up on the mission run (or a 
 - [Interactive map](/division-resurgence-interactive-map/) with the full collectible checklist
 - [All 24 ECHO locations](/guides/division-resurgence-echo-locations/)
 - [All 13 SHD crate locations](/guides/division-resurgence-shd-crate-locations/)
-- [Safe codes for every encrypted crate](/guides/division-resurgence-safe-codes/)
+- [Safe codes for encrypted crates](/guides/division-resurgence-safe-codes/)
+
+## Sources
+
+- The game's Collectibles screen (Mysteries and Freemen comms) and in-game map, checked November 20, 2026
+- [The Division Wiki (Fandom): interactive map of New York City](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (the other collections and pins, CC BY-SA 3.0)
