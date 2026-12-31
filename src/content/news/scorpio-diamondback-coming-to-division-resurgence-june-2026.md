@@ -30,7 +30,7 @@ faqs:
 
 ## TL;DR
 
-The Scorpio exotic **shotgun** is officially confirmed for Division Resurgence in **Classified Ops Pass 1.3**, dropping with **Phase 3 of Season 1 in June 2026** (community trackers pointing at **June 23, 2026** for the phase rollover). The Diamondback is not on Ubisoft's official roadmap, but a Reddit screenshot from r/thedivisionresurgence shows both weapons sitting in the Key Reward slots of a Weekly Bounty mission UI, which suggests the Diamondback is queued up alongside the Scorpio. Neither weapon is obtainable in Division Resurgence as of patch 1.1.2.2.
+Ubisoft confirmed the Scorpio exotic **shotgun** for Division Resurgence on **Classified Ops Pass 1.3**, launching with **Season 1 Phase 3 in June 2026** (community trackers point to **June 23, 2026** for the rollover). The Diamondback isn't on the official roadmap, though a screenshot on r/thedivisionresurgence shows both guns in the Key Reward slots of a Weekly Bounty screen, hinting it could land alongside the Scorpio. Neither gun is in the game as of patch 1.1.2.2.
 
 Quick note before we go further. Both of these names show up in Division 2 on PC and console, where the Scorpio is a shotgun and the Diamondback is a rifle. In Resurgence, the Scorpio is also a **shotgun**, same weapon class as the D2 version. That said, talents and stats will be different in Resurgence, so do not assume the D2 behavior carries over one-to-one. We will avoid leaning on D2 stat assumptions for that exact reason.
 
@@ -76,8 +76,8 @@ A quick word on the name. In Division 2 on PC and console, the Scorpio name is a
 What we can reasonably say about a shotgun slot in the current Resurgence meta:
 
 - Shotguns in Resurgence currently have limited exotic representation, with the Warlord AR and Strawberry Milkshake LMG pulling the most build attention at the exotic tier
-- A new exotic shotgun gives close-range Vanguard and Demolitionist builds one more gun to try in Hostile Nests and short-corridor Weekly Bounty fights
-- The free-pass delivery means anyone who logs in during Phase 3 and runs the pass tiers will have it
+- Close-range Vanguard and Demolitionist builds get another exotic shotgun to try in Hostile Nests and tight Weekly Bounty corridors
+- Putting it on the free pass means anyone who plays during Phase 3 and grinds the tiers gets a copy
 
 Our [Super Spreader build](/builds/super-spreader-scorpio-field-grenadier-build/) is made around it.
 
@@ -99,7 +99,7 @@ It turned out to be an exotic rifle with the Agonizing Bite talent, released wit
 
 ## Why This Drop Matters for the Build Meta
 
-The Scorpio puts an exotic in the shotgun slot, where the Warlord covers assault rifles and the Strawberry Milkshake covers LMGs. If the leak holds, Phase 3 also brings a second new exotic on top of the pass one.
+The pass exotics already cover assault rifles with the Warlord and LMGs with the Strawberry Milkshake, so the Scorpio puts an exotic in the shotgun slot too. If the leak holds, Phase 3 adds a second new exotic beside the pass gun.
 
 Phase 1 launched the Warlord Assault Rifle as the pass exotic. Phase 2 launched the Strawberry Milkshake LMG and added the Warlord to the Dark Zone vendor. Phase 3 is shaping up to lean on the Scorpio shotgun with a possible second exotic in the bounty pipeline. The PC launch in Season 2 is the next big horizon for the game, so the bigger exotic pool going into Phase 3 also means more build options ready for the PC audience when they arrive.
 

@@ -22,7 +22,7 @@ faqs:
     answer: "Four on Ubisoft's launch list: High Caliber (August 5 to 31, assault rifle quests), Wall Street Woes (August 7 to 11), Take the Castle (August 21 to 25) and A New Enemy (September 4 to 8). The last three are timed mission runs with rewards that include the Lightspeed Agent title. Ubisoft added a fifth later: the Bighorn headshot community weekend (August 28 to 30)."
 ---
 
-**Season 2 is live.** Phase 1, called **The Call**, started on **Wednesday, August 5, 2026**, the same day The Division Resurgence launched on Steam. The headline is a **free exotic assault rifle, The Bighorn**, on a new 50-tier Classified Ops Pass, plus four limited-time events and a long list of system changes.
+**Season 2 is live.** Phase 1, **The Call**, started **Wednesday, August 5, 2026**, the same day The Division Resurgence launched on Steam. It brings a **free exotic assault rifle, The Bighorn**, on a new 50-tier Classified Ops Pass, along with four limited-time events and a long list of system changes.
 
 Ubisoft's Season 2 trailer sets the mood: "We all swore an oath. Now we live by it." Very noble. Our oath mostly covers logging in before the dailies reset.
 

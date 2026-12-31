@@ -77,7 +77,7 @@ The notes describe the three speedruns as revisits of main-story missions on Cha
 
 ## Player Impact
 
-The Strawberry Milkshake exotic is the headline of Phase 2, but the economy changes matter more long-term: Tactical Augmentation Modules giving Encrypted Data instead of Clan Credits changes how you value dismantle decisions, and the bigger Dark Zone Credit payout for dismantled skill mods makes every Blue/Purple/Yellow mod worth breaking down instead of ignoring.
+The Strawberry Milkshake exotic gets the spotlight in Phase 2, but the economy tweaks do more for you over time. Getting Encrypted Data instead of Clan Credits from Tactical Augmentation Modules changes what's worth dismantling, and the bigger Dark Zone Credit payout gives you a reason to break down Blue, Purple and Yellow skill mods instead of leaving them alone.
 
 The [Warlord](/database/exotic-weapons/) being added to the Dark Zone Vendor was, from what we saw, the most requested change from Phase 1. Before that, the main path to this [exotic AR](/database/exotic-weapons/) was the Season 1 battle pass, where AgentHuntzman believed in April that it unlocked free around level 40, or at level 10 if you bought the pass. Now you can buy it directly, but in our experience you should switch to your [Vanguard specialization](/guides/which-specialization-to-pick/) before purchasing so the rolls land on Firepower stats.
 
