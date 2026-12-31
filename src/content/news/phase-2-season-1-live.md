@@ -49,7 +49,7 @@ Ubisoft launched Phase 2 of Season 1 on May 12, 2026. The update introduces a ne
 
 **Related Reading:**
 - [Phase 2 Full Patch Notes](/patch-notes/phase-2-patch-notes/)
-- [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/): Demolitionist, Tech Operator, Bulwark, Vanguard and Field Medic compared
+- [Which Specialization Should You Pick?](/guides/which-specialization-to-pick/): how Demolitionist, Tech Operator, Bulwark, Vanguard and Field Medic compare
 - [Damage Types Guide](/guides/damage-types-color-bar-weakness-guide/): understand the color bar system for endgame
 - [Device Compatibility Guide](/guides/division-resurgence-device-compatibility/): check if your device supports 60 FPS
 

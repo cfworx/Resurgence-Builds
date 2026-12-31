@@ -11,7 +11,7 @@ shareTitle: "Server Hotfix is Live"
 shareText: "Damage reduction capped at 80% and Pummeling Shield just lost its chain stun. Update your stun builds."
 faqs:
   - question: "Is this a full patch or just a server-side hotfix?"
-    answer: "Ubisoft posted it on X as a server hotfix, and the notes explicitly call the 80% damage reduction cap 'a server-based change.' They don't say whether the iOS crash fix or the Pummeling Shield change needed a client update. Either way, both shipped months ago, so your phone has the fix and your stun build has the bill."
+    answer: "Ubisoft announced it on X as a server hotfix, and the notes call the 80% damage reduction cap 'a server-based change.' They never said whether the iOS crash fix or the Pummeling Shield nerf required a client update, though both rolled out months ago."
   - question: "Why is the damage reduction cap not showing on my stats screen in Division Resurgence?"
     answer: "Because Ubisoft said the player-facing visual feedback for the 80% cap would be added at a later date, while the cap itself is enforced server side. Neither the Season 2 Phase 1 nor the Season 2 Phase 2 patch notes mention adding that feedback, so your sheet may still show more than 80%. The server is the one doing the math."
   - question: "Does the damage reduction cap break the Vanguard immortality interaction?"
@@ -20,7 +20,7 @@ faqs:
     answer: "No, just leashed. The Pummeling Shield OS Protocol's stun now lasts 1.5 seconds instead of 2 and has a 10-second cooldown, so it's no longer a chain-stun engine. In our read, one 1.5-second stun every 10 seconds is still useful in coordinated PvE pulls. Season 2 Phase 1 later trimmed another stun source too: Bulwark's Shockwave Spike went from 3.5 seconds to 2."
 ---
 
-Ubisoft pushed a server hotfix for The Division Resurgence on June 26, 2026, the first follow-up since Season 1 Phase 3 "A New Fire" went live on June 24. It fixed an iOS crash and a server latency issue, brought General Chat back with a new requirement, took the chain stun away from Pummeling Shield, and capped damage reduction at 80%.
+Ubisoft rolled out a server hotfix for The Division Resurgence on June 26, 2026, the first update after Season 1 Phase 3 "A New Fire" went live on June 24. It patched an iOS crash and a server latency issue, brought General Chat back with an unlock requirement, ended Pummeling Shield's chain stun, and capped damage reduction at 80%.
 
 > [!INFO] Update (December 2026)
 > None of the later patch notes have reverted anything here, and none mention the promised stats-screen feedback for the 80% cap. Season 2 Phase 1 later trimmed Bulwark's Shockwave Spike stun from 3.5s to 2s (with cooldown up from 12s to 14s) and raised Lone Wolf floor 14's time thresholds. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) dropped on December 1, 2026.
@@ -57,11 +57,11 @@ The patch notes posted by [@TheDivMobile](https://x.com/TheDivMobile/status/2070
 
 ### iOS Players Get Their Game Back
 
-Players had reported iPhone and iPad crashes around mission loading since Phase 3 dropped. The hotfix fixed a bug that crashed the game on iOS, and the notes don't say whether that needed an App Store update.
+Players had been running into iPhone and iPad crashes around mission loading since Phase 3 dropped. This hotfix patched an iOS crash bug, though the notes don't say whether it needed an App Store update.
 
 ### General Chat Is Back
 
-Phase 3 had General Chat completely off while the new gating system rolled out. The hotfix reactivated it with the new rule: your character has to reach the open world (the NYC Base of Operations) before General Chat unlocks. Brand new agents still can't use it from the tutorial.
+General Chat stayed off during Phase 3 while the new unlock gate rolled out. This hotfix turned it back on with one catch: your character has to reach the open world (the NYC Base of Operations) before you can use it, so fresh agents in the tutorial are still locked out.
 
 ### Controller Players, Read This Twice
 
@@ -73,13 +73,13 @@ You can no longer sneak damage in before the clock starts. The timer now starts 
 
 ### The Big One: 80 Percent Damage Reduction Cap
 
-The update puts a hard cap at **80 percent damage reduction**, even if your build stacks past it. Nothing in the notes limits it to PvP, so expect it everywhere. Because the change is server side and Ubisoft left the stats-screen feedback for later, your sheet may still show more than 80 even though the server enforces 80.
+The hotfix sets a hard cap at **80 percent damage reduction**, even if your build stacks higher. Nothing in the notes limits it to PvP, so expect it everywhere. Because the cap runs server side and Ubisoft left the stats-screen update for later, your sheet can still show more than 80 while the server caps you at 80.
 
 For anyone who has been building tank specializations to the absolute limit, this clips the upper bound: if, as players suspected, some builds were stacking their way to near-invulnerability, this is the correction. Your tankiness still matters; the ceiling is just lower.
 
 ### Pummeling Shield Stun Got the Rolling Pin
 
-**10 second cooldown added to the stun effect.** **Stun duration cut from 2 seconds to 1.5 seconds.** Together this is a significant correction to the Pummeling Shield OS Protocol, the Toughness protocol that stuns after every 10 hits while you have Extra Health. Builds that were chaining stuns, like Bulwark Juggernaut setups, lost the chain. Nadie's [Involuntary Nap Time Bulwark Juggernaut build](/builds/involuntary-nap-time-bulwark-juggernaut-build/) is built around that stun and now gets one 1.5-second nap per 10 seconds, however fast you spray.
+The hotfix added a **10 second cooldown** to the stun on the Pummeling Shield OS Protocol and cut its **duration from 2 seconds to 1.5 seconds**. That Toughness protocol triggers a stun after every 10 hits while you have Extra Health, so setups like Bulwark Juggernaut can no longer chain-stun targets. Nadie's [Involuntary Nap Time Bulwark Juggernaut build](/builds/involuntary-nap-time-bulwark-juggernaut-build/) is built around it and now gets one 1.5-second nap every 10 seconds, however fast you spray.
 
 ### Also New: A Dark Zone Event
 

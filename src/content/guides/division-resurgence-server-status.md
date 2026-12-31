@@ -58,7 +58,7 @@ Work down this list.
 
 | Date | What happened | Our write-up |
 |---|---|---|
-| May 26, 2026 | Asian servers: a couple of hours scheduled from 1 PM CET, for a move closer to players | [Asian server maintenance](/news/asian-server-maintenance-may-26-2026/) |
+| May 26, 2026 | Asian servers scheduled down from 1 PM CET for a couple of hours to move them closer to players | [Asian server maintenance](/news/asian-server-maintenance-may-26-2026/) |
 | June 26, 2026 | Server hotfix: an iOS crash, a latency issue and balance changes | [June 26 hotfix](/news/server-hotfix-june-26-2026/) |
 | October 2, 6 and 14, 2026 | Three small hotfixes: revives, stuck icons, Heavy Weight | [October 2026 hotfixes](/patch-notes/october-2026-hotfixes/) |
 | December 1, 2026 | Maintenance from 10 AM CET for several hours, for the Winter Blossom update | [Winter Blossom update](/patch-notes/winter-blossom-update/) |

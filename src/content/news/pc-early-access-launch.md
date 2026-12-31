@@ -3,7 +3,7 @@ title: "Division Resurgence Hits PC: Free, Cross-Play, Cross-Save"
 publishDate: "2026-04-28"
 updatedDate: 2026-10-24
 author: "RapidF5"
-description: "The Division Resurgence came to PC on April 28, 2026: early access on Ubisoft Connect with cross-play, shared progress and controller support."
+description: "The Division Resurgence hit PC in early access on April 28, 2026 via Ubisoft Connect, with cross-play, shared progress and controller support."
 tags: ["PC", "Early Access", "Cross-Play"]
 featuredImage: "/images/news/division-resurgence-pc-launch-tech-wing-1200.webp"
 imageAlt: "An agent walking into the Tech Wing of the Base of Operations in The Division Resurgence, next to the Medical Wing sign"
@@ -19,21 +19,21 @@ faqs:
     answer: "Decent, and getting better. Some menus still show their mobile roots, and the Steam launch drew mixed user reviews (PC Gamer reported 46% positive at the time, with complaints about login issues, mouse bugs and menus). Ubisoft has kept patching: Season 1 Phase 3 fixed a 30fps cap in windowed mode, Season 2 Phase 1 added an FOV slider, a resolution selector and a fix for Steam language settings being ignored, and Season 2 Phase 2 removed the daily XP cap and reworked daily quest rewards. Your mouse hand will adjust to the thumb-sized buttons. Eventually."
 ---
 
-The Division Resurgence arrived on PC on April 28, 2026, in Early Access through **Ubisoft Connect**, just under a month after its March 31 mobile launch. It was free-to-play, with full **cross-play** and **cross-progression** across iOS, Android, and PC: you can switch devices and pick up where you left off.
+The Division Resurgence launched on PC in Early Access on April 28, 2026 through **Ubisoft Connect**, less than a month after its March 31 mobile release. It came out free-to-play with **cross-play** and **cross-progression** across iOS, Android and PC, so you can swap devices and pick up right where you left off.
 
 > [!INFO] Update (October 2026)
 > Early access is over. The full PC launch landed on Steam and Ubisoft Connect on August 5, 2026, alongside [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), and your Ubisoft Connect progress carries across mobile and PC. Season 2 Phase 1 also added a crossplay matchmaking selector and lets mobile-only groups stay in mobile Dark Zone instances. Our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) covers the current setup.
 
 ## Key Details
-- **Download client:** Ubisoft Connect only. Steam followed on August 5
+- **Download client:** Ubisoft Connect only at launch; Steam arrived on August 5
 - **File size:** approximately 17 GB
-- **Frame rate:** Ubisoft's PC specs run from 1080p Low at 30 FPS to 4K Very High at 60 FPS, all on Windows 11 ([full table](/guides/division-resurgence-device-compatibility/))
+- **Frame rate:** Ubisoft's PC specs range from 1080p Low at 30 FPS up to 4K Very High at 60 FPS on Windows 11 ([full table](/guides/division-resurgence-device-compatibility/))
 - **Input:** full mouse-and-keyboard and native controller support; switch the on-screen layout between "Keyboard/Mouse Exclusive UI" and "Controller UI" in Generic Settings, under External Device UI
-- **PvP matchmaking:** cross-platform at launch. The crossplay selector and the mobile-only Dark Zone instances came with Season 2 Phase 1
+- **PvP matchmaking:** Cross-platform at launch. Season 2 Phase 1 later added a crossplay selector and mobile-only Dark Zone instances
 - **Account linking:** Players signed in as a mobile guest should link their Ubisoft Connect account before playing on PC to preserve progress
 
 ## Before the PC Version
-Until April 28, anyone who wanted the game on a PC ran the Android version in an emulator. Ubisoft's Help Center [allows that](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/), but its support team doesn't help with problems on one. Being able to play on PC was "one of the most recurring requests" since launch, Ubisoft wrote when it opened early access.
+Before April 28, running the game on a computer meant using an Android emulator. Ubisoft's Help Center [allows emulators](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2469-can-i-play-this-on-an-emulator/), though support won't troubleshoot issues on one. When early access opened, Ubisoft wrote that playing on PC was "one of the most recurring requests" since launch.
 
 ---
 
