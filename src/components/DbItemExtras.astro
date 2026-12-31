@@ -1,7 +1,8 @@
 ---
 // Official drop odds + "builds that mention this" + page dates, shared by every
 // database item template. Data: src/data/drop-rates.json and the builds collection.
-import { dropRowsFor, cacheRules, buildsMentioning, dropSource, dropChecked, fmtDate, entryUpdated, type DbKind } from '../utils/db-enrich';
+import Byline from './Byline.astro';
+import { dropRowsFor, buildsMentioning, dropSource, dropChecked, fmtDate, entryUpdated, type DbKind } from '../utils/db-enrich';
 
 interface Props {
   kind: DbKind;
@@ -15,13 +16,11 @@ const { kind, name, drops = true, exclude = [] } = Astro.props;
 
 const updated = entryUpdated(kind, name);
 const rows = drops ? dropRowsFor(kind, name) : [];
-const rules = cacheRules(rows);
 const norm = (u: string) => u.replace(/\/?$/, '/');
 const excluded = new Set(exclude.map(norm));
 const builds = (await buildsMentioning(kind, name)).filter((b) => !excluded.has(norm(b.url)));
 // Only shown when a build mentions it: an empty "none yet" line on every other page was filler.
 const showBuilds = builds.length > 0;
-const cacheIds = [...new Set(rows.map((r) => r.cacheId))];
 // An extra line about where the item comes from (slot "drops-note"). It sits under the drop odds
 // source line, or on its own when the item has no published odds.
 const dropsNote = Astro.slots.has('drops-note') ? await Astro.slots.render('drops-note') : '';
@@ -30,18 +29,17 @@ const dropsNote = Astro.slots.has('drops-note') ? await Astro.slots.render('drop
 {rows.length > 0 && (
   <section class="dbx-section" aria-labelledby="dbx-drops">
     <h2 id="dbx-drops" class="dbx-title">Official Drop Odds</h2>
-    <p>Chance per cache opened, from Ubisoft's published odds.{rules && <> Pity guarantees a Tier S result within {rules.pity.S} pulls and Tier A within {rules.pity.A}, not this specific item.</>}</p>
     <div class="dbx-table-wrap">
       <table class="dbx-table t-cards">
-        <thead><tr><th scope="col">Cache</th><th scope="col">Entry</th><th scope="col">Tier</th><th scope="col">Chance</th></tr></thead>
+        <thead><tr><th scope="col">Cache</th><th scope="col">Entry</th><th scope="col">Tier</th><th scope="col">Chance per cache</th></tr></thead>
         <tbody>
           {rows.map((r) => (
-            <tr><td data-label="Cache"><a href={`/database/drop-rates/#${r.cacheId}`}>{r.cache}</a></td><td data-label="Entry">{r.label}</td><td data-label="Tier">{r.tier}</td><td class="dbx-num" data-label="Chance">{r.chance}</td></tr>
+            <tr><td data-label="Cache"><a href={`/database/drop-rates/#${r.cacheId}`}>{r.cache}</a></td><td data-label="Entry">{r.label}</td><td data-label="Tier">{r.tier}</td><td class="dbx-num" data-label="Chance per cache">{r.chance}</td></tr>
           ))}
         </tbody>
       </table>
     </div>
-    <p class="dbx-note">Source: <a href={dropSource} target="_blank" rel="noopener noreferrer">Ubisoft Help Center, "Drop rates"</a>, checked {fmtDate(dropChecked)}. Full table{cacheIds.length > 1 ? 's' : ''} on our <a href={`/database/drop-rates/#${cacheIds[0]}`}>drop rates page</a>. Caches are one way to get it, not the only one.</p>
+    <p class="dbx-note">Source: <a href={dropSource} target="_blank" rel="noopener noreferrer">Ubisoft Help Center, "Drop rates"</a>, checked {fmtDate(dropChecked)}.</p>
     {dropsNote && <Fragment set:html={dropsNote} />}
   </section>
 )}
@@ -61,7 +59,7 @@ const dropsNote = Astro.slots.has('drops-note') ? await Astro.slots.render('drop
 </section>
 )}
 
-<p class="dbx-dates">Page updated <time datetime={updated}>{fmtDate(updated)}</time>.{rows.length > 0 && <> Drop odds checked <time datetime={dropChecked}>{fmtDate(dropChecked)}</time>.</>}</p>
+<p class="dbx-dates"><Byline updated={updated} /></p>
 
 <style>
   .dbx-section { margin-bottom: var(--sp-8); color: var(--ink); line-height: 1.75; font-size: var(--text-base); }

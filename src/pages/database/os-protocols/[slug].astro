@@ -4,7 +4,7 @@ import GameImage from '../../../components/GameImage.astro';
 import { dbImage, imageObject, CARDS_RECORDED } from '../../../utils/db-images';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import SectionTag from '../../../components/SectionTag.astro';
-import { truncateDesc, metaDescription } from '../../../utils/seo';
+import { fixPlurals } from '../../../utils/seo';
 import osProtocols from '../../../data/os-protocols.json';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
 import { entryUpdated } from '../../../utils/db-enrich';
@@ -28,7 +28,29 @@ const { protocol } = Astro.props;
 const lastVerified = protocol.verifiedInGame ? verifiedPatch() : verifiedPatch('Patch 1.1.2.2');
 
 const title = `${protocol.name} OS Protocol`;
-const description = metaDescription(protocol.summary, `${protocol.name} OS Protocol in The Division Resurgence: stats, talent breakdown, and which builds run it.`);
+// The talent text as the game writes it, with its slips of number put right ("1 seconds").
+const talentText = fixPlurals(protocol.talentDescription)
+  .replace(/\b1 shots\b/g, '1 shot').replace(/\b1 enemy who are\b/g, '1 enemy who is').replace(/\ba 80%/g, 'an 80%');
+const talentSentences: string[] = talentText.split(/(?<=[.!?])\s+(?=[A-Z])/);
+const facts = `${protocol.rarity} ${protocol.specialization}, ${protocol.mainStat} ${protocol.mainValue}`;
+// The search description says what this protocol does: its first talent sentence, with the stats where they fit.
+const description = [
+  `${protocol.name} OS Protocol in The Division Resurgence: ${talentSentences[0]} ${facts}.`,
+  `${protocol.name} OS Protocol in The Division Resurgence: ${talentSentences[0]}`,
+  `${protocol.name} OS Protocol: ${talentSentences[0]}`,
+  `${protocol.name} OS Protocol in The Division Resurgence: ${facts}, with its talent text and drop odds.`,
+].find((d) => d.length < 150)!;
+
+// "+15% Engineering, up to 3 stacks" is +45% at full stacks: percentages of one stat add up.
+// Cooldown and damage reduction multiply, so they get no total.
+const stackSentences = talentSentences.filter((s) => /up to \d+ stacks/.test(s));
+const grant = stackSentences.length === 1
+  ? stackSentences[0].match(/\+(\d+(?:\.\d+)?)% ([A-Z][A-Za-z -]*?)(?= for | every | and |,|\.)/)
+  : null;
+const stacks = Number(stackSentences[0]?.match(/up to (\d+) stacks/)?.[1] ?? 0);
+const atFullStacks = grant && !/Cooldown Recovery|Damage Reduction/.test(grant[2])
+  ? `+${Number((Number(grant[1]) * stacks).toFixed(2))}% ${grant[2]}`
+  : null;
 
 const breadcrumbs = [
   { name: 'OS Protocols', url: '/database/os-protocols/' },
@@ -84,7 +106,7 @@ const indexable = isOsProtocolIndexable(protocol);
             {protocol.cooldown && (
               <span class="protocol-badge protocol-badge--cooldown">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                {protocol.cooldown}
+                {fixPlurals(protocol.cooldown)}
               </span>
             )}
             <TierBadge kind="os" id={slug} />
@@ -116,8 +138,14 @@ const indexable = isOsProtocolIndexable(protocol);
       <div class="protocol-section">
         <h2 class="protocol-section__title">Talent</h2>
         <div class="protocol-talent-block">
-          <p>{protocol.talentDescription}</p>
+          <p>{talentText}</p>
         </div>
+        {atFullStacks && (
+          <div class="protocol-stat-row protocol-stat-row--stacks">
+            <span class="protocol-stat-row__label">At {stacks} stacks</span>
+            <span class="protocol-stat-row__value">{atFullStacks}</span>
+          </div>
+        )}
         {protocol.note && <p class="item-note">{protocol.note}</p>}
       </div>
 
@@ -161,7 +189,7 @@ const indexable = isOsProtocolIndexable(protocol);
       )}
 
       <DbItemExtras kind="os-protocol" name={protocol.name}>
-        <p slot="drops-note" class="item-note">Protocols also drop from regular play, without published odds. The <a href="/database/os-protocols/#faq">OS Protocols FAQ</a> covers where each rarity comes from.</p>
+        <p slot="drops-note" class="item-note">Also drops in regular play: <a href="/database/os-protocols/#faq">where each rarity comes from</a>.</p>
       </DbItemExtras>
 
       <!-- Related Links -->
@@ -308,6 +336,15 @@ const indexable = isOsProtocolIndexable(protocol);
     background: rgba(0,0,0,0.2);
     border-radius: 8px;
     border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .protocol-stat-row--stacks {
+    margin-top: 8px;
+    gap: var(--sp-4);
+  }
+
+  .protocol-stat-row--stacks .protocol-stat-row__value {
+    text-align: right;
   }
 
   .protocol-stat-row__label {

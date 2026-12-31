@@ -52,7 +52,7 @@ const cardImage = dbImage(`exotic-weapons/${slug}`, 'card');
 // The whole gun, for exotics whose card cuts the art off, and where that picture comes from.
 const gunImage = dbImage(`exotic-weapons/${slug}`, 'gun');
 const GUN_SOURCE: Record<string, string> = {
-  'the-bighorn': "a weapon slot on GGReborn's loadout screen (his video of November 16, 2026), with his slot number, level and talent icons left out",
+  'the-bighorn': "a weapon slot on GGReborn's loadout screen (video of November 16, 2026), with its slot number, level and talent icons left out",
 };
 
 const weaponLd = {
@@ -81,7 +81,7 @@ const itemLd = {
   isPartOf: {
     '@type': 'VideoGame',
     name: 'Tom Clancy\'s The Division Resurgence',
-    gamePlatform: ['iOS', 'Android'],
+    gamePlatform: ['iOS', 'Android', 'PC'],
     applicationCategory: 'Game',
   },
   additionalProperty: [
@@ -259,7 +259,7 @@ const itemLd = {
           {weapon.name === 'The Bighorn' && (
             <Fragment>
               <p><strong style="color: #fff;">Big Game Hunter</strong> splits the gun in two. From the hip it's an 800 RPM assault rifle. Aim down sights and it switches to semi-auto, and every aimed shot deals an extra <strong style="color: var(--accent);">300% Weapon Damage</strong>. Headshots then stack <strong style="color: var(--accent);">+3.30% Headshot Damage for 20 seconds, up to 50 stacks</strong>, which is +165% at the cap. Once you're at max stacks you lose 10 stacks every 4 seconds, and only more headshots stop the decay.</p>
-              <p>TikTokAndy's first look, in his September 16 video, showed what the stacks do: headshots of about 7,000 to 11,000 just before he hit level 40, then 15,000 to 17,000 in the level 40 Dark Zone. That's one player's copy with mods fitted, not a benchmark.</p>
+              <p>TikTokAndy's first look, in a September 16 video, showed what the stacks do: headshots of about 7,000 to 11,000 just before level 40, then 15,000 to 17,000 in the level 40 Dark Zone. That's one player's copy with mods fitted, not a benchmark.</p>
             </Fragment>
           )}
           {weapon.name === 'Diamondback' && (
@@ -334,7 +334,7 @@ const itemLd = {
           ) : (
             <Fragment>
               <p>{howNow}{weapon.name === 'Lady Death' && <> Our <a href="/guides/exotic-sealed-caches/" style="color: var(--accent);">Exotic Sealed Caches guide</a> does the math.</>}</p>
-              <p><strong style="color: #fff;">T2:</strong> the Power Tier Enhancement tab in the Armory asks for max proficiency on six Power Tier 2 weapons and one Exotic Weapon Enhancement Kit from the Dark Zone vendor (see <a href="/guides/division-resurgence-gear-farming-guide/" style="color: var(--accent);">how enhancing works</a>).{weapon.name === 'Lady Death' && <> On <a href="https://www.youtube.com/watch?v=RLycRfnUVtU&t=60s" style="color: var(--accent);" target="_blank" rel="noopener noreferrer">GGReborn's T2 copy</a>, that bumps Lady Death's base Blast Damage from 299 to 359 and puts Firepower, Toughness and Engineering at 50 each.</>} In June 2026, Died Again Gaming said he thinks exotics drop as T1, and copies you get after enhancing drop at T2.</p>
+              <p><strong style="color: #fff;">T2:</strong> the Power Tier Enhancement tab in the Armory asks for max proficiency on six Power Tier 2 weapons and one Exotic Weapon Enhancement Kit from the Dark Zone vendor (see <a href="/guides/division-resurgence-gear-farming-guide/" style="color: var(--accent);">how enhancing works</a>).{weapon.name === 'Lady Death' && <> On <a href="https://www.youtube.com/watch?v=RLycRfnUVtU&t=60s" style="color: var(--accent);" target="_blank" rel="noopener noreferrer">GGReborn's T2 copy</a>, that bumps Lady Death's base Blast Damage from 299 to 359 and puts Firepower, Toughness and Engineering at 50 each.</>} In June 2026, Died Again Gaming's read was that exotics drop as T1, and copies you get after enhancing drop at T2.</p>
               <p><strong style="color: #fff;">Proficiency:</strong> {weapon.name === 'Lady Death'
                 ? `you're looking at 680 kills or assists across ten quests, one upgrade and 10,000 Breathe Free triggers.`
                 : <>in <a href="https://www.youtube.com/watch?v=p64B2L1FWDg" style="color: var(--accent);" target="_blank" rel="noopener noreferrer">Died Again Gaming's June 2026 video</a>, {weapon.name === 'Warlord' ? 'the level 8 quest wants 30 agent kills or assists, which means PvP' : 'one quest wants 1,000 triggers of Anarchy'}.</>} Any copy counts regardless of tier; see <a href="/guides/division-resurgence-weapon-proficiency-guide/#which-quests-does-a-weapon-ask-for" style="color: var(--accent);">the quests, level by level</a>.</p>

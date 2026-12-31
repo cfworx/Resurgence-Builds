@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
 import TierBoard from '../../components/TierBoard.astro';
+import Byline from '../../components/Byline.astro';
 import { getCollection } from 'astro:content';
 import { postImage } from '../../utils/post-images';
 import { TIERS, compareItems, snapshotItems, snapshotUpdated, snapshotVotes, voteCount } from '../../utils/votes';
@@ -34,7 +35,7 @@ const ordered = [
 
 const breadcrumbItems = [{ name: 'Tier List', url: '/tier-list/' }];
 const title = 'The Division Resurgence Tier List: Best Builds and Classes';
-const description = 'The Division Resurgence tier list: every build ranked S to D by players, plus the class and OS Protocol tier lists. Rank a build and watch it re-sort live.';
+const description = 'The Division Resurgence tier list: every build ranked S to D by players, plus class and OS Protocol tier lists. Rank a build and it re-sorts live.';
 const TIER_PUBLISHED = '2026-05-29';
 const RANKED_BY_PLAYERS = '2026-10-31T12:00:00.000Z';
 const lastVote = snapshotUpdated('build');
@@ -135,6 +136,7 @@ const faqs = [
     </section>
 
     <p class="tl-related">Put your own build together in the <a href="/builder/">Build Planner</a>.</p>
+    <p class="tl-related"><Byline updated={new Date(modified).toISOString()} /></p>
 
   </div>
 </BaseLayout>

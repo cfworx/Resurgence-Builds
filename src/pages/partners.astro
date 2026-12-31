@@ -6,6 +6,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
+import { activeLangs, allTranslations } from '../utils/translations';
 import stats from '../data/site-stats.json';
 import weapons from '../data/standard-weapons.json';
 import weaponTalents from '../data/weapon-talents.json';
@@ -16,13 +17,17 @@ const builds = await getCollection('builds');
 const guides = await getCollection('guides');
 const patchNotes = await getCollection('patchNotes');
 const reviews = await getCollection('reviews');
-const creators = new Set(
-  builds
-    .map((b) => String(b.data.author || ''))
-    .map((a) => (a.match(/via ([^)]+)\)?$/) || a.match(/via (.+)$/) || [])[1])
-    .filter(Boolean)
-    .map((n) => n!.trim())
-);
+// The creator in "RapidF5 (via Name)", one entry for each build by a creator. The other builds are the site's own.
+const creatorNames = builds
+  .map((b) => String(b.data.author || ''))
+  .map((a) => (a.match(/via ([^)]+)\)?$/) || a.match(/via (.+)$/) || [])[1])
+  .filter(Boolean)
+  .map((n) => n!.trim());
+const creators = new Set(creatorNames);
+// Translated guides: how many, and in which languages besides English.
+const translations = await allTranslations();
+const translatedGuides = new Set(translations.map((t) => t.data.source)).size;
+const languages = activeLangs(translations).map((l) => l.english);
 
 const n = (v: number) => v.toLocaleString('en-US');
 const longDate = (iso: string) =>
@@ -105,7 +110,7 @@ const pageLd = {
         <strong>Where readers are.</strong> Share of Google Search clicks:
         {stats.countries.map((c, i) => `${c.name} ${c.share}%${i < stats.countries.length - 1 ? ', ' : ''}`).join('')}.
         The rest is spread over many more countries: Google showed the site in {stats.searchCountries} countries and
-        territories in the period. The site is in English.
+        territories in the period. The site is in English, with {translatedGuides} guides also in {new Intl.ListFormat('en').format(languages)}.
       </p>
       <p>
         These are the site's own numbers, read from Google's tools, not estimates from a traffic-ranking service. We
@@ -114,7 +119,7 @@ const pageLd = {
 
       <h2 id="what">What the site publishes</h2>
       <ul>
-        <li><strong>{builds.length} build guides</strong> for all five specializations, each credited to the player who made it ({creators.size} creators so far), with a loadout checked against the game's own roll lists.</li>
+        <li><strong>{builds.length} build guides</strong> for all five specializations: {creatorNames.length} from {creators.size} creators, each credited by name, and {builds.length - creatorNames.length} of the site's own. The loadouts are checked against the game's own roll lists.</li>
         <li><strong>A build planner</strong> that only offers combinations the game allows, and a <strong>database</strong> of {weapons.length} weapons, {weaponTalents.length} weapon talents, {osProtocols.length} OS Protocols and {gearSets.length} gear sets.</li>
         <li><strong>Tier lists ranked by players</strong>: readers vote, the list moves.</li>
         <li><strong>An interactive map</strong> of the game's New York, {guides.length} guides, and all {patchNotes.filter((p) => !p.id.startsWith('_')).length} sets of patch notes, each citing Ubisoft's own notes.</li>
@@ -171,7 +176,7 @@ const pageLd = {
           <tr><th scope="row">Covers</th><td>Tom Clancy's The Division Resurgence (iOS, Android, PC)</td></tr>
           <tr><th scope="row">Online since</th><td>May 2026</td></tr>
           <tr><th scope="row">Run by</th><td><a href="/author/rapidf5/">RapidF5</a>, United States</td></tr>
-          <tr><th scope="row">Language</th><td>English</td></tr>
+          <tr><th scope="row">Language</th><td>English, plus {translatedGuides} guides in {languages.length} more languages</td></tr>
           <tr><th scope="row">Relationship to Ubisoft</th><td>None. Independent fan site.</td></tr>
           <tr><th scope="row">Policies</th><td><a href="/editorial-policy/">Editorial policy</a>, <a href="/privacy/">privacy</a>, <a href="/terms/">terms</a></td></tr>
           <tr><th scope="row">Feeds</th><td><a href="/rss.xml">RSS</a>, <a href="/llms.txt">llms.txt</a></td></tr>
