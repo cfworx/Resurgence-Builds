@@ -70,7 +70,7 @@ All of it, with tables: [Season 2 Phase 2 patch notes](/patch-notes/season-2-pha
 
 1. **Start the free pass track** for the Diamondback.
 2. **Log in daily** until October 26 for the Exotic SHD Keys.
-3. **Demolitionist mains:** respec and retest. Our [Demolitionist build](/builds/demolitionist-glass-cannon-build-pveenjoyer/) predates these buffs, so treat its cooldown math as outdated.
+3. **Demolitionist mains:** respec and retest. [PVE Enjoyer's Demolitionist build](/builds/demolitionist-glass-cannon-build-pveenjoyer/) predates these buffs, so treat its cooldown math as outdated.
 4. **New or returning?** This is the friendliest the early game has been. Our [endgame tips](/guides/division-resurgence-endgame-tips/) pick up from level 40.
 
 ## Sources

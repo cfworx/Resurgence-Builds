@@ -15,7 +15,7 @@ faqs:
   - question: "Did Season 2 remove Blast, Shredding and Piercing damage?"
     answer: "No. Damage types are still in the game, and enemy armor bars still care about them. Season 2 Phase 1 only removed the damage-type BONUS attributes (Blast, Shredding and Piercing Weapon or Skill Damage). Ubisoft's notes name All Weapon Damage and All Skill Damage as the replacement on weapons. New weapon mods dropped them too, along with All Damage, and gained Weapon Damage, Skill Intensity, Headshot Damage, Weapon Critical Hit Damage and Skill Critical Damage. That change hits new roll pools, not rolls you already own."
   - question: "Did the Double Barrel shotgun get nerfed in Season 2?"
-    answer: "Yes, through Commando instead of the gun. Target Acquisition's signature charge dropped from 30% to 5% and its cap from 90% to 20%, and Concerted Strike now triggers on shots instead of hits. Ubisoft said outright it wanted the 'Bullet Back' mechanic to be less reliable on the Double Barrel while keeping it similar for bigger magazines. Creators still run the gun, just with a different engine (see our Double Barrel build)."
+    answer: "Yes, through Commando instead of the gun. Target Acquisition's signature charge dropped from 30% to 5% and its cap from 90% to 20%, and Concerted Strike now triggers on shots instead of hits. Ubisoft said outright it wanted the 'Bullet Back' mechanic to be less reliable on the Double Barrel while keeping it similar for bigger magazines. Creators still run the gun, just with a different engine (see TikTokAndy's Double Barrel Commando build)."
   - question: "How long does crafting take after Season 2 Phase 1?"
     answer: "Base crafting time went from 24 hours to 15 hours, and the maximum clan reduction went from 54% to 50%. Do the math and a fully clan-boosted craft drops from about 11 hours to 7.5 hours. Your crafting bench is still slower than your microwave, but it's progress."
   - question: "Is the Bighorn exotic free in Season 2 Phase 1?"
@@ -147,7 +147,7 @@ The changes:
 - **Target Acquisition** (Commando talent): signature ability charge **30% to 5%**, cap **90% to 20%**.
 - **Concerted Strike** (Commando talent): now triggers off **shots** rather than hits. Ubisoft noted the text was only updated in English, with other languages fixed next phase. (These notes call it a Commando talent; the Season 2 Phase 2 notes and the drop-rate table list a Concerted Strike OS Protocol, so check which one your build uses.)
 
-The Double Barrel didn't die, it changed engines. Creators rebuilt it around Misdirection Insurance and ammo restores, which is what our [Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) covers.
+The Double Barrel didn't die, it changed engines. Creators rebuilt it around Misdirection Insurance and ammo restores, which is what [TikTokAndy's Double Barrel Commando build](/builds/misdirection-double-barrel-commando-build-tiktokandy/) covers.
 
 ### Other talent and combo changes
 
