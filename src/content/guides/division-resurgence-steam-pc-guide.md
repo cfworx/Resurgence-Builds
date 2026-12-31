@@ -134,7 +134,7 @@ Most of these arrived with Season 2 Phase 1, alongside the full PC launch:
 - **Crossplay selector** for matchmaking.
 - Earlier, Season 1 Phase 3 fixed the framerate being capped at 30 FPS in windowed mode, and in September Ubisoft's bug reporter marked a "framerate locked to 30fps after recent BP patch fix" issue as Done ([details](/news/bug-reporter-fixes-september-22/)). If you're stuck at 30 FPS, check your display mode and the bug reporter.
 
-The cover button, the settings that stop auto cover, and two creators' aiming setups are in the [cover guide](/guides/center-ads-release-cover-peek-guide/).
+For the cover button, turning off auto cover, and two creators' aiming setups, see the [cover guide](/guides/center-ads-release-cover-peek-guide/).
 
 ## PC controls: every key binding
 
