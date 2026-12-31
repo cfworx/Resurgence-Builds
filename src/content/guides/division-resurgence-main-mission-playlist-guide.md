@@ -26,7 +26,7 @@ faqs:
     answer: "It showed locked for GGReborn on December 2, the day after the update, then open by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
 ---
 
-**The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day.
+**The Main Mission Playlist is Winter Blossom's daily routine:** the game picks a Main Mission, you choose how hard to make it, and you walk out with targeted gear, Pass XP and two caches a day.
 
 > [!INFO] The short version
 > - **What:** a random Main Mission replay, PvE, 1 to 4 players, level 40 enemies.
@@ -44,7 +44,7 @@ Ubisoft's patch notes describe it as a random Main Mission, solo or with a team,
 
 ## The lobby
 
-The lobby has three columns, as [GGReborn's December 7 video](https://www.youtube.com/watch?v=27seef0kHoc&t=2s) shows on Heroic with all three modifiers on:
+The lobby splits into three columns, shown on Heroic with all three modifiers active in [GGReborn's December 7 video](https://www.youtube.com/watch?v=27seef0kHoc&t=2s):
 
 - **Left, Daily Modifiers:** the day's three modifiers with their full text, and a line that tells you how many you've selected and what that does to enemies.
 - **Middle, the difficulty card:** enemy level, the Recommended Power Score next to yours, the two **Daily Rewards** chests, **Key Rewards** and **Possible Rewards**.
@@ -60,7 +60,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Her
 | Challenging | 12.3k | 48,311 | 5,720 | 210 | 6,000 |
 | Heroic | 15.7k | 57,369 | 6,800 | 250 | 8,000 |
 
-Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear.
+Those Heroic numbers match a regular Heroic Mission Replay, so modifiers don't touch that row. A standard replay has a shorter Key Rewards line, though: Ambushed on Heroic showed two pieces (a T0 and a T1) on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), while the Playlist gives you three. Modifiers change the gear instead.
 
 Heroic showed locked on GGReborn's screen on December 2, the day after the update, and was open by December 7.
 

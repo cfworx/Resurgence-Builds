@@ -19,7 +19,7 @@ videoDuration: "PT9M57S"
 videoBefore: "code-clues-1-to-11"
 faqs:
   - question: "How many safes are there in Division Resurgence?"
-    answer: "The developers said 33 encrypted crates on their April 2026 stream, and the New York City Collector commendation asks for 33. The community map lists 21."
+    answer: "33 in total, according to the developers on their April 2026 stream and the New York City Collector commendation. The community map has 21 of them so far."
   - question: "What is Code Clue 10 in Division Resurgence?"
     answer: "Code Clue 10 is the Birthday gift note at the evacuation camp tent south-east of the NYC Base of Operations. It gives the code 1105, which opens Encrypted Crate 19 inside that tent."
   - question: "Why is my safe code wrong?"
@@ -52,7 +52,7 @@ howTo:
     - "A map of the 21 known crates"
   steps:
     - name: "Go to the crate"
-      text: "Encrypted crates are not marked on the in-game map. The 21 known ones have a pin on our interactive map."
+      text: "Encrypted crates don't show up on the in-game map, so use the pins for all 21 known crates on our interactive map."
     - name: "Read the hint on the keypad"
       text: "Interact with the crate. The keypad shows a hint: either a nudge to look around the room, or the number of a Code Clue to find."
     - name: "Find the code"
@@ -89,7 +89,7 @@ The Division Resurgence hides locked safes around Manhattan. The game calls them
 | [20](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-20) | [Store south of the camp](#store-south-of-the-evacuation-camp-your-own-code-crate-20-code-clue-04) | **Yours** (Code Clue 04) |
 | [21](/division-resurgence-interactive-map/#poi=encrypted_crate-encrypted-crate-21) | [Oak Loch restaurant](#oak-loch-restaurant-safe-code-0123-crate-21-code-clue-06) | **0123** |
 
-The numbers are the community map's, Encrypted Crate 1 to 21.
+The numbering follows the community map, Encrypted Crate 1 to 21.
 
 - **Yours** means the code is different for every player. The Code Clue named beside it is a note you pick up, and it gives you your own.
 - **Try both** means guides give two different codes for that crate, and the clue in your game decides.
@@ -120,9 +120,9 @@ Ten of the eleven notes sit right at their crate. The exception is **Code Clue 0
 
 ## How encrypted crates work
 
-**They are not on the in-game map.** Mobile Matters, which opened two of them, notes that the hidden safes show on neither the minimap nor the map. The 21 known ones have a pin on our [interactive map](/division-resurgence-interactive-map/).
+**They don't show on the in-game map.** Mobile Matters opened two of them and noted they never appear on the minimap or the main map. All 21 known crates are pinned on our [interactive map](/division-resurgence-interactive-map/).
 
-**The keypad gives you a hint.** Interact with a crate and the lock opens with four digits to set and a line of text. At the Base of Operations it reads "Look around for clues." (Mobile Matters). At the Oak Loch coffee shop it is a line about the owner's buy one get one promotion, which points at the ad on the wall. On a crate that needs a note, it names the Code Clue. The Cavern's lock reads "Please find "Code Clue 08" in Database."
+**The keypad gives you a hint.** Interact with a crate and the lock pulls up four digits along with a clue line. At the Base of Operations it says "Look around for clues." (Mobile Matters), and at the Oak Loch coffee shop it mentions the owner's buy one get one promotion to point you at the wall ad. Crates tied to a note name the Code Clue instead: The Cavern's lock reads "Please find "Code Clue 08" in Database."
 
 **Code Clues are read in the Database.** Picking up an artifact brings up a card with two buttons, **Go to the Database** and **Confirm**. The Database's Collectibles tab lists every collection, and the notes are under Cryptic Clues. From that screen you can also track an artifact you have not found yet: the in-game map rings it and your HUD counts down the distance. Our [collectibles guide](/guides/division-resurgence-collectibles-guide/) covers the other collections.
 
@@ -134,7 +134,7 @@ Ten of the eleven notes sit right at their crate. The exception is **Code Clue 0
 
 - **The crate is one of the three with a personal code.** Crates 3, 12 and 20 give every player a different code, so nobody else's digits will open yours. Read your own Code Clue 11, 08 or 04.
 - **The guide dropped or swapped a digit.** GamingOnPhone's list has 122 for the Oak Loch coffee shop. The keypad takes four digits and the code is 1122.
-- **The crate has two codes in circulation.** For Crate 2 and Crate 10, guides give two different codes each. The clue in your own game decides.
+- **The crate has two codes in circulation.** Guides split on two different codes each for Crate 2 and Crate 10, so go with the clue in your own game.
 
 ## Around the Base of Operations (crates 14 to 20)
 
@@ -259,7 +259,7 @@ The last one is at the far south-east edge of the map, in Tenderloin. The three 
 | **Decipherer** | Open 21 encrypted crates | 4 points, 30 Phoenix Credits |
 | **New York City Collector** | Open 33 encrypted crates, plus 42 artifacts | 5 points, NYC Collector Title Card |
 
-The 21 known crates cover the first three, 65 Phoenix Credits in all. Other free sources of Phoenix Credits are in our [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/).
+Those 21 known crates clear the first three commendations for 65 Phoenix Credits total. You can find more free ways to earn them in our [Phoenix Credits guide](/guides/division-resurgence-phoenix-credits-guide/).
 
 ## The commendation counts 33 crates
 

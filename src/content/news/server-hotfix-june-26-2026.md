@@ -23,7 +23,7 @@ faqs:
 Heads up, agents. The dev team is rolling out a server-side hotfix right now. You may be kicked back to the title screen and need to reconnect over the next few hours. This is the first follow-up patch since Season 1 Phase 3 "A New Fire" went live on June 24, and it lands on a few of the biggest community pain points from the last 48 hours: iOS crashes, server latency, General Chat coming back with its new unlock requirement, and a damage reduction cap that will quietly change how a lot of tanky builds feel, PvP included.
 
 > [!INFO] Update (December 2026)
-> Nothing in this hotfix has been reverted in the patch notes since, and none of them mention the promised stats-screen feedback for the 80% cap. Season 2 Phase 1 later cut Bulwark's Shockwave Spike stun from 3.5s to 2s (cooldown 12s to 14s) and raised Lone Wolf floor 14's time thresholds. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) landed on December 1, 2026.
+> None of the later patch notes have reverted anything here, and none mention the promised stats-screen feedback for the 80% cap. Season 2 Phase 1 later trimmed Bulwark's Shockwave Spike stun from 3.5s to 2s (with cooldown up from 12s to 14s) and raised Lone Wolf floor 14's time thresholds. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) on October 21, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) dropped on December 1, 2026.
 
 ---
 
@@ -73,7 +73,7 @@ You can no longer sneak damage in before the clock starts. The timer now starts 
 
 ### The Big One: 80 Percent Damage Reduction Cap
 
-The team has placed a hard ceiling at **80 percent damage reduction**, regardless of stacking. The notes don't limit it to PvP, so expect it everywhere. The team called out that this is a server side change and the player-facing visual feedback (your stats screen will eventually reflect it) is coming later. So your sheet might still display higher than 80, but the server is enforcing 80.
+The update puts a hard cap at **80 percent damage reduction**, even if your build stacks past it. Nothing in the notes limits it to PvP, so expect it everywhere. Because the change is server side and stats-screen visual feedback is coming later, your sheet may still show more than 80 even though the server enforces 80.
 
 For anyone who has been building tank specializations to the absolute limit, this clips the upper bound: if, as players suspected, some builds were stacking their way to near-invulnerability, this is the correction. Your tankiness still matters; the ceiling is just lower.
 
@@ -83,7 +83,7 @@ For anyone who has been building tank specializations to the absolute limit, thi
 
 ### Also New: A Dark Zone Event
 
-The hotfix post didn't mention it, but according to Died Again Gaming the same update also brought a new Dark Zone event, "Threat Level Increased," comparable to a nightmare mode. Going by the event text, bosses had double health, double damage and double equipment rewards. Died Again Gaming read that as more gear, not better odds on gold skill mods, and warned that double the loot meant double the Rogue agents.
+The hotfix post didn't mention it, but Died Again Gaming says the same update added a Dark Zone event called "Threat Level Increased" and compared it to a nightmare mode. Going by the event text, bosses got double health, double damage and double equipment rewards. Died Again Gaming took that to mean more gear rather than better odds on gold skill mods, and warned that double the loot would bring double the Rogue agents.
 
 ---
 

@@ -16,11 +16,11 @@ faqs:
   - question: "How often does the Lone Wolf Challenge reset?"
     answer: "Every three weeks (21 days). Ubisoft's Season 1 Phase 2 patch notes fixed the 3-week refresh and Patch 1.2.1 patched the reset schedule again. Four creator lobby timers in October and December 2026 all match that 21-day cycle."
   - question: "Do Lone Wolf Challenge skill mod rewards match my equipped specialization?"
-    answer: "Yes, according to Died Again Gaming: the rewards include two gold skill mods that drop for whichever specialization you have equipped when you claim them. Clear the floors on your fastest solo build, then swap specializations before clicking Claim."
+    answer: "Yes, according to Died Again Gaming. The rewards include two gold skill mods tied to whichever specialization you have equipped when you collect them, so clear the floors on your fastest solo build and swap specializations before you click Claim."
   - question: "When does the Lone Wolf Challenge timer start?"
     answer: "The second an enemy takes damage, even if the doors are still closed. Ubisoft's June 26, 2026 server hotfix ended the old pre-door damage cheese, so don't toss a skill or grenade through a closed door expecting free setup time."
   - question: "What builds have cleared Floor 20 of the Lone Wolf Challenge?"
-    answer: "TikTokAndy six-starred Floor 20 on the first try with a Lightweight M4 Commando Vanguard build, and says an earlier run with a two-shell Double Barrel Commando Vanguard setup came third in North America. GGReborn also uses Lone Wolf to test a Season 2 Tactical Pharma build across OS Protocols and Skill Critical Chance rolls."
+    answer: "TikTokAndy six-starred Floor 20 on the first try using a Lightweight M4 Commando Vanguard build, and says an earlier two-shell Double Barrel Commando Vanguard run finished third in North America. GGReborn also runs a Season 2 Tactical Pharma build through Lone Wolf to test OS Protocols and Skill Critical Chance rolls."
 ---
 
 **Lone Wolf Challenge** is Division Resurgence's solo timed climb in the Activities Playlist, on a 21-day reset. It runs 20 floors at up to 6 stars each, or 120 stars total on TikTokAndy's count. Between stages you pick Tactical Boost cards. Clearing floors pays Phoenix Credits, one-time Tier 2 gear and two gold skill mods for whatever specialization you have on when you claim them.
@@ -37,11 +37,11 @@ You open it from the **Activities Playlist**, next to Main Mission Playlist, Dar
 | **Level 11** | Secure the area, Use the ventilation system (A, B, C) | Standard stage | - | 6-star HUD bar at 540s remaining; pays 10,000 Credits |
 | **Level 12 (Boss level)** | Destroy EMP Jammers, Boss Encounter | Piercing + Shredding | **14.5k** | 4 stars unlocks **Challenging Stage** |
 
-Higher up in Challenging Stage, Season 2 Phase 1's patch notes raised **Floor 14's** star time thresholds from 900/720/600/540/480/420/360 seconds to 1080/900/840/780/720/660/600 seconds. On Floor 17, Died Again Gaming's screen showed remaining-time reward tiers at 540s and 480s. Watch the clock at the door, too: since the [June 26, 2026 server hotfix](/news/server-hotfix-june-26-2026/), the timer starts as soon as an enemy takes damage, even if the entry doors are still shut.
+Further into Challenging Stage, Season 2 Phase 1 raised **Floor 14's** star time thresholds from 900/720/600/540/480/420/360 seconds to 1080/900/840/780/720/660/600 seconds, and Died Again Gaming's Floor 17 screen showed remaining-time tiers at 540s and 480s. Watch the clock at the entry doors too: since the [June 26, 2026 server hotfix](/news/server-hotfix-june-26-2026/), the timer starts the moment an enemy takes damage, even with the doors still shut.
 
 ## When does it reset, and how do the buffs work?
 
-It resets every **three weeks (21 days)**, swapping the **Specialization & Tactical Buff** on the left side of the lobby at the same time. Ubisoft fixed that 3-week refresh in [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/) and patched the schedule again in [Patch 1.2.1](/patch-notes/patch-1-2-1/). Late-2026 lobby timers line up with it: Died Again Gaming had 23 hours left on October 25, RogueMadras had 6 days and 8 hours on December 1 or 2, Sergey Savchenko had 1 day and 14 hours in the week of December 6, and GGReborn had 18 days and 22 hours on December 10.
+The mode resets every **three weeks (21 days)** and rotates the **Specialization & Tactical Buff** on the left side of the lobby at the same time. Ubisoft fixed that 3-week cycle in [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/) and patched the schedule again in [Patch 1.2.1](/patch-notes/patch-1-2-1/). Lobby countdowns from late 2026 match it: Died Again Gaming saw 23 hours left on October 25, RogueMadras had 6 days and 8 hours on December 1 or 2, Sergey Savchenko had 1 day and 14 hours during the week of December 6, and GGReborn had 18 days and 22 hours on December 10.
 
 Two buffs have shown up on creator screens:
 
@@ -57,13 +57,13 @@ Pick an orange **Tactical Boost** card right before a boss floor. You get three 
 
 ![Tactical Boost selection screen in The Division Resurgence Lone Wolf Challenge Level 10 showing two green single-stage cards and one orange two-stage Damage Reduction card](/images/guides/division-resurgence-lone-wolf-challenge-tactical-boosts.webp "Tactical Boost cards at the start of Level 10. Frame from Level Zero Dad's video.")
 
-On Level 10 ([1:40 in Level Zero Dad's run](https://youtu.be/SbBkFdVL36M?t=100)), the green single-stage picks were +5% Weapon Critical Hit Chance with +10% Weapon Critical Hit Damage, or +15% Reload Speed, next to an orange +10% Damage Reduction that carried over. On Level 11 ([3:50](https://youtu.be/SbBkFdVL36M?t=230)), the orange card was +15% Weapon Damage when not at full Health, alongside green +15% Reload Speed and +25% Toughness.
+On Level 10 ([1:40 in Level Zero Dad's run](https://youtu.be/SbBkFdVL36M?t=100)), the two green single-stage picks were +5% Weapon Critical Hit Chance with +10% Weapon Critical Hit Damage, or +15% Reload Speed, while the orange carryover card was +10% Damage Reduction. On Level 11 ([3:50](https://youtu.be/SbBkFdVL36M?t=230)), the orange card offered +15% Weapon Damage when not at full Health alongside green +15% Reload Speed and +25% Toughness cards.
 
-On Floor 20 with the [Lightweight M4 Commando Vanguard build](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/), TikTokAndy took +15% Firepower, +10% Movement Speed (to offset the AR's slower movement speed), +7% Multi-Shot and Weapon Damage ahead of Reload Speed.
+Running the [Lightweight M4 Commando Vanguard build](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) on Floor 20, TikTokAndy prioritized +15% Firepower, +10% Movement Speed (to make up for the AR's slower movement), +7% Multi-Shot and Weapon Damage over Reload Speed.
 
 ## Rewards and how to claim gold skill mods
 
-A clear pays a flat **Completion Reward**, plus one-time star rewards based on the time left on your clock. Boss Levels 10 and 12 pay 10,000 Credits and a Superior gear/mod box, while Level 11 pays 10,000 Credits.
+Clearing a floor pays a flat **Completion Reward** plus one-time star bonuses tied to how much time you have left. Boss Levels 10 and 12 pay 10,000 Credits and a Superior gear/mod box, and Level 11 pays 10,000 Credits.
 
 On Level Zero Dad's pre-Winter Blossom Level 10 screen ([9:00 to 9:10](https://youtu.be/SbBkFdVL36M?t=540)), the star thresholds paid:
 
@@ -80,13 +80,13 @@ Check your Weekly Quests before you start, too. BluSniper21's December Weekly Qu
 
 ## Damage types and Floor 20 builds
 
-Boss cards show one or two Damage Types above Recommended Power Score: Shredding on Level 10, and Piercing + Shredding on Level 12. Check the icons before hitting Challenge and match them with our [damage types and armor colors guide](/guides/damage-types-color-bar-weakness-guide/). On Level 10, Level Zero Dad slotted an unupgraded exotic [The Bighorn](/database/exotic-weapons/the-bighorn/) just to strip Lena Kowalski's Shredding armor bar, then swapped back to the main SMG to finish her off.
+Boss cards show one or two Damage Types above Recommended Power Score: Shredding on Level 10, and Piercing + Shredding on Level 12. Check the icons before hitting Challenge and match them with our [damage types and armor colors guide](/guides/damage-types-color-bar-weakness-guide/). On Level 10, Level Zero Dad slotted an unupgraded exotic [The Bighorn](/database/exotic-weapons/the-bighorn/) just to break Lena Kowalski's Shredding armor bar, then switched back to the main SMG to finish the fight.
 
 Three builds in our [builds directory](/builds/) have logged Lone Wolf clears:
 
-- [TikTokAndy's Lightweight M4 Commando Vanguard](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) six-starred Floor 20 on the first try on October 27, pairing Pulse and Tactical Link crit stacking with Explosive Round and Precise Support.
-- [TikTokAndy's Misdirection Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) cleared Floor 20 in its earlier two-shell setup on October 2, a run that TikTokAndy says placed **third on the North America leaderboard**. By the same video's estimate, the Floor 20 boss parks in one spot about one run in ten. When it does, crouch on the boxes beside it for headshots and save Tactical Link for the next wave.
-- [GGReborn's Season 2 Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) uses Lone Wolf as a solo test bench. On October 23, with the stats kept as close as possible across four runs, it finished with **807s remaining** on [Chain Reaction](/database/os-protocols/chain-reaction/), **804s** on [Collateral Damage](/database/os-protocols/collateral-damage/), **804s** on [Tactical Persistence](/database/os-protocols/tactical-persistence/) and **802s** on [Brains Over Brawn](/database/os-protocols/brains-over-brawn/). On October 22, GGReborn used the same loop to compare 65.87%, 71.19% and 76.73% Skill Critical Chance setups.
+- [TikTokAndy's Lightweight M4 Commando Vanguard](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) six-starred Floor 20 on the first try on October 27, combining Pulse and Tactical Link crit stacking with Explosive Round and Precise Support.
+- [TikTokAndy's Misdirection Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) cleared Floor 20 in an earlier two-shell setup on October 2, which TikTokAndy says landed **third on the North America leaderboard**. TikTokAndy estimates the Floor 20 boss sits still in one spot roughly one run in ten; when that happens, crouch on the boxes next to it for headshots and hold Tactical Link for the next wave.
+- [GGReborn's Season 2 Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) uses Lone Wolf as a solo test bench. Keeping stats as close as possible across four October 23 runs, the build finished with **807s remaining** on [Chain Reaction](/database/os-protocols/chain-reaction/), **804s** on [Collateral Damage](/database/os-protocols/collateral-damage/), **804s** on [Tactical Persistence](/database/os-protocols/tactical-persistence/) and **802s** on [Brains Over Brawn](/database/os-protocols/brains-over-brawn/). A day earlier, on October 22, GGReborn ran the same loop to test 65.87%, 71.19% and 76.73% Skill Critical Chance setups.
 
 ## Sources
 
