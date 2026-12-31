@@ -73,7 +73,7 @@ It counts your own output right now, skills included, using the gun in your hand
 
 Skills count toward that DPS too. An [earlier sheet](https://www.youtube.com/watch?v=-yH8RNiWBKQ&t=77s) of PYM GameCat's Field Medic shows 1.35m DPS on 245 Firepower, while [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s), a gun build with 2.40k Firepower, shows 1.01m. Active buffs move it on the fly as well: on [one Dark Zone run](https://www.youtube.com/watch?v=tG69ELqvxpA&t=606s), PYM GameCat's DPS climbs from 1.66m to 2.33m as Engineering jumps from 2.48k to 3.70k.
 
-What stays off the sheet is everything your teammates gain from you. AgentHuntzman's support Vanguard [showed 142.11k in April](https://www.youtube.com/watch?v=b1ZjnGeeRKI), yet he says it takes the team "from 100,000 to almost 200,000. Almost 300,000." Pulse, Smart Cover and Tactical Link lift the whole squad, and as he puts it, "adding damage and multiplying damage are not the same thing." A support build ["scales directly with the squad quality."](https://www.youtube.com/watch?v=kl_bGvFy96A)
+What stays off the sheet is everything your teammates gain from you. AgentHuntzman's support Vanguard [showed 142.11k in April](https://www.youtube.com/watch?v=b1ZjnGeeRKI), yet by AgentHuntzman's own count it takes the team "from 100,000 to almost 200,000. Almost 300,000." Pulse and Smart Cover lift the whole squad, and "adding damage and multiplying damage are not the same thing." A support build ["scales directly with the squad quality."](https://www.youtube.com/watch?v=kl_bGvFy96A)
 
 If you're comparing two setups on the sheet, hold the same gun and wait for your buffs to wear off first.
 

@@ -13,7 +13,7 @@ shareTitle: "Save a teammate from picking the wrong spec"
 shareText: "Share this before someone joins your Legendary run as a glass cannon Tech Op with no idea what Aegis does."
 faqs:
   - question: "What is the best specialization in Division Resurgence?"
-    answer: "Vanguard, in our book, even after Season 2 Phase 1 gutted Commando's Target Acquisition talent (Ubisoft aimed that one squarely at Double Barrel Shotgun 'Bullet Back' builds). All four published class tier lists we compare put it in S tier, its three skills lift the whole squad, and TikTokAndy still soloed Precious Cargo on Legendary with a Double Barrel Commando on October 6. That said, 'best' depends on role. For healing, Field Medic, with the Tech Operator's Aegis focus as the drone version. For tanking, Bulwark. For explosions, Demolitionist, whose skills hit 40 to 200% harder since Winter Blossom (December 1). For gadgets, Tech Operator. Vanguard just happens to be best at the thing most people want to do: kill stuff quickly."
+    answer: "Vanguard, in our book, even after Season 2 Phase 1 gutted Commando's Target Acquisition talent (Ubisoft aimed that one squarely at Double Barrel Shotgun 'Bullet Back' builds). All four published class tier lists we compare put it in S tier, its Smart Cover and Scanning Pulse work for the whole squad, and TikTokAndy still soloed Precious Cargo on Legendary with a Double Barrel Commando on October 6. That said, 'best' depends on role. For healing, Field Medic, with the Tech Operator's Aegis focus as the drone version. For tanking, Bulwark. For explosions, Demolitionist, whose skills hit 40 to 200% harder since Winter Blossom (December 1). For gadgets, Tech Operator. Vanguard just happens to do what you probably came for: shoot stuff."
   - question: "Can I change my specialization in Division Resurgence?"
     answer: "Yes, you can unlock and switch between all five specializations. Your gear stays in your inventory, and each specialization keeps its own level and skill tree. The cost is the time it takes to level the next one, and Season 2 Phase 2 removed the daily XP cap, so that grind is less of a wall. Which means the real answer is: try all five, pick the one that matches your playstyle, and switch whenever the meta shifts. Flexibility is a feature. Ubisoft got this one right."
   - question: "Is Field Medic boring to play?"
@@ -31,7 +31,7 @@ Brand new to the game? Our [beginner guide](/guides/division-resurgence-beginner
 
 ## What Is the Best Specialization in The Division Resurgence?
 
-**Short answer: Vanguard.** It is the only class that all four published lists on our [class tier list](/tier-list/classes/) put in S tier, and it is our pick too. Its three skills lift the whole squad: on [AgentHuntzman's support build](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/), Smart Cover adds Weapon Damage, enemies marked by Scanning Pulse take about 20% more damage and Tactical Link speeds up everyone's fire. And it kills on its own: TikTokAndy soloed Precious Cargo on Legendary with a [Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) on October 6, 2026.
+**Short answer: Vanguard.** It is the only class that all four published lists on our [class tier list](/tier-list/classes/) put in S tier, and it is our pick too. It helps the whole squad: on [AgentHuntzman's support build](/builds/agenthuntzmans-leaderboard-ranking-vanguard-support-build/), allies behind the Smart Cover get Weapon Damage and enemies marked by Scanning Pulse take about 20% more damage. And it kills on its own: TikTokAndy soloed Precious Cargo on Legendary with a [Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) on October 6, 2026.
 
 The longer answer: there are five, and they're all good at something, which means one of them is perfect for how you specifically want to play and the other four will make you quietly furious every session.
 
@@ -53,13 +53,13 @@ The longer answer: there are five, and they're all good at something, which mean
 
 ### Vanguard: The One Everyone Picks First
 
-**Focuses:** Commando (aggressive assault), Recon (flanking and intel)
+**Focuses:** Commando (Firepower: guns and crits), Recon (Engineering: buffs for the squad)
 
 Vanguard is the spec for people who open every RPG and put all their points into strength. You want to be in the fight, you want to be the one pulling the trigger, and you want the game's camera to be pointing at you when something explodes. Vanguard obliges all of this.
 
 **Commando** is for players who approach group composition the same way they approach a buffet: get as close as possible and take as much as you can. Assault damage, aggressive positioning, the kind of sustained fire output that makes your teammates stop shooting because they're worried about catching a ricochet from your enthusiasm.
 
-**Recon** rewards players who have the spatial awareness God gave them and not the kind they developed watching too much TV. Map awareness, flank routes, debuff application at range. You're not the damage dealer, you're the reason the damage dealer keeps hitting.
+**Recon** rewards players who have the spatial awareness God gave them and not the kind they developed watching too much TV. Put the Smart Cover where the squad wants to stand: on AgentHuntzman's card, allies behind it get Weapon Damage equal to 24% of your Engineering. Then pulse whatever is about to die. You're not the damage dealer, you're the reason the damage dealer keeps hitting.
 
 Vanguard is never the wrong answer. It's also rarely a *surprising* answer. If you pick Vanguard and wonder why you feel slightly unspecial, it's because half the lobby picked it too.
 
@@ -107,13 +107,13 @@ Winter Blossom (December 1, 2026) went further. At level 40 the **M32A1 Grenade 
 
 ### Bulwark: The Human Furniture
 
-**Focuses:** Juggernaut (pure tank, Toughness-first), Breacher (shield-forward, push play)
+**Focuses:** Juggernaut (Toughness: the pure tank), Breacher (Firepower: push behind the shield)
 
 The Bulwark is for people who, in any group game, instinctively position themselves between their teammates and the thing trying to kill their teammates. You take the hit. You absorb the damage. You have approximately the same relationship to incoming fire that a parking garage has to rain: technically affected by it, fundamentally unbothered.
 
 **Juggernaut** is the Bulwark path for people whose idea of good game design is having a health bar that would make a raid boss respectful. Stack Toughness until the damage numbers stop being emotionally meaningful. The Juggernaut builds on this site wear the Unflinching body armor talent: taking damage has a 70% chance to give back Health equal to 300% of your Toughness, every 2 seconds at most. Your health comes back *because* you're being shot, like a bad idea.
 
-**Breacher** plays it slightly more actively, with a personal Phalanx Shield that lets you push through enemy fire like you have somewhere important to be. You are the world's most annoying door-to-door salesman and nobody can make you leave.
+**Breacher** carries the same Phalanx Shield but stacks Firepower instead of Toughness. You push through enemy fire like you have somewhere important to be. You are the world's most annoying door-to-door salesman and nobody can make you leave.
 
 The Bulwark is the spec that experienced players suddenly appreciate after a session where nobody was running one. In PvP, a well-built Bulwark is the kind of person who holds a flag point for three minutes by themselves and then types "gg" in chat. In PvE, they're the reason the Legendary run didn't wipe at the doorway.
 
@@ -131,7 +131,7 @@ The Bulwark is the spec that experienced players suddenly appreciate after a ses
 
 ### Field Medic: A Spec for People Who Like Being Appreciated but Not Thanked
 
-**Focuses:** Combat Medicine (direct healing, team survival), Tactical Pharma (corrosive swarms, hives and traps)
+**Focuses:** Combat Medicine (Toughness: healing), Tactical Pharma (Engineering: corrosive swarms, hives and traps)
 
 Who picks Field Medic? People who, in a past life, played a healer in some other game and carry the emotional damage of watching the tank die right after they threw a perfectly-timed heal that landed 0.3 seconds too late. You're back. You're doing it again. Godspeed.
 
@@ -139,7 +139,7 @@ Who picks Field Medic? People who, in a past life, played a healer in some other
 
 **Tactical Pharma** is the Field Medic for people who picked a healer and immediately resented being a healer. This focus trades the healing skills for corrosive ones: the Oxidizing Swarm, the Oxidizing Hive and the Chemical Trap. You're still technically the support, but you're the kind that soloes Legendary missions: GGReborn cleared Liberty and Justice for All alone in 12:02 ([video](https://www.youtube.com/watch?v=-gxPRFIX3j8&t=734s)) and PYM GameCat took Take The Castle in about 13 minutes ([video](https://youtu.be/nKWuakKwGZ4?t=10)).
 
-**What scales your heals:** Engineering. The game's Core Attributes popup says "Engineering increases the intensity of Skill effects (damage, healing, etc.)" and "Toughness increases Max Health," so Engineering powers both the Combat Medicine heals and the Tactical Pharma damage, and Toughness keeps you standing. Our [stats guide](/guides/division-resurgence-stats-explained/) has the rest.
+**What scales your heals:** Toughness, on Combat Medicine. It raises your Max Health, and [AgentHuntzman's Toughness medic](https://www.youtube.com/watch?v=tjo7oBeX3Fk) turned 0.46% of that Health into healing in May, so a bigger health bar means bigger heals. Healing Intensity adds to them. Tactical Pharma stacks Engineering, which "increases the intensity of Skill effects (damage, healing, etc.)" in the game's Core Attributes popup. Our [stats guide](/guides/division-resurgence-stats-explained/) has the rest.
 
 **Patch status:** The big Field Medic change landed just before Season 2. Season 1 Phase 3 (June 24) fixed **Combat Medic** (the patch notes' name for this focus) dealing more damage than expected at regular intervals via "Medic Hypershot," and Ubisoft said it would monitor the fix to keep the spec effective. The same patch dropped a Medic focus task requirement from 3,000,000 Courage stacks to 5,000 and fixed the **Armor Strengthening** combo set (a Tactical Pharma Skill Mod Combo Set) not detecting proximity with the Chemical Trap. Neither Season 2 patch lists Field Medic-specific balance changes, though Season 2 Phase 2 did fix some "enemy takes increased damage" effects that weren't working. Winter Blossom (December 1) fixed the Support Station combo set **Weaponized Treatment**: only the enemy has to stand in the station's radius now, and its damage is based on your Max Health.
 
@@ -156,15 +156,15 @@ Who picks Field Medic? People who, in a past life, played a healer in some other
 
 ### Tech Operator: The One for People Who Minored in Engineering
 
-**Focuses:** Offensive Operations (drone DPS, skill damage focus), Aegis Operations (defensive barriers, team protection)
+**Focuses:** Offensive Operations (Engineering: Striker Drones and skill crits), Aegis Operations (Engineering: healing and shield drones)
 
 The Tech Operator is for the player who looked at The Division Resurgence and thought: *what if I mostly delegated?* You're not killing enemies yourself. You're deploying systems that kill enemies on your behalf, which is both more efficient and, frankly, more prestigious.
 
-**Offensive Tech Operator** is the path for players who want their drone to do the work while they do something else, which in practice means spending skill cooldown cycles on a reload and watching the drone log a better K/D than they do. The Concerted Strike OS Protocol (+8% Damage from Skill Hits within 20 meters, up to 3 stacks) was made for this focus. Your drone pings, your numbers go up, you feel like a genius. The Commando talent of the same name is a different thing: that one triggers off your shots.
+**Offensive Tech Operator** is the path for players who want their drone to do the work while they do something else, which in practice means spending skill cooldown cycles on a reload and watching the drone log a better K/D than they do. The Concerted Strike OS Protocol rewards it: a Skill Hit within 20 meters adds 8% Damage for 10 seconds, up to 3 stacks. Your drone pings, your numbers go up, you feel like a genius. The Commando talent of the same name is a different thing: that one triggers off your shots.
 
-**Aegis** is the path for players who want to contribute to group survival without becoming Bulwark. Its kit is built from support drones (Mender Drone, First-Aid Firefly and the Defender Drone signature), all scaling off Engineering, and its job is making your team significantly harder to kill. At full build it produces uptime numbers that make PvP opponents check if there's a bug. There was one: Season 1 Phase 3 (June 24) fixed **Aegis Operation**'s "Aegis Burst" dealing more damage than expected at regular intervals, with Ubisoft promising to monitor the fix so the spec stays effective. The spec is legitimate, just less spicy.
+**Aegis** is the path for players who want to contribute to group survival without becoming Bulwark. Its kit is built from support drones (Mender Drone, First-Aid Firefly and the Defender Drone signature), all scaling off Engineering, and its job is keeping your team on its feet. It used to hit harder, too: Season 1 Phase 3 (June 24) fixed **Aegis Operation**'s "Aegis Burst" dealing more damage than expected at regular intervals, with Ubisoft promising to monitor the fix so the spec stays effective. The spec is legitimate, just less spicy.
 
-**Patch status:** The big Aegis change was the Aegis Burst fix of Season 1 Phase 3. Season 2 Phase 2 added clearer indicators for drone duration, and Winter Blossom (December 1) fixed the First-Aid Firefly combo set **Teamfight**, whose extra damage now triggers every second.
+**Patch status:** Season 2 Phase 2 added clearer indicators for drone duration, and Winter Blossom (December 1) fixed the First-Aid Firefly combo set **Teamfight**, whose extra damage now triggers every second.
 
 The honest warning about Tech Operator: you will spend 20 minutes building the perfect skill rotation, deploy it impeccably, and then get flanked by one (1) enemy with a shotgun. The drone will shoot at something irrelevant across the map. You will die. This is tradition.
 
@@ -183,76 +183,13 @@ When it works, however, nobody looks cooler.
 
 ## How Do the Five Specializations Compare in Division Resurgence?
 
-<table class="t-cards">
-  <thead>
-    <tr>
-      <th scope="col"></th>
-      <th scope="col">Vanguard</th>
-      <th scope="col">Demolitionist</th>
-      <th scope="col">Bulwark</th>
-      <th scope="col">Field Medic</th>
-      <th scope="col">Tech Operator</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row"><strong>Role</strong></th>
-      <td data-label="Vanguard">DPS / All-rounder</td>
-      <td data-label="Demolitionist">AOE DPS</td>
-      <td data-label="Bulwark">Tank</td>
-      <td data-label="Field Medic">Healer / Support</td>
-      <td data-label="Tech Operator">Skill damage / Control</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>Survivability</strong></th>
-      <td data-label="Vanguard">Medium</td>
-      <td data-label="Demolitionist">Low-Medium</td>
-      <td data-label="Bulwark">High</td>
-      <td data-label="Field Medic">Medium</td>
-      <td data-label="Tech Operator">Low-Medium</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>Skill ceiling</strong></th>
-      <td data-label="Vanguard">Medium</td>
-      <td data-label="Demolitionist">Medium</td>
-      <td data-label="Bulwark">Low-Medium</td>
-      <td data-label="Field Medic">Medium</td>
-      <td data-label="Tech Operator">High</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>Solo viability</strong></th>
-      <td data-label="Vanguard">Excellent</td>
-      <td data-label="Demolitionist">Excellent</td>
-      <td data-label="Bulwark">Excellent</td>
-      <td data-label="Field Medic">Excellent (Tactical Pharma)</td>
-      <td data-label="Tech Operator">Harder</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>PvP viability</strong></th>
-      <td data-label="Vanguard">Strong</td>
-      <td data-label="Demolitionist">Situational</td>
-      <td data-label="Bulwark">Strong</td>
-      <td data-label="Field Medic">Strong (Tactical Pharma)</td>
-      <td data-label="Tech Operator">Situational</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>Carry potential</strong></th>
-      <td data-label="Vanguard">Medium</td>
-      <td data-label="Demolitionist">Medium</td>
-      <td data-label="Bulwark">Low</td>
-      <td data-label="Field Medic">Low</td>
-      <td data-label="Tech Operator">Medium</td>
-    </tr>
-    <tr>
-      <th scope="row"><strong>Rage-quit risk</strong></th>
-      <td data-label="Vanguard">Low</td>
-      <td data-label="Demolitionist">Medium</td>
-      <td data-label="Bulwark">Very Low</td>
-      <td data-label="Field Medic">High (ingratitude)</td>
-      <td data-label="Tech Operator">High (drone betrayal)</td>
-    </tr>
-  </tbody>
-</table>
+| Class | Core <br />attribute | Health <br />on builds | Solo | Dark Zone | Rage-quit <br />risk |
+|---|---|---|---|---|---|
+| **Vanguard**: guns or squad buffs | Firepower (Commando), Engineering (Recon) | 100k to 131k | Legendary Precious Cargo (TikTokAndy) | 11 kills in one solo Rogue run (TikTokAndy) | Low |
+| **Demolitionist**: explosives | Engineering (HE Munitions), Firepower (Field Grenadier) | 118k to 151k | Legendary On The Radio, 18:38 (Milton Marcelo) | Seeker Mines can one-shot you (TikTokAndy) | Medium |
+| **Bulwark**: tank | Toughness (Juggernaut), Firepower (Breacher) | 336k to 469k | Survives Legendary, brings no damage (TikTokAndy) | Usually comes out on top (TikTokAndy) | Very low |
+| **Field Medic**: heals or Corrosive damage | Toughness (Combat Medicine), Engineering (Tactical Pharma) | 334k (Combat Medicine), 118k to 147k (Tactical Pharma) | Legendary Liberty and Justice for All, 12:02 (GGReborn) | Tactical Pharma: second to Bulwark (TikTokAndy) | High (ingratitude) |
+| **Tech Operator**: drones that shoot or heal | Engineering (both) | 77k to 137k | Elite missions (LtFoe) | Beaten by shooting the Striker Drone (TikTokAndy) | High (drone betrayal) |
 
 ---
 
@@ -260,7 +197,7 @@ When it works, however, nobody looks cooler.
 
 All five work in PvE. **Vanguard** and **Demolitionist** handle the damage. **Bulwark** holds the line. **Field Medic** keeps everyone alive long enough to matter. **Tech Operator** brings the Aegis or the drone DPS depending on what the group needs.
 
-For solo PvE, **Vanguard** and **Demolitionist** are the easiest picks, and a **Tactical Pharma** Field Medic soloes Legendary too. If your Legendary squad needs a healer, you have two choices: **Field Medic**'s Combat Medicine or **Tech Operator**'s Aegis.
+For solo PvE, three classes have a solo Legendary clear on video: **Vanguard** (TikTokAndy in Precious Cargo), **Demolitionist** (Milton Marcelo in On The Radio, 18:38 without dying) and the **Tactical Pharma** Field Medic (GGReborn in Liberty and Justice for All, 12:02). A **Bulwark** survives in there, but TikTokAndy says the build needs a damage dealer next to it. If your Legendary squad needs a healer, you have two choices: **Field Medic**'s Combat Medicine or **Tech Operator**'s Aegis.
 
 ## Which Specialization Should You Pick for PvP?
 
@@ -282,7 +219,7 @@ Each specialization levels on its own, to 30, with 49 talent points to spend: [P
 Leveling a second one pays off, too. Oldfartsgaming capped Demolitionist, then started running dailies on Tech Operator and trying Bulwark because the extra levels grant skill points and push your SHD level up. By the October 11 video that Demolitionist tree was only two points from full, so your early picks aren't locked in forever. In [an April video](https://www.youtube.com/watch?v=phHiYGujrRQ), AgentHuntzman showed the tree's reset button refunding everything spent on it, credits and materials included, so trying a different path cost nothing. Died Again Gaming's habit from June: wear a specialization that isn't maxed while you farm and before you claim daily and weekly rewards, since Specialization XP goes to whichever one you have equipped. More in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
 ### What is the best specialization for beginners in The Division Resurgence?
-**Vanguard**. Its loop is easy to follow: Scanning Pulse marks the target, Tactical Link speeds up your fire, and you shoot. Eight builds on this site are ready to copy, and the game rates the spec 3 of 5 difficulty stars. Whatever you pick, the opening hours are friendlier than before because Season 2 Phase 2 lowered enemy health in the tutorial and your first run through Main Missions 1 to 3. For a starter loadout, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) works with whatever gun drops for you. Died Again Gaming's advice on the [October 25 stream](https://www.youtube.com/watch?v=tn4ME4MVGyY) says the same thing: don't stress over weapons early. Your gun starts to matter on Heroic and Legendary, so until then equip whatever rolls good attributes and talents, and even a tank or skill spec levels fine on Firepower gear. For pure XP, the June pick was Chinatown Rescue on Normal, the fastest main mission in that video at about 36,000 XP a run. A daily XP cap used to cut that to a few thousand once you hit it, but Season 2 Phase 2 removed the cap, so the limit now is how many Chinatown runs you can take.
+**Vanguard**. Its loop is easy to follow: Scanning Pulse marks the target, Tactical Link helps you aim, and you shoot. Eight builds on this site are ready to copy. If you want fewer difficulty stars than Vanguard's 3 of 5, **Demolitionist** has 2 and is a starter class, too. **Tech Operator** has 1, but opens later. Whatever you pick, the opening hours are friendlier than before because Season 2 Phase 2 lowered enemy health in the tutorial and your first run through Main Missions 1 to 3. For a starter loadout, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) works with whatever gun drops for you. Died Again Gaming's advice on the [October 25 stream](https://www.youtube.com/watch?v=tn4ME4MVGyY) says the same thing: don't stress over weapons early. Your gun starts to matter on Heroic and Legendary, so until then equip whatever rolls good attributes and talents, and even a tank or skill spec levels fine on Firepower gear. For pure XP, the June pick was Chinatown Rescue on Normal, the fastest main mission in that video at about 36,000 XP a run. A daily XP cap used to cut that to a few thousand once you hit it, but Season 2 Phase 2 removed the cap, so the limit now is how many Chinatown runs you can take.
 
 ### Does specialization affect my gear drops?
 For skill mods, yes, according to creators. Died Again Gaming puts it around 80 to 90 percent for Dark Zone dailies, and says the two gold skill mods from Lone Wolf rewards also match whichever spec you have on when you claim them. Field Proficiency Caches look the same: RogueMadras opened [twelve Field Proficiency Caches](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) on Demolitionist and pulled twelve Demolitionist gold skill mods. Switch specs before you claim or open anything. Details are in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/) and [endgame tips](/guides/division-resurgence-endgame-tips/).
@@ -304,6 +241,8 @@ All five specializations have at least four builds on this site, most of them fr
 ## Sources
 
 - [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/), [Season 2 Phase 2](/patch-notes/season-2-phase-2/) and [Winter Blossom](/patch-notes/winter-blossom-update/) patch notes, each with its link to Ubisoft's text
+- Build pages, each with its video: [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) (Precious Cargo), [Demolitionist Jackpot](/builds/demolitionist-jackpot-fire-cycle-build-ggreborn/) (On The Radio), [Unflinching Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) (Legendary without a damage dealer) and [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) (Elite missions solo)
+- [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://www.youtube.com/watch?v=tjo7oBeX3Fk) (Health turned into healing)
 - [Porps: The Division Resurgence ao vivo (YouTube live stream in Portuguese, October 28, 2026)](https://www.youtube.com/watch?v=FOrckQW_S8c) (the Focus training screen, specialization levels and difficulty stars, the activity list)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw&t=70s) (the Tech Operator's stars at 1:10)
 - [Demø2x: Updated PVE Tech Operator Build (YouTube, October 14, 2026)](https://www.youtube.com/watch?v=ufNZIXHoR00) and [GGReborn: This Build With Meditation II, Solo Legendary Test (YouTube, October 28, 2026)](https://www.youtube.com/watch?v=AUfSHF6gYjg) (a focus at level 30, 1,160 Power Score)

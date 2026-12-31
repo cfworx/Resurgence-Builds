@@ -13,7 +13,7 @@ export type ClassEntry = { id: string; name: string; role: string; ours?: boolea
 // Role lines as on the class pages (src/pages/class/[spec].astro).
 export const CLASSES: ClassEntry[] = [
   { id: 'vanguard', name: 'Vanguard', role: 'DPS / Team Utility', ours: true,
-    read: 'Our pick. Its three skills lift the whole squad (Weapon Damage from Smart Cover, extra damage to enemies marked by Scanning Pulse, Rate of Fire from Tactical Link), and TikTokAndy soloed Precious Cargo on Legendary with a Commando on October 6, 2026, after Season 2 Phase 1 had cut the Commando talent Target Acquisition.' },
+    read: 'Our pick. Two of its skills work for the whole squad (Weapon Damage behind a Recon Smart Cover, extra damage to enemies marked by Scanning Pulse), and TikTokAndy soloed Precious Cargo on Legendary with a Commando on October 6, 2026, after Season 2 Phase 1 had cut the Commando talent Target Acquisition.' },
   { id: 'demolitionist', name: 'Demolitionist', role: 'AoE DPS / Explosive Specialist',
     read: 'The class for explosions. Season 2 Phase 2 buffed a long list of its skill-tree nodes on September 16, 2026, and Winter Blossom raised its skill damage on December 1 (the Seeker Mine\'s level 40 hit went from 2,281 to 6,845), both after the last update of all four lists.' },
   { id: 'field-medic', name: 'Field Medic', role: 'Healer / Support',

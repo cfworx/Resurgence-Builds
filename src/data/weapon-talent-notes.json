@@ -39,7 +39,7 @@
     ]
   },
   "rapid-charge": {
-    "usageNotes": "Rapid Charge is a Signature Ability battery: 5 hits inside 3 seconds banks 50 Signature charge, which any high-RPM weapon procs on essentially every trigger pull. Its value scales with how build-defining your Signature is: Vanguard support builds running Tactical Link treat it as the engine that keeps team-wide buffs cycling, and drone builds use it to get Drone Overload back before the fight moves on. Put it on the weapon you actually hold during ability downtime; a pocket SMG you never fire charges nothing. It's also one of the few talents whose value you can read directly off the UI: watch how much faster the Signature meter fills during sustained fire versus ability downtime, and you'll know within one mission whether your weapon's RPM is high enough to justify the slot.",
+    "usageNotes": "Rapid Charge is a Signature Ability battery: 5 hits inside 3 seconds banks 50 Signature charge, which any high-RPM weapon procs on essentially every trigger pull. Its value scales with how build-defining your Signature is: a Vanguard gets Tactical Link's aim help and crit chance back sooner, and drone builds use it to get Drone Overload back before the fight moves on. Put it on the weapon you actually hold during ability downtime; a pocket SMG you never fire charges nothing. It's also one of the few talents whose value you can read directly off the UI: watch how much faster the Signature meter fills during sustained fire versus ability downtime, and you'll know within one mission whether your weapon's RPM is high enough to justify the slot.",
     "metaBuilds": [
       {
         "title": "AgentHuntzman's Leaderboard Vanguard Support",
