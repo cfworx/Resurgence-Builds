@@ -28,7 +28,7 @@ The Division Resurgence is now available in Early Access on PC via **Ubisoft Con
 - **Download client:** Ubisoft Connect (not Steam at this stage)
 - **File size:** approximately 17 GB
 - **Frame rate:** locked at 60 FPS in Early Access, but without the visual fidelity caps of the mobile version: Very High graphics presets are supported
-- **Input:** full mouse-and-keyboard support and native controller support; the on-screen UI can be toggled between "Keyboard/Mouse Exclusive UI" and "Controller UI" in `Generic Settings → External Device UI`
+- **Input:** full mouse-and-keyboard and native controller support; switch the on-screen layout between "Keyboard/Mouse Exclusive UI" and "Controller UI" in Generic Settings, under External Device UI
 - **PvP matchmaking** is cross-platform: the Resurgence team has acknowledged the fairness question but has not announced platform-segregated PvP
 - **Account linking:** Players signed in as a mobile guest should link their Ubisoft Connect account before playing on PC to preserve progress
 
