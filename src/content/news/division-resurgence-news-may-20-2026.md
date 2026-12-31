@@ -12,9 +12,9 @@ shareText: "Share this so your squad knows what changed, what's still on the lis
 
 faqs:
   - question: "What happened in Division Resurgence this week?"
-    answer: "The big stories: Patch 1.2.1 dropped with bug fixes and a 500,000 Basic Credit plus 750 Phoenix Credit apology for every player, the community discovered the color bar damage type system, and Ubisoft said it is looking into the Strawberry Milkshake's underwhelming perks. Also, the DZ is still a warzone and Bulwark mains are still the most hated players in Conflict. Business as usual in post-apocalyptic Manhattan."
+    answer: "Patch 1.2.1 landed with bug fixes and a thank-you payout of 500,000 Basic Credits and 750 Phoenix Credits for every player. Players also discovered how the color bar damage type system works, and Ubisoft said it's looking into the Strawberry Milkshake's underwhelming perks. The DZ is still a warzone, and Bulwark mains are still the most hated players in Conflict."
   - question: "Is Patch 1.2.1 a big update?"
-    answer: "It's a bug fix patch, not a content patch. Think of it as Ubisoft sweeping the floor after the Phase 2 party: vendor fixes, the vanishing-inventory fix, Classified Ops Pass purchase fixes and a Lone Wolf reset fix, plus 500,000 Basic Credits and 750 Phoenix Credits for every player. Zero balance changes: no weapon tuning, no new Strawberry Milkshake numbers, no new missions, gear sets or exotics. Important, not exciting."
+    answer: "No, it's a cleanup patch after Phase 2 rather than a content drop. It fixes vendors, disappearing inventory, Classified Ops Pass purchases and the Lone Wolf reset, and mails every player 500,000 Basic Credits and 750 Phoenix Credits. There are zero balance changes, no new Strawberry Milkshake numbers, and no new missions, gear sets or exotics."
   - question: "When is Phase 3 coming to Division Resurgence?"
     answer: "It already came and went. Season 1 Phase 3 'A New Fire' launched June 24, 2026 with the Scorpio exotic shotgun (on the premium pass track; the free track had its Tactical Augmentation Module), the Freemen apparel set and the Boombox skin. No new PvP mode, whatever we guessed back in May. Ubisoft later extended Season 2 Phase 2 on October 21 until a 'much bigger update later this year', which landed on December 1, 2026 as the Winter Blossom update."
 ---
@@ -38,7 +38,7 @@ Ubisoft is mailing this to every account automatically. Check your in-game mail:
 - **500,000 Basic Credits**
 - **750 Phoenix Credits**
 
-No claim button. No special offer. No "limited time" timer counting down to make you feel worse about your life choices. Just money in your mailbox because Phase 2's launch week was rough and Ubisoft owned it. This is the largest blanket payout we've seen from them so far.
+You don't have to hit a claim button or race some "limited time" timer ticking down to make you feel worse about your life choices. The credits just sit in your mailbox.
 
 ### Vendor Fixes
 
@@ -48,13 +48,13 @@ The vendor had several issues. Here's what's now fixed:
 - Fixed players being able to sell locked or favored items. (Your god roll thanks you.)
 - Fixed the Dark Zone vendor missing item-name text. (How do you sell a gun with no name? You don't. That's the bug.)
 
-### Strawberry Milkshake: Fixes and the Big Admission
+### Strawberry Milkshake: What Ubisoft Said and Fixed
 
-This is the section you've been waiting for. Directly from the patch notes, verbatim:
+Straight from the patch notes:
 
 > *"We are aware that many players report underwhelming perks for the weapon and are looking into how this may be addressed."*
 
-Translation: **Ubisoft has heard you and is looking at it.** That is not a buff, a timeline or a number, and nothing in 1.2.1 changes the gun's stats. But putting it on record mid-phase, instead of waiting for Phase 3 to quietly ship a new exotic, is a good sign, and we're choosing to read it that way.
+**Ubisoft heard the complaints and is looking at the gun**, though 1.2.1 doesn't touch its stats or promise a buff or a date. Putting it on record mid-phase is a good sign, at least.
 
 Other Strawberry Milkshake fixes in 1.2.1:
 
@@ -67,7 +67,7 @@ The reset schedule was broken and is now fixed. It should refresh every 3 weeks 
 
 ### Classified Ops Pass
 
-Two ugly bugs got fixed:
+Two bugs got fixed:
 
 - Fixed players who purchased the pass **not receiving their purchase**. If you paid real money and got nothing, you have our condolences and now also your pass.
 - Fixed pass levels **costing more than the listed in-game price**. If you were hit by either of these, Ubisoft says to contact support via the in-game support button. Document your transaction ID.
@@ -87,11 +87,10 @@ Not glamorous, but real:
 - Untranslated text after purchasing deals in non-English languages fixed.
 - "Text not found" placeholder for the Exclusive SHD Key reward fixed.
 
-If you've been playing in a non-English language, Phase 2 has been an *adventure* in mystery text. 1.2.1 cleans a lot of that up.
 
-### Still Under Investigation (Known Issues, Still Not Fixed)
+### Still Under Investigation
 
-Ubisoft explicitly lists these as ongoing: they are aware, and they are not fixed yet.
+Ubisoft kept these on its open list in 1.2.1:
 
 - Gamepad support issues on iOS
 - "Outpost Annihilation" side mission not progressing (players say since launch)
@@ -136,7 +135,7 @@ These are not in 1.2.1; these came in Phase 2 itself and are still in effect:
 
 - **Dark Zone Credits on skill mod dismantle buffed:** Blue/Purple/Yellow went from 10/50/450 → **15/75/750**. A long-requested QoL change that the community actually liked. A genuine win.
 - **Tactical Augmentation Modules** (weapon, gear, exotic) now give **Encrypted Data instead of Clan Credits** on dismantle. Better long-term economy.
-- **Warlord added to the Dark Zone Vendor**: finally a reliable path to one of the strongest exotics in the game.
+- **Warlord** added to the Dark Zone Vendor, giving you a second shot at the Phase 1 pass exotic if you have the credits.
 - **Strawberry Milkshake Tactical Augmentation Module** added to the Dark Zone Vendor.
 - **+1 Exotic Weapon Enhancement Kit** added to Dark Zone Vendor stock.
 - **Weekly Random Tactical Augmentation Module Crate** added to the Dark Zone Vendor.
@@ -147,8 +146,6 @@ These are not in 1.2.1; these came in Phase 2 itself and are still in effect:
 ---
 
 ## Strawberry Milkshake: Weapon Watch
-
-The Phase 2 free exotic LMG is the dominant conversation in the community right now, and for good reason. Let's break down what's actually confirmed vs. what's Reddit math.
 
 ### What's Confirmed (Official Sources)
 
@@ -181,7 +178,7 @@ The Phase 2 free exotic LMG is the dominant conversation in the community right 
 
 - **60 FPS on supported hardware.** The visual upgrade is real, and the community on Snapdragon 8 Elite devices is noticeably happier.
 - **Dark Zone Credit buffs** on skill mod dismantling. Small change, loud reception: this is exactly the kind of QoL fix that keeps grinders grinding.
-- **Warlord in the DZ vendor.** A real, predictable acquisition path for a top-tier exotic. The community waited for this. It's here.
+- **Warlord in the DZ vendor.** Skip the pass and the RNG and buy it with Dark Zone Credits.
 
 ---
 
@@ -194,7 +191,6 @@ Source: [The Division Resurgence Roadmap: PC Launch, Story Expansion, and More](
 - **New Phase every 6 weeks** within a season.
 - **New Season every 4 months.**
 
-Simple enough. Now let's talk about what's actually coming.
 
 ### Phase 3: June 2026
 
@@ -245,11 +241,11 @@ Keep these bookmarked. If something drops, it drops here first:
 
 Patch 1.2.1 is Ubisoft's "we hear you" patch. Every player gets 500K Basic Credits and 750 Phoenix Credits, and the notes finish by listing the five known issues Ubisoft is still working on.
 
-The Strawberry Milkshake acknowledgment is the most important signal in this patch. Ubisoft is willing to revisit a flagship Pass exotic **mid-phase** rather than waiting until Phase 3 quietly makes it irrelevant. That's a good precedent.
+Ubisoft acknowledged the Strawberry Milkshake's perks in the notes, though no straight buff had followed by December 2026.
 
 Phase 3 in June is the next real milestone. If you've been on the fence about grinding the current Pass, 1.2.1 should make the vendor flow functional again. The Encrypted Data conversion on Tactical Aug dismantles is a quiet but meaningful long-term economy upgrade that rewards consistent grinders.
 
-Full Phase 3 preview drops in June. Until then: keep your inventory screenshotted, keep your recalibrations planned, and give Outpost Annihilation a rest until it's fixed.
+Until Phase 3 lands, screenshot your inventory, plan your recalibrations and leave Outpost Annihilation alone.
 
 ---
 

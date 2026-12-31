@@ -56,7 +56,7 @@ Afflicted Gamer already had the gun when he recorded (he thanks Ubisoft for prov
 
 A level 1 copy in AimersX Remanzo's December 5 video reads Power Score 1601, 242 Piercing Damage, 700 RPM and a 70-round magazine with every mod slot empty, and different attribute bonuses (Weapon Damage +9.26%, Damage to Elites +6.56%), so those two are rolled.
 
-The same video shows what two of the pass mods do. The **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%"; when he fitted the Optics, his Weapon Critical Hit Chance went up by exactly 7.2%.
+That same video shows two of the pass mods in action. The **Deadlock Grip** (Underbarrel) reads "Increases Weapon Handling by 12.0%", and **Modified Optics** reads "Increases Critical Hit Chance by 7.2%"; slotting the Optics raised Weapon Critical Hit Chance by the full 7.2%.
 
 Afflicted Gamer's mission video on December 1 scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
@@ -147,7 +147,7 @@ On PC in US dollars, the Ubisoft Connect store listed the four smallest packs at
 
 ## Afflicted Gamer's take
 
-He likes Deadlock's look and the Encrypted Data on the track. His verdict on the rest: the pass feels much the same as before, with a lot of Basic Credits, which he finds easy to earn in the open world. He'd rather see more Tactical Augmentation Modules, Dark Zone Credits, keys or Encrypted Data in those slots. He also points out that the premium track is now bought with Premium Credits instead of at a direct real-money price.
+Afflicted Gamer likes Deadlock's look and the Encrypted Data on the track, but thinks the rest of the pass feels much the same as before. Basic Credits are easy enough to farm in the open world, per the review, so Afflicted Gamer would rather see Tactical Augmentation Modules, Dark Zone Credits, keys or Encrypted Data in those slots. The video also notes that the premium track now costs Premium Credits instead of a direct real-money price.
 
 Our two cents: the free track is generous where it counts. A whole exotic, every part and two Tactical Augmentation Modules for zero Premium Credits is a good deal by any pass standard, even if 75,000 Basic Credits won't change your life.
 

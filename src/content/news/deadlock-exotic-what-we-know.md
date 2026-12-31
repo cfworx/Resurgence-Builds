@@ -104,7 +104,7 @@ That update is Winter Blossom, and on November 30 Ubisoft confirmed Deadlock com
 - **Where it unlocks:** level 25 of Run & Gun's free track, level 5 of its premium track. The free track also gives its Magazine (27), Muzzle (32), Barrel (37), Grip (42) and Tactical Augmentation Modules (40 and 50).
 - **Its talent:** Incessant Chatter, +4% Rate of Fire per enemy within 20 meters on reload, up to 5 stacks, until the magazine is empty. Kills refill 10% of the current magazine.
 - **Its first Tactical Augmentation stage:** "Increases Magazine Size by 45% and Horizontal Stability by 40%" (Deadlock - Tactical Level 1 in the Armory, one module). More in our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/).
-- **Its mods' effects** (level 1 cards in AimersX Remanzo's video): the **Deadlock Grip** (Underbarrel) "Increases Weapon Handling by 12.0%", and **Modified Optics** "Increases Critical Hit Chance by 7.2%". Fitting the Optics raised his Weapon Critical Hit Chance by exactly +7.2%. Each mod also carries two small attribute bonuses (+1.98% and +0.99% on his).
+- **Its mods** (from level 1 cards in AimersX Remanzo's video): the **Deadlock Grip** (Underbarrel) reads "Increases Weapon Handling by 12.0%", and **Modified Optics** reads "Increases Critical Hit Chance by 7.2%". Slotting the Optics bumped Weapon Critical Hit Chance by the full +7.2%, and each mod carries two small attribute bonuses (+1.98% and +0.99% on the cards shown).
 
 Deadlock now has its own page in our database, with both talent lists: [Deadlock, exotic SMG](/database/exotic-weapons/deadlock/).
 
