@@ -31,7 +31,7 @@
     "metaBuilds": []
   },
   "bugle-call": {
-    "usageNotes": "Bugle Call is the opening horn for Tactical Link squads: dropping the link grants +14.40% Rate of Fire, Damage Reduction, and Movement Speed for 15 seconds: offense, defense, and mobility in one proc. Vanguard support players time it as an engage button: link up, call the push, and the whole window your squad is fighting with the buff you're personally faster, tougher, and shooting quicker. The 2-piece Damage Reduction roll makes it one of the rare Vanguard sets that helps you survive being the obvious priority target. Fifteen seconds is longer than most engagements, so the real skill is not stacking casts. It's saving the next Tactical Link for the next fight instead of doubling up on a fight you're already winning.",
+    "usageNotes": "Pop Tactical Link with Bugle Call on, and you get +14.40% Rate of Fire, Damage Reduction, and Movement Speed for 15 seconds. That's the base tier, and gold pieces push the numbers higher. It works best as an opener: hit the link right as you push so all three bonuses kick in while enemies turn on you. AgentHuntzman slotted it on his April support Vanguard 'simply because damage reduction,' and the 2-piece adds another 2 to 4% on top, which helps when you're the target everyone wants dead first. The buff also runs out before the link does. GGReborn's Tactical Link lasted about 20 seconds on a 45-second cooldown in November, so hold the next cast for the next fight instead of wasting it on a clean-up.",
     "metaBuilds": [
       {
         "title": "AgentHuntzman's Leaderboard Vanguard Support",
@@ -48,7 +48,7 @@
     ]
   },
   "commando": {
-    "usageNotes": "Commando converts Tactical Link uptime into a crit engine: while you have the Tactical Link effect on you, every kill you take part in raises your weapon's Critical Hit Chance by 10.20% for 10 seconds. The 'participate' wording is the key: assists count, so in group fights the buff comes from your teammates' kill feed as much as your own. On a Vanguard damage build the loop is self-reinforcing: link buffs the squad, the squad kills faster, and the buff stays up. It competes with Bugle Call for the Tactical Link slot, since a skill holds one three-piece set, and support builds like AgentHuntzman's take Bugle Call for the team buffs instead. The tooltip doesn't say whether the bonus stacks, only that each kill you take part in triggers it, so in wave content it effectively never falls off. It's in dead periods between waves where you decide whether to re-link or hold.",
+    "usageNotes": "Commando turns Tactical Link into extra crit chance. While the link is active, every kill you participate in adds 10.20% Weapon Critical Hit Chance for 10 seconds. Because the card says 'participate,' assists count too, so in a squad your teammates' kills feed the buff alongside your own. On a Vanguard gun build that feeds straight into itself, since Tactical Link already brings crit chance (20% on GGReborn's card) and each kill pushes it higher for the next target. You can only fit one three-piece set on a skill, so it shares the slot with Bugle Call. In September, TikTokAndy suggested starting on Commando and swapping to Bugle Call once your crit chance is high enough. The card never says whether the bonus stacks, only that each kill or assist triggers it. Get one every 10 seconds to keep it rolling, then hold or re-link between waves.",
     "metaBuilds": [
       {
         "title": "Any-Weapon Commando Beginner Vanguard (TikTokAndy)",
