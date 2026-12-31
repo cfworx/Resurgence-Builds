@@ -5,34 +5,34 @@ publishDate: 2026-09-02
 lastUpdated: 2026-10-29T12:00:00Z
 reviewed: 2026-12-30
 tags: ["tactical-augmentation", "endgame", "armory", "exotic-weapons", "Season 2"]
-description: "What each Tactical Augmentation Module stage adds in Division Resurgence, what it costs, how to move modules and where to get them."
+description: "Tactical Augmentation Modules in Division Resurgence: stage costs, weapon and gear bonuses, moving modules and where to get them."
 featuredImage: "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-1200.webp"
 imageAlt: "An agent at a large Manhattan map in The Division Resurgence's Base of Operations, with the title Tactical Augmentation Modules"
 author: "RapidF5"
 shareTitle: "11 modules for +80% Damage"
-shareText: "A regular gun takes 11 Tactical Augmentation Modules to reach +80% Damage, and Extract gives them back. The stages by gun and by gear slot."
+shareText: "A regular gun takes 11 Tactical Augmentation Modules for +80% Damage, and Extract gives them back. Stage costs for guns and gear."
 faqs:
   - question: "What are Tactical Augmentation Modules in Division Resurgence?"
-    answer: "Items you slot in the Armory to upgrade one gun or gear model, stage by stage. The upgrade also counts for the copies you find later. A gun starts with a bonus that depends on the model and ends at +80% Damage. A gear piece starts with Health, Armor or Damage Reduction for your whole character, and its last stage doubles the piece's own Health."
+    answer: "Armory upgrades that level up a gun or gear model one stage at a time, carrying over to every future copy you loot. Guns open with a perk unique to that model and finish at +80% Damage, while gear opens with a full-agent stat and doubles the piece's Health at the top stage."
   - question: "How many modules does a weapon need?"
-    answer: "A regular gun takes 11: 1, 1, 2, 3 and 4 for its five stages. Four modules already give +40% Damage. An exotic has a sixth stage. On the Scorpio it raises the talent to level 2 and costs 6 more, 17 in total."
+    answer: "A regular gun takes 11 across five stages: 1, 1, 2, 3 and 4. You hit +40% Damage in four modules, while the last two stages eat seven. Exotics add a sixth stage for talent level 2 (6 more modules on the Scorpio, 17 total)."
   - question: "Can you remove a module and use it on another gun?"
-    answer: "Yes. Extract in the Armory gives back the modules you spent, and they fit other guns of the same class. RogueMadras took 11 Assault Rifle modules out of an Enhanced ACR-E and put them into a Lightweight M4."
+    answer: "Yes. Hit Extract in the Armory to pull back every module you spent and slot them into another gun of the same class. RogueMadras took 11 Assault Rifle modules out of a maxed Enhanced ACR-E and moved them to his Lightweight M4."
   - question: "Where do you get Tactical Augmentation Modules?"
-    answer: "From the Clan Vendor, the Encrypted Store (900 Encrypted Data for a weapon module, 1,200 for gear or an exotic of your choice), the Dark Zone Vendor's weekly crate, the Main Mission Playlist's daily caches and Classified Ops Passes. Exotic Sealed Caches hold a module for each of the seven exotics, at 1.43% apiece."
+    answer: "The Clan Vendor, Encrypted Store (900 Encrypted Data for weapons, 1,200 for gear or your choice of exotic), Dark Zone Vendor's weekly crate, Main Mission Playlist daily caches and Classified Ops Passes. Exotic Sealed Caches also drop all seven exotic modules at 1.43% each."
   - question: "Are tactical augmentation manuals the same as modules?"
-    answer: "Yes. TikTokAndy uses both words for the same items. The manuals in Ubisoft's drop table are Recalibration Manuals, which pay for rerolls."
+    answer: "Yes. TikTokAndy uses both names for the same items. The manuals in Ubisoft's drop table are Recalibration Manuals, which are only for rerolls."
   - question: "Are Tactical Augmentation Modules pay to win?"
-    answer: "Ubisoft's Help Center says players can't directly buy weapons, gear, abilities or upgrades that give an advantage over players who don't pay. Modules come from clan credits, Dark Zone Credits, Encrypted Data and play. The premium track of a Classified Ops Pass does carry extra ones: on Run & Gun, two of its four Deadlock modules are free and two are premium."
+    answer: "Ubisoft's Help Center says players can't buy weapons, gear, abilities or upgrades that give an edge over free players, and modules come from clan credits, Dark Zone Credits, Encrypted Data and play. Premium Classified Ops Passes do include extra modules: Run & Gun puts two Deadlock modules on the free track and two on premium."
 ---
 
-**A Tactical Augmentation Module (TAM) upgrades one gun or gear model in Division Resurgence's Armory, stage by stage.** A regular gun takes 11 modules to reach +80% Damage. An exotic has a sixth stage for its talent. On gear, the last stage doubles the piece's own Health.
+A **Tactical Augmentation Module (TAM)** upgrades a gun or gear model stage by stage in Division Resurgence's Armory. Regular guns take 11 modules to hit +80% Damage, exotics add a sixth stage for their talent, and maxed gear doubles the piece's own Health.
 
-The upgrade belongs to the model, so the next copy you loot has it too. Ubisoft's [June 2023 preview](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) says an upgrade "will apply to all of the, say, M700 marksman rifles you find or loot." When you change guns, **Extract** gives your modules back.
+Upgrades stick to the model, not one drop, so every future copy you loot gets them. Ubisoft's [June 2023 preview](https://news.ubisoft.com/en-us/article/6Jn7afkUJmUJR14VMbv5VK/the-division-resurgence-amps-up-specializations-launch-slated-for-fall-2023) put it plainly: an upgrade "will apply to all of the, say, M700 marksman rifles you find or loot." Switch guns later and **Extract** refunds your modules.
 
 ## What do weapon modules add?
 
-Stage 1 is a bonus that depends on the gun. Stages 2 to 5 raise its damage by 20% each, up to +80%. Exotics have a sixth stage: on the Scorpio it takes Septicemia, the exotic's talent, to level 2.
+Stage 1 is a perk unique to each gun, stages 2 to 5 add +20% Damage apiece up to +80%, and exotics get a sixth stage that bumps their talent to level 2 (Septicemia on the Scorpio).
 
 | Stage | Bonus | Modules | In total |
 |---|---|---|---|
@@ -45,13 +45,13 @@ Stage 1 is a bonus that depends on the gun. Stages 2 to 5 raise its damage by 20
 
 ![Tactical Augmentation tab of a Lightweight M4 in Division Resurgence with five lit stages, +80% Damage and a Power Score of 29,018](/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages.webp "RogueMadras's Lightweight M4 at stage 5: +80% Damage. The last stage added 171 Power Score.")
 
-The costs of stages 1 to 5 come from [RogueMadras's Lightweight M4](https://youtu.be/KgHchn_ZA-c?t=430). The stages that creators opened on an MP7, an MPX, a P90, Deadlock and the Scorpio cost the same. Stage 6 is from [Milton Marcelo's Scorpio](https://youtu.be/B00zHeQ00sU?t=680).
+Stage 1 to 5 costs come from [RogueMadras's Lightweight M4](https://youtu.be/KgHchn_ZA-c?t=430), and the stages creators opened on an MP7, MPX, P90, Deadlock and Scorpio all matched. Stage 6 is from [Milton Marcelo's Scorpio](https://youtu.be/B00zHeQ00sU?t=680).
 
-**The percentages are totals.** The Scorpio's damage read 5.86k without a damage stage, 7.03k at +20% and 10.55k at +80%. On both guns each damage stage also added 171 to 175 [Power Score](/guides/division-resurgence-power-score-guide/).
+Those percentages are totals, not stacked gains. His Scorpio read 5.86k before any damage stage, 7.03k at +20% and 10.55k at +80%. Each damage stage also added 171 to 175 [Power Score](/guides/division-resurgence-power-score-guide/) on both guns.
 
 ### Which bonus does your gun start with?
 
-Each model has its own stage 1: critical hits on the Double Barrel Shotgun, Skill Intensity on the MP7, Reload Speed on the P90. It costs one module.
+Stage 1 costs one module and changes by model: critical hits on the Double Barrel Shotgun, Skill Intensity on the MP7, Reload Speed on the P90.
 
 | Gun | Stage 1 bonus |
 |---|---|
@@ -66,25 +66,23 @@ Each model has its own stage 1: critical hits on the Double Barrel Shotgun, Skil
 | [P90](/database/weapons/p90/) | +30% Reload Speed, +20% Accuracy ([Smakt](https://www.youtube.com/watch?v=Y7STYxiUCTc&t=4291s)) |
 | [Scorpio](/database/exotic-weapons/scorpio/) | +30% Reload Speed, +20% Accuracy ([Milton Marcelo](https://youtu.be/B00zHeQ00sU?t=680)) |
 
-On a skill build, stage 1 can decide between two guns: the Modified USC adds 20% Skill Critical Damage, the Lightweight M4 and the MP7 add 10% Skill Intensity.
+On a skill build, stage 1 alone can settle your primary: the Modified USC adds 20% Skill Critical Damage, while the Lightweight M4 and MP7 add 10% Skill Intensity.
 
 ## Can you move modules to another gun?
 
-Yes. **Extract**, the button above Activate, gives back the modules you spent on a gun. RogueMadras took a finished Enhanced ACR-E apart, got 11 Assault Rifle modules back and put them into a Lightweight M4.
+Yes. Hit **Extract** right above Activate to pull back every module you spent. RogueMadras stripped 11 Assault Rifle modules from a maxed Enhanced ACR-E and slotted them into his Lightweight M4.
 
 ![Stage 1 of the Modified USC in Division Resurgence: +20% Weapon Critical Hit Damage, a cost of 1 module and the Extract button above Activate](/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc.webp "GGReborn holds four SMG modules here, and stage 1 costs one. Extract sits above Activate.")
 
-- **Weapon modules** fit guns of the same class. The ACR-E and the M4 are both Assault Rifles.
-- **Gear modules** fit pieces in the same slot. The knee pads module "can be used on any Gear piece of Knee Pads type" ([GGReborn](https://www.youtube.com/watch?v=i85WYzmiTuw&t=513s)).
-- **Exotic modules** fit their own exotic.
+Refunded modules stay in their lane. Weapon modules fit guns of the same class (the ACR-E and M4 are both Assault Rifles), exotic modules only fit their own exotic, and gear modules fit any piece in the same slot: [GGReborn's card](https://www.youtube.com/watch?v=i85WYzmiTuw&t=513s) notes a knee pads module "can be used on any Gear piece of Knee Pads type." You can spot Extract on [GGReborn's Modified USC](https://youtu.be/i8x3wPCgGXY?t=380).
 
-**Extract before a Power Tier upgrade.** The game warns that the upgrade "will remove all the Tactical Augmentation Modules currently slotted in this Weapon" ([GGReborn](https://www.youtube.com/watch?v=X7YMhbiyTZs&t=385s)). What an upgrade needs is in the [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
+Extract before a Power Tier upgrade, because the game warns that enhancing "will remove all the Tactical Augmentation Modules currently slotted in this Weapon" ([GGReborn](https://www.youtube.com/watch?v=X7YMhbiyTZs&t=385s)). Upgrade costs are in the [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
 
-**Move gear modules each time you swap a piece.** It's free, says TikTokAndy, who forgot to on the [Aegis team healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/). With the modules back in, Armor went from 6,725 to 8,760 and Power Score from 22.57k to 23.00k.
+Move gear modules whenever you swap a piece, too. It's free, says TikTokAndy, who forgot on his [Aegis team healer](/builds/aegis-team-healer-tech-operator-build-tiktokandy/). Once he slotted them back in, Armor jumped from 6,725 to 8,760 and Power Score climbed from 22.57k to 23.00k.
 
 ## What do gear modules add?
 
-**Stage 1 counts for your whole character, the later stages for the piece itself.** The last stage doubles the piece's Health. On body armor, gloves and knee pads it doubles the Armor too.
+Stage 1 buffs your whole agent, while later stages boost the piece itself until the final stage doubles its Health (and Armor on body armor, gloves and knee pads).
 
 | Slot | Stage 1 | Later stages | +100% at level 50, T2 |
 |---|---|---|---|
@@ -95,38 +93,36 @@ Yes. **Extract**, the button above Activate, gives back the modules you spent on
 | Holster | +10% Total Health | +50%, +100% Health | 5.3k to 6.2k Health |
 | Knee pads | 5% Damage Reduction | +50%, +100% Health and Armor | 3.7k to 4.2k Health, 650 to 730 Armor |
 
-The stages are from the Armory screens of [TikTokAndy](https://www.youtube.com/watch?v=4GoB017732U&t=3434s) and [GGReborn](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=258s). The Health and Armor values are from item cards of TikTokAndy, GGReborn, PYM GameCat, RogueMadras, SannoNYC and Milton Marcelo.
+Stage tracks come from Armory screens by [TikTokAndy](https://www.youtube.com/watch?v=4GoB017732U&t=3434s) and [GGReborn](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=258s). Health and Armor ranges come from level 50 T2 cards of TikTokAndy, GGReborn, PYM GameCat, RogueMadras, SannoNYC and Milton Marcelo.
 
-Gear percentages are totals as well. GGReborn's Fire Cycle AMP24 had [6.68k Health at stage 1](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=220s) and [11.36k at stage 3](https://www.youtube.com/watch?v=FCOU0EokDXA&t=95s), which is +70%. An item card shows the stage as TAM (3/4): stage 3 of 4.
+Gear percentages are totals too. GGReborn's Fire Cycle AMP24 sat at [6.68k Health at stage 1](https://www.youtube.com/watch?v=Q92ubR8ab_w&t=220s) and [11.36k at stage 3](https://www.youtube.com/watch?v=FCOU0EokDXA&t=95s), right on +70%. Item cards show your stage as TAM (3/4).
 
-One module in each of the six slots gives +10% Total Health twice, +11.67% Armor twice and 5% Damage Reduction twice. Each equals a [perfect roll](/database/bonus-attributes/#max-rolls) of that bonus on a gear piece.
-
-The two Damage Reduction stages multiply: [SannoNYC's Attributes tab](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=58s) reads 9.75% with no Damage Reduction roll on the gear or guns. The game ignores anything above 80% ([tooltip](https://www.youtube.com/watch?v=4GoB017732U&t=3412s)).
+One module in every slot gives you +10% Total Health twice, +11.67% Armor twice and 5% Damage Reduction twice, each matching a [perfect roll](/database/bonus-attributes/#max-rolls) on gear. Those two Damage Reduction stages multiply: [SannoNYC's Attributes tab](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=58s) reads 9.75% with no Damage Reduction roll on gear or guns, and anything past 80% is ignored ([tooltip](https://www.youtube.com/watch?v=4GoB017732U&t=3412s)).
 
 ## Where do you get modules?
 
-The Clan Vendor, the Encrypted Store and the Dark Zone Vendor sell them. The Main Mission Playlist, Exotic Sealed Caches, Classified Ops Passes and the Lone Wolf Challenge pay them as rewards.
+Buy them from the Clan Vendor, Encrypted Store and Dark Zone Vendor, or earn them from the Main Mission Playlist, Exotic Sealed Caches, Classified Ops Passes and the Lone Wolf Challenge.
 
 | Source | Modules | Price or odds |
 |---|---|---|
 | [Clan Vendor](/guides/division-resurgence-clan-guide/) | Weapon, gear | Clan credits. In May, Died Again Gaming put one weapon module at about 150,000, or three weeks |
 | [Encrypted Store](/guides/division-resurgence-encrypted-data-guide/) | Weapon, gear, or the exotic you pick | 900 Encrypted Data for weapon, 1,200 for gear or exotic |
-| [Dark Zone Vendor](/guides/division-resurgence-dark-zone-guide/) | A random one in the weekly crate, single exotic modules, an exotic module cache | Dark Zone Credits |
-| [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) | Weapon, gear or exotic | Possible item in the daily cache, two caches a day |
-| [Exotic Sealed Cache](/guides/exotic-sealed-caches/) | One of seven exotic modules | 10.00% a cache, guaranteed within 10. 1.43% for each exotic |
-| [Classified Ops Pass](/guides/division-resurgence-classified-ops-pass-guide/) | The pass's exotic | Pass levels, free or premium |
+| [Dark Zone Vendor](/guides/division-resurgence-dark-zone-guide/) | Weekly random crate, single exotic modules, exotic module cache | Dark Zone Credits |
+| [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) | Weapon, gear or exotic | Possible drop in the two daily caches |
+| [Exotic Sealed Cache](/guides/exotic-sealed-caches/) | One of seven exotic modules | 10.00% a cache, guaranteed within 10 (1.43% per exotic) |
+| [Classified Ops Pass](/guides/division-resurgence-classified-ops-pass-guide/) | The pass's exotic | Free or premium pass levels |
 | [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) | Weapon | One-time star reward |
 | Ringleaders, a Dark Zone mission | Shotgun | Mission reward |
 
-On a gear module, the game's **Find** button names the Dark Zone Vendor, the Clan Vendor, Sealed Cache and the Encrypted Store ([GGReborn](https://www.youtube.com/watch?v=i85WYzmiTuw&t=517s)).
+On a gear module, the **Find** button lists Dark Zone Vendor, Clan Vendor, Sealed Cache and Encrypted Store ([GGReborn](https://www.youtube.com/watch?v=i85WYzmiTuw&t=517s)).
 
-**Spend clan credits first.** Eleven weapon modules from the Encrypted Store cost 9,900 Encrypted Data, and the two daily Playlist chests pay 50 a day. GGReborn counts "not focusing on clan credits" among the common gear mistakes and calls modules "very very important for your build."
+Spend clan credits first. Eleven weapon modules from the Encrypted Store run 9,900 Encrypted Data, while the two daily Playlist chests pay 50 a day. GGReborn puts "not focusing on clan credits" among common gear mistakes and calls modules "very very important for your build."
 
-Modules you don't need dismantle into Encrypted Data. Events have paid modules too: the Diamondback's in [Season 2 Phase 2](/patch-notes/season-2-phase-2/), and an extra one for everyone who joined the August [Bighorn weekend](/news/bighorn-headshot-weekend-event/).
+Extra modules dismantle into Encrypted Data. Events have paid them out too: Diamondback's module in [Season 2 Phase 2](/patch-notes/season-2-phase-2/), plus a bonus module from the August [Bighorn weekend](/news/bighorn-headshot-weekend-event/).
 
 ### Which pass has which exotic module?
 
-Deadlock, Strawberry Milkshake, Warlord, Scorpio and The Bighorn have modules on their own passes. Run & Gun's four Deadlock modules pay for stage 3, +40% Damage. All six passes have been open without an end date since December 1, 2026.
+Deadlock, Strawberry Milkshake, Warlord, Scorpio and The Bighorn all carry modules on their passes, and all six passes stay open with no end date since December 1, 2026. Run & Gun alone gives four Deadlock modules, enough for stage 3 (+40% Damage).
 
 | Exotic module | Pass and levels |
 |---|---|
@@ -138,13 +134,13 @@ Deadlock, Strawberry Milkshake, Warlord, Scorpio and The Bighorn have modules on
 
 ## What should you augment first?
 
-Start with one module in each gear slot, then take your main gun to stage 3 and your body armor to its last stage.
+Slot one module in every gear piece first, take your main gun to stage 3, then finish your body armor.
 
-1. **One module in each gear slot.** Those six stages count for your whole character: 10% of 100,000 Health is 10,000, while a finished piece adds 3.6k to 7.4k of its own.
-2. **Your main gun to stage 3.** Four modules give its stage 1 bonus and +40% Damage. The next 40% cost seven. TikTokAndy on the [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) at +40%: "It melts, it really melts."
-3. **Body armor.** Its later stages raise Health and Armor together. TikTokAndy and Milton Marcelo have theirs at stage 4, GGReborn and PYM GameCat at stage 3.
-4. **Backpack, mask and holster.** They add the most Health: 5.3k to 7.4k each at the last stage. Gloves and knee pads add 3.7k to 4.9k and some Armor.
-5. **The gun's last two stages.** RogueMadras's [800k Tactical Pharma build](/builds/tactical-pharma-800k-dps-rank-1-global-build/) has 11 modules in the Lightweight M4.
+1. Unlock stage 1 on all six gear slots. Because those perks scale your whole agent, 10% of 100,000 Health adds 10,000 right away, compared to 3.6k to 7.4k from maxing one piece.
+2. Push your main gun to stage 3. Four modules give its stage 1 bonus and +40% Damage, while the next 40% takes seven. TikTokAndy on the [Misdirection Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) at +40%: "It melts, it really melts."
+3. Max body armor next, since its later stages boost Health and Armor together. TikTokAndy and Milton Marcelo run stage 4; GGReborn and PYM GameCat sit at stage 3.
+4. Level backpack, mask and holster after that for the biggest Health gains (5.3k to 7.4k each), then gloves and knee pads (3.7k to 4.9k plus some Armor).
+5. Save your gun's final two stages for last, like the 11-module Lightweight M4 on RogueMadras's [800k Tactical Pharma build](/builds/tactical-pharma-800k-dps-rank-1-global-build/).
 
 ## Related guides
 
