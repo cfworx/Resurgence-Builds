@@ -6,6 +6,8 @@ import SectionTag from '../../components/SectionTag.astro';
 import ArticleRail from '../../components/ArticleRail.astro';
 import { getCollection } from 'astro:content';
 import { CREATORS, OWN_PAGE_MIN, buildsOf, creditedName } from '../../data/creators';
+import { classTierRows, joinNames } from '../../data/class-tier-lists';
+import gearSets from '../../data/gear-set-effects.json';
 
 export async function getStaticPaths() {
   const allBuilds = await getCollection('builds');
@@ -15,83 +17,89 @@ export async function getStaticPaths() {
       id: 'vanguard',
       name: 'Vanguard',
       role: 'DPS / Team Utility',
-      description: 'A front-line attacker that bridges tanking and DPS. The Vanguard kit is built around Smart Cover and Scanning Pulse scouting tools, giving the team both positional advantage and intel. The Commando focus centers on close-range burst damage with weapons like the Warlord and Lady Death, while the Recon path provides high-impact team utility that the community consistently rates as one of the strongest endgame setups in Division Resurgence. Vanguard excels in both PvE and PvP, making it one of the most versatile specializations in the game. If you want a class that can flex between aggressive DPS and squad-wide support without swapping loadouts, the Vanguard delivers.',
+      description: 'Vanguard is built around your gun, though Commando and Recon use it in opposite ways. Commando stacks Firepower so you handle the kills yourself, while Recon stacks Engineering and leans on Smart Cover and Scanning Pulse to push the whole squad\'s damage up. Both share the Tactical Link signature ability, which helps you aim.',
       signature: {
         name: 'Tactical Link',
-        description: 'The Vanguard\'s iconic offensive team buff. Tactical Link provides a high-impact damage and tempo boost tied into the class\'s cover and scouting tools. When activated, your entire squad benefits from increased rate of fire and damage output for a limited window, which makes it the go-to signature for coordinated burst phases in Legendary missions and Dark Zone extractions.'
+        description: 'Tactical Link sends targeting data to your SHD lens in short bursts and gives you assisted aim while it\'s active. On GGReborn\'s Commando card (November 16, 2026), it also adds 20% Weapon Critical Hit Chance for 20.66 seconds on a 45.79-second cooldown, and his Tactical Loop combo with three gold mods gives hits a 10% chance to tack on 0.30 seconds, up to 22 times. AgentHuntzman\'s Recon swaps in Bugle Call instead, granting Rate of Fire, Damage Reduction and Movement Speed for 15 seconds starting at +14.40%.'
       },
-      perkOverview: 'Vanguard talents branch into Commando (Firepower-focused DPS with Warlord, Lady Death, and DBS builds) and Recon (Engineering-focused team utility using Smart Cover and Scanning Pulse). Community builds rate Recon as very strong in endgame group content. Season 2 Phase 1 deliberately nerfed the Double Barrel Shotgun Commando loop: the Commando talent Target Acquisition now gives 5% Signature Ability charge instead of 30% (cap 20% instead of 90%), and the Commando talent Concerted Strike triggers on shots instead of hits.',
-      signatureTalents: 'The Vanguard talent tree splits into two distinct paths. **Commando** is pure DPS: stack Firepower, run Fury Strike 4pc or Phalanx Attack 4pc, and let your weapon talents do the heavy lifting. Commando Vanguards are the top of the damage charts in most squad compositions. **Recon** flips the script entirely: you stack Engineering and run Smart Cover plus Scanning Pulse to buff the entire team\'s damage and survivability simultaneously. Recon doesn\'t show up on the DPS meter, but experienced squads will tell you the Recon player is the reason they cleared. Patch notes since: Season 1 Phase 3 fixed Recon passively dealing more damage than intended, and Season 2 Phase 1 gave Recon\'s Tactical Link better auto-aim.',
+      perkOverview: 'Commando builds around Firepower and crits; TikTokAndy\'s Lightweight M4 sits at 51% Weapon Critical Hit Chance on the sheet, climbing to about 70% with Scanning Pulse and 90% with Tactical Link on top. Recon leans on Engineering, Skill Duration and Skill Cooldown Recovery instead. Season 2 Phase 1 toned down the Double Barrel Shotgun loop by dropping Commando\'s Target Acquisition from 30% to 5% Signature Ability charge (cap down from 90% to 20%) and changing Concerted Strike to trigger on shots instead of hits.',
+      signatureTalents: '**Commando** is built to keep the gun running. Its Smart Cover grants Damage Reduction and a chance to refund fired bullets to anyone behind it, reading 40% and 15% on GGReborn\'s card.\n\n**Recon** hands the output to your squad. On AgentHuntzman\'s card, Recon Smart Cover gives allies behind it Weapon Damage equal to 24% of your Engineering, the Exposed talent makes pulsed enemies take 10% more damage, and the Pulse Feedback combo adds 8 Signature Ability Charge to the team for every enemy you scan. None of that shows up on your own DPS meter, so your sheet always looks worse than your clears.\n\nPatch notes since: Season 1 Phase 3 fixed Recon passively dealing more damage than intended, and Season 2 Phase 1 gave Recon\'s Tactical Link better auto-aim.',
       howToPlay: [
-        'Stack Firepower on Commando builds and Engineering on Recon. Mixing the two will leave you mediocre at both, so commit to one path.',
-        'In group content, deploy Smart Cover before engagements and use it as your anchor point. Your team benefits from the cover bonuses and you control the fight\'s positioning.',
-        'Tactical Link is a team resource. Don\'t blow it on trash mobs. Save it for boss phases, extraction timers, and DZ PvP fights where the burst window decides who walks away.',
-        'If you\'re running Commando with an LMG, the Strawberry Milkshake paired with Phalanx Attack is disgusting sustained DPS. Check the Milkshake Machine build for the exact setup.',
-        'Recon players: your Scanning Pulse uptime matters more than your personal damage. Keep that pulse cycling and your squad\'s effective DPS doubles.'
+        'Commit to Firepower on Commando or Engineering on Recon. Splitting your cores leaves you underpowered on both sides.',
+        'Drop Smart Cover where your squad plans to shoot before the fight starts, because allies only get the bonus while they\'re behind it.',
+        'If you\'re on Commando, pop Scanning Pulse before Tactical Link. Both push crit chance up on TikTokAndy\'s build, so save that burst for heavy waves instead of burning it on two stragglers.',
+        'On Recon, keep Scanning Pulse cycling whenever it\'s off cooldown. On AgentHuntzman\'s sheet it lasts 17.44 seconds against a 14.94-second cooldown, so you can hold permanent uptime.',
+        'If you want an LMG on Commando, pairing the Strawberry Milkshake with four pieces of Phalanx Attack gives you our Milkshake Machine setup, sitting at 118 rounds on paper.'
       ],
-      bestWeapons: 'Assault Rifles (Warlord, StG 44) for Commando, LMGs (Strawberry Milkshake) for sustained DPS, and SMGs (Lady Death) for aggressive PvP pushes. Recon can run any weapon since damage comes from team buffs.'
+      bestWeapons: 'Commando lives or dies by its gun, though TikTokAndy\'s beginner build works with whatever drops for you. Recon picks guns for their talents instead, which is why AgentHuntzman\'s Police M4 and P90 both carry Torrential Downpour for +22.50% Engineering over 12 seconds.',
+      whyPlay: 'Go Vanguard if you want your damage coming straight out of a gun. The game labels it the Weapons Expert with a 3 of 5 star difficulty rating, and you can flip between getting the kills yourself on Commando or turning your squad into a buzzsaw on Recon.',
+      verdict: 'TikTokAndy soloed Precious Cargo on Legendary with a Commando on October 6, 2026, and Recon boosts the Weapon Damage of every teammate shooting behind its Smart Cover.'
     },
     {
       id: 'field-medic',
       name: 'Field Medic',
       role: 'Healer / Support',
-      description: 'The backbone of any Legendary mission or Dark Zone squad. The Field Medic keeps the team alive through healing skills, support tools, and a powerful burst-heal ultimate. The Combat Medicine focus runs Healing Swarm, Healing Hive, and Support Station to keep the squad standing, with Toughness for survival and skill mods like Offensive Defense for off-tank damage. Tactical Pharma flips the script with Oxidizing Swarm, Oxidizing Hive, and Chemical Trap for corrosive area pressure. Field Medic is the class that makes Legendary content possible for most squads. In PvP, a good Field Medic turns a mediocre squad into an unkillable nightmare.',
+      description: 'Field Medic is the game\'s healer, at least until you flip to its second focus. Combat Medicine stacks Toughness and uses Healing Swarm, Healing Hive and Support Station to keep the team upright, while Tactical Pharma trades all of that for Oxidizing Swarm, Oxidizing Hive and Chemical Trap, stacking Engineering and skill crits to melt rooms instead.',
       signature: { name: 'Healing Swarm / Oxidizing Swarm', description: 'Each Field Medic focus has its own signature skill. Combat Medicine deploys Healing Swarm, while Tactical Pharma deploys Oxidizing Swarm.' },
       signatures: [
         {
           focus: 'Combat Medicine',
           name: 'Healing Swarm',
-          description: 'Deploys a swarm of nanobots that seeks out and heals nearby allies. Healing Swarm is the Combat Medicine signature skill, providing sustained group healing that scales with Toughness and Skill Intensity. The swarm prioritizes low-health allies, making it the cornerstone of group survival in Legendary content. Pairs with Healing Hive and Support Station for near-permanent healing uptime.'
+          description: 'Sends out a healing swarm for allies, with your skill mod combo deciding what else it does. Emergency Measures heals over 10 seconds and catches any teammate who hits 0 Health, starting at 16% of their Max Health, while Beneficial Association adds Skill Intensity for every ally it heals and Aggressive Drones sends the swarm after enemies instead.'
         },
         {
           focus: 'Tactical Pharma',
           name: 'Oxidizing Swarm',
-          description: 'Deploys a corrosive swarm of nanobots that seeks out enemies and applies stacking Oxidation damage. Oxidizing Swarm is the Tactical Pharma signature skill, dealing area-of-effect corrosive damage that scales with Skill Crit Chance and Skill Crit Damage. The swarm softens entire enemy packs for your DPS teammates to finish off. Pairs with Oxidizing Hive and Chemical Trap for maximum corrosive pressure.'
+          description: 'Sends a corrosive swarm straight into enemy packs. Both GGReborn and PYM GameCat run Enhanced Formula on it so hit targets deal less damage for 20 seconds, starting at -12%, and killing one within 20 meters gives you Health back. Harvest trims your skill cooldowns with each hit, while Augmented Range lets you throw it from farther back.'
         }
       ],
-      perkOverview: 'Community builds commonly prioritize Toughness for survival, followed by Skill Intensity, Skill Duration, and Skill CDR. Deep Focus Body Armor talent and Captain Cow gear set extend Support Station uptime significantly.',
-      signatureTalents: 'Field Medic has two focuses: **Combat Medicine** and **Tactical Pharma (Oxi Medic)**. Combat Medicine is the hybrid path: you stack Toughness to stay alive while you heal, and sets like Offensive Defense add damage on hits while your Healing Hive is up. It lets you contribute both healing and damage (Season 1 Phase 3 did fix Combat Medicine dealing more passive damage than intended, the "Medic Hypershot", so older damage numbers run a little high). **Tactical Pharma** goes all-in on Oxidizing Swarm area pressure, stacking Skill Crit Chance and Skill Crit Damage with Jackpot 4pc + Fire Cycle 2pc, the split both GGReborn\'s Season 2 build and RogueMadras\'s Tactical Pharma build use. The Oxi build is competitive in group play where the corrosive stacks soften up entire packs for your DPS teammates to finish off.',
+      perkOverview: 'Combat Medicine stacks Toughness because its healing scales with your Max Health, converting 0.46% of it into heals on AgentHuntzman\'s build (May 27, 2026). Healing Intensity boosts what you send to the squad while Received Healing boosts what lands on you. Tactical Pharma goes for Engineering, Skill Critical Chance and Skill Critical Damage instead, like the four pieces of Jackpot and two of Fire Cycle on GGReborn\'s and RogueMadras\'s setups.',
+      signatureTalents: '**Combat Medicine** builds a healer that doesn\'t fold under fire. Nadie\'s Muscular Nurse hit 7th in Asia in June 2026 with 334k Health, wearing four pieces of Healing Elites and two of Self-Propelled Shield. If you want longer skill uptime, the Deep Focus body armor talent adds 28% Skill Duration in exchange for 10% Skill Radius, and three pieces of Captain Cow add another 14.4%. Season 1 Phase 3 also fixed the "Medic Hypershot" passive damage bug, so damage numbers recorded before it sit high.\n\n**Tactical Pharma** is the damage side of the tree. GGReborn cleared three Legendary missions solo with it: Liberty and Justice for All in 12:02, Wall Street Woes in 14:11 and Precious Cargo in 18:49.',
       howToPlay: [
-        'Your Support Station placement wins or loses fights. Put it behind solid cover where the squad naturally clusters, never in the open where it gets destroyed.',
-        'Stack Toughness first, then Skill Intensity. Toughness keeps you alive while you heal.',
-        'Save your Healing Swarm signature for emergencies. Do not pop it when your squad is at 80% health. Wait until someone is about to go down and the heal value is worth the cooldown.',
-        'In Dark Zone PvP, your survival is the squad\'s survival. If you go down, the team dies 15 seconds later. Play conservative and stay behind your Bulwark.',
-        'Deep Focus Body Armor talent + Captain Cow gear set = near-permanent Support Station uptime. This combo is non-negotiable for Legendary difficulty.'
+        'Place your Support Station behind solid cover where the team is shooting. Auto Trauma Treatment automatically picks up anyone downed inside the circle, and Effective Triage boosts healing for teammates under 50% Health.',
+        'Save Healing Swarm for when someone is about to drop, because Emergency Measures catches a teammate at 0 Health and does nothing extra if the squad is sitting at 80%.',
+        'Stack Toughness first on Combat Medicine so you stay upright and pump bigger heals at the same time.',
+        'On Tactical Pharma, bring guns with two different damage types. In GGReborn\'s videos the skills inherited the damage type of the gun in hand, so swapping guns matches enemy armor weaknesses.',
+        'In the Dark Zone, TikTokAndy says Tactical Pharma melts other players faster than NPCs, except against a properly built Bulwark (October 15, 2026). If you run into a shield, back off.'
       ],
-      bestWeapons: 'ARs (for range) and LMGs (for suppression) are the most common picks. SMGs work on aggressive Combat Medicine builds that play close to the Bulwark.'
+      bestWeapons: 'Because the gun in your hand sets your skills\' damage type on Tactical Pharma, carry two guns of different types so you can swap to match armor colors. Combat Medicine picks weapons for squad utility, like Nadie\'s Muscular Nurse pairing an Enhanced AUG A3P with Precise Support for teammates and a Military M60 E4 for bosses.',
+      whyPlay: 'Field Medic is the call when you\'d rather keep a messy squad alive than fight over kill credit. The game calls it the Healing & Skills Expert, and whenever you get tired of babysitting teammates, Tactical Pharma lets you switch gears and solo Legendary missions like GGReborn did.',
+      verdict: 'Both GGReborn and PYM GameCat have soloed Legendary missions on its Tactical Pharma focus, while Combat Medicine covers team healing.'
     },
     {
       id: 'demolitionist',
       name: 'Demolitionist',
       role: 'AoE DPS / Explosive Specialist',
-      description: 'The Demolitionist excels at area denial and burst damage through grenades, artillery skills, and explosive chain reactions. The HE (High Explosive) Munitions focus stacks Engineering and Skill Crit for devastating AoE output, while Field Grenadier is the Firepower focus: the game describes it as dealing weapon damage, and more weapon damage to enemies its skills have hit. Demolitionist is the king of PvE add-clear: drop an Artillery Turret, toss an Explosive Seeker Mine, and watch the screen fill with damage numbers while you sit back at range. A well-built Demolitionist keeps pace with weapon-DPS classes: PVE Enjoyer\'s pre-Season 2 sheet read 333k DPS, level with Saiynergy\'s 334k Breacher from the same era.',
+      description: 'Demolitionist is all explosives, pairing an Explosive Seeker Mine and Artillery Turret with a grenade launcher signature. HE Munitions stacks Engineering and skill crits so your gadgets clear rooms for you, while Field Grenadier stacks Firepower and uses blasts to set targets up for your gun. Winter Blossom gave it a huge lift on December 1, 2026, jumping the Seeker Mine\'s level 40 hit from 2,281 to 6,845.',
       signature: {
         name: 'M32A1 Grenade Launcher',
-        description: 'A heavy explosive launcher that deals massive area-of-effect damage. The M32A1 fires multiple rounds in rapid succession, each dealing splash damage across a wide radius. Mods can dramatically increase per-shot damage at the cost of magazine capacity. The signature synergizes with Engineering stacking and explosive OS Protocols, and on the skill mod side the Ace combo (also listed as Fire Support) turns Skill Critical Hits into Signature Ability Charge.'
+        description: 'The M32A1 launches a rapid volley of grenades, reading 6 shots, 3,546 Base Damage and a 7.23-meter Explosion Radius on GGReborn\'s card (December 10, 2026), and stowing it early refunds part of your Signature Ability Charge. The Thermobaric Grenades combo swaps the drum for 1 heavy shell with +300% damage and 30% more Explosion Radius, while Ace (also listed as Fire Support) feeds Skill Critical Hits back into Signature Ability Charge.'
       },
       perkOverview: 'On HE Munitions, the build revolves around Engineering stacking, Skill Crit Chance, Skill Crit Damage, and Skill Intensity. Skill crit builds pair Jackpot with Fire Cycle: PVE Enjoyer\'s 333k Demolitionist runs Fire Cycle 4pc with Jackpot 2pc, while the Tactical Pharma and Striker Drone builds flip it to Jackpot 4pc with Fire Cycle 2pc. Boom-Shakalaka\'s 2-piece is a cooldown pick, not a crit one, but its 3-piece adds +18% Skill Radius: our own Noise Complaint build stacks that with Jackpot\'s +12% and both Skill Radius talents.',
-      signatureTalents: 'The Demolitionist talent tree splits into **HE Munitions** (High Explosive) and **Field Grenadier**. HE Munitions is the common path: you stack Engineering to the ceiling and let your skills scale with it. Jackpot and Fire Cycle are the sets to farm. GGReborn\'s December builds wear four pieces of Jackpot with two of Fire Cycle or Mechanical Expert, while PVE Enjoyer\'s 333k DPS build from April wears four of Fire Cycle with two of Jackpot, and Toymaker II for the Skill Multi-Shot boost at range. **Field Grenadier** is the Firepower half of the tree. The in-game Focus training screen calls it a specialist in weapons and explosive skills that deals weapon damage, and more weapon damage to enemies hit by its skills (checked on a creator\'s live stream, October 28, 2026), and its training tasks ask for Explosive Seeker Mine damage, Burning stacks and kills on Vulnerable enemies. So the skills set targets up and the gun cashes them in. Season 1 Phase 3 nerfed its Thermobaric Grenades combo (+460% to +300% damage, +100% to +30% blast radius). Our Field Grenadier build here is Super Spreader.',
+      signatureTalents: 'Demolitionist splits into **HE Munitions** (High Explosive) and **Field Grenadier**. HE Munitions stacks Engineering so your skills do the work, built around Jackpot and Fire Cycle. GGReborn\'s December setups wear four pieces of Jackpot with two of Fire Cycle or Mechanical Expert, while PVE Enjoyer\'s April 333k DPS build flips that to four pieces of Fire Cycle, two of Jackpot and Toymaker II for ranged Skill Multi-Shot.\n\n**Field Grenadier** is the Firepower half of the class. On Porps\'s October 28, 2026 stream, the in-game Focus training screen describes it as a specialist in weapons and explosive skills that deals weapon damage and bonus weapon damage to targets hit by its skills, with training tasks for Explosive Seeker Mine damage, Burning stacks and kills on Vulnerable enemies. Your skills prime the room and your gun finishes it. Season 1 Phase 3 cut its Thermobaric Grenades combo from +460% to +300% damage and from +100% to +30% blast radius. Our Field Grenadier loadout on the site is Super Spreader.',
       howToPlay: [
-        'On HE Munitions, Engineering is your god stat. Stack it everywhere: gear cores, OS Protocol, weapon mods. It scales the damage of every skill in your kit. Field Grenadier is the exception: the game lists it as a Firepower focus, so expect that build to lean on Firepower instead.',
-        'Artillery Turret placement is everything. Drop it on elevated terrain with line-of-sight to the engagement area. A badly placed turret is a wasted cooldown.',
-        'Toymaker II Body Armor talent requires 20m distance from enemies. This isn\'t optional. It\'s a +21% Skill Multi-Shot Chance that disappears the moment a rusher closes the gap. Stay back.',
+        'Put Engineering on your gear cores first for HE Munitions, because skill damage scales off it. Field Grenadier is a Firepower focus, so build around your gun there instead.',
+        'Keep your Artillery Turret back from the front line. On GGReborn\'s card its shooting range is 5 to 40 meters, so anything closer than 5 meters slips under its barrel.',
+        'If you wear Toymaker II, hold your distance. Its +21% Skill Multi-Shot Chance only works with no enemy within 20 meters, and one rusher shuts it off.',
         'Farm 4pc Jackpot first: GGReborn\'s December builds run it, and it brings Skill Radius, Skill Critical Chance and Skill Critical Damage. Fire Cycle only comes on Tier 2 gear (PVE Enjoyer gives Conflicts Level 100 or T2 PvE as the gate).',
-        'On HE Munitions, wear the Collateral Damage OS Protocol, as GGReborn does on his December build: Skill Damage also hits enemies within 5 meters of the target for 3000% of your Engineering. Rampart is the backup, with +5% Damage while you stand still, up to 6 stacks. For skill crits there\'s Surgical Engineering, and for cooldowns Pressing Matter.',
-        'Learn the Charge stacks. Oldfartsgaming (October 11) says it took him a while to work out how the skills fit together, and that the Charge stacks are "quite important": on his account a charged Explosive Seeker Mine explosion does almost double the damage, and the grenade launcher and Artillery Turret get bonus damage when charged too. Spend your points on the nodes that feed them, including the one where using a skill grants another Charge stack.'
+        'For an HE Munitions OS Protocol, Collateral Damage is what GGReborn runs on his December build, splashing Skill Damage to enemies within 5 meters for 3000% of your Engineering. Rampart is the fallback at +5% Damage per stack while standing still (up to 6 stacks), Surgical Engineering covers skill crits and Pressing Matter helps with cooldowns.',
+        'Pay attention to Charge stacks. Oldfartsgaming (October 11, 2026) calls them "quite important" and says a charged Explosive Seeker Mine deals nearly double damage, with the grenade launcher and Artillery Turret getting bonus damage when charged too. Put points into the tree nodes that generate them, including the one that grants another Charge stack when you cast a skill.'
       ],
-      bestWeapons: 'Warlord (Play Rough adds +10% Skill Damage for 10 seconds after you stop firing) and StG 44 (PVE Enjoyer rolls Skill Multi-Shot Chance on it as a weapon attribute). Your weapons are secondary; the real damage comes from Artillery Turret and Explosive Seeker Mine.'
+      bestWeapons: 'Your skills handle the killing on HE Munitions, so pick weapons that feed them. PVE Enjoyer pairs the Warlord (Play Rough gives +10% Skill Damage for 10 seconds after you stop firing) with an StG 44 rolled for Skill Multi-Shot Chance, while GGReborn\'s December setup brings a Lightweight M4 alongside a First Wave Vector 45 ACP carrying Torrential Downpour for Engineering and Rapid Charge for Signature Ability Charge.',
+      whyPlay: 'If you\'d rather clear a room with blast radius than aim for heads, start with Demolitionist. The game calls it the Explosives Expert at 2 of 5 stars for difficulty, one star easier than Vanguard, since tossing a mine and dropping a turret behind cover does most of the work.',
+      verdict: 'All four lists predate the December 1, 2026 Winter Blossom patch, which bumped M32A1 Grenade Launcher damage by +40%, Artillery Turret by +130% and Explosive Seeker Mine by +200%.'
     },
     {
       id: 'tech-operator',
       name: 'Tech Operator',
       role: 'Skill DPS / Utility',
-      description: 'The Tech Operator dominates through deployed skills and gadgetry. The Aegis Operations focus is the healing side, as AgentHuntzman puts it: a Mender Drone that heals, a First-Aid Firefly you send to a targeted ally, and the Defender Drone signature, whose field shields and buffs your team. All of it runs on Engineering, not Firepower, which catches a lot of new players off guard. The Offensive Operations focus uses Striker Drone crits to apply Disoriented status and chain skill damage across multiple targets. Tech Operator has one of the highest skill ceilings in Division Resurgence. In PvP, a skilled Tech Op with proper cooldown management can 1v2 or 1v3 consistently, per community assessment.',
+      description: 'Tech Operator fights through drones, and both of its focuses run on Engineering rather than Firepower. Aegis Operations handles support with healing Mender Drones, targeted First-Aid Fireflies and a Defender Drone that shields everyone inside its field, while Offensive Operations sends out Striker Drones that crit and leave enemies Disoriented.',
       signature: { name: 'Drone Overload / Defender Drone', description: 'Each Tech Operator focus has its own signature skill. Offensive Operations deploys Drone Overload, while Aegis Operations deploys Defender Drone.' },
       signatures: [
         {
           focus: 'Offensive Operations',
           name: 'Drone Overload',
-          description: 'Makes your Striker Drones hit harder and fly faster for a while, and deploys one if none are out, so it doubles as an emergency drone. On AgentHuntzman\'s level 24 agent (December 2026) it gave +55% Drone Damage and +50% Drone Movement Speed for 19.77 seconds on a 40.50-second cooldown. Pairs with Engineering stacking for maximum burst potential.'
+          description: 'Boosts your Striker Drones\' damage and speed, and spawns a fresh drone if none are up. On AgentHuntzman\'s level 24 agent (December 2026), it added +55% Drone Damage and +50% Drone Movement Speed for 19.77 seconds on a 40.50-second cooldown. With the Optimized Targeting combo equipped, Striker Drone hits for the next 30 seconds have a 10% chance to grant Skill Critical Chance, starting at +10.80%.'
         },
         {
           focus: 'Aegis Operations',
@@ -99,38 +107,43 @@ export async function getStaticPaths() {
           description: 'Deploys a drone whose field protects every ally inside it. It can follow you or hold a set spot, and on TikTokAndy\'s October tooltip it keeps granting Extra Health to everyone in the field plus +30% Weapon and Skill Damage. Combo sets change its job: Support Pattern lets it follow a group member, Hazardous Area makes it damage enemies inside its radius. It scales with Engineering, and in TikTokAndy\'s PvE runs a team that keeps killing kept it up for minutes at a time.'
         }
       ],
-      perkOverview: 'Aegis builds prioritize Engineering. TikTokAndy\'s October team healer runs Long-term Effect 4pc with Mechanical Expert 2pc and steers clear of Firepower entirely, while Tampishach\'s older 237k DPS Tech Aegis build runs Long-term Effect 4pc with Brains Over Brawn for 53% Skill Crit Chance. Striker Drone is standard for offensive builds. High skill ceiling in PvP per community assessment.',
-      signatureTalents: 'Tech Operator branches into **Aegis Operations** and **Offensive Operations**. Aegis Operations is the drone-healer path: Mender Drones and First-Aid Fireflies keep the team topped up while the Defender Drone\'s field shields everyone inside it. Before Season 1 Phase 3 it was also a damage dealer, because its Aegis Burst dealt more damage than Ubisoft intended at regular intervals; that phase fixed it, so treat DPS numbers recorded before it (Tampishach\'s 237k build among them) as a ceiling. TikTokAndy\'s October build plays it as a pure team healer and calls it his favorite PvE build. **Offensive Operations** runs Striker Drone with crit-focused gear to apply Disoriented status and chain skill damage.',
+      perkOverview: 'Aegis builds stack Engineering: TikTokAndy\'s October team healer runs Long-term Effect 4pc with Mechanical Expert 2pc and skips Firepower altogether, while Tampishach\'s older 237k DPS Tech Aegis pairs Long-term Effect 4pc with Brains Over Brawn for 53% Skill Crit Chance. Offensive Operations builds around skill crits instead, using Jackpot 4pc and Fire Cycle 2pc on the Striker Drone setup.',
+      signatureTalents: 'Tech Operator branches into **Aegis Operations** and **Offensive Operations**. Aegis Operations is the healing side, sending out Mender Drones and First-Aid Fireflies to keep health bars full while the Defender Drone shields teammates inside its radius. Before Season 1 Phase 3, Aegis Burst dealt more damage at regular intervals than Ubisoft intended, so treat pre-patch DPS numbers like Tampishach\'s 237k build as a ceiling. TikTokAndy\'s October build ignores personal DPS and runs four Mender Drones plus a Defender Drone as a pure team healer.\n\n**Offensive Operations** puts Striker Drones on skill crit gear so their crits leave targets Disoriented, and slotting the Thermite Charge combo lets those crits explode as well.',
       howToPlay: [
-        'Aegis builds: Engineering is your main stat. TikTokAndy stays away from Firepower on his team healer and lets teammates do the shooting, because every drone in the kit scales off Engineering.',
+        'Stack Engineering first on Aegis because every drone scales off it. TikTokAndy skips Firepower on the team healer and leaves the gun damage to his squad.',
         'For an Aegis healer, the OS Protocol is Recursive Treatment, as on TikTokAndy\'s team healer: healing or granting Extra Health gives you +20% Skill Intensity. Brains Over Brawn is for Aegis builds that deal damage with skill crits.',
-        'Healing as Aegis: tap a teammate\'s name, then cast Mender Drone or First-Aid Firefly to send it to them, and keep one Mender Drone on yourself. Don\'t recast the Defender Drone while it\'s still up: pressing it again ends it and starts the cooldown (per TikTokAndy, from his four-drone Aegis Team Healer build).',
-        'Striker Drone needs line-of-sight to keep hitting. In urban map environments, it gets stuck on geometry constantly. Reposition to give your drone clean angles.',
-        'Drone Overload timing matters: pop it right before you engage, not mid-fight when your skills are on cooldown.',
+        'On Aegis, tap a teammate\'s name before casting Mender Drone or First-Aid Firefly to send it their way, and keep one Mender Drone on yourself. Don\'t tap Defender Drone again while it\'s active, because recasting cancels it and triggers the cooldown (per TikTokAndy on the four-drone Aegis Team Healer build).',
+        'Watch out for explosives around your drones. TikTokAndy notes that grenades and rocket launchers destroy them, whereas NPCs generally ignore the Defender Drone and Mender Drones (October 10, 2026).',
+        'On Offensive Operations, deploy your Striker Drone and tag a target with Drone Lock before hitting Drone Overload, so the damage buff lands on a drone that\'s already firing.',
         'Drone Lock sends your Striker Drones at one target, with +30% Drone Damage on AgentHuntzman\'s level 24 agent, and deploys one if none are out. With the talent Optimized Programming, kills and assists on a locked enemy cut the Striker Drone cooldown by 4%. Striker Efficiency cuts it by 16% every 10 hits at level 2 and by 24% at level 3.',
         'Offensive Operations: Striker Drones apply Disoriented when they crit, so build for Skill Critical Chance.'
       ],
-      bestWeapons: 'Any weapon class works since your damage comes from skills. ARs for general use, SMGs for Aegis builds that play in close (the Defender Drone\'s shields help keep you alive), or LMGs for Offensive builds that want sustained suppression while the drone works.'
+      bestWeapons: 'Because your drones handle the healing and damage, pick guns for their skill talents. TikTokAndy\'s team healer carries an MP7 with Enhancement Trade and a Vector 45 ACP with Torrential Downpour, while the Striker Drone build opens on a Hunting M44 and swaps to an Mk16 for Torrential Downpour and Rapid Charge.',
+      whyPlay: 'Tech Operator is for players who like letting gadgets handle the dirty work. The game labels it the Drone Expert at 1 of 5 stars for difficulty, with Aegis keeping the team alive from the back line and Offensive Operations letting Striker Drones push while you hold cover.',
+      verdict: 'As a healer, yes: TikTokAndy calls the Aegis Team Healer "the perfect complement to any DPS build" (October 10, 2026) and reserves it for PvE. None of the published class tier lists we track include Tech Operator, so it doesn\'t have a tier yet.'
     },
     {
       id: 'bulwark',
       name: 'Bulwark',
       role: 'Tank / Frontline',
-      description: 'The immovable object. The Bulwark draws enemy fire, absorbs incoming damage, and anchors the team\'s position behind the Phalanx Shield. Shockwave Spike MK3 emits shockwaves that apply Shock status and stun enemies, which made Bulwark the most feared PvP specialization until Season 2 Phase 1 cut the stun from 3.5 to 2 seconds and raised the cooldown from 12 to 14 seconds. In PvE, the Bulwark turns Legendary missions from chaotic scrambles into controlled pushes where the squad moves behind the shield at the tank\'s pace. Without a Bulwark, most squads struggle with Legendary boss encounters because there\'s no one to hold aggro and soak damage.',
+      description: 'Bulwark is the shield class, with both focuses fighting behind one. Juggernaut stacks Toughness, takes the incoming fire and locks down rushers with Shockwave Spike MK3, while Breacher builds for crits and pushes behind the shield. Crowd control is tighter than it used to be after Season 2 Phase 1 cut the stun from 3.5 to 2 seconds and raised the cooldown from 12 to 14 seconds.',
       signature: {
         name: 'Breach Combo',
-        description: 'Expands the Phalanx Shield and pairs it with a powerful shotgun for aggressive close-range engagements. The Bulwark\'s signature enables the class to push forward while maintaining full frontal protection, so you become a walking siege engine that absorbs damage, stuns enemies with Shockwave Spike procs, and blasts anything in shotgun range. In PvP, a Breach Combo push into an enemy position is almost impossible to stop without coordinated focus fire.'
+        description: 'Breach Combo unfolds the full Phalanx Shield and equips an RCS-12 shotgun so you can advance and fire with your front covered. On TikTokAndy\'s card (November 14, 2026), it lasts 22.28 seconds on a 37.51-second cooldown with 2,591 Base Damage, and stowing it early refunds some Signature Ability Charge. The Anchored combo restores Health and Shield Health on hits, while Berserker adds Weapon Critical Hit Damage whenever an enemy is within 20 meters.'
       },
-      perkOverview: 'Juggernaut has been the main Bulwark focus for both PvP and endgame PvE in community builds. Season 2 Phase 1 cut the Shockwave Spike MK3 stun from 3.5 to 2 seconds and raised its cooldown from 12 to 14 seconds (Ubisoft\'s numbers; the community had pegged the old stun at roughly 5 seconds). Build around Toughness to maximize shield HP. Breacher is a PvE DPS path: Saiynergy\'s 334k DPS shield build runs Fury Strike 4pc with Death From Afar.',
-      signatureTalents: 'Bulwark splits into **Juggernaut** and **Breacher**. Juggernaut is pure tank: Shockwave Spike MK3 stuns enemies, which used to be an eternity in PvP and since Season 2 Phase 1 is a 2-second window on a 14-second cooldown (Season 1 Phase 3 also fixed Juggernaut passively dealing more damage than intended, and Season 2 Phase 2 fixed Shockwave Spike misbehaving with the Juggernaut focus). You stack Toughness, run Fearless Warrior or Self-Propelled Shield gear sets, and become the unkillable anchor the team plays behind. **Breacher** is the DPS tank path, and Saiynergy\'s 334k DPS build proves that Bulwark can top damage charts while holding a shield. The trick is Fury Strike 4pc with the Death From Afar OS Protocol, which turns Headshot Damage into Firepower, on a Lightweight M4 and a First Wave Vector 45 ACP. It\'s the class for players who want to tank AND do damage.',
+      perkOverview: 'Juggernaut stacks Toughness to push Max Health up, reaching 469,379 on TikTokAndy\'s Unflinching build and 430,521 on Banjru\'s tank. Don\'t skip Armor either, because AgentHuntzman warns that a huge Health pool with low Armor still drops fast. Breacher goes for PvE damage instead, like Saiynergy\'s 334k DPS shield setup running Fury Strike 4pc with Death From Afar.',
+      signatureTalents: 'Bulwark splits into **Juggernaut** and **Breacher**. Juggernaut rewards you for holding your ground: on TikTokAndy\'s tree, Auto Repairs restores 30% of the Phalanx Shield\'s Max Health every second you stand inside Shockwave Spike\'s radius, Tough Customer adds 40% Weapon Damage Reduction against frontal hits, and Waste Not grants nearby teammates Extra Health during Breach Combo. Patch notes since: Season 1 Phase 3 fixed Juggernaut passively dealing more damage than intended, and Season 2 Phase 2 fixed Shockwave Spike issues on the Juggernaut focus.\n\n**Breacher** brings real gun damage behind the shield. Saiynergy\'s 334k DPS setup wears Fury Strike 4pc with the Death From Afar OS Protocol, turning Headshot Damage into Firepower on a Lightweight M4 and a First Wave Vector 45 ACP.',
       howToPlay: [
-        'Toughness is everything for Juggernaut. Every point of Toughness directly increases your Phalanx Shield HP. A dead shield is a dead Bulwark is a dead squad.',
-        'Position your shield to create a choke point. In PvE, this means doorways and corridors where enemies funnel into your Shockwave Spike stuns. In PvP, this means blocking DZ extraction points.',
-        'Shockwave Spike MK3 has a 2-second stun window since Season 2 Phase 1 (it was 3.5 seconds). Communicate with your squad when you land a stun so they can burst the stunned targets immediately. Uncoordinated stuns are wasted stuns.',
+        'Stay near your Shockwave Spike on Juggernaut. Auto Repairs patches up your shield inside its radius, and the Camp Fire combo adds Armor within 10 meters of it, starting at +14%.',
+        'Keep enemies in front of you. Tough Customer protects your front but costs you 20% Weapon Damage Reduction from behind, so turn when a flanker gets past you.',
+        'Call out your stuns before they wear off. Season 2 Phase 1 shortened Shockwave Spike MK3 from 3.5 to 2 seconds, so your squad needs to focus stunned enemies right away.',
+        'If you want to pull aggro off your squad, run the Provocateur combo: deploying the Phalanx Shield makes enemies within 20 meters focus you and stacks Damage Reduction for each one that does.',
         'Breacher Bulwarks: you are playing a DPS class with a shield. Push aggressively, hold the angle, and let Fury Strike crits carry your damage. If you\'re playing passive with a Breacher build, you\'re doing it wrong.',
         'Pick your gun for your range, not because of the shield: Saiynergy\'s 334k DPS Breacher fires a Lightweight M4 and a First Wave Vector 45 ACP from behind it, and Died Again Gaming notes that shooting with the shield out counts as hip fire for proficiency tasks.'
       ],
-      bestWeapons: 'Whatever fits your range. Saiynergy\'s Breacher runs a Lightweight M4 with a First Wave Vector 45 ACP, and Nadie\'s Juggernaut runs a PPSH-41 with a FAMAS, since a Juggernaut\'s job is crowd control, not damage.'
+      bestWeapons: 'Pick weapons for the range you fight at. Saiynergy\'s Breacher pairs a Lightweight M4 with a First Wave Vector 45 ACP, while Nadie\'s Juggernaut carries a PPSH-41 and a FAMAS because Juggernaut is there for crowd control rather than raw gun damage.',
+      whyPlay: 'Play Bulwark when you\'d rather soak the gunfire and set the pace of a fight. The game calls it the Defense Expert and rates it 3.5 of 5 stars for difficulty, letting you anchor the front line on Juggernaut or push straight through it on Breacher.',
+      verdict: 'Even after Season 2 Phase 1 shortened its stun, TikTokAndy said in October 2026 that Dark Zone fights mostly come down to Tactical Pharma against Bulwark, and Bulwark usually wins.'
     }
   ];
 
@@ -159,30 +172,67 @@ const description = `Top ${classData.name} builds for PvE and PvP in Division Re
 
 const verifiedBuilds = builds.filter(b => b.data.verified !== false);
 
+// Counted from this class's own builds: which sets and guns they share
+const tally = (names: (b: (typeof builds)[number]) => (string | undefined)[]) => {
+  const n = new Map<string, number>();
+  builds.forEach((b) => new Set(names(b).filter(Boolean) as string[]).forEach((x) => n.set(x, (n.get(x) ?? 0) + 1)));
+  return [...n].sort((a, b) => b[1] - a[1]);
+};
+// "Phalanx Attack is on 7 of the 8 Vanguard builds on Resurgence Builds. Fury Strike, Quick Draw and Gunny Johnny are each on 2."
+const sharedLine = (rows: [string, number][], article = '') => [...new Set(rows.map((r) => r[1]))].filter((n) => n > 1).map((n, i) => {
+  const names = rows.filter((r) => r[1] === n).map((r) => article + r[0]);
+  const line = `${joinNames(names)} ${names.length > 1 ? 'are each' : 'is'} on ${n}${i ? '' : ` of the ${builds.length} ${classData.name} builds on Resurgence Builds`}.`;
+  return line[0].toUpperCase() + line.slice(1);
+}).join(' ');
+const sets = tally((b) => (b.data.loadout?.gear ?? []).map((g) => g.set));
+const guns = tally((b) => (b.data.loadout?.weapons ?? []).map((w) => w.name));
+const topSet = gearSets.find((s) => s.name === sets[0]?.[0]);
+const setAnswer = [
+  sharedLine(sets),
+  topSet && `${topSet.name} gives ${topSet.bonus2} with two pieces, ${topSet.bonus3} with three and ${topSet.bonus4} with four.`,
+].filter(Boolean).join(' ');
+
+// What the build named in the FAQ wears, read from its loadout panel
+const kitOf = (b: (typeof builds)[number]) => {
+  const l = b.data.loadout;
+  if (!l) return '';
+  const pieces = new Map<string, number>();
+  (l.gear ?? []).forEach((g) => { if (g.set) pieces.set(g.set, (pieces.get(g.set) ?? 0) + 1); });
+  const wears = joinNames([...pieces].sort((x, y) => y[1] - x[1]).map(([s, n]) => `${n} ${n > 1 ? 'pieces' : 'piece'} of ${s}`));
+  const carries = joinNames((l.weapons ?? []).map((w) => `the ${w.name}`));
+  const parts = [wears && `wears ${wears}`, carries && `carries ${carries}`, l.os?.name && `runs ${l.os.name} as its OS Protocol`].filter(Boolean) as string[];
+  return parts.length ? ` It ${parts.length > 1 ? `${parts.slice(0, -1).join(', ')}${parts.length > 2 ? ',' : ''} and ${parts[parts.length - 1]}` : parts[0]}.` : '';
+};
+const creatorBuild = builds.find((b) => !b.data.original);
+const tierRow = classTierRows().find((r) => r.id === classData.id);
+
 const faqs = [
   {
     question: `Is ${classData.name} good in Division Resurgence?`,
-    answer: classData.description
+    // the tier and the lists behind it are the class tier list's own numbers
+    answer: tierRow?.tier
+      ? `Yes. ${classData.name} is ${tierRow.tier} tier on our class tier list, the average of ${tierRow.given.length} published lists (${joinNames(tierRow.given)}). ${classData.verdict}`
+      : classData.verdict
   },
   {
     question: `What is the best ${classData.name} build right now?`,
     // builds are newest first; name a build we verified before a creator build we haven't re-tested,
     // and either of those before one of our own original builds we haven't played yet
     answer: verifiedBuilds.length > 0
-      ? `The newest verified ${classData.name} build on Resurgence Builds is ${verifiedBuilds[0].data.title}. ${classData.perkOverview}`
-      : builds.some((b) => !b.data.original)
-        ? `The newest ${classData.name} build on Resurgence Builds is ${builds.find((b) => !b.data.original)!.data.title}, a creator build. ${classData.perkOverview}`
+      ? `The newest verified ${classData.name} build on Resurgence Builds is ${verifiedBuilds[0].data.title}.${kitOf(verifiedBuilds[0])}`
+      : creatorBuild
+        ? `The newest ${classData.name} build on Resurgence Builds is ${creatorBuild.data.title}, a creator build.${kitOf(creatorBuild)}`
         : builds.length > 0
-          ? `The newest ${classData.name} build on Resurgence Builds is ${builds[0].data.title}, one of our own original builds. ${classData.perkOverview}`
+          ? `The newest ${classData.name} build on Resurgence Builds is ${builds[0].data.title}, one of our own original builds.${kitOf(builds[0])}`
           : `${classData.name} builds focus on ${classData.role} playstyles. ${classData.perkOverview}`
   },
   {
     question: `What gear sets work best for ${classData.name}?`,
-    answer: classData.perkOverview
+    answer: setAnswer || classData.perkOverview
   },
   {
     question: `What's the best weapon for ${classData.name} in Division Resurgence?`,
-    answer: classData.bestWeapons
+    answer: [sharedLine(guns, 'the '), classData.bestWeapons].filter(Boolean).join(' ')
   }
 ];
 
@@ -223,13 +273,14 @@ const sections = [
   article={{
     // Fixed dates: class hubs were written for Patch 1.1.2.2, got Season 2 notes on 2026-10-24 and
     // the creator-video corrections (Field Grenadier is a Firepower spec) on 2026-10-28, and were cut back and
-    // corrected again on 2026-12-12 (the FAQ on every hub changed).
+    // corrected again on 2026-12-12 (the FAQ on every hub changed) and on 2026-12-30 (claims without a source
+    // out, skill cards and build counts in).
     // Change modifiedDate only when the hub text itself changes.
     publishDate: '2026-05-30T12:00:00.000Z',
-    modifiedDate: '2026-12-12T12:00:00.000Z',
+    modifiedDate: '2026-12-30T12:00:00.000Z',
     author: 'RapidF5',
     tags: [classData.name, 'builds', 'Division Resurgence', classData.role],
-    wordCount: [classData.description, classData.perkOverview, classData.signatureTalents, classData.bestWeapons, ...(classData.howToPlay || [])].join(' ').split(/\s+/).filter(Boolean).length,
+    wordCount: [classData.description, classData.perkOverview, classData.signatureTalents, classData.whyPlay, classData.bestWeapons, ...(classData.howToPlay || [])].join(' ').split(/\s+/).filter(Boolean).length,
   }}
   ogImage={builds.length > 0 && builds[0].data.featuredImage ? builds[0].data.featuredImage : '/images/site/division-resurgence-build-tier-list-firefight-1200.webp'}
 >
@@ -321,26 +372,22 @@ const sections = [
     <!-- Signature Talents -->
     <div style="margin-bottom: var(--sp-8); padding: var(--sp-5) var(--sp-5) var(--sp-5) calc(var(--inset) - 1px); background: rgba(0,0,0,0.15); border: 1px solid var(--border); border-radius: var(--border-radius); max-width: 800px;">
       <h2 id="talent-breakdown" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">{classData.name} Talent Breakdown</h2>
-      <p style="color: var(--ink-muted); line-height: 1.75; margin: 0;" set:html={boldStars(classData.signatureTalents)} />
+      {classData.signatureTalents.split('\n\n').map((part, i) => (
+        <p style={`color: var(--ink-muted); line-height: 1.75; margin: ${i ? 'var(--sp-3)' : '0'} 0 0;`} set:html={boldStars(part)} />
+      ))}
     </div>
 
 
     <!-- Why Play section -->
     <div style="margin-bottom: var(--sp-8); padding: var(--sp-5) var(--sp-5) var(--sp-5) calc(var(--inset) - 1px); background: rgba(0,0,0,0.15); border: 1px solid var(--border); border-radius: var(--border-radius); max-width: 800px;">
       <h2 id="why-play" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-3) 0;">Why Play {classData.name}?</h2>
-      <p style="color: var(--ink-muted); line-height: 1.75; margin: 0 0 var(--sp-3) 0;">
-        If you want to <strong style="color: var(--ink);">{classData.role}</strong> in Division Resurgence, this is your pick.
-        {classData.signatures
-          ? <>{' '}Each focus has its own signature skill: <strong style="color: var(--accent);">{classData.signatures[0].name}</strong> for {classData.signatures[0].focus} and <strong style="color: var(--accent);">{classData.signatures[1].name}</strong> for {classData.signatures[1].focus}. Pick the path that matches your playstyle.</>
-          : <>{' '}Your signature move, <strong style="color: var(--accent);">{classData.signature.name}</strong>, {classData.signature.description.toLowerCase().split('.')[0]}, and yeah, it's as good as it sounds.</>
-        }
-      </p>
+      <p style="color: var(--ink-muted); line-height: 1.75; margin: 0;">{classData.whyPlay}</p>
     </div>
 
     <!-- How to Play section -->
     <div style="margin-bottom: var(--sp-8); max-width: 800px;">
       <h2 id="how-to-play" style="font-family: var(--font-heading); font-size: var(--text-lg); font-weight: 800; color: #fff; margin: 0 0 var(--sp-4) 0;">How to Play {classData.name}</h2>
-      <ul style="color: var(--ink-muted); line-height: 1.75; padding-left: var(--inset); display: flex; flex-direction: column; gap: var(--sp-3);">
+      <ul style="color: var(--ink-muted); line-height: 1.75; list-style: disc; padding-left: var(--inset); display: flex; flex-direction: column; gap: var(--sp-3);">
         {classData.howToPlay.map(tip => (
           <li style="max-width: var(--measure);">{tip}</li>
         ))}
@@ -350,6 +397,7 @@ const sections = [
     <!-- Related resources -->
     <div style="display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-bottom: var(--sp-8);">
       <a href="/tier-list/" class="class-res">Best Builds Tier List</a>
+      <a href="/tier-list/classes/" class="class-res">Class Tier List</a>
       <a href="/builder/" class="class-res">Build Planner</a>
       <a href="/database/os-protocols/" class="class-res">OS Protocols</a>
       <a href="/database/gear-set-effects/" class="class-res">Gear Sets</a>
