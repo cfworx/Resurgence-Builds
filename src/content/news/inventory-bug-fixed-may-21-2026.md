@@ -74,7 +74,7 @@ By our rough count they post a major communication every 5 to 10 days, so we exp
 If you look past the bug reports, the endgame players are hyper-focused on three things right now:
 
 ### 1. Cracking the Aegis / Tech Operator Code
-Aegis is the dominant [specialization](/guides/which-specialization-to-pick/) discussion. Players are finding that to make the drone DPS viable in Legendary content, you need to absolutely max out Engineering and Skill Multi-Shot. 
+Aegis is the [specialization](/guides/which-specialization-to-pick/) players keep taking apart. They're finding that to make the drone DPS viable in Legendary content, you need to absolutely max out Engineering and Skill Multi-Shot. 
 *   **The Math:** community testing suggests Skill Multi-Shot scales the 3-second Aegis burst into multiple damage instances. 
 *   **The Reality:** even with optimized gear, players report Striker drones popping almost instantly in Legendary content to molotovs and sniper fire. Many are pivoting back to Tactical Pharma for reliable AoE and survivability.
 
