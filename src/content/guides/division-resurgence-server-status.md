@@ -21,7 +21,7 @@ faqs:
   - question: "How long does The Division Resurgence maintenance last?"
     answer: "It depends on the work. Ubisoft announced a couple of hours for the Asian server move on May 26, 2026, and several hours for the Winter Blossom update on December 1, 2026."
   - question: "Why can't I log in to The Division Resurgence?"
-    answer: "A network connection error at login is error 6000010. Switch between Wi-Fi and mobile data, restart the game, and check the store for an update. If the official channels report an outage, wait it out: nothing on your side will fix it."
+    answer: "A network connection error at login is error 6000010. Swap between Wi-Fi and mobile data, restart the game, and check your store for an update. If Ubisoft's official channels report an outage, wait it out since nothing on your end will fix it."
 sources:
   - '<a href="https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2459-where-can-players-get-more-info-about-the-game/" target="_blank" rel="noopener noreferrer">Ubisoft help center: Where can players get more info about the game?</a>'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: The Division Resurgence game page</a> (the official Discord invite), read December 23, 2026'
@@ -47,12 +47,12 @@ If one of them reports maintenance or an outage, nothing on your side will fix i
 
 Work down this list.
 
-1. **Switch networks.** Go from Wi-Fi to mobile data or the other way round. A "Network connection error" popup at login is [error 6000010](/guides/division-resurgence-error-6000010/).
+1. **Switch networks.** Swap from Wi-Fi to mobile data or the other way around. A "Network connection error" popup at login is [error 6000010](/guides/division-resurgence-error-6000010/).
 2. **Restart the game**, then the device.
 3. **Check for an update.** Open the App Store, Google Play, Steam or Ubisoft Connect and install any update that is waiting.
 4. **Stuck downloading?** A download that fails partway is [error 271581191](/guides/division-resurgence-error-271581191/), which has its own fixes.
 5. **Check your server.** Your characters live on the regional server they were made on. If you do not see your agent, look at which server is selected before anything else. See [accounts and servers](/guides/division-resurgence-account-server-guide/).
-6. **Still stuck?** The other codes and popups are in the [error codes guide](/guides/division-resurgence-error-codes/). To reach Ubisoft, use the contact button inside the game.
+6. **Still stuck?** Other codes and popups are covered in our [error codes guide](/guides/division-resurgence-error-codes/). To reach Ubisoft, use the contact button inside the game.
 
 ## Maintenance and hotfixes so far
 
