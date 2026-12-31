@@ -26,7 +26,7 @@ faqs:
     answer: "It showed locked for GGReborn on December 2, the day after the update, then open by December 7. The lobby lists four difficulties: Normal, Hard, Challenging and Heroic."
 ---
 
-**The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day. This guide covers how the lobby works, what the modifiers do and what a run actually pays, from the game's own screens.
+**The Main Mission Playlist is Winter Blossom's new daily routine:** the game picks a Main Mission, you pick how hard to make it, and it pays in targeted gear, Pass XP and two caches a day.
 
 > [!INFO] The short version
 > - **What:** a random Main Mission replay, PvE, 1 to 4 players, level 40 enemies.
@@ -44,7 +44,7 @@ Ubisoft's patch notes describe it as a random Main Mission, solo or with a team,
 
 ## The lobby
 
-The picture at the top of this page is the lobby on Heroic with all three modifiers on, from GGReborn's December 7 video. The screen has three columns:
+The lobby has three columns, as [GGReborn's December 7 video](https://www.youtube.com/watch?v=27seef0kHoc&t=2s) shows on Heroic with all three modifiers on:
 
 - **Left, Daily Modifiers:** the day's three modifiers with their full text, and a line that tells you how many you've selected and what that does to enemies.
 - **Middle, the difficulty card:** enemy level, the Recommended Power Score next to yours, the two **Daily Rewards** chests, **Key Rewards** and **Possible Rewards**.
@@ -60,7 +60,7 @@ The dropdown lists **Normal, Hard, Challenging and Heroic**. Challenging and Her
 | Challenging | 12.3k | 48,311 | 5,720 | 210 | 6,000 |
 | Heroic | 15.7k | 57,369 | 6,800 | 250 | 8,000 |
 
-Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear, which is the next section.
+Those Heroic numbers are the same ones a plain Heroic Mission Replay lists, so the modifiers don't change that line. A plain replay's Key Rewards row is shorter, though: Ambushed on Heroic listed two pieces, a T0 and a T1, on [Sergey Savchenko's screen](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=930s), where the Playlist lists three. What the modifiers change is the gear.
 
 Heroic showed locked on GGReborn's screen on December 2, the day after the update, and was open by December 7.
 
@@ -122,8 +122,6 @@ The lobby shows what each extra modifier buys before you start. In [Sergey Savch
 
 ![The Main Mission Playlist lobby in The Division Resurgence on Heroic with War Tech and Flashbang ticked: 2 Modifiers selected, enemies deal +20% damage and have +20% max health, and Key Rewards of T2, T1 and T0 body armor](/images/guides/division-resurgence-main-mission-playlist-two-modifiers-war-tech-flashbang.webp "Two modifiers: Key Rewards T2, T1 and T0. Frame from GGReborn's December 10 video.")
 ![The same day's Main Mission Playlist lobby on Heroic with War Tech, Flashbang and Headache all ticked: 3 Modifiers selected, enemies deal +30% damage and have +30% max health, and Key Rewards of T2, T2 and T1 body armor](/images/guides/division-resurgence-main-mission-playlist-three-modifiers-key-rewards.webp "Three modifiers: Key Rewards T2, T2 and T1. Frame from PYM GameCat's December 10 video.")
-
-So each modifier you add costs another +10% enemy damage and health and buys a better Key Rewards row: the second turned a T1 into a T2, and the third turned the other T1 into a T2 and the T0 into a T1.
 
 ## Targeted Loot
 
@@ -204,7 +202,7 @@ For the rest of the update, see the [Winter Blossom patch notes](/patch-notes/wi
 - PYM GameCat, Heroic Solo (3 Modifiers) runs, end screens (YouTube, December 2026): Chinatown Rescue in [04:27](https://youtu.be/5vExtgSM2fw) (at 4:30) and [04:44](https://youtu.be/eC63Skzyi-0) (at 4:59), [A New Enemy](https://youtu.be/UUnQvCAdz2c) (at 4:45), [Liberty and Justice for All](https://youtu.be/asMNiiZi2uo) (at 5:04), [Wall Street Woes](https://youtu.be/KK15JN1Tpd0) (at 6:55), [Take The Castle](https://youtu.be/Z_zpKblQ4Mk) (at 7:22), [On The Radio](https://youtu.be/gr1YRMvvUlI) (at 7:40), Water is Life in [08:14](https://youtu.be/HVpqcwlk72Y) (at 8:25), [08:41](https://youtu.be/RjUFnYG0fag) (at 8:51) and [09:22](https://youtu.be/grVwRx3jIN8) (at 9:30)
 - [Sergey Savchenko: Новый Сезон и его улучшения и баги (YouTube, week of December 6, 2026; Russian commentary, English client)](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=192s) (the Activities Playlist at 3:12, the Heroic lobby with Grand Finale, Restorative Shot and Patience and one, two and three modifiers ticked at 3:18 to 3:28, Targeted Loot at 3:54, Ambushed's Heroic replay card at 15:30, the crate at 1:02:20)
 - [GGReborn: The WINTER BLOSSOM Update is Here (YouTube, December 2, 2026)](https://www.youtube.com/watch?v=QLWySdpVDe0&t=218s) (the Challenging lobby at 3:38, Targeted Loot at 4:14)
-- [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://youtu.be/7ypRPR8uOeE?t=540) (Heroic lobby with `407-Proxy-Authentifizierung erforderlich` at 9:00)
-- PYM GameCat, Heroic Solo (3 Modifiers) modifier lobbies (YouTube, December 2026): [Chinatown Rescue](https://youtu.be/n7Ep9XVqhRc) (`Restorative Shot`, `Improvised Controller` and `Grand Finale` at 0:00), [Take The Castle](https://youtu.be/ljLZKQlhCqA) (`Grand Finale`, `Engineering Degree` and `407 Proxy Authentification Required` at 0:00) and [Wall Street Woes](https://youtu.be/KK15JN1Tpd0) (`Long Distance Relationship`, `Precious Thing` and `Akimbo` at 0:00)
+- [ZinedammzyRamzy: Neues Update, Was ist neu? (YouTube, December 2, 2026; German client)](https://youtu.be/7ypRPR8uOeE?t=540) (Heroic lobby with "407-Proxy-Authentifizierung erforderlich" at 9:00)
+- PYM GameCat, Heroic Solo (3 Modifiers) modifier lobbies (YouTube, December 2026): [Chinatown Rescue](https://youtu.be/n7Ep9XVqhRc) (Restorative Shot, Improvised Controller and Grand Finale at 0:00), [Take The Castle](https://youtu.be/ljLZKQlhCqA) (Grand Finale, Engineering Degree and 407 Proxy Authentification Required at 0:00) and [Wall Street Woes](https://youtu.be/KK15JN1Tpd0) (Long Distance Relationship, Precious Thing and Akimbo at 0:00)
 - [TikTokAndy: "Main Mission Playlist" Now BEST Farm In The Game?! (YouTube, December 3, 2026)](https://www.youtube.com/watch?v=XR2MYsrI_3M&t=60s) (the Daily Rewards panel at 1:00 to 2:10, the store at 18:40)
 - [PYM GameCat: Weekly Bounties Week 1 Boss #1 (YouTube, December 7, 2026)](https://www.youtube.com/watch?v=A2BfL_ADXzs&t=171s) (the pickup line that names the shield icon as Pass XP, at 2:52)
