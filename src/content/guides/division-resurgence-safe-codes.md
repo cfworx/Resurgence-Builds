@@ -44,21 +44,6 @@ faqs:
     answer: "Mobile Matters opened two on April 3, 2026 and got a skill mod from each (an M32A1 Grenade Launcher firmware and an Artillery Turret chipset) plus other loot. Opening crates also counts toward four commendations which, on the community's list, pay 65 Phoenix Credits between the first three."
   - question: "Are these the same safes as in The Division 2?"
     answer: "No. The Division Resurgence is a separate game for phones and PC, and these crates, their codes and their Code Clues exist only in Resurgence."
-howTo:
-  name: "How to open an encrypted crate in The Division Resurgence"
-  description: "Find the crate, read the hint on its keypad, find the code and enter it."
-  totalTime: "PT5M"
-  tool:
-    - "A map of the 21 known crates"
-  steps:
-    - name: "Go to the crate"
-      text: "Encrypted crates don't show up on the in-game map, so use the pins for all 21 known crates on our interactive map."
-    - name: "Read the hint on the keypad"
-      text: "Interact with the crate. The keypad shows a hint: either a nudge to look around the room, or the number of a Code Clue to find."
-    - name: "Find the code"
-      text: "If the hint points at the room, the code is on a board, a sign, an ad or a note nearby. If it names a Code Clue, pick up that note and read it in the Database, on the Collectibles tab under Cryptic Clues."
-    - name: "Enter the four digits"
-      text: "Set the four digits on the keypad and press the arrow to confirm."
 ---
 
 The Division Resurgence hides locked safes around Manhattan. The game calls them **encrypted crates**, and each one opens with a four-digit code. Players have mapped **21 of the 33 crates** so far, checked on December 8, 2026 after the Winter Blossom update. Codes that you type in on Ubisoft's website are something else: see [Division Resurgence redeem codes](/guides/division-resurgence-codes/).
