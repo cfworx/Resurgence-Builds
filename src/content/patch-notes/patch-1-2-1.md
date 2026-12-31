@@ -24,7 +24,7 @@ faqs:
 Division Resurgence Patch 1.2.1 landed on **May 20, 2026**, eight days after [Season 1 Phase 2](/patch-notes/phase-2-patch-notes/). It was a bug-fix patch for vendors, disappearing items, Classified Ops Pass purchases and broken translations, with no balance changes to any weapon, talent or gear set. Every player also got **500,000 Basic Credits** and **750 Phoenix Credits**.
 
 > [!INFO] Update (December 2026)
-> Strawberry Milkshake still has no stat buff in any later patch note. [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) (June 24) fixed its Armory damage type and talent levels and sent owners an updated copy. [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) (August 5) fixed a debuff firing on heal.
+> Strawberry Milkshake still has no stat buff in any later patch note. [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) (June 24) fixed its Armory damage type and talent levels, and Ubisoft promised owners an updated copy. [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) (August 5) fixed a debuff firing on heal.
 
 ## Free credits for every player
 

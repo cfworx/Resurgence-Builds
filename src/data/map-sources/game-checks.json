@@ -147,11 +147,11 @@
   "echo": {
    "label": "ECHOs",
    "total": 24,
-   "stageReward": "Each reward stage paid 20 Phoenix Credits, 2,000 credits and two crafting materials (two of each) in the footage."
+   "stageReward": "One reward stage pays 20 Phoenix Credits, 2,000 credits and two each of two crafting materials."
   },
   "Mysteries": {
    "total": 5,
-   "stageReward": "Each reward stage paid 10 Phoenix Credits, 2,000 credits and two crafting materials (five of each) in the footage."
+   "stageReward": "One reward stage pays 10 Phoenix Credits, 2,000 credits and five each of two crafting materials."
   },
   "Freemen": {
    "total": 11

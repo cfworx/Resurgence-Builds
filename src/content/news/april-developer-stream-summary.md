@@ -31,9 +31,11 @@ Ubisoft hosted a developer livestream on April 18 covering the launch period. Co
 - **Tier 2 crafting** is planned for a later update.
 - **33 encrypted crates** exist in the game (not all had been discovered by the community as of the stream).
 - **No crossplay between the three regional servers**: characters are server-locked.
+- **No plans** for PC emulator support, mouse and keyboard on mobile, controller customization, transmog, or PvP leaderboards.
+- **Missing purchases** should have arrived by then. Anyone still waiting was told to contact customer service.
 
 ## Community Sentiment
-Mixed-to-frustrated. Multiple top comments described the answers as light on commitments. One commenter pointed out that a modified APK demonstrated the FPS unlock is technically feasible, which contributed to player skepticism. (For the record, the official unlock arrived a few weeks later: Season 1 Phase 2 enabled up to 60 FPS on some high-end devices.)
+Mixed-to-frustrated. Multiple top comments described the answers as light on commitments.
 
 ---
 

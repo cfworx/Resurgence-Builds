@@ -14,7 +14,7 @@ faqs:
   - question: "How many ECHOs are in Division Resurgence?"
     answer: "24. The Collectibles screen counts them out of 24, numbered ECHO 01 to ECHO 24. 21 are in the open world and three play inside missions: Triage (08) in Take The Castle, Kidnapped (11) in Precious Cargo and Liberty Island (14) in Wall Street Woes."
   - question: "What do ECHOs give you?"
-    answer: "The ECHO collection pays out in reward stages as you find more of them. The stage we saw paid 20 Phoenix Credits, 2,000 credits and two of each of two crafting materials. Claim it from the Rewards ring on the ECHO page of the Collectibles screen."
+    answer: "The ECHO collection pays out in reward stages as you find more of them. One stage pays 20 Phoenix Credits, 2,000 credits and two each of two crafting materials. Claim it from the Rewards ring on the ECHO page of the Collectibles screen."
   - question: "Can I miss an ECHO inside a mission?"
     answer: "If you skip it, replay the mission. Mission instances can be replayed from their icon on the map, so Triage, Kidnapped and Liberty Island can be picked up on a later run."
   - question: "Where is ECHO 14?"
@@ -23,15 +23,13 @@ faqs:
 
 ECHOs are frozen moments from the outbreak: walk up to one and orange holograms replay a scene from where it happened. Division Resurgence has **24**, and the Collectibles screen numbers them ECHO 01 to ECHO 24. 21 are in the open world. The other three play inside missions, so they never get a pin of their own.
 
-Every open-world ECHO has a pin on our [interactive map](/division-resurgence-interactive-map/). Turn on the ECHOs layer, or open the **Checklist** tab and tap a name to fly straight to it. Tick them off as you go and the map keeps count.
+All 21 open-world ECHOs have a pin on our [interactive map](/division-resurgence-interactive-map/), and its checklist keeps count of the ones you've found.
 
-![An ECHO playing in Division Resurgence: two orange holographic figures replay a conversation](/images/guides/division-resurgence-echo-locations-echo-hologram.webp "An ECHO playing back. The figures are orange holograms of the people who were there.")
+![An ECHO playing in Division Resurgence: two orange holographic figures replay a conversation](/images/guides/division-resurgence-echo-locations-echo-hologram.webp)
 
 ## All 24 ECHOs
 
-The district and the description in quotes are what the game's Collectibles screen shows for each ECHO. "On the map" opens our pin.
-
-| # | ECHO | District | What it shows | Where | Notes |
+| # | ECHO | District | In the game's words | Where | Notes |
 |---|---|---|---|---|---|
 | 01 | False Leads | Pennsylvania Plaza | Desperate civilians steal JTF supplies and try to frame someone else for the deed. | [On the map](/division-resurgence-interactive-map/#poi=echo-false-leads-echo-01) | Near the side mission Desperate Measures |
 | 02 | Squab |  |  | [On the map](/division-resurgence-interactive-map/#poi=echo-squab-echo-02) | Next to Encrypted Crate 17 and its statue |
@@ -76,11 +74,11 @@ The game names some districts more than one way: "Garment" and "Garment District
 
 ## How to collect them
 
-1. Turn on the ECHOs layer on the [map](/division-resurgence-interactive-map/) and pick a district.
+1. Pick a district on the [map](/division-resurgence-interactive-map/).
 2. Walk up to the ECHO. The scene plays with subtitles, and you can skip it.
 3. The ECHO lands in Collectibles, ECHOs. Open the Rewards ring there when a stage is ready.
 
-![The ECHOs page of the Collectibles screen in Division Resurgence, with False Leads selected in Pennsylvania Plaza and the rewards ring at 08/24](/images/guides/division-resurgence-echo-locations-collectibles-screen.webp "The ECHOs page: name, district, a line about the scene, and the reward ring counting to 24.")
+![The ECHOs page of the Collectibles screen in Division Resurgence, with False Leads selected in Pennsylvania Plaza and the rewards ring at 08/24](/images/guides/division-resurgence-echo-locations-collectibles-screen.webp)
 
 The three mission ECHOs come with the mission. Triage plays in Take The Castle (Clinton), Kidnapped in Precious Cargo (Chelsea) and Liberty Island in Wall Street Woes. If you rushed past one, replay the mission from its map icon.
 
@@ -91,4 +89,9 @@ Winter Blossom's main mission, [Ambushed](/guides/division-resurgence-ambushed-m
 - [Interactive map](/division-resurgence-interactive-map/) with the ECHO checklist
 - [All 13 SHD crate locations](/guides/division-resurgence-shd-crate-locations/)
 - [Artifacts, audio logs and comms](/guides/division-resurgence-collectibles-guide/)
-- [Safe codes for every encrypted crate](/guides/division-resurgence-safe-codes/)
+- [Safe codes for encrypted crates](/guides/division-resurgence-safe-codes/)
+
+## Sources
+
+- The ECHOs page of the game's Collectibles screen and the in-game map, checked November 20, 2026
+- [The Division Wiki (Fandom): interactive map of New York City](https://thedivision.fandom.com/wiki/Map:Tom_Clancy%27s_The_Division_Resurgence/New_York_City) (positions of the open-world ECHOs, CC BY-SA 3.0)
