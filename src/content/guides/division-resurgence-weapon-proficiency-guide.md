@@ -170,7 +170,7 @@ A T1 gun goes to T2 for one Weapon Enhancement Kit, once six Tier 2 weapons are 
 - **Talents and bonus attributes stay intact:** on GGReborn's live P90 (T1 to T2) and Vector 45 ACP (T0 to T2) upgrades, both weapon talents and attribute bonuses carried over unchanged while Power Score, base damage and core attributes went up.
 - **T1 isn't a stop you have to make.** GGReborn's Vector 45 ACP could go from T0 to T2 while its T1 option was still locked at 1/6.
 - **The gun you raise doesn't have to be maxed.** The Copperhead met the requirement at 6/10.
-- **Modules:** the game warns that the upgrade "will remove all the Tactical Augmentation Modules currently slotted in this Weapon".
+- **Modules:** the game warns that the upgrade "will remove all the Tactical Augmentation Modules currently slotted in this Weapon". Press [Extract](/guides/tactical-augmentation-modules-guide/#can-you-move-modules-to-another-gun) first and you keep them.
 - **More kits:** the kit's Where to Find list names the weekly quest and the clan vendor next to the Armory rewards, and the [Main Mission Playlist's](/guides/division-resurgence-main-mission-playlist-guide/) daily caches can hold them.
 - **Exotics** ask for the same six and an Exotic Weapon Enhancement Kit, which Ubisoft's notes put in the Dark Zone vendor's stock.
 

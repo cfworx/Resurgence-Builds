@@ -70,7 +70,7 @@ On Level Zero Dad's pre-Winter Blossom Level 10 screen (`9:00` to `9:10`), the s
 - 1 star (180s left): 4x Metal Components and 12x Fabric
 - 2 stars (300s left): **40 Phoenix Credits** and 4x rare materials
 - 3 stars (360s left): 1x High-End box
-- 6-star claim popup (626s left, past the 540s bar): **120 Phoenix Credits**, 1x High-End weapon and 1x High-End gear/mod box
+- 6-star claim popup (626s left, past the 540s bar): **120 Phoenix Credits**, a weapon [Tactical Augmentation Module](/guides/tactical-augmentation-modules-guide/) and 1x High-End gear/mod box
 
 At level 40, don't rush the Claim button. Died Again Gaming says Lone Wolf pays **two gold skill mods**, and they drop for whichever specialization you have equipped when you claim them. Clear the floors on your fastest solo build, then switch to the specialization whose skill mods you want before you collect. Between 21-day resets, you can target specific sets in Dark Zone PvE using our [purple and gold mods guide](/guides/how-to-farm-purple-gold-mods/).
 

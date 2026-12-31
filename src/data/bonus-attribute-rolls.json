@@ -50,6 +50,7 @@
       {"bonus": "Weapon Critical Hit Damage", "value": 12, "mod": "Death's Maw", "exotic": "Lady Death", "by": "PYM GameCat", "video": "CdNpjzdaO3U", "at": "2:42"},
       {"bonus": "Skill Duration", "value": 4, "mod": "Omega Rifle Suppressor", "rarity": "gold", "by": "GGReborn", "video": "dv2QX6U-pWM", "at": "1:02"},
       {"bonus": "Skill Duration", "value": 4, "mod": "Black Market Upper Receiver", "rarity": "gold", "by": "Smakt", "video": "Y7STYxiUCTc"},
+      {"bonus": "Skill Duration", "value": 4, "mod": "Standard Upper Receiver", "rarity": "gold", "by": "RogueMadras", "video": "TDH3imYJkYo", "at": "4:09"},
       {"bonus": "Skill Duration", "value": 3.2, "mod": "Tactical Upper Receiver", "rarity": "purple", "by": "GGReborn", "video": "dv2QX6U-pWM", "at": "1:20"},
       {"bonus": "Skill Radius", "value": 5, "mod": "Military Barrel", "rarity": "gold", "by": "GGReborn", "video": "Lw8_IyC1WJ8", "at": "3:12"},
       {"bonus": "Skill Radius", "value": 5, "mod": "Standard Barrel", "rarity": "gold", "by": "Smakt", "video": "Y7STYxiUCTc"}
@@ -85,8 +86,9 @@
     {"bonuses": ["Weapon Critical Hit Chance", "Skill Critical Chance"], "value": 12, "guns": ["Double Barrel Shotgun"], "by": "GGReborn", "video": "Lw8_IyC1WJ8", "at": "3:29"},
     {"bonuses": ["Weapon Critical Hit Damage", "Skill Critical Damage"], "value": 20, "guns": ["Modified USC"], "by": "GGReborn", "video": "Q92ubR8ab_w", "at": "2:34"},
     {"bonuses": ["Skill Intensity"], "value": 10, "guns": ["MP7", "Lightweight M4"], "by": "RogueMadras", "video": "KgHchn_ZA-c", "at": "7:31"},
+    {"bonuses": ["Weapon Damage"], "value": 10, "guns": ["Lightweight M4"], "by": "GGReborn", "video": "dv2QX6U-pWM", "at": "1:02"},
     {"bonuses": ["Signature Ability Charge Efficiency"], "value": 30, "guns": ["Military MK46", "Copperhead"], "by": "TikTokAndy", "video": "4GoB017732U", "at": "55:40"},
-    {"bonuses": ["Damage to Elites"], "value": 18, "guns": ["Enhanced ACR-E"], "stages": 2, "by": "TikTokAndy", "video": "vtsTpS78aTA"},
+    {"bonuses": ["Damage to Elites"], "value": 18, "guns": ["Enhanced ACR-E"], "by": "TikTokAndy", "video": "vtsTpS78aTA"},
     {"bonuses": ["Max Health"], "value": 10, "gear": "Body armor and holsters", "as": "Total Health", "by": "TikTokAndy", "video": "4GoB017732U", "at": "57:14"},
     {"bonuses": ["Armor"], "value": 11.67, "gear": "Backpacks and gloves", "by": "TikTokAndy", "video": "4GoB017732U", "at": "57:14"},
     {"bonuses": ["Damage Reduction"], "value": 5, "gear": "Masks and knee pads", "by": "TikTokAndy", "video": "4GoB017732U", "at": "57:14"}

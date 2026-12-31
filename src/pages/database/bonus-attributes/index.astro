@@ -73,7 +73,7 @@ const barsImage = postImage('/images/site/division-resurgence-bonus-attribute-ba
 type ModEffect = { bonus: string; value: number; mod: string; exotic?: string; rarity?: string };
 type SkillMod = { bonus: string; value: number; rarity: string; upgrades: number; by: string; video?: string; at?: string; page?: string };
 type Seen = { by: string; label?: string; video: string; at: string };
-type Module = { bonuses: string[]; value: number; guns?: string[]; gear?: string; as?: string; stages?: number };
+type Module = { bonuses: string[]; value: number; guns?: string[]; gear?: string; as?: string };
 const mods = rollData.mods as { gear: Record<string, number>; weapon: Record<string, number>; effects: ModEffect[]; skill: SkillMod[]; seen: Seen[] };
 const SHARE = { gear: 0.52, weapon: 0.78 };
 for (const kind of ['gear', 'weapon'] as const) {
@@ -133,7 +133,7 @@ const moduleLines = (a: string) =>
     .filter((m) => m.bonuses.includes(a))
     .map((m) => {
       const on = m.gear ?? listed(m.guns!.map((g) => `<a href="/database/weapons/${toSlug(g)}/">${g}</a>`), 'and');
-      const stage = `<a href="/guides/tactical-augmentation-modules-guide/#${m.gear ? 'gear' : 'weapon'}-modules">${m.stages === 2 ? 'stages 1 and 2' : 'stage 1'}</a>`;
+      const stage = `<a href="/guides/tactical-augmentation-modules-guide/#what-do-${m.gear ? 'gear' : 'weapon'}-modules-add">stage 1</a>`;
       return line(plus(m.value), `${m.as ? `${m.as}: ` : ''}${on}, ${stage}`);
     })
     .join('');

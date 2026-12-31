@@ -143,7 +143,7 @@ Ignore the Toughness and Armor mods in the video. RogueMadras only equipped them
 
 The T0 chest is only there for Glass Cannon II. You lose one mod slot compared to a T2 chest, which RogueMadras still thinks is worth it, though Jackpot's Chatzatz Chest (T2) and Athena Missile Vest (T1) roll regular Glass Cannon too. Rampart missed the cut because it wasn't working right for him and other players in August. By December, [GGReborn](/builds/tactical-pharma-season-2-build-ggreborn/#the-rampart-version) had cleared two Legendary missions solo with it.
 
-Augment the Lightweight M4. Stage 1 gives +10% Skill Intensity, the next four finish at +80% Damage, and all five cost [11 modules](/guides/tactical-augmentation-modules-guide/).
+Augment the Lightweight M4. Stage 1 gives +10% Weapon Damage and +10% Skill Intensity, the next four finish at +80% Damage, and all five cost [11 modules](/guides/tactical-augmentation-modules-guide/).
 
 ## What Changed Since May
 
