@@ -42,7 +42,7 @@ The game sums up all three in its Core Attributes popup on the loadout screen: "
 The game's own tooltips use Firepower, Toughness and Engineering: Explosive Round's explosion deals "2000% Firepower" (TikTokAndy reads it out), and Collateral Damage's talent text reads "3000% Engineering." A few things creators have measured:
 
 - **Engineering feeds buffs, not just damage.** AgentHuntzman's Recon build shows Smart Cover granting allies weapon damage equal to 24% of his Engineering, which is why support Vanguards stack it.
-- **Toughness medics heal off their Health.** On AgentHuntzman's Toughness Field Medic in May, 0.46% of his Health was converted into each heal, so more Health meant bigger heals.
+- **Toughness medics heal off their Health.** On AgentHuntzman's Toughness Field Medic in May, the [Healing Swarm panel](https://youtu.be/tjo7oBeX3Fk?t=108) showed 0.46% of Health converted into healing, so more Health meant bigger heals.
 - **Focus beats balance.** AgentHuntzman's most repeated point: builds that spread across all three feel weak. Pick your specialization's stat and stack it. Our [specialization guide](/guides/which-specialization-to-pick/) says which one each focus uses.
 
 ## The Attributes screen

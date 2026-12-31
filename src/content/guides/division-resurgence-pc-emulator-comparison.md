@@ -10,22 +10,17 @@ featuredImage: "/images/guides/division-resurgence-pc-emulator-comparison-hero.j
 imageAlt: "Two Division agents at desks in a dim office, one monitor with the game in a BlueStacks window and the other with an inventory screen"
 shareTitle: "The real emulator breakdown for Resurgence"
 shareText: "MuMu vs BlueStacks vs LDPlayer for Division Resurgence: settings, reported FPS, and what your Mac can actually run."
-videoId: "TFIbd80wSHQ"
-videoTitle: "Best Division Resurgence Settings for PC/Emulator - Highest Graphics"
-videoChannel: "Godlike"
-videoUploadDate: "2026-04-14T10:00:00-07:00"
-videoDuration: "PT20M8S"
 faqs:
   - question: "Does Division Resurgence have a native PC version?"
     answer: "Yes, so put the emulator down if you're on a capable Windows PC. PC early access opened on Ubisoft Connect on April 28, 2026, and the full PC launch followed on August 5, 2026, on Steam and Ubisoft Connect. It's Windows-only, free to play, and shares its progress with your phone through your Ubisoft Connect account."
   - question: "Does Division Resurgence work on Mac?"
     answer: "Not natively: Ubisoft lists iOS, Android and PC, and the PC version needs Windows 11. BlueStacks Air and MuMuPlayer both offer the Android version on a Mac, but a player who tried it in spring 2026 reported 'low graphic and very low fps.' An iPad with an A12 Bionic chip or newer runs the game officially. Your Mac can hold the snacks."
   - question: "Which emulator runs Division Resurgence best?"
-    answer: "On Windows, start with MuMu Player: its maker publishes a settings guide for this game, and the creator Godlike reported 50 to 60 FPS on it in April 2026. LDPlayer 9 is the backup, and BlueStacks Air is the one to try on a Mac. If your PC meets Ubisoft's specs, the best emulator is no emulator."
+    answer: "On Windows, start with MuMu Player: its maker publishes a settings guide for this game, and the creator Godlike reported 60 FPS there on Medium graphics in April 2026. LDPlayer 9 is the backup, and BlueStacks Air is the one to try on a Mac. If your PC meets Ubisoft's specs, the best emulator is no emulator."
   - question: "Are emulators allowed by Ubisoft?"
     answer: "Yes. Ubisoft's Help Center says you're allowed to play on an emulator and asks you to download the game from an official source, such as the Google Play Store. It doesn't guarantee how the game runs there, and its support teams can't help with emulator bugs. You're the IT department now, Agent."
   - question: "Can an emulator run Division Resurgence at 60 FPS?"
-    answer: "Up to 60, if your PC keeps up. MuMu's maker says the game supports up to 60 FPS on its player, and the creator Godlike reported 50 to 60 there in April 2026. If the highest graphics option is missing, turn on MuMu's high GPU performance mode, then pick the option by hand in the game. Your graphics card fans will tell you it worked."
+    answer: "Up to 60, if your PC keeps up. MuMu's maker says the game supports up to 60 FPS on its player. In April 2026 the creator Godlike got there with the graphics on Medium. If the highest graphics option is missing, turn on MuMu's high GPU performance mode, then pick the option by hand in the game. Your graphics card fans will tell you it worked."
   - question: "Can I cross-progress between emulator and native PC?"
     answer: "Yes. Sign in with the same Ubisoft Connect account and the phone, the emulator and the PC client share one agent. If you play as a guest, link that account to Ubisoft Connect in the options before you sign in anywhere else. Otherwise you may meet a much poorer version of yourself."
 ---
@@ -35,7 +30,7 @@ An emulator makes sense for The Division Resurgence in two cases: a Windows PC b
 ## Quick Answer
 
 - **Windows PC that meets the specs:** the native client. Install and settings are in our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/).
-- **Windows PC below the specs:** **MuMu Player**. [Godlike reported 50 to 60 FPS](https://www.youtube.com/watch?v=TFIbd80wSHQ) with four CPU cores and 4 GB of RAM in April 2026.
+- **Windows PC below the specs:** **MuMu Player**. In April 2026 Godlike gave it [four CPU cores and 4 GB of RAM](https://youtu.be/TFIbd80wSHQ?t=282) and reported [60 FPS on Medium graphics](https://youtu.be/TFIbd80wSHQ?t=365). Stop the video at 6:30: its next part installs a modded game file from outside the official store.
 - **Backup on Windows:** **LDPlayer 9**, if MuMu keeps crashing on you.
 - **Mac:** **BlueStacks Air**, with low expectations. A player who tried the game on a Mac in spring 2026 called it "not playable, low graphic and very low fps." An iPad is the safer Apple route.
 - **Steam Deck:** the native client.
@@ -74,7 +69,7 @@ Three conditions come with it:
 - **Ubisoft Connect.** Sign in with your account, so your progress follows you to your phone and the PC client.
 - **No support.** Ubisoft doesn't guarantee how the game runs on an emulator, and its teams can't help with emulator bugs.
 
-Emulator players also have a small share in the Steam launch. In [Ubisoft's July 30 developer diary](https://www.youtube.com/watch?v=UVtGdT0p3Uo), the team said "a lot of you started playing it on emulators" early on, which showed them that a full PC launch was "a real option."
+Emulator players also have a small share in the Steam launch. In Ubisoft's July 30 developer diary, [replayed by Died Again Gaming](https://youtu.be/UVtGdT0p3Uo?t=279), the team said "a lot of you started playing it on emulators" early on, which showed them that a full PC launch was "a real option."
 
 ---
 
@@ -104,8 +99,6 @@ MuMu Player is our pick because its maker publishes a [settings guide for this e
 **Highest graphics option missing?** MuMu's fix is the high GPU performance mode: turn it on first, then go back to the in-game menu.
 
 The emulator runs the phone version of the game, so the graphics menu is the phone's too. Our [mobile settings guide](/guides/division-resurgence-best-mobile-settings/) goes through it option by option.
-
-**Want more frames?** Godlike's April 2026 video also shows Lossless Scaling, a paid Steam app that generates extra frames, turning 50 FPS into 100.
 
 ---
 
@@ -176,7 +169,7 @@ LDPlayer lets you assign [half of your PC's RAM at most](https://www.ldplayer.ne
 - [BlueStacks: BlueStacks 5 against LDPlayer 9, performance report 2026](https://www.bluestacks.com/blog/bluestacks-exclusives/bluestacks-vs-ldplayer-en.html)
 - [LDPlayer: How to play The Division Resurgence on PC](https://www.ldplayer.net/blog/how-to-play-the-division-resurgence-on-pc.html)
 - [LDPlayer Support: Configure RAM and CPU](https://www.ldplayer.net/support/ways-to-configure-ram-and-cpu-assignment.html)
-- [Godlike: Best Division Resurgence Settings for PC/Emulator (YouTube, April 14, 2026)](https://www.youtube.com/watch?v=TFIbd80wSHQ)
-- [Ubisoft's July 30 developer diary, replayed by Died Again Gaming (YouTube)](https://www.youtube.com/watch?v=UVtGdT0p3Uo)
+- [Godlike: Best Division Resurgence Settings for PC/Emulator (YouTube, April 14, 2026)](https://youtu.be/TFIbd80wSHQ?t=282) (MuMu's cores and RAM at 4:42, the frame rate at 6:05)
+- [Ubisoft's July 30 developer diary, replayed by Died Again Gaming (YouTube)](https://youtu.be/UVtGdT0p3Uo?t=279) (at 4:39)
 - [Reddit: MacOS emulating (player report, spring 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1sbavdy/macos_emulating/)
 - [Reddit: Anyone able to play on emulator? (player report, spring 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1s8y4cq/anyone_able_to_play_on_emulator/)

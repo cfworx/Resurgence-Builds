@@ -12,23 +12,23 @@ shareText: "The disappearing loot bug got a server-side fix. Here's the full bre
 
 faqs:
   - question: "Did Ubisoft fix the disappearing inventory bug in Division Resurgence?"
-    answer: "Yes. Per the dev team's Reddit update, a May 21 server-side patch addressed the 'index out of bounds' error behind the inventory wipes. In non-developer terms: the inventory system was trying to reach a storage slot that didn't exist, and your god-rolled Lady Death fell into the digital void. Season 1 Phase 3 (June 24) shipped one more fix for items disappearing from inventory, so the demon needed a second exorcism. Previously lost items are handled through support tickets, so include screenshots and dates."
+    answer: "Yes. Per the dev team's Reddit update, a May 21 server-side patch addressed the out-of-bounds index behind the inventory wipes. In non-developer terms: the inventory system was trying to reach a storage slot that didn't exist, and your god-rolled Lady Death fell into the digital void. Season 1 Phase 3 (June 24) shipped one more fix for items disappearing from inventory, so the demon needed a second exorcism. Previously lost items are handled through support tickets, so include screenshots and dates."
   - question: "Will I get my lost items back from the inventory bug?"
     answer: "Every player got the patch 1.2.1 blanket compensation: 500,000 Basic Credits and 750 Phoenix Credits. For specific lost items, submit a ticket through Player Support (the in-game support icon). If you lost a max-rolled Warlord, our condolences, and our suggestion to submit that ticket with screenshots."
   - question: "Is it safe to play Division Resurgence now or will my items disappear again?"
     answer: "Ubisoft has gone after the bug three times: in Patch 1.2.1 on May 20, on the server on May 21 and in Season 1 Phase 3 on June 24. It also warned that other issues may have a similar effect, so if something vanishes, contact Player Support with screenshots. Live service games will always find new ways to surprise you. That's the deal we signed up for."
 ---
 
-On May 21, 2026, Ubisoft pushed a server-side fix for the bug that deleted items from inventories in The Division Resurgence. The dev team named the cause on Reddit: an "index out of bounds" error. [Patch 1.2.1](/patch-notes/patch-1-2-1/) had gone after the same bug one day earlier, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) shipped one more fix on June 24.
+On May 21, 2026, Ubisoft pushed a server-side fix for the bug that deleted items from inventories in The Division Resurgence. The dev team named the cause on Reddit: an out-of-bounds index. [Patch 1.2.1](/patch-notes/patch-1-2-1/) had gone after the same bug one day earlier, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) shipped one more fix on June 24.
 
 > [!INFO] Update (October 2026)
 > Correction: crafting took 24 hours in May 2026, not the 2 hours we first wrote.
 
 ---
 
-## The Inventory Bug Was an "Index-Out-of-Bounds" Error
+## The Inventory Bug Was an Index-Out-of-Bounds Error
 
-Log in, open your inventory, and your god-rolled Lady Death has ceased to exist. The [dev team's update](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/) put it down to an **index-out-of-bounds** error. In non-developer terms: the inventory reached for a slot that didn't exist.
+Log in, open your inventory, and your god-rolled Lady Death has ceased to exist. The [dev team's update](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/) put it down to "an issue with the index being out of bounds." In non-developer terms: the inventory reached for a slot that didn't exist.
 
 The May 21 server patch listed three fixes:
 

@@ -48,7 +48,7 @@ Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg
 - **Vanishing items:** one player compared screenshots from before and after the Phase 2 patch and [counted 16 missing items](https://www.reddit.com/r/thedivisionresurgence/comments/1tb08uh/thanks_ubisoft/), a god-rolled Double Barrel among them. Ubisoft followed Patch 1.2.1 with [a server-side fix on May 21](/news/inventory-bug-fixed-may-21-2026/).
 - **Outpost Annihilation:** the side mission wouldn't progress, and [one player wrote](https://www.reddit.com/r/thedivisionresurgence/comments/1tclvcg/everythings_cool_they_understand_the_frustration/) that people had called it broken since the beta. Season 1 Phase 3 fixed it.
 - **Weapon proficiency:** [a player who quit in mid-May](https://www.reddit.com/r/thedivisionresurgence/comments/1tesqqc/retired_from_the_game/) named the Warlord's proficiency bug as one reason. Ubisoft listed blocked proficiency as under investigation, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) fixed Armory levels that stayed locked.
-- **60 FPS:** the good news of the month. Top GamePlayz [showed the game at 60 FPS and max settings](https://www.youtube.com/watch?v=MIyomnJpKyg) on a Snapdragon 8 Elite Gen 5 device.
+- **60 FPS:** the good news of the month. Top GamePlayz [showed the game at 60 FPS and max settings](https://www.youtube.com/watch?v=MIyomnJpKyg).
 
 ## Event Dates in May and June 2026
 

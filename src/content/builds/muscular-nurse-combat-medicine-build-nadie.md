@@ -18,7 +18,7 @@ sources:
   - 'Nadie (Asia Server, Rank 7 Combat Medicine). Discord submission with in-game screenshots, leaderboard proof, and gameplay video, June 2026.'
   - 'Nadie, The Muscular Nurse Gameplay Walkthrough (YouTube), June 2026. The video was set to private by October 29, 2026.'
   - 'In-game Division Resurgence Build Database, verified June 2026.'
-  - '<a href="https://www.youtube.com/watch?v=tjo7oBeX3Fk">AgentHuntzman, Main Stats Are LYING To You</a>, May 27, 2026 (healing from Max Health).'
+  - '<a href="https://youtu.be/tjo7oBeX3Fk?t=108">AgentHuntzman, Main Stats Are LYING To You</a>, May 27, 2026 (healing from Max Health).'
   - '<a href="https://www.youtube.com/watch?v=OLJPNceH_jo">Died Again Gaming, How to Farm, New Agent Guide</a>, June 4, 2026 (gold OS Protocol odds).'
   - '<a href="https://www.youtube.com/watch?v=tn4ME4MVGyY">Died Again Gaming, Catching Up Before Weekly Reset (DAG LIVE)</a>, October 25, 2026 (the weekly gold OS Protocol).'
 plannerHash: "s=Field+Medic&sc=Combat+Medicine&n=The+Muscular+Nurse&ms=gs-14&m1=dr&m2=arm&gs=gs-14&g1=mhp&g2=dr&hs=gs-14&h1=dr&h2=rh&cs=gs-15&ct=ba-13&c1=rh&c2=scr&ps=gs-14&pt=bp-21&p1=scc&p2=dr&ks=gs-15&k1=arm&k2=scc&w1s=sw-49&w1tr=T2&w1t=wt-55&w1t2=wt-38&w1b1=sms&w1b1v=8.46&w1b2=rh&w1b2v=22.23&w2s=sw-62&w2tr=T2&w2t=wt-44&w2t2=wt-12&w2b1=mhp&w2b1v=18.62&w2b2=arm&w2b2v=12.76&os=os-54&sm1=smc-83&sm2=smc-86&sm3=smc-89"
@@ -160,4 +160,4 @@ Base values from the in-game Build-Making Database. Their ranked-up copies read 
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).
 - [June 26, 2026 server hotfix](/news/server-hotfix-june-26-2026/); patch notes: [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/), [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
 - Died Again Gaming on gold OS Protocols: [How to Farm, New Agent Guide](https://www.youtube.com/watch?v=OLJPNceH_jo) (June 4, 2026), [Catching Up Before Weekly Reset](https://www.youtube.com/watch?v=tn4ME4MVGyY) (October 25, 2026).
-- [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://www.youtube.com/watch?v=tjo7oBeX3Fk), on healing from Max Health.
+- [AgentHuntzman: Main Stats Are LYING To You (YouTube, May 27, 2026)](https://youtu.be/tjo7oBeX3Fk?t=108), on healing from Max Health.

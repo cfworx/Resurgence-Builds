@@ -36,7 +36,7 @@ Phase 2 is the patch that unlocked the headline performance bump. Ubisoft's offi
 
 That language matters. Ubisoft did not promise 60 FPS for everyone; they unlocked the option for capable hardware. Creators have since confirmed what "capable" looks like in practice:
 
-- **Mobile flagships:** Top GamePlayz showed Resurgence holding 60 FPS at max settings on a Snapdragon 8 Elite Gen 5 device ([Top GamePlayz: 60 FPS Max](https://www.youtube.com/watch?v=MIyomnJpKyg), May 13, 2026). Dragon's Breath posted similar results on the same chip class at Ultra settings ([Dragon's Breath: 60 FPS Ultra](https://www.youtube.com/watch?v=-MSXiEc44XE), May 14, 2026).
+- **Phones:** Top GamePlayz showed Resurgence holding 60 FPS at max settings ([Top GamePlayz: 60 FPS Max](https://www.youtube.com/watch?v=MIyomnJpKyg), May 13, 2026). Dragon's Breath posted similar results at Ultra settings ([Dragon's Breath: 60 FPS Ultra](https://www.youtube.com/watch?v=-MSXiEc44XE), May 14, 2026).
 - **PC:** The Phase 2 graphics menu now exposes an unlimited-framerate option, as shown in DJ Tickle's Season 1.2 walkthrough ([DJ Tickle: Phase 2 walkthrough](https://www.youtube.com/watch?v=w-Mkdy4UGF8), May 13, 2026). Real-world ceilings depend on your CPU/GPU.
 - **Older or mid-range mobile:** Still capped. A wiki-tracked rundown describes the game "frequently locking at 30 or 45 FPS on many devices, regardless of hardware capabilities" pre-Phase 2 ([The Division Resurgence Wiki: Hotfix tracker](https://www.thedivisionresurgence.wiki/release/the-division-resurgence-hotfix), May 16, 2026). The Phase 2 patch widened the ceiling but did not fix every mid-range device.
 
