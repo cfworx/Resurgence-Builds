@@ -18,7 +18,7 @@ faqs:
   - question: "Did you have to buy anything to get Double XP?"
     answer: "The official post mentioned no purchase and no premium activation, only a start and an end. Your wallet got the weekend off."
   - question: "What was the best activity to grind during Double XP?"
-    answer: "Died Again Gaming's June pick was Chinatown Rescue on Normal: about 36,000 XP a run at the normal rate, from the quickest mission to repeat. Daily quests came on top, outside the daily XP cap of that time. Season 2 Phase 2 has since removed the cap, so long grind sessions no longer hit a wall, double XP or not."
+    answer: "Died Again Gaming's June pick was Chinatown Rescue on Normal, the quickest mission to repeat: 36,233 XP on screen on June 4, with the daily XP bonus of that time included. Daily quests came on top and didn't fill the bonus cap. Season 2 Phase 2 has since removed the cap, so long grind sessions no longer hit a wall, double XP or not."
   - question: "Will there be another Double XP weekend?"
     answer: "Nothing announced as of October 24, 2026. Follow the official @TheDivMobile X account, which is where this one was announced. Meanwhile, Season 2 Phase 2 removed the daily XP cap, which is the next best thing."
   - question: "Did the event run on both mobile and PC?"
@@ -45,15 +45,15 @@ The in-game notification said the same: "all regular and Specialization Experien
 
 ## XP per Activity in June
 
-[Died Again Gaming's leveling guide](https://www.youtube.com/watch?v=OLJPNceH_jo) went up on June 4, eight days before the event. These are the numbers at the normal rate, before the daily XP cap of that time:
+[Died Again Gaming's leveling guide](https://www.youtube.com/watch?v=OLJPNceH_jo) went up on June 4, eight days before the event. Back then, repeatable activities paid [bonus Character XP up to a daily cap](https://youtu.be/OLJPNceH_jo?t=52), then the standard amount. For the level 40 agent in the video the cap was 543,500 XP and half full, so these rewards on screen include the bonus:
 
-| Activity | XP |
+| Activity | XP on screen |
 |---|---|
-| Chinatown Rescue on Normal | 36,000 |
-| Weekly Bounty | 27,000 |
-| Open world activity | 13,000 |
+| [Chinatown Rescue on Normal](https://youtu.be/OLJPNceH_jo?t=88) | 36,233 |
+| [Weekly Bounty](https://youtu.be/OLJPNceH_jo?t=98) | 27,175 |
+| [World Event against Raiders](https://youtu.be/OLJPNceH_jo?t=108) | 13,587 |
 
-Past the cap, a Chinatown Rescue run fell to 3,000 to 5,000 XP. Daily quests and first clears of main missions didn't count toward it. Since Season 2 Phase 2 there is no daily cap at all.
+Daily quests and first clears of main missions didn't fill the cap. Since Season 2 Phase 2 there is no daily cap at all.
 
 ## Specialization XP Goes to the One You Wear
 
