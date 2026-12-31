@@ -6,15 +6,15 @@ import { verifiedPatch } from '../../../data/site-config';
 const lastVerified = verifiedPatch(); // Every talent checked against the in-game Build-Making Database on October 28, 2026
 
 const title = "Division Resurgence Body Armor Talents & Best Builds";
-const description = `All ${armorTalents.length} Division Resurgence body armor talents: what each one does, its rank I value and which armor rolls it. Pick wrong and you're a loot donation.`;
+const description = `All ${armorTalents.length} Division Resurgence body armor talents, with rank I numbers and which armor rolls each one. Pick wrong and you're a loot donation.`;
 const breadcrumbs = [
   { name: 'Body Armor Talents', url: '/database/body-armor-talents/' }
 ];
 
 const faqs = [
-  { question: "What are body armor talents in Division Resurgence?", answer: "Body armor talents are passive abilities on Body Armor pieces, and they roll below Tier 2 too: TikTokAndy's Injured Concealment II came on a Tier 1 body armor. One talent per Body Armor piece, and a rank II talent is about 1.4 times the rank I values listed here." },
-  { question: "What is the best body armor talent for DPS in Division Resurgence?", answer: "On the build pages here it's Glass Cannon or Suppressive Fire. Glass Cannon gives +20% Damage and costs 10% Damage Reduction: GGReborn's Tactical Pharma, LtFoe's Tech Operator and our Milkshake Machine wear it. Suppressive Fire is the gun pick: +18% Magazine Size, and each reload adds +6% Rate of Fire for 5 seconds, up to 3 stacks. GGReborn's and TikTokAndy's Double Barrel Commandos wear that one. Injured Concealment reaches +18% Damage at 10 stacks, but each stack is a hit you took." },
-  { question: "What is the difference between backpack and body armor talents?", answer: "They're two separate pools of 25 talents, and no talent is in both. A build wears one of each and both work at the same time: TikTokAndy's beginner Commando pairs Injured Concealment (+1.80% Damage per hit taken) with Siege (Extra Health when 2 enemies are within 20 meters)." },
+  { question: "What are body armor talents in Division Resurgence?", answer: "They're passive perks rolled onto Body Armor, one per piece, and you don't need Tier 2 gear to find them: TikTokAndy's Injured Concealment II rolled on a Tier 1 chest. Rank II copies land around 1.4 times the rank I numbers listed here." },
+  { question: "What is the best body armor talent for DPS in Division Resurgence?", answer: "Across our build pages, Glass Cannon and Suppressive Fire lead. Glass Cannon trades 10% Damage Reduction for +20% Damage on GGReborn's Tactical Pharma, LtFoe's Tech Operator and our Milkshake Machine. Gun builds like GGReborn's and TikTokAndy's Double Barrel Commandos run Suppressive Fire for +18% Magazine Size plus +6% Rate of Fire for 5 seconds per reload, up to 3 stacks. Injured Concealment reaches +18% Damage at 10 stacks, but only if you take hits for every stack." },
+  { question: "What is the difference between backpack and body armor talents?", answer: "They come from two separate pools of 25 talents with no overlap, and both run together. TikTokAndy's beginner Commando pairs Injured Concealment (+1.80% Damage per hit taken) on the chest with Siege on the backpack for Extra Health when 2 enemies are within 20 meters." },
 ];
 
 const toSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -53,7 +53,7 @@ const itemListLd = {
   contents={armorTalents.map((talent) => ({ depth: 2, slug: toSlug(talent.name), text: talent.name }))}
 >
   <div style="color: var(--ink); line-height: 1.75; font-size: var(--text-base); margin-bottom: var(--sp-6); max-width: 72ch;">
-    <p>Body Armor is one of only two gear slots that carries a talent (the backpack is the other). Some of its talents run all the time, like Glass Cannon. Others wait for a trigger, like Injured Concealment, which needs you to get shot. The values on this page are rank I; creator readings of rank II copies, like TikTokAndy's Suppressive Fire II at +25% Magazine Size against the 18% base, or the Unflinching II on the same creator's "Big Drum" Body Armor at 420% of Toughness against 300%, come out about 1.4 times higher. The game's Build-Making Database puts it plainly: "Generally, gear does not have a Talent, except for Backpacks and Body Armor." For a count of which chest talents our 26 build sheets list, see <a href="/guides/division-resurgence-best-body-armor-backpack-talents/">best body armor and backpack talents</a>.</p>
+    <p>Body Armor and Backpacks are the only two gear slots with a talent. Some chest talents stay on all the time, like Glass Cannon, while others wait for a trigger, like Injured Concealment kicking in when you get shot. The values on this page are rank I; rank II copies, like TikTokAndy's Suppressive Fire II (+25% Magazine Size over the 18% base) and Unflinching II on a "Big Drum" Body Armor at 420% of Toughness against 300%, come out about 1.4 times higher. The game's Build-Making Database puts it plainly: "Generally, gear does not have a Talent, except for Backpacks and Body Armor." To see what our 26 build sheets run, check <a href="/guides/division-resurgence-best-body-armor-backpack-talents/">best body armor and backpack talents</a>.</p>
   </div>
 
   <TalentIndex
