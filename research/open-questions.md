@@ -163,6 +163,11 @@ Page: `/guides/division-resurgence-weapon-proficiency-guide/`.
 - **Do headshots count as weak points?** Died Again Gaming said yes in June; GGReborn says to test it first. Settles it:
   the counter before and after a headshot kill.
 - **Where the modules go when a tier upgrade removes them.** Settles it: the inventory before and after an upgrade.
+- **What each gear module stage costs.** The weapon stages cost 1, 1, 2, 3 and 4. Settles it: the Tactical Augmentation
+  tab of one gear piece.
+- **Does the MP7's stage 1 have a second bonus** besides +10% Skill Intensity? Settles it: its Tactical Augmentation tab.
+- **Does the Encrypted Store let you pick the class or slot** of a weapon or gear module? Settles it: the window behind
+  each of the two items.
 
 ## Classified Ops passes
 

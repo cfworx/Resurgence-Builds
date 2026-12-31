@@ -2257,6 +2257,26 @@
   "small": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-480.webp",
   "thumb": "/images/guides/division-resurgence-lady-death-max-weapon-proficiency-armory-thumb.webp"
  },
+ "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-1196.webp": {
+  "width": 1196,
+  "height": 840,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-800.webp"
+   ],
+   [
+    1196,
+    "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-1196.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-480.webp",
+  "thumb": "/images/guides/division-resurgence-lightweight-m4-tactical-augmentation-stages-thumb.webp"
+ },
  "/images/guides/division-resurgence-lone-wolf-challenge-level-10-unlocks-1200.webp": {
   "width": 1200,
   "height": 570,
@@ -3079,6 +3099,22 @@
   "small": "/images/guides/division-resurgence-steam-pc-guide-hero-480.webp",
   "thumb": "/images/guides/division-resurgence-steam-pc-guide-hero-thumb.webp",
   "legacy": true
+ },
+ "/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc-584.webp": {
+  "width": 584,
+  "height": 730,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc-480.webp"
+   ],
+   [
+    584,
+    "/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc-584.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc-480.webp",
+  "thumb": "/images/guides/division-resurgence-tactical-augmentation-extract-button-modified-usc-thumb.webp"
  },
  "/images/guides/division-resurgence-tactical-augmentation-modules-guide-map-room-1200.webp": {
   "width": 1200,

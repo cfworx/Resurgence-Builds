@@ -203,7 +203,7 @@ The vendor gives you a steadier route: a **Random Exotic Mod Cache** for **500 D
 
 **The Dark Zone vendor** (at the Base of Operations):
 
-- **Tiered weapons**, with the talents and attributes shown before you buy, plus Tactical Augmentation Manuals, per TikTokAndy.
+- **Tiered weapons**, with the talents and attributes shown before you buy, per TikTokAndy.
 - **Exotic weapons at 15,000 DZ Credits** since [Season 2 Phase 2](/patch-notes/season-2-phase-2/) (down from 17,500): the Warlord since Season 1 Phase 2 and the Scorpio since Season 2 Phase 1. Exotics no longer come with exotic mods.
 - **A weekly exotic mod crate for each exotic weapon**, 2,500 DZ Credits each, since Season 2 Phase 1.
 - **A Random Exotic Mod Cache**, 500 DZ Credits, up to 5 a week, since Winter Blossom.
