@@ -1,7 +1,7 @@
 {
   "_readme": "Memory for the daily content run. See AUTOMATION.md. Add every source item you evaluate (published or not) so the next run skips it. Dates are UTC.",
-  "lastRun": "2026-12-30",
-  "lastRunSummary": "2026-12-30 morning run: no new official Resurgence news; post due (newest Dec 28, 2 days old). Opened 2 pull requests: (1) pull request https://github.com/cfworx/Resurgence-Builds/pull/56 (backlog item 5: new Lone Wolf Challenge guide with two cropped in-game screens from SbBkFdVL36M, two-way links on endgame-tips and how-to-farm-purple-gold-mods, moved to Done in content-backlog.md; 2 ready backlog items remain); (2) pull request https://github.com/cfworx/Resurgence-Builds/pull/57 (Video batch 2026-12-30: 6 fixes \u2014 GGReborn full post-Winter Blossom Rampart Tactical Pharma loadout and 18:49 solo Legendary Precious Cargo clear from FCOU0EokDXA; PYM GameCat 17:29 solo Legendary Precious Cargo clear, 12-item haul, double SMG swap, rotating Water is Life Blast+Shredding weakness, and 1.39k/1.02k card readings from 9BTq0ACwC3k and HVpqcwlk72Y; Scorpio Lv 5 English quest text Trigger Septicemia 1000 times using Scorpio and Military SA-58 650 RPM from bTFSnWw4K9A; Main Mission Playlist Normal showcase row from official WtdLpIB02Xc 9:00 via WseBtCUrv2s). Deferred endgame-tips Precious Cargo 4-boss armor rotation update (B54) until PR #56 merges. Videos: 6 ready, 6 extracts written (FCOU0EokDXA, LbojDDQFdWg, bTFSnWw4K9A, HVpqcwlk72Y, 9BTq0ACwC3k, WseBtCUrv2s; 113 total), 0 skipped, all 6 cleared with vx.py done. Sources: Steam news, Help Center patch notes (9 articles, newest Dec 1 Winter Blossom), Help Center home, drop rates (Last Updated 112d), ubisoft.com news-updates (newest Dec 2 Horde Experiment), official homepage banner (Horde Experiment), news.ubisoft.com, X @TheDivMobile, Ubisoft YouTube (search fallback after RSS 503), bug reporter (1 updated Dec 29 Pending Review 5/5 Burgle Call Chip report; newest Ubisoft status change still TDR-799 Done Dec 16), APKMirror (v1.75581.0), SteamDB (Dec 3 build 27067100), Steam discussions, news/community/streaming/searches \u2014 nothing new.",
+  "lastRun": "2026-12-31",
+  "lastRunSummary": "2026-12-31 morning run: no new official Resurgence news; no post due (newest Dec 30, 1 day old). Opened pull request https://github.com/cfworx/Resurgence-Builds/pull/83 (Video batch 2026-12-31 06:28: 9 fixes): Weekly Bounties guide with the week of December 27 to January 3 (Frag Man, Blast and Piercing, a Field Proficiency Cache and no Pass XP on the kill) from KpDglxr-8aA; device guide after reading Ubisoft's compatible device list in full (FAQ 2456: 276 chip headings, 4,605 entries, 4,529 names), with 19 Galaxy and Exynos rows and POCO X7 Pro frame rates from J7OfXX56skw; Xiaomi Pad 8 guide with the chips of its tablets checked against that list; both Focuses share specialization level and talent points (specialization guide and beginner guide); season-status.json checked. Videos: 3 ready, 2 extracts written (115 total): KpDglxr-8aA is done; J7OfXX56skw waits for night frames (0:06 to 0:14, the upper half of Graphics Settings), then its extract gets STATUS: COMPLETE and vx.py done. 1 skipped (Zq7OQ95k95E, a repost of Ubisoft's trailer N6jc4xCrxvE). Backlog: 0 ready. Three ready ideas for automation/content-backlog.md, to add with the next post: (1) Elite Mission Challenge and Legendary missions guide, (2) Basic Credits guide: what each activity pays and what costs the most, (3) phone check by model from Ubisoft's device list, which is sorted by chip only. Sources: Steam news, Help Center patch notes (9 articles, newest Dec 1 Winter Blossom), drop rates (Last Updated 113d), ubisoft.com news-updates (newest Dec 2 Horde Experiment), official homepage banner (Horde Experiment), news.ubisoft.com, X @TheDivMobile (search), Ubisoft YouTube (search after RSS 503), bug reporter (3 player reports dated Dec 28 to 30; newest Ubisoft status change still TDR-799 Done Dec 16), APKMirror (v1.75581.0), SteamDB (last record update Dec 18), Steam discussions, Twitch Drops, news and catch-all searches: nothing new.",
   "season": {
     "current": "Season 2 Phase 2",
     "liveSince": "2026-09-16",
@@ -48,8 +48,8 @@
       2508,
       2494
     ],
-    "note": "Run 2026-12-30 (browser): 9 articles in Updates & Patch Notes, newest still Dec 1 Winter Blossom patch notes (2578).",
-    "lastChecked": "2026-12-29"
+    "note": "Run 2026-12-31 (browser): 9 articles in Updates & Patch Notes, newest still Dec 1 Winter Blossom patch notes (2578).",
+    "lastChecked": "2026-12-31"
   },
   "subredditPatchPosts": {
     "note": "Only knowable from owner-provided Reddit exports. Seen so far:",
@@ -92,10 +92,10 @@
       "ignt.65578",
       "3JOazxDNHJegehmOPp8KCl"
     ],
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "status": "ok",
     "failStreak": 0,
-    "note": "Run 2026-12-29 (browser): newest still Dec 2 Horde Experiment and Dec 1 Classified Ops Pass."
+    "note": "Run 2026-12-31 (browser): newest still Dec 2 Horde Experiment, then Dec 1 Classified Ops Pass and Nov 30 Winter Blossom."
   },
   "newsUbisoftCom": {
     "seenIds": [
@@ -115,15 +115,15 @@
       "5FtgpT4eqjzL49ROhjC99c",
       "6NxpsrEsIbRFFaLVinUDVZ"
     ],
-    "lastChecked": "2026-12-29",
-    "note": "Run 2026-12-29 (search): no Resurgence article newer than Dec 1 Winter Blossom."
+    "lastChecked": "2026-12-31",
+    "note": "Run 2026-12-31 (search): no Resurgence article newer than Dec 1 Winter Blossom."
   },
   "x": {
     "account": "TheDivMobile",
     "latestSeenStatusId": "2115126383202467904",
     "latestSeenDate": "2026-10-27",
     "seen": [
-      "2115126383202467904 Meet Chlo\u00e9 Aguilar, NYC comms expert character file (2026-10-27)",
+      "2115126383202467904 Meet Chloé Aguilar, NYC comms expert character file (2026-10-27)",
       "2113661727141495079 Fun Fact Friday: 34.5 million dismantled (2026-10-23)",
       "2112936959467561123 Season 2 Phase 2 extended (2026-10-21)",
       "2112212178132447234 We have a letter for you! (2026-10-19)",
@@ -131,9 +131,9 @@
       "2111125021636669911 Milky Way Weapon Cosmetic now available (2026-10-16)",
       "2110388123712561180 October 14 server patch notes: Heavy Weight 25% to 5%, Armory reward display, Build Making Database adds Diamondback 'Agonizing Bite' (2026-10-14)"
     ],
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "status": "blocked",
-    "note": "Run 2026-12-29 (search): WebSearch TheDivMobile surfaced no new X posts."
+    "note": "Run 2026-12-31 (search): WebSearch TheDivMobile surfaced no new X posts."
   },
   "bugReporter": {
     "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues",
@@ -181,25 +181,25 @@
       "TDR-600": "Pending Review (last updated 2026-10-04; stash package 'about to expire', inventory-full error)",
       "TDR-799": "Done (2026-12-16: Cant Collect OPS PASS)"
     },
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "status": "ok",
     "failStreak": 0,
-    "note": "Run 2026-12-29 (browser, Last updated): 1 new Dec 28 Pending Review player report (0/5, Clan Hostile Nest Investigation); newest Ubisoft status change still TDR-799 Done Dec 16."
+    "note": "Run 2026-12-31 (browser, Last updated): new player report Dec 30 'No Menu At All' (0/5, Pending Review); Dec 29 'Burgle Call Chip Set Doesn't Work' is at 5/5 and Pending Review; newest Ubisoft status change still TDR-799 Done Dec 16."
   },
   "dropRates": {
     "url": "https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "sourceUpdatedApprox": "2026-09-09",
     "dataFile": "src/data/drop-rates.json",
-    "lastUpdatedLabel": "112d (2026-12-30), consistent with ~2026-09-09",
-    "note": "Run 2026-12-30 (browser): Last Updated 112d, rates and pity timers unchanged.",
-    "lastChecked": "2026-12-29"
+    "lastUpdatedLabel": "113d (2026-12-31), consistent with ~2026-09-09",
+    "note": "Run 2026-12-31 (browser): Last Updated 113d, rates and pity timers unchanged.",
+    "lastChecked": "2026-12-31"
   },
   "codesGuide": {
     "file": "src/content/guides/division-resurgence-codes.md",
     "titleMonth": "December 2026",
     "publicCodesKnown": false,
-    "lastRefresh": "2026-12-29: no public text codes found; Holiday Twitch Drops ended Dec 28 and twitchdrops.app shows no active Resurgence campaign; updated codes guide in PR #54. 2026-12-28: no public text codes found in search. 2026-12-27: no public text codes found in search. 2026-12-24: no public text codes found in search. 2026-12-23: no public text codes found in search. 2026-12-22: no public text codes found"
+    "lastRefresh": "2026-12-31: no public text codes found in search. 2026-12-29: no public text codes found; Holiday Twitch Drops ended Dec 28 and twitchdrops.app shows no active Resurgence campaign; updated codes guide in PR #54. 2026-12-28: no public text codes found in search. 2026-12-27: no public text codes found in search. 2026-12-24: no public text codes found in search. 2026-12-23: no public text codes found in search. 2026-12-22: no public text codes found"
   },
   "ownerFiles": {
     "transcripts": [
@@ -283,18 +283,18 @@
       "note": "Run 2026-12-17: store page not surfaced in search; Raijin shows 49% Mixed of 2,760. Run 2026-12-14: store page not surfaced in search; no new figure. Run 2026-12-13: store page not surfaced in search; no new figure. Run 2026-12-12: store page not surfaced in search; Raijin shows 49% Mixed of 2,760. Run 2026-12-11: no fresh store figure in search; Raijin shows 49% Mixed of 2,760 (stored copy Dec 10). Run 2026-12-10: store page not surfaced in search; Raijin shows 49% Mixed of 2,760. Run 2026-12-09: store page not surfaced in search; review numbers from raijin (49% Mixed of 2,760). Run 2026-12-08: store page not surfaced by search; Raijin shows 49% Mixed of 2,760 (unchanged). Run 2026-12-07: not surfaced by search; not opened (Raijin shows 49% Mixed of 2,760). Run 2026-12-06: not surfaced by search; not opened (Raijin shows 49% Mixed of 2,760). Run 2026-12-05: not surfaced by search; not opened (Raijin shows 49% Mixed of 2,760). Run 2026-12-04: not surfaced by search; not opened. Run 2026-12-03: not surfaced by search; not opened (Raijin shows 49% Mixed of 2,760, cached). Run 2026-12-02: not surfaced by search; not opened. Run 2026-12-01: not surfaced by search; not opened. Run 2026-11-30: not surfaced by search; not opened. Run 2026-11-29: not surfaced by search; not opened. Run 2026-11-28: not surfaced by search; not opened. Run 2026-11-27: not surfaced by search; not opened. Run 2026-11-26: not surfaced by search; not opened. Run 2026-11-23: store page never surfaced in search (needs a direct link); no new numbers. Run 2026-11-22: search surfaced only launch-era review coverage; store page not opened; no new numbers. Run 2026-11-21: never surfaced in search (needs a direct link). Run 2026-11-20: never surfaced in search (needs a direct link). Run 2026-11-19: never surfaced in search (needs a direct link). Run 2026-11-18: search only; the page itself did not surface, nothing newer than lastSeen. Run 2026-11-17: search only; nothing newer than lastSeen surfaced. Run 2026-11-16: store page never surfaced in search; lastSeen kept. raijin.gg still shows 49% Mixed of 2,760 (all languages). Run 2026-11-11: "
     },
     "apkmirror": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "v1.75581.0 (release page title seen in search 2026-12-01; likely the Winter Blossom client)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser): newest still v1.75581.0 (Winter Blossom)."
+      "note": "Run 2026-12-31 (browser): newest still v1.75581.0 (Dec 1, Winter Blossom)."
     },
     "steamdb": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "Last Record Update 2026-12-18 10:09:52 UTC (changenumber 42389408); 251 in-game",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "Last Record Update 2026-12-18 10:09:52 UTC (changenumber 42389408); 249 in-game",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser): no new record update since Dec 18."
+      "note": "Run 2026-12-31 (browser): no new record update since Dec 18; newest build still 27067100 (Dec 3)."
     },
     "raijin": {
       "lastChecked": "2026-12-17",
@@ -304,32 +304,32 @@
       "note": "Run 2026-12-17: 260 current, December avg 296, peak 437; reviews 49% Mixed of 2,760 (page dated Dec 17). Run 2026-12-14: not surfaced in search today; no new number. Run 2026-12-13: not surfaced in search today; no new number. Run 2026-12-12: page fetched from search, data as of Dec 12 UTC. Run 2026-12-11: stored copy Dec 10: 279 in game; December avg 300, peak 469; all-time 4,046; reviews 49% Mixed of 2,760. Run 2026-12-10: opened from search: 279 in game (Dec 10 UTC); December avg 300, peak 469; all-time peak 4,046; reviews 49% Mixed of 2,760. Run 2026-12-09: opened from search: 280 in game (Dec 9); December avg 300, peak 469; reviews 49% Mixed of 2,760. Run 2026-12-08: opened from search: 331 in game (Dec 8); December avg 300, peak 469 (first December row); November now shows avg 270, peak 469; all-time peak 4,046; reviews 49% Mixed of 2,760. Run 2026-12-07: opened from search: stored copy dated Dec 6 (367 in game, November avg 260, peak 412; reviews 49% Mixed of 2,760); no new number. Run 2026-12-06: opened from search: 367 in game (Dec 6); November avg 260, peak 412; no December row yet; all-time peak 4,046; reviews 49% Mixed of 2,760. Run 2026-12-05: opened from search: 354 in game (Dec 5); November avg 260, peak 412; no December row yet; all-time peak 4,046; reviews 49% Mixed of 2,760. Run 2026-12-04: not surfaced by search (query returned unrelated pages); not opened. Run 2026-12-03: opened from search: 316 in game; November avg 260, peak 412; no December row; same as Dec 2 (likely cached). Run 2026-12-02: opened from search: 316 in game; November final avg 260, peak 412; no December row yet. Run 2026-12-01: surfaced in search; not opened (fetching stopped); no numbers today. Run 2026-11-30: not surfaced by search; not opened. Run 2026-11-29: not surfaced by search; not opened. Run 2026-11-28: not surfaced by search; not opened. Run 2026-11-27: opened from search. Run 2026-11-26: not surfaced by search; not opened. Run 2026-11-22: 374 in game (page labelled 2026-11-22), Nov avg 268, peak 409. Run 2026-11-21: surfaced in search; fetch refused by the session permission check (bundled with SteamDB); not retried, no numbers today. Run 2026-11-20: 284 in game, Nov avg 268, peak 409; reviews 49% Mixed of 2,760. Run 2026-11-19: 248 in game, Nov avg 268, peak 409; Steam reviews 49% Mixed of 2.8K (raijin's count, all languages)"
     },
     "discord-counts": {
-      "lastChecked": "2026-12-17",
-      "lastSeen": "2026-12-14: 18,876 members, 2,279 online (discovery page)",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-12-31: 18,650 members, 2,450 online (Discord invite API)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-17: Discord server page from search served a stored copy dated 2026-10-25 (19,369 members, 2,255 online); not a fresh figure, not recorded as a snapshot. Run 2026-12-14: discovery page from search showed 18,876 members and 2,279 online (recorded as a snapshot). Run 2026-12-13: discovery page from search served the Oct 25 stored copy (19,369 / 2,255); not recorded as a snapshot. Run 2026-12-12: discovery page served the stored Oct 25 copy (19,369 / 2,255); stale, not recorded. Run 2026-12-11: 2026-12-11: 18,887 members, 2,261 online (discovery page). Run 2026-12-10: discovery page served the stale Oct 25 stored copy (19,369 members); no current number. Run 2026-12-09: discovery page from search returned the stale stored copy (2026-10-25: 19,369 / 2,255); not recorded. Run 2026-12-08: discovery page from search: 18,859 members, 2,164 online (not marked as a stored copy). Run 2026-12-07: discovery page from search returned the stale stored copy (2026-10-25: 19,369 / 2,255); not recorded. Run 2026-12-06: discovery page from search returned a stale stored copy (dated 2026-10-25: 19,369 members, 2,255 online); not recorded as today's number. Run 2026-12-05: discovery page from search returned a stale stored copy (19,369 members, 2,255 online, the Nov 30 figure); not recorded as today's number. Run 2026-12-04: discovery page (from search): 18,865 members, 2,279 online. Run 2026-12-03: discovery page (from search): 18,878 members, 2,570 online. Run 2026-12-02: discovery page (from search): 18,886 members, 2,356 online (19,369 on Nov 30; the page is cached, so treat as approximate). Run 2026-12-01: discovery page surfaced in search; not opened (fetching stopped); no numbers today. Run 2026-11-30: discovery page from search: 19,369 members, 2,255 online (the recurring cached value). Run 2026-11-29: discovery page from search: 18,883 members, 2,290 online. Run 2026-11-28: discovery page from search: 18,889 members, 2,266 online (first change since the cached 19,369 / 2,255 of Nov 20 to 27). Run 2026-11-22: discovery page from search: 19,369 members, 2,255 online (same as 11-20 and 11-21, likely cached). Run 2026-11-21: discord.com/servers discovery page from search: 19,369 members, 2,255 online (identical to 11-20, likely cached). Run 2026-11-20: discovery page from search, 19,369 members (+399 since 11-19), 2,255 online. Run 2026-11-19: discovery page from search, 18,970 members, 2,264 online"
+      "note": "Run 2026-12-31: read by the local script at 05:30 PT, see snapshots.discord."
     },
     "steam-discussions": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "2026-12-29 (browser): no developer replies or news threads (newest player topics 13h and 20h ago)",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-12-31 (browser): no developer replies or news threads (newest player topic 'Conflict Match?')",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser): player threads only, no dev replies."
+      "note": "Run 2026-12-31 (browser): player threads only, no dev replies."
     },
     "reddit": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-12-02: no new official post found by search; Help Center 2589 says the full Winter Blossom patch notes (with bug fixes) are on Reddit",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (search): no new official Reddit post found."
+      "note": "Run 2026-12-31 (search): no new official Reddit post found."
     },
     "twitch-category": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "2026-12-29: Holiday Twitch Drops ended Dec 28; twitchdrops.app lists no active Division Resurgence campaign",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-12-31: twitchdrops.app lists no active Division Resurgence campaign (the last one ended Dec 28)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser twitchdrops.app + search): Holiday Drops ended Dec 28, no new campaign."
+      "note": "Run 2026-12-31 (browser twitchdrops.app + search): no active Resurgence campaign; the Dec 1 to 28 campaign is listed as expired."
     },
     "streamscharts": {
       "lastChecked": "2026-12-17",
@@ -353,61 +353,61 @@
       "note": "Run 2026-12-17: searched; no new Resurgence item. Run 2026-12-14: not opened. Run 2026-12-13: searched (site name plus Division Resurgence and the combined catch-all searches); no new Resurgence item since lastSeen. Run 2026-12-12: aggregate pages not surfaced; Twitch Drops search returned only Division 2 campaigns. Run 2026-12-11: not surfaced by search. Run 2026-12-10: aggregate page not surfaced in search; not opened. Run 2026-12-09: aggregate search surfaced only Division 2 Twitch Drops pages; no Resurgence Drops or developer stream. Run 2026-12-08: searched only (\"Division Resurgence\" Twitch Drops / streams): results were Division 2 Drops posts; no Resurgence Drops. Run 2026-12-07: searches surfaced no Resurgence Drops (only Division 2 campaigns) or new aggregate numbers; not opened. Run 2026-12-06: searches surfaced no Resurgence Drops (only Division 2 campaigns) or new aggregate numbers; not opened. Run 2026-12-05: searches surfaced no Resurgence Drops (only Division 2 campaigns) or new aggregate numbers; not opened. Run 2026-12-04: searches surfaced no Resurgence Drops (only Division 2 campaigns) or new aggregate numbers; not opened. Run 2026-12-03: not surfaced; not opened. Run 2026-12-02: searches surfaced no Resurgence Drops or new aggregate numbers; not opened. Run 2026-12-01: aggregate search surfaced nothing new (no Resurgence Drops campaign found); pages not opened. Run 2026-11-30: not surfaced by search; not opened. Run 2026-11-29: not surfaced by search; not opened. Run 2026-11-28: not surfaced by search; not opened. Run 2026-11-27: not surfaced by search; not opened. Run 2026-11-26: not surfaced by search; not opened. Run 2026-11-23: search only; no Resurgence Drops or developer streams found (only Division 2 drops posts). Run 2026-11-22: aggregate search found nothing new (no Resurgence Drops, no developer stream). Run 2026-11-21: searched; nothing new surfaced. Run 2026-11-20: never surfaced in search (needs a direct link). Run 2026-11-19: never surfaced in search (needs a direct link). Run 2026-11-18: search only; the page itself did not surface, nothing newer than lastSeen. Run 2026-11-17: search only; nothing newer than lastSeen surfaced. Run 2026-11-16: search only; search surfaced nothing newer than lastSeen. Run 2026-11-11: search only; search surfaced nothing newer than last"
     },
     "idc-games": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-09-17 Season 2 Phase 2 Goes Live With the Free Diamondback Exotic Rifle",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (group search): no new Resurgence article in last 2 days."
     },
     "jeu-video": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "2026-09-18 Season 2 Phase 2 mit 50 Pass-Stufen verf\u00fcgbar (nothing newer)",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-09-18 Season 2 Phase 2 mit 50 Pass-Stufen verfügbar (nothing newer)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (group search): no new Resurgence article in last 2 days."
     },
     "axyo": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-09-16 Season 2 Phase 2 article (nothing newer)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (group search): no new Resurgence article in last 2 days."
     },
     "toptechnews": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-10-24 Ubisoft feiert Halloween (general Ubisoft Halloween events article; Resurgence mention not confirmed)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (group search): no new Resurgence article in last 2 days."
     },
     "247videogame": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-09-16 Season 2 Phase 2 Launch Trailer (nothing newer)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (group search): no new Resurgence article in last 2 days."
     },
     "ldplayer": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "2026-10-20 The Division Resurgence Specialization Tier List for Latest 2026 (re-dated)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (group search): no new Resurgence article in last 2 days."
+      "note": "Run 2026-12-31 (search): no new Resurgence article surfaced."
     },
     "_readme": "One entry per id in automation/sources.json (plus search: the catch-all searches). lastSeen = the newest item or value seen, so the next run only evaluates newer things. status: ok | unreachable | blocked. failStreak counts consecutive failed runs; mention a source in the summary once it reaches 3.",
     "official-website": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "2026-12-12: banner \"New season: Winter Blossom\", Horde Experiment Register prompt; no Season 3, no new dates",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-12-31: banner Horde Experiment, Register Now; no Season 3, no new dates",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser): homepage banner still Horde Experiment."
+      "note": "Run 2026-12-31 (browser): homepage banner still Horde Experiment with Register Now."
     },
     "ubisoft-youtube": {
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-31",
       "lastSeen": "Ubisoft YouTube feed (curl) 2026-12-01: Resurgence videos 81-y8IMr2ms Winter Blossom Story Update, iqXmPX6zWgg Dark Zone PvE Mode, N6jc4xCrxvE New Classified Ops Pass (all 2026-11-30 17:00 UTC) and WtdLpIB02Xc Winter Showcase 2026; all covered by the Nov 30 post",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (search fallback after RSS 503): no new Resurgence video."
+      "note": "Run 2026-12-31: the script read the feed until 2026-12-30 19:00 PT, HTTP 503 since then; search found no new Resurgence video."
     },
     "youtube-rss": {
       "failStreak": 1,
@@ -417,15 +417,15 @@
       "note": "Run 2026-12-17: searched; no new Resurgence item. Run 2026-12-14: not read (owner pulls transcripts). Run 2026-12-13: searched (site name plus Division Resurgence and the combined catch-all searches); no new Resurgence item since lastSeen. Run 2026-12-07: not fetched (YouTube refused for fetch tool); footage searches found no candidate videos. Run 2026-12-06: not opened (blocked; owner follows the watch list). Run 2026-12-05: not opened (blocked; owner follows the watch list). Run 2026-12-01: not opened (blocked; owner follows the watch list). Run 2026-11-30: not fetched. Run 2026-11-21: searched; nothing new surfaced. YouTube refuses our fetch tool (robots rules). The daily run doesn't fetch YouTube; the owner follows the channels. 2026-10-26 to 2026-10-28: not fetched. 2026-10-29 and 2026-10-30: not fetched. 2026-10-31: not fetched. 2026-11-01: not fetched. 2026-11-02: not fetched. 2026-11-03: not fetched. 2026-11-04: not fetched. 2026-11-05: not fetched. 2026-11-06: not fetched. 2026-11-07: not fetched. 2026-11-08: not fetched. 2026-11-09: not fetched. 2026-11-10: not fetched. 2026-11-11: not fetched. 2026-11-16: not fetched."
     },
     "bug-reporter": {
-      "lastChecked": "2026-12-29",
-      "lastSeen": "2026-12-23 (browser): newest Ubisoft status change TDR-799 Done Dec 16; newest player report Dec 20 (Pending Review)",
+      "lastChecked": "2026-12-31",
+      "lastSeen": "2026-12-31 (browser): newest Ubisoft status change TDR-799 Done Dec 16; newest player report Dec 30 (Pending Review)",
       "status": "ok",
       "failStreak": 0,
-      "note": "Run 2026-12-29 (browser): 1 new Dec 28 Pending Review player report 0/5; newest Ubisoft status change still TDR-799 Done Dec 16."
+      "note": "Run 2026-12-31 (browser): new Dec 30 Pending Review player report 0/5 (No Menu At All); newest Ubisoft status change still TDR-799 Done Dec 16."
     }
   },
   "searches": {
-    "lastChecked": "2026-12-28",
+    "lastChecked": "2026-12-31",
     "seenHeadlines": [
       "2026-10-25: catch-all and outlet searches returned only older coverage (launch, roadmap, Steam release); nothing new",
       "2026-10-25 run 3: daily catch-all, Season 3, Halloween, Twitch Drops, trailer, news.ubisoft.com and outlet searches returned only older coverage or other Division games; nothing new",
@@ -475,17 +475,18 @@
       "2026-12-22: daily catch-alls, Season 3, Horde Experiment, Winter Blossom, festive/holiday, TheDivMobile, Twitch Drops/codes, reddit, news.ubisoft.com, APKMirror/SteamDB, listed news sites, and major outlet searches returned only known Winter Blossom/Horde coverage, older articles, or unverified holiday Twitch Drops (through Dec 28) / Dec 14 Reddit hotfix mention. Nothing new official for Resurgence.",
       "2026-12-23: daily catch-alls, Dec 22-23, Horde Experiment, Season 3, TheDivMobile, Twitch Drops/codes, reddit, news.ubisoft.com, APKMirror/SteamDB, listed news sites and major outlet searches returned only known Winter Blossom/Horde coverage, older articles, or unverified holiday Twitch Drops (through Dec 28) / Dec 14 Reddit hotfix mention. Nothing new official for Resurgence.",
       "2026-12-27: ubisoft.com, news.ubisoft.com, TheDivMobile, Ubisoft YouTube fallback, news/patch/codes, reddit/steam/twitch drops, APKMirror/SteamDB searches returned only known Winter Blossom/Horde coverage and holiday Twitch Drops; nothing new official.",
-      "2026-12-28: ubisoft.com, news.ubisoft.com, TheDivMobile, Ubisoft YouTube fallback, news/patch/codes, reddit/steam/twitch drops (holiday campaign ends Dec 28), APKMirror/SteamDB and Division 2 winter event searches returned nothing new official for Resurgence."
+      "2026-12-28: ubisoft.com, news.ubisoft.com, TheDivMobile, Ubisoft YouTube fallback, news/patch/codes, reddit/steam/twitch drops (holiday campaign ends Dec 28), APKMirror/SteamDB and Division 2 winter event searches returned nothing new official for Resurgence.",
+      "2026-12-31: news of December 30, TheDivMobile, news.ubisoft.com, Twitch Drops January 2027, Season 3 / New Year / maintenance / hotfix, official Reddit posts, listed news sites, Horde Experiment results, 2027 roadmap and new trailer searches returned only older coverage; nothing new official for Resurgence."
     ],
-    "lastRun": "2026-12-26"
+    "lastRun": "2026-12-31"
   },
   "leads": [
     {
       "date": "2026-12-18",
       "source": "twitchdrops.app via web search",
       "claim": "The Division Resurgence Twitch Drops campaign running through December 28, 2026",
-      "status": "unverified (no official Ubisoft announcement found)",
-      "note": "2026-12-22: still no official Ubisoft announcement. 2026-12-23: still no official Ubisoft announcement."
+      "status": "closed",
+      "note": "2026-12-22: still no official Ubisoft announcement. 2026-12-23: still no official Ubisoft announcement. 2026-12-31: closed. The campaign ended December 28, twitchdrops.app lists no active Resurgence campaign, and no official Ubisoft announcement was ever found."
     },
     {
       "date": "2026-12-01",
@@ -839,6 +840,11 @@
         "date": "2026-12-30",
         "current": 250,
         "source": "Steam API at 05:30 PT, local script"
+      },
+      {
+        "date": "2026-12-31",
+        "current": 251,
+        "source": "Steam API at 05:30 PT, local script"
       }
     ],
     "discord": [
@@ -1098,6 +1104,12 @@
         "members": 18655,
         "online": 2443,
         "source": "Discord invite API, local script"
+      },
+      {
+        "date": "2026-12-31",
+        "members": 18650,
+        "online": 2450,
+        "source": "Discord invite API, local script"
       }
     ],
     "twitch": [
@@ -1124,10 +1136,10 @@
         "name": "Nub_M4ster",
         "latestSeenVideoId": "XjV-qg6GdJA",
         "latestSeenDate": "2026-10-24",
-        "latestSeenTitle": "\ub514\ube44\uc804 \ub9ac\uc11c\uc804\uc2a4 \ubd84\uc1c4\uc18d\uc131 \ubb34\uae30\uc911 \uac00\uc7a5 \uc88b\uc740 \ucd1d?"
+        "latestSeenTitle": "디비전 리서전스 분쇄속성 무기중 가장 좋은 총?"
       },
       "UCc2Gw0goUxR9o0LzE5ES5BQ": {
-        "name": "\u0410\u043d\u0434\u0440\u0435\u0439 \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u0438\u0447",
+        "name": "Андрей Сергеевич",
         "latestSeenVideoId": "8eil9G7aajU",
         "latestSeenDate": "2026-10-19",
         "latestSeenTitle": "Liberty and Justice team run/legendary/Division resurgence"
@@ -1157,7 +1169,7 @@
         "latestSeenTitle": "The Division Resurgence - DOUBLE reward from Main Target - Stone Cold (Weekly bounties)"
       },
       "UCyHyKopedQpbRxovG4WGJiw": {
-        "name": "Dem\u00f82x",
+        "name": "Demø2x",
         "latestSeenVideoId": "ojXBzo968FI",
         "latestSeenDate": "2026-10-21",
         "latestSeenTitle": "ITS JUST NOT FAIR | THE DIVISION RESURGENCE"
