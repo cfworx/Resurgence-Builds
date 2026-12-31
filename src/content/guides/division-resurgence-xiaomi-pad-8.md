@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-12-12
 lastUpdated: 2026-12-12T18:00:00Z
 tags: ["device-compatibility", "supported-devices", "android", "tablets"]
-description: "Does The Division Resurgence run on the Xiaomi Pad 8? It's on Ubisoft's device list, and a test run plays a full mission on it with touch controls."
+description: "Does The Division Resurgence run on the Xiaomi Pad 8? Yes: Ubisoft lists it, and a test run clears a full mission on touch controls."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-xiaomi-pad-8-tablet-game-turbo-hero-1200.webp"
 imageAlt: "The Division Resurgence on Liberty Island shown on a tablet screen, an agent in cover with the touch controls on screen and the Statue of Liberty behind, beside the title Xiaomi Pad 8 and a crop of Xiaomi's Game Turbo panel reading 60 FPS in Performance mode"
@@ -18,7 +18,7 @@ faqs:
   - question: "Is the Xiaomi Pad 8 a good tablet for games?"
     answer: "Reviewers think so. Notebookcheck rated it 87% and found no limits for gaming and only moderate throttling under long loads, Expert Reviews measured 16 hours 49 minutes in its video playback test, and Tech Advisor calls it the value pick among Android tablets."
   - question: "Which other Xiaomi tablets run The Division Resurgence?"
-    answer: "Ubisoft's list also names the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro, Pad 5 Pro 5G, Pad Mini and Mi Pad 3, and the Redmi Pad, Redmi Pad SE, Redmi Pad SE 4G, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad 2 Pro 5G, Redmi Pad Pro, Redmi Pad Pro 5G and REDMI K Pad."
+    answer: "Along with the Pad 8, Ubisoft lists the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro, Pad 5 Pro 5G, Pad Mini and Mi Pad 3. On the Redmi side, it includes the Redmi Pad, Redmi Pad SE, Redmi Pad SE 4G, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad 2 Pro 5G, Redmi Pad Pro, Redmi Pad Pro 5G and REDMI K Pad."
 ---
 
 **Yes, The Division Resurgence runs on the Xiaomi Pad 8.** Ubisoft's own compatible device list names it, a creator's test after Xiaomi's HyperOS 4 update plays a whole mission on it with the touch controls, and reviewers rate it among the best Android tablets for the money. Here's what the test shows, the specs that matter for the game, and what to know before you buy.
@@ -82,7 +82,7 @@ For a shooter on a tablet, the parts that count are the chip, the touch sampling
 
 ## Every Xiaomi and Redmi tablet on Ubisoft's list
 
-As of December 31, 2026, grouped by chip the way Ubisoft lists them:
+As of December 31, 2026, Ubisoft lists these under each chip:
 
 | Tablet | Chip on Ubisoft's list |
 |---|---|

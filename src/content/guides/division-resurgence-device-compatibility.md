@@ -31,10 +31,10 @@ faqs:
     answer: "Update your OS, clear your store cache, restart, and try again. If it still fails, file a support ticket through the in-game Support button with your exact device model and chipset."
 ---
 
-**The Division Resurgence** runs on iPhones and iPads with an A12 Bionic chip or newer, on the Android phones and tablets on Ubisoft's list with at least Android 6 and 4 GB of RAM, and on Windows 11 PCs.
+To play **The Division Resurgence**, you need an iPhone or iPad with an A12 Bionic chip or newer, a Windows 11 PC, or an Android phone or tablet on Ubisoft's supported list with Android 6 and at least 4 GB of RAM.
 
 > [!INFO] Update (October 2026)
-> The full PC launch happened on August 5, 2026: the game is now free on Steam as well as Ubisoft Connect, with full cross-play and cross-progression through your Ubisoft Connect account. On Steam you'll be prompted to install a light version of the Ubisoft Connect launcher. Our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) has the full setup.
+> The game launched in full on PC on August 5, 2026, and it's free on both Steam and Ubisoft Connect with cross-play and cross-progression tied to your Ubisoft Connect account. Steam installs a lightweight Ubisoft Connect launcher along with it; our [Steam PC guide](/guides/division-resurgence-steam-pc-guide/) walks through the setup.
 
 ## Quick Answer
 
@@ -75,7 +75,7 @@ The entire iPad Pro lineup back to the original 11-inch and the 3rd gen 12.9-inc
 **What does not work on iOS:**
 
 - iPhone X (the non-S one), iPhone 8 series, and anything older. A11 Bionic and below are out.
-- iPad models with chips older than A12. Ubisoft's list still names the 10.5-inch iPad Pro (A10X), but the App Store listing rules it out.
+- Any iPad older than an A12 chip. Ubisoft's page still lists the 10.5-inch iPad Pro (A10X), but the App Store won't let it install.
 
 A few things worth knowing if you are on iOS:
 
@@ -87,17 +87,17 @@ A few things worth knowing if you are on iOS:
 
 ## Android: Bring Your Receipts
 
-Android is messier because the official list has more than 4,500 device entries (December 31, 2026). Ubisoft's [compatibility page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) organizes them by chipset, not by brand. The two non-negotiable requirements are **Android 6 or higher** and **4 GB of RAM**.
-
-The chip families on the list, with some of their phones:
+Android is a lot messier. As of December 31, 2026, Ubisoft's [compatibility page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2456-the-division-resurgence-compatible-device-list/) holds more than 4,500 device entries sorted by chipset instead of brand. Whatever phone you use, you'll need at least **Android 6** and **4 GB of RAM**.
 
 ### Qualcomm Snapdragon
 
-Supported Snapdragon chips range from the 400 series (the Snapdragon 425, MSM8917) up to the **Snapdragon 8 Elite Gen 5 (SM8850)**:
+Snapdragon support runs from the 400 series (starting at the Snapdragon 425, MSM8917) all the way up to the **Snapdragon 8 Elite Gen 5 (SM8850)**.
 
-- **Flagship tier:** Samsung Galaxy S22 / S23 / S24 / S25 / S26 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 / 5 series, Asus ROG Phone 3, 5, 6, 7 and 9, Red Magic 5G, 7, 7 Pro, 9, 10 Air, 10 Pro and 11 Pro+.
-- **Mid-range:** Pixel 4a, Pixel 5, OnePlus Nord series, POCO X3 / X5 / X6, Redmi Note 10 Pro and up, motorola edge / razr lines, Nothing Phone (1) / (2) / (3).
-- **Older but still on the list:** Snapdragon 845 phones like the OnePlus 6 and 6T, the Xiaomi Mi 8, Galaxy Note 9 and Galaxy S9+, and the Snapdragon 855 Pixel 4 and 4 XL. The Pixel 3 isn't on it.
+On the flagship side, that covers the Samsung Galaxy S22, S23, S24, S25 and S26 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 and 5 series, Asus ROG Phone 3, 5, 6, 7 and 9, and the Red Magic 5G, 7, 7 Pro, 9, 10 Air, 10 Pro and 11 Pro+.
+
+Mid-range picks on the list include the Pixel 4a and Pixel 5, OnePlus Nord series, POCO X3, X5 and X6, Redmi Note 10 Pro and up, motorola edge and razr lines, and Nothing Phone (1), (2) and (3).
+
+A few older flagships made the cut too, including Snapdragon 845 phones like the OnePlus 6 and 6T, Xiaomi Mi 8, Galaxy Note 9 and Galaxy S9+, plus the Snapdragon 855 Pixel 4 and 4 XL. The Pixel 3 didn't make the list.
 
 ### Samsung Exynos
 
@@ -127,13 +127,13 @@ Supported Snapdragon chips range from the 400 series (the Snapdragon 425, MSM891
 
 Every Pixel from the **Pixel 6** generation through the **Pixel 10** generation is on the list, including the Fold, Pro XL, and a-series variants. Google Pixel Tablet is also supported.
 
-Ubisoft's official list stops at Tensor G5 and the Pixel 10 series (checked December 31, 2026), though UNCUT MOBILE ran the game on a **Pixel 11 Pro XL** (Tensor G6) at about 40-45 FPS on an on-screen performance overlay with Shadow Quality on High and VFX Quality on Very High ([video](https://youtu.be/jOhzS0RwXGQ?t=50)).
+As of December 31, 2026, Ubisoft's list stops at Tensor G5 and the Pixel 10 series. Even so, [UNCUT MOBILE's test](https://youtu.be/jOhzS0RwXGQ?t=50) ran the game on a **Pixel 11 Pro XL** (Tensor G6) at roughly 40-45 FPS on an on-screen overlay, with Shadow Quality on High and VFX Quality on Very High.
 
 ### MediaTek Dimensity and Helio
 
 A long list of Dimensity-powered phones from Infinix, TECNO, Redmi, POCO, OPPO, Realme, and others are supported. Includes recent budget hitters like the **Galaxy A16 5G** (yes, it is on the list under the MT6835V chipset entry, even though some players reported the official checker failing).
 
-The **POCO X7 Pro** (Dimensity 8400-Ultra, on the list as MT6899) has a full mission on video: over Brutuz Mobile's 15-minute Water is Life run, the on-screen overlay read 35 to 59 FPS, about 49 on average, with the low of 35 in the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). The settings menu at the start showed FOV 90, Bloom and Dynamic Resolution on, Anti-Aliasing and Volumetric Lighting off ([0:10](https://youtu.be/J7OfXX56skw?t=10)).
+On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). At [0:10](https://youtu.be/J7OfXX56skw?t=10), the settings screen shows FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing and Volumetric Lighting off.
 
 ### HiSilicon Kirin
 

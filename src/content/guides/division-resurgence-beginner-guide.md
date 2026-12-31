@@ -44,7 +44,7 @@ This guide is the order of operations from level 1 to your first real build at l
 
 ## 1. Pick a specialization and commit
 
-There are five specializations: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each has two **Focuses**, talent trees that change how it plays: Field Medic can heal (Combat Medicine) or melt rooms with chemicals (Tactical Pharma), and Tech Operator can run attack drones (Offensive Operations) or healing and defensive drones (Aegis Operations). The two Focuses of a specialization share its level and its talent points, and each keeps its own talent tree, so trying the other one isn't a restart: the game's own tutorial says so ([Brutuz Mobile's recording](https://youtu.be/J7OfXX56skw?t=915), in Portuguese; our translation). Each specialization levels on its own, to 30, with 49 talent points to spend, going by the specialization screen on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a brand-new account, Portuguese client, our translation).
+You've got five specializations to choose from: **Vanguard, Demolitionist, Bulwark, Field Medic and Tech Operator**. Each splits into two **Focuses** that play very differently, like Field Medic healing with Combat Medicine or melting rooms with Tactical Pharma, and Tech Operator running attack drones (Offensive Operations) or healing and defensive ones (Aegis Operations). Swapping Focuses won't set you back. As the in-game tutorial in [Brutuz Mobile's Portuguese recording](https://youtu.be/J7OfXX56skw?t=915) explains (our translation), both Focuses share the specialization's level and talent points while keeping separate talent trees. Each specialization levels on its own up to 30 with 49 talent points, shown on [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) on a brand-new account on the Portuguese client (our translation).
 
 You start with four choices. On [OGKWorld's tutorial recording](https://www.youtube.com/watch?v=87-4Q5-qpJo&t=490s), Tech Operator isn't on the selection screen, though the popup says "you will unlock new ones later on" and that you can "freely switch between unlocked Specializations at any time."
 
@@ -56,7 +56,7 @@ The game gives you a hint of its own. The Change Specialization screen labels ea
 
 Our [specialization guide](/guides/which-specialization-to-pick/) covers each one, and the [build tier list](/tier-list/) shows how players rank every build.
 
-Then commit. AgentHuntzman calls switching your main every few days one of the biggest progression traps: your farming targets, gear and stat needs change every time, and AgentHuntzman has wasted more recalibrations that way than they can count. Switching itself is easy, and the specialization screen's reset button refunds what you spent on skills. What you can't refund is the materials and recalibrations you put into gear for the old build.
+Once you pick, stick with it. Switching mains every few days is one of the worst progression traps in the game, according to AgentHuntzman, who says they've burned more recalibrations that way than they can count because every swap changes your farming targets, gear and stats. Changing specs is painless, and the reset button gives back your skill investment. You just won't get back the materials and recalibrations you poured into the old build's gear.
 
 ## 2. Learn your main stat
 
@@ -70,11 +70,11 @@ Every gear piece carries Firepower, Toughness and Engineering in different amoun
 
 The game's own Core Attributes popup puts it in three lines: "Firepower increases the damage of equipped weapons." "Toughness increases Max Health." "Engineering increases the intensity of Skill effects (damage, healing, etc.)."
 
-AgentHuntzman's rule from the May videos: builds that put "a little bit of everything" everywhere feel weak, so pick the stat your specialization uses and lean into it. Oldfartsgaming adds a shortcut: the stat icons are color-coded, red for offensive and blue for tank or healer. Full details, the crit rules and what the less obvious stats do are in our [stats guide](/guides/division-resurgence-stats-explained/).
+In those May videos, AgentHuntzman warns that builds spreading "a little bit of everything" across their gear end up feeling weak, so lean hard into the stat your specialization wants. Oldfartsgaming has an easy visual shortcut: red stat icons are for offense, and blue ones are for tanks or healers. Our [stats guide](/guides/division-resurgence-stats-explained/) covers crit rules and the less obvious stats in full.
 
 ## 3. Levels 1 to 30: don't upgrade everything
 
-Gear drops constantly while you level, and almost all of it will be replaced. AgentHuntzman upgraded too much during the beta and "ran out of resources extremely fast." The fix, from the April 12 build video:
+New gear drops nonstop on the way to 40, and almost none of it stays in your bag for long. AgentHuntzman learned that the hard way during the beta, upgrading too often and saying they "ran out of resources extremely fast." Their fix from the April 12 build video is simple:
 
 - **Build one Tier 0 set** with the set bonus you need right now.
 - **Max it once,** up to your level cap for upgrades, then stop.
@@ -84,7 +84,7 @@ How far you can go is set by the game. An item's upgrade screen shows its **Upgr
 
 If you do over-upgrade, the damage is smaller than it looks. The upgrade screen says so itself: "Dismantling returns 90% of the materials used for equipment upgrades." You still lose a tenth, so the rule stands, but a piece you outgrow isn't a write-off.
 
-Credits are the other early bottleneck. AgentHuntzman's April 12 build video calls running out of credits "the easiest thing to happen," and the habits from the April 19 credits video still hold: repeat missions, dismantle (don't sell) gear a build of yours could use, for the components, and sell the white junk. Our [endgame tips](/guides/division-resurgence-endgame-tips/) have the full list.
+You'll hit a credit wall early, too. AgentHuntzman's April 12 build video calls going broke "the easiest thing to happen," and the advice from the April 19 credits video still works: replay missions, sell your white junk, and dismantle usable gear for components instead of selling it. The full rundown is in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 
 ### The first hour: a free rifle and your first upgrade
 
@@ -112,13 +112,13 @@ Oldfartsgaming's October endgame video opens with the mistake to avoid here:
 
 - Upgrading to **item level 40** uses common materials, and there are plenty.
 - **From 40 to 50**, you need purple **Superior** materials: Superior Fabric for gear and Superior Metal Components for weapons, according to AgentHuntzman, mostly from Heroic missions.
-- Oldfartsgaming, stuck between 30 and 40, spent the purple materials on gear that wasn't a keeper. The rule now: wait for a **Tier 1** piece from the right set, with your main stat and a useful secondary, then upgrade it as far as you can.
+- When Oldfartsgaming hit a wall between 30 and 40, those purple materials went into throwaway gear. Don't make that trade: hold them for a **Tier 1** piece from the right set with your main stat and a decent secondary, then max it out.
 
 ## 5. Health and armor both matter
 
-A tip AgentHuntzman says many players miss: The Division (2016) rewarded stacking Health and The Division 2 rewarded Armor, but in Resurgence you need **both**. In AgentHuntzman's words: "No matter how big your health may be, you will still die very fast if your armor is extremely low." If your sheet shows a huge Health number and tiny Armor, that's your problem.
+Veterans of the earlier games get tripped up here. AgentHuntzman points out that The Division (2016) was all about stacking Health and The Division 2 favored Armor, while Resurgence wants **both**: "No matter how big your health may be, you will still die very fast if your armor is extremely low." If you're getting melted with a huge Health bar, check your Armor.
 
-For gun builds, AgentHuntzman's other rule of thumb is to reach about **50% Critical Hit Chance before you invest in Critical Hit Damage**.
+On gun builds, AgentHuntzman also recommends pushing **Critical Hit Chance to around 50% before putting stats into Critical Hit Damage**.
 
 ## 6. Learn the colored bars
 
@@ -128,18 +128,18 @@ Since Season 2 Phase 1 (August 5), new guns no longer roll Blast, Shredding or P
 
 ## 7. Max one OS Protocol that fits
 
-The OS Protocol is your "watch" slot: one module with main-stat bonuses and a unique talent. Oldfartsgaming calls upgrading a decent protocol that fits the build, as far as it would go, one of their biggest boosts in the late mid-game, even though a better one turned up later. AgentHuntzman's caveat: upgrades need duplicates, so it's a slow, long-term project. (Strictly, it's the Talent Upgrade that eats duplicates of the same protocol; levels take Algorithm Data.) Start with our [OS Protocol tier list](/tier-list/os-protocols/) and the [OS Protocol database](/database/os-protocols/).
+Your OS Protocol works like a watch slot, giving you main-stat bonuses and a unique talent. Oldfartsgaming says maxing a decent protocol that fits your build gave them one of their biggest power spikes late in the mid-game, even if a better drop replaced it later. Just don't expect to finish one overnight: as AgentHuntzman notes, upgrading is a slow grind because Talent Upgrades take duplicate copies of that same protocol, while levels use Algorithm Data. Check our [OS Protocol tier list](/tier-list/os-protocols/) and [OS Protocol database](/database/os-protocols/) to see which ones are worth keeping.
 
 ## 8. Start weapon proficiency on day one
 
-Every weapon model has a proficiency track in the **Armory**, with challenges like kill counts and weak-point hits. GGReborn lists ignoring it early as one of their biggest mistakes, and Died Again Gaming put a number on it in June: leveling weapon proficiency raises your Armory Proficiency level, and each of those levels added **0.2% Weapon Damage and 0.2% Skill Intensity** on that screen, up to **+20% each** at 100. Both count whatever gun you're carrying, so rotate weapon types in your dailies. The quests, the bonuses and the rewards are in our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
+Each weapon model has a proficiency track in the **Armory** tied to tasks like kills and weak-point hits. GGReborn calls skipping it early a big mistake, and Died Again Gaming showed why in June: raising your Armory Proficiency level added **0.2% Weapon Damage and 0.2% Skill Intensity** per level, reaching **+20% each** at 100. Those bonuses apply with whatever gun you have equipped, so swap weapon types while doing dailies. You can see all the quests and rewards in our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/).
 
 ## 9. Claim the new-player events
 
 Open **Events** from the agent menu early. On a new account in December 2026 ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=525s)), the Events Center listed four:
 
 - **An Agent's Journey.** In the game's words: "This Event tracks your progression towards unlocking the full NYC open world and other major game features, and rewards you at each step." The first steps are the three prologue missions (Chinatown Rescue, Wall Street Woes and one the card calls "Freedom and Liberty for all"), then **Open World Access** for leaving the Base of Operations.
-- **New Agent Training.** On [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (a Portuguese client, our translation) it was 14 days of daily tasks (October 26 to November 9 on that account), with reward chests at 20, 40, 60, 80 and 100 points.
+- **New Agent Training.** On [Porps's October 28 stream](https://www.youtube.com/watch?v=FOrckQW_S8c) (Portuguese client, our translation), this ran for 14 days of daily tasks (October 26 to November 9 on that account), paying out reward chests at 20, 40, 60, 80 and 100 points.
 - **Premium Credits First Purchase** and **Purchase Bonus Redeem**, which are the paid ones.
 
 ![The Events Center on a new account in The Division Resurgence: An Agent's Journey, with cards for Prologue Act 1 (Chinatown Rescue), Prologue Act 2 (Wall Street Woes), Prologue Act 3 and Open World Access, and the event list An Agent's Journey, Premium Credits First Purchase, New Agent Training and Purchase Bonus Redeem](/images/guides/division-resurgence-events-center-an-agents-journey.webp "The Events Center on a new account: An Agent's Journey and the three other events.")
@@ -156,7 +156,7 @@ Clans unlock at **level 10**, per Ubisoft's Help Center, and they're a progressi
 
 ## 11. Lock what you want to keep
 
-TikTokAndy had a scare in the September 16 Dark Zone video: after a healer test build, the Fury Strike pieces were nowhere to be found. The reminder is worth repeating: if you delete gear in this game, there's no getting it back. TikTokAndy locks everything in use. Do the same for the pieces you're wearing and anything you might want later. You have more room than you used to: since the Winter Blossom update on December 1, a new account's counters read **300** equipment and **700** mods (3/300 and 0/700 on [TeleKey's new account](https://www.youtube.com/watch?v=BwUHynx-D_k&t=640s)), up from 150 and 400, and the Warden Field Supplies pack adds 30 equipment slots ([details](/news/inventory-expansion-planned/)). It still fills up. While you're in the inventory, empty your **stash** every session: TikTokAndy says stash items are deleted after 48 hours if you don't collect them, and the game's Packages screen shows the clock: a "Dropped Items" package ten hours old read "Expiration Time: 2 day(s)" in [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s). Checking the stash costs nothing.
+In the September 16 Dark Zone video, TikTokAndy finished testing a healer build and couldn't find the Fury Strike pieces afterward. Once you delete gear, it's gone for good, so follow TikTokAndy's habit and lock everything you're wearing or might use later. You do have more room than before: since Winter Blossom on December 1, a fresh account starts with **300** equipment slots and **700** mod slots (3/300 and 0/700 on [TeleKey's new account](https://www.youtube.com/watch?v=BwUHynx-D_k&t=640s)), up from 150 and 400, with another 30 equipment slots from the Warden Field Supplies pack ([details](/news/inventory-expansion-planned/)). Space still goes fast, though. Clear out your **stash** every session too, because TikTokAndy warns that unclaimed items disappear after 48 hours, and [Sergey Savchenko's video](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=768s) shows a ten-hour-old "Dropped Items" package ticking down with "Expiration Time: 2 day(s)" on the Packages screen.
 
 ## 12. Recalibrate one slot per piece
 
@@ -175,22 +175,22 @@ Pick the right slot before you roll, because you only get one per piece. Put it 
 
 ## 13. Read the real numbers: the Build Database
 
-The game has its own reference, and it's better than any website (including this one, and it hurts to type that). AgentHuntzman's tip from May: open the **menu**, go to **Agent Career**, then **Build Database**, and you'll find "all your weapons and gear sets" and the talents, with their full text. AgentHuntzman used it to show what a talent does at level two.
+The game's built-in reference beats any website, ours included (which hurts to admit). As AgentHuntzman pointed out in May, open the **menu**, head to **Agent Career** and pick **Build Database** to see "all your weapons and gear sets" alongside full talent text, including level two numbers.
 
 There's also the **Armory**, which Ubisoft described in 2023 as "a catalog of all the weapons and gear in the game, even the ones you haven't looted or purchased yet." Between the two, you can check what a set bonus or talent really does before you spend a single material. Ubisoft's October 14 patch notes even fixed the Build Database's weapon talent list, which tells you someone is maintaining it.
 
 ## 14. At level 40: the real game starts
 
-AgentHuntzman's line from the April 12 build video is the one to remember: "the game only truly starts at level 40." Since Season 2 Phase 1, hitting 40 also unlocks the **Legendary Agent** achievement. Then:
+Remember AgentHuntzman's line from the April 12 build video: "the game only truly starts at level 40." Since Season 2 Phase 1, reaching 40 also gives you the **Legendary Agent** achievement. Once you get there:
 
 - **Farm a full Tier 1 set,** starting with the backpack and body armor because no other gear slot carries a talent. Heroic missions are your main source, and you can target a single slot in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/). Our [gear farming guide](/guides/division-resurgence-gear-farming-guide/) covers Tier 2.
 - **Run your daily quests every day.** Weapon Kill and Main Mission dailies can drop **Tier 2** loot at level 40 since Season 2 Phase 2, and Winter Blossom added that same Tier 2 chance to Field Proficiency Caches.
-- **Start on Tactical Augmentation Modules.** In the September 16 video on the level 40 Dark Zone, TikTokAndy called modules "the most important thing" for getting health and damage up. Our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/) covers where they come from.
+- **Work on Tactical Augmentation Modules.** In the September 16 level 40 Dark Zone video, TikTokAndy called them "the most important thing" for pushing your health and damage higher. Our [Tactical Augmentation Modules guide](/guides/tactical-augmentation-modules-guide/) shows where to farm them.
 - **Farm mods with a plan.** Our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has the Hostile Nest route.
 
 ## A starter build that works with whatever you've got
 
-If you want a template rather than a theory lesson, TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/) is built for exactly this stage: Vanguard Commando, a Fury Strike and Phalanx Attack gear split and any assault rifle or SMG you have. When you outgrow it, TikTokAndy's [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) builds keep the same three Vanguard Commando skills, swap two of the combo sets and move to Phalanx Attack 4pc + Gunny Johnny 2pc. If you'd rather lean on skills than guns, start with GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/).
+If you'd rather copy a working loadout than read theory, start with TikTokAndy's [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/). It runs Vanguard Commando with a Fury Strike and Phalanx Attack split and works with whatever assault rifle or SMG you've got. Once you're ready to upgrade, TikTokAndy's [Double Barrel](/builds/misdirection-double-barrel-commando-build-tiktokandy/) and [Lightweight M4](/builds/lightweight-m4-commando-vanguard-build-tiktokandy/) setups keep the same three skills, swap two combo sets and shift to Phalanx Attack 4pc + Gunny Johnny 2pc. If you prefer skills over guns, grab GGReborn's [Tactical Pharma](/builds/tactical-pharma-season-2-build-ggreborn/) instead.
 
 ## What Season 2 and Winter Blossom changed for new players
 
@@ -210,7 +210,7 @@ All of it is in our [Winter Blossom](/patch-notes/winter-blossom-update/), [Seas
 
 ## Five mistakes to skip
 
-These come from AgentHuntzman's May video on endgame mistakes and GGReborn's own list from September:
+Skip these five habits from AgentHuntzman's May endgame-mistakes video and GGReborn's September list:
 
 1. **Class hopping.** It burns the recalibrations and materials you'll want at 40.
 2. **Chasing Power Score.** A higher number isn't a better build; sets, talents and attributes matter more. Our [hidden mechanics guide](/guides/hidden-mechanics-explained/) explains why, and our [Power Score guide](/guides/division-resurgence-power-score-guide/) shows what feeds into the number.
