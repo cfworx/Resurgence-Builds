@@ -33,7 +33,7 @@ The notes encouraged players still hitting these issues to submit an in-game sup
 
 ## Why This Matters
 
-Hotfix 1.1.1 landed 13 days after global launch. New agents who got stuck at the Quartermaster behind an invisible UI could finish the first mission again, and leaderboards showed players again for the users who had lost them.
+Hotfix 1.1.1 dropped 13 days after global launch. New agents stuck behind an invisible Quartermaster UI could finish the opening mission, and leaderboards started showing players again for anyone who couldn't see them.
 
 The next major patch was [Patch 1.1.2](/patch-notes/patch-1-1-2/) on April 28, which shipped alongside the [PC Early Access launch](/news/pc-early-access-launch/). If you're still hitting audio issues after this hotfix, check the [error codes guide](/guides/division-resurgence-error-codes/) for the latest Android and iOS audio workarounds.
 

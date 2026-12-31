@@ -21,7 +21,7 @@ faqs:
     answer: "Track it. From the Collectibles screen or the map, tracking an uncollected item puts a ring on the in-game map and a distance on your HUD, and the game says when you have reached the target."
 ---
 
-Division Resurgence hides artifacts, audio logs, ECHOs, and crates all over Midtown. The [interactive map](/division-resurgence-interactive-map/) lists 53 artifacts (objects and notes in nine themed collections), 58 audio logs (recorded comms in seven sets, sorted by who's talking), 24 ECHOs, 13 SHD crates, and 21 encrypted crates, and keeps count of the ones you've found.
+Division Resurgence scatters artifacts, audio logs, ECHOs, and crates all over Midtown. Our [interactive map](/division-resurgence-interactive-map/) tracks 53 artifacts across nine collections, 58 audio logs in seven sets, 24 ECHOs, 13 SHD crates, and 21 encrypted crates, keeping count of what you've picked up.
 
 ![The Mysteries page of the Collectibles screen in Division Resurgence, with the Medicinal Plants Book selected](/images/guides/division-resurgence-collectibles-guide-mysteries-screen.webp)
 
