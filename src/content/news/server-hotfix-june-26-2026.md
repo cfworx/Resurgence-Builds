@@ -79,7 +79,7 @@ For anyone who has been building tank specializations to the absolute limit, thi
 
 ### Pummeling Shield Stun Got the Rolling Pin
 
-**10 second cooldown added to the stun effect.** **Stun duration cut from 2 seconds to 1.5 seconds.** Together this is a significant correction to the Pummeling Shield OS Protocol, the Toughness protocol that stuns after every 10 hits while you have Extra Health. Builds that were chaining stun lock, like Bulwark Juggernaut setups, are losing the chain. Our [Involuntary Nap Time Bulwark Juggernaut build](/builds/involuntary-nap-time-bulwark-juggernaut-build/) is built around stun control and survival; the build still has identity, but the rotation needs a refresh. Builders, update accordingly.
+**10 second cooldown added to the stun effect.** **Stun duration cut from 2 seconds to 1.5 seconds.** Together this is a significant correction to the Pummeling Shield OS Protocol, the Toughness protocol that stuns after every 10 hits while you have Extra Health. Builds that were chaining stun lock, like Bulwark Juggernaut setups, are losing the chain. Nadie's [Involuntary Nap Time Bulwark Juggernaut build](/builds/involuntary-nap-time-bulwark-juggernaut-build/) is built around stun control and survival; the build still has identity, but the rotation needs a refresh. Builders, update accordingly.
 
 ### Also New: A Dark Zone Event
 
