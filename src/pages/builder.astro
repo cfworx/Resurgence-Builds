@@ -10,6 +10,7 @@ import osProtocols from '../data/os-protocols.json';
 import skillModCombos from '../data/skill-mod-combos.json';
 import bonusAttributes from '../data/bonus-attributes.json';
 import weaponBonusAttributes from '../data/weapon-bonus-attributes.json';
+import bonusRolls from '../data/bonus-attribute-rolls.json';
 import plannerSpecs from '../data/planner-specs.json';
 import templateNotes from '../data/planner-template-notes.json';
 import talentSources from '../data/weapon-talent-sources.json';
@@ -122,6 +123,8 @@ const dataPayload = JSON.stringify({
   skillModCombos: omit(skillModCombos, ['rarities', 'verifiedInGame']),
   bonusAttributes,
   weaponBonusAttributes,
+  // The highest roll in percent: [on a gear piece, on a gun (null: not seen on one)]
+  bonusRanges: Object.fromEntries(Object.entries(bonusRolls.ranges).map(([name, r]) => [name, [r.gear, r.gun]])),
   templates,
   img,
   rolls: { recorded: SOURCES_RECORDED, weapons: weaponPools, gear: gearRolls,

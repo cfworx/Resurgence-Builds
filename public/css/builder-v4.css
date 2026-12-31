@@ -521,7 +521,7 @@ body.has-dialog #main-content { z-index: 10002; }
 @media (max-width: 59.99em) {
   .lab { padding: var(--sp-4) var(--sp-4) var(--sp-8); }
   .pl-bar__tools { width: 100%; }
-  .pl-btn--load { flex: 1 1 100%; max-width: none; justify-content: flex-start; }
+  .pl-btn--load { flex: 1 1 100%; min-width: 0; max-width: 100%; justify-content: flex-start; }
   .pl-btn--load span { flex: 1; }
 }
 @media (max-width: 44.99em) {
