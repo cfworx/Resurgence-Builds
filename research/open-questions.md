@@ -310,6 +310,14 @@ patch notes and roundup.
   counter is Game Turbo's 60 FPS over the opening cutscene (`jEaExLmkw_M` 0:02). Page:
   `/guides/division-resurgence-xiaomi-pad-8/`. Settles it: a recording with a frame counter on through a fight.
 
+- **The "Center-ADS Release" cover peek:** releasing aim out of cover to peek, with ADS View on Mixed. The guide was built on it until
+  December 31, 2026 with no recording and no named source, so the technique, its name and its timing are off the page. Settles it: a
+  slowed-down recording of the owner's own peek, or a creator who shows it. Page: `/guides/center-ads-release-cover-peek-guide/`.
+- **Crouch Mode under Entering Cover.** The owner's Combat Settings screenshot of May 2026 has it selected, between Auto and a
+  greyed-out Custom. The Quick Settings tab shows Manual, Auto and Custom in December (`leZcmMuO5ik` 2:38, `BwUHynx-D_k` 4:55). Is it
+  still in Combat Settings, and what does it do? Settles it: a recording of the Combat Settings tab with each option tried near a wall.
+  Same page.
+
 ## Asked the owner on December 11
 
 - **Whose channel posted `c0ni-iuItU8`** ("Tom Clancy's The Division Resurgence - Focusing on the main and side

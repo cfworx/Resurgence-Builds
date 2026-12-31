@@ -81,7 +81,7 @@ The Strawberry Milkshake exotic gets the spotlight in Phase 2, but the economy t
 
 The [Warlord](/database/exotic-weapons/warlord/) hit the Dark Zone Vendor in Phase 2. Before that, your main path to this [exotic AR](/database/exotic-weapons/) was the Season 1 battle pass, where AgentHuntzman thought in April it unlocked free around level 40, or at level 10 with the paid pass. Since Phase 2, you can just buy it.
 
-Phase 2 also bumped some high-end devices to 60 FPS. See our [device guide](/guides/division-resurgence-device-compatibility/) for supported phones and tablets, and our [cover-peek guide](/guides/center-ads-release-cover-peek-guide/) for settings.
+Phase 2 also bumped some high-end devices to 60 FPS. See our [device guide](/guides/division-resurgence-device-compatibility/) for supported phones and tablets, and the [cover guide](/guides/center-ads-release-cover-peek-guide/) for cover and aiming settings.
 
 For the full list of what was still broken after this patch, see the [Patch 1.2.1 hotfix notes](/patch-notes/patch-1-2-1/) that followed on May 20.
 

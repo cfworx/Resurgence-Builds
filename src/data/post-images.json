@@ -829,27 +829,6 @@
   "thumb": "/images/builds/tech-aegis-engineering-build-tampishach-hero-thumb.webp",
   "legacy": true
  },
- "/images/division-resurgence-center-ads-cover-peek-guide-hero.png": {
-  "width": 1200,
-  "height": 630,
-  "srcset": [
-   [
-    480,
-    "/images/division-resurgence-center-ads-cover-peek-guide-hero-480.webp"
-   ],
-   [
-    800,
-    "/images/division-resurgence-center-ads-cover-peek-guide-hero-800.webp"
-   ],
-   [
-    1200,
-    "/images/division-resurgence-center-ads-cover-peek-guide-hero-1200.webp"
-   ]
-  ],
-  "small": "/images/division-resurgence-center-ads-cover-peek-guide-hero-480.webp",
-  "thumb": "/images/division-resurgence-center-ads-cover-peek-guide-hero-thumb.webp",
-  "legacy": true
- },
  "/images/division-resurgence-demolitionist-glass-cannon-build-pveenjoyer.webp": {
   "width": 1200,
   "height": 571,
@@ -890,27 +869,6 @@
   ],
   "small": "/images/division-resurgence-hidden-mechanics-guide-480.webp",
   "thumb": "/images/division-resurgence-hidden-mechanics-guide-thumb.webp",
-  "legacy": true
- },
- "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build.png": {
-  "width": 1200,
-  "height": 630,
-  "srcset": [
-   [
-    480,
-    "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build-480.webp"
-   ],
-   [
-    800,
-    "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build-800.webp"
-   ],
-   [
-    1200,
-    "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build-1200.webp"
-   ]
-  ],
-  "small": "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build-480.webp",
-  "thumb": "/images/division-resurgence-tactical-pharma-800k-dps-field-medic-build-thumb.webp",
   "legacy": true
  },
  "/images/division-resurgence-vanguard-scout-build.png": {
@@ -1574,6 +1532,26 @@
   "small": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-480.webp",
   "thumb": "/images/guides/division-resurgence-collectibles-guide-tracked-artifact-map-thumb.webp"
  },
+ "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-1029.webp": {
+  "width": 1029,
+  "height": 280,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-800.webp"
+   ],
+   [
+    1029,
+    "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-1029.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-480.webp",
+  "thumb": "/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026-thumb.webp"
+ },
  "/images/guides/division-resurgence-condemned-subway-station-heroic-nest-card-1200.webp": {
   "width": 1200,
   "height": 675,
@@ -1669,6 +1647,30 @@
   ],
   "small": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-480.webp",
   "thumb": "/images/guides/division-resurgence-controller-mapping-tab-full-layout-thumb.webp"
+ },
+ "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-1200.webp": {
+  "width": 1200,
+  "height": 630,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-1200.webp"
+   ],
+   [
+    1490,
+    "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-1490.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-480.webp",
+  "thumb": "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-thumb.webp"
  },
  "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-1200.webp": {
   "width": 1200,
