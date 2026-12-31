@@ -37,7 +37,7 @@ faqs:
 
 ![Deadlock's talents on its inventory card in The Division Resurgence, Level 20, T1: Incessant Chatter, 'Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine', then Steady Suppression II, 'Grants +25% Damage Reduction while firing', and Tactical Reload II](/images/news/division-resurgence-deadlock-incessant-chatter-talents.webp "Afflicted Gamer's level 20 Deadlock: the exotic talent on top, two rolled talents below.")
 
-The game names it on the weapon card. On Afflicted Gamer's **level 20** copy, in his December 1 mission video:
+The game names it on the weapon card. On Afflicted Gamer's **level 20** copy, in a December 1 mission video:
 
 > **Incessant Chatter:** Reloading grants +4% Rate of Fire for each enemy within 20 meters until the entire magazine is emptied, up to 5 stacks. Kills refill 10% of the current magazine.
 
@@ -47,7 +47,7 @@ In practice:
 - **The bonus lasts the whole magazine.** It ends when the magazine is empty, not on a timer, and with 60 rounds that's a long burst.
 - **Kills keep it going.** Each kill puts 10% of the current magazine back, which stretches the buffed magazine further.
 
-The numbers are the same at level 1 as at level 20: Deadlock's blueprint in the Armory and PapiKimchi's level 1 copy, on his December 10 stream, read exactly the same text as the level 20 card. The blueprint also explains why every copy has it: "Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon."
+The numbers are the same at level 1 as at level 20: Deadlock's blueprint in the Armory and PapiKimchi's level 1 copy, on the December 10 stream, read exactly the same text as the level 20 card. The blueprint also explains why every copy has it: "Exotic Talents are unique Talents attached to the Exotic Weapon blueprint itself that are available for any model of that Weapon."
 
 ### The two rolled talents
 
@@ -128,7 +128,7 @@ You can open Deadlock's blueprint in the Armory before you own one ("Blueprint u
 
 - [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24, its weapon attributes at 0:26)
 - In-game: Deadlock's blueprint in the Armory, our own screenshots of December 12, 2026 (Weapon Details, both talent lists, Tactical Augmentation, Proficiency and Power Tier Enhancement)
-- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s) (the blueprint's Weapon Details and talent lists at 1:45:56 to 1:46:22, its Tactical Augmentation at 1:46:24, his level 1 copy and the Recalibrate list at 1:46:42 to 1:47:12)
+- [PapiKimchi: FARM THIS BEFORE IT'S GONE! Time-Limited Dark Zone PvE, Deadlock Grind (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=rzU6-TczBZ0&t=6356s) (the blueprint's Weapon Details and talent lists at 1:45:56 to 1:46:22, its Tactical Augmentation at 1:46:24, a level 1 copy and the Recalibrate list at 1:46:42 to 1:47:12)
 - [AimersX Remanzo: The New Deadlock Exotic is Insane (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=l8JTi1XOkFg) (the level 1 card at 0:10, the Grip and Optics at 0:18 to 0:21)
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's card at 0:46, the pass track from 1:32)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)

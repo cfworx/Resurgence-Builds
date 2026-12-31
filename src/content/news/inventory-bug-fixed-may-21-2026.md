@@ -5,7 +5,7 @@ updatedDate: 2026-10-24
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-inventory-bug-fixed-may-2026-hero.webp"
 imageAlt: "Division Resurgence in-game inventory screen showing a Warlord exotic assault rifle with a large red TRASHED stamp overlaid, representing the inventory wipe bug that deleted player weapons and gear"
-description: "Ubisoft fixes the disappearing inventory index error, Strawberry Milkshake underperforms, and Phase 3 approaches. Here's your 48-hour Resurgence brief."
+description: "Ubisoft fixes the disappearing inventory index error, Strawberry Milkshake underperforms, and Phase 3 approaches. Your 48-hour Resurgence brief."
 tags: ["News", "Patch Notes", "Phase 2", "Strawberry Milkshake", "Aegis", "Dark Zone", "Bugs"]
 shareTitle: "The inventory bug fix is in"
 shareText: "The disappearing loot bug got a server-side fix. Here's the full breakdown, plus the Strawberry Milkshake vs. Pestilence debate."
