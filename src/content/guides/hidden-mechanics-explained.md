@@ -91,7 +91,7 @@ Cooldown rolls also give less than they look like on paper because they multiply
 | [GGReborn's Demolitionist](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=218s): body armor and one skill mod | 6.66% | 6.55% | **6.54%** |
 | [GGReborn's Vanguard](https://www.youtube.com/watch?v=Lw8_IyC1WJ8&t=359s): gloves and two pieces of [Tactical Loop](/database/skill-mod-combos/tactical-loop/) | 8.61% | 8.43% | **8.42%** |
 
-Each roll trims a percentage off whatever cooldown is left, so two 5% rolls make 9.75%, not 10%. Damage Reduction multiplies the same way: on [LtFoe's Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), a gun with an 8.23% roll took the sheet from 20.08% to 26.65%. Other percentages still add straight up: on that same GGReborn Demolitionist, 12% Skill Radius from [Jackpot](/database/gear-set-effects/jackpot/) plus 7.07% from a chipset lands right at 19.07%.
+Each roll trims a percentage off whatever cooldown is left, so two 5% rolls make 9.75%, not 10%. Damage Reduction works the same way: on [LtFoe's Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), an 8.23% gun roll moved his sheet from 20.08% to 26.65%. Other percentages still add straight up: on that same GGReborn Demolitionist, 12% Skill Radius from [Jackpot](/database/gear-set-effects/jackpot/) plus 7.07% from a chipset lands right at 19.07%.
 
 Check duration against cooldown on the skill card. Past the breaking point, AgentHuntzman shifts into stronger buffs, survivability or utility. Instant skills have no duration to fill, so cooldown recovery keeps paying off there.
 

@@ -137,7 +137,7 @@ Base values from the in-game Build-Making Database. Their ranked-up copies read 
 ## Before You Copy It
 
 - **The stun is on a leash.** Since the [June 26, 2026 hotfix](/news/server-hotfix-june-26-2026/), Pummeling Shield stuns for 1.5 s instead of 2, once every 10 s. The Extra Health part wasn't mentioned in that change.
-- **There's room for more Damage Reduction.** It caps at 80% (same hotfix), but [sources multiply](/guides/division-resurgence-stats-explained/#health-armor-and-the-80-cap): their 20% with three Hypervigilant II stacks, Rock Solid II and Steady Suppression makes about 58% on paper, not 79%.
+- **You've got room for more Damage Reduction.** The same hotfix caps it at 80%, but [sources multiply](/guides/division-resurgence-stats-explained/#health-armor-and-the-80-cap), so their 20% plus three Hypervigilant II stacks, Rock Solid II and Steady Suppression lands around 58% on paper instead of 79%.
 - **Expect a bit less than 66k DPS.** Season 1 Phase 3 fixed Combat Medic dealing more damage than intended at regular intervals, after their submission.
 
 ## Swaps

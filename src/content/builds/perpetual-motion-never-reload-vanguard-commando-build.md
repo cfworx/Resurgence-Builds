@@ -25,7 +25,7 @@ faqs:
   - question: "Does Steady Handed really mean you never reload?"
     answer: "With the MK46, close to it. Its in-game card lists a 100-round magazine (118 on paper with Phalanx Attack's +18% Magazine Size), and Steady Handed refills it every 30 hits, so you only run dry if fewer than 30 of those rounds hit. Behind your Smart Cover, Optimized Armor also gives every hit a 4.8% chance to put a bullet back. If you do run dry, swap to the Modified USC: its Backup Magazine reloads the MK46 after 4 seconds."
   - question: "How much Damage Reduction does Perpetual Motion have while firing?"
-    answer: "About 63 to 64% behind Smart Cover, on paper. The cards add +50% from Overwhelming Power after 2 seconds of shooting, +18% from Steady Suppression, +6% from Fearless Warrior's 2-piece, +3.2% from Optimized Armor and +2 to 4% from Bugle Call's 2-piece, and Damage Reduction multiplies instead of adding up. Out of cover it is 62 to 63%. Tactical Link's +14.4% makes it about 69% for 15 seconds, and Duality's +15% below 50% Health brings it to 73 to 74%. The game caps Damage Reduction at 80% (the June 26, 2026 hotfix)."
+    answer: "About 63 to 64% behind Smart Cover on paper, or 62 to 63% out of it. Damage Reduction multiplies instead of adding up, so Overwhelming Power's +50% after 2 seconds of firing, Steady Suppression's +18%, Fearless Warrior's 2-piece (+6%), Optimized Armor (+3.2%) and Bugle Call's 2-piece (+2 to 4%) land there instead of capping out. Pop Tactical Link (+14.4%) and you hit about 69% for 15 seconds; drop below 50% Health for Duality (+15%) and you're at 73 to 74%, still under the June 26, 2026 hotfix's 80% cap."
   - question: "Which body armor and backpack roll Duality and Inspiration?"
     answer: "Duality rolls on the Chatzatz Chest (T2), Athena Missile Vest (T1), Flimsy Body Armor v2 (T1) and \"Ericht\" Chest System (T0). Only the Flimsy Body Armor v2 can also be Phalanx Attack, which is why this build's body armor is T1. Inspiration rolls on the All Hazards Nitro Backpack (T2), Roamer Pack \"Sow\" (T2), Big Horn Pack (T1), Element Outdoors Rucksack (T0) and RUSH72 Backpack (T0); the Roamer Pack \"Sow\" is the T2 one that can be Fearless Warrior."
 loadout:
@@ -103,7 +103,7 @@ loadout:
     - Weapon Critical Hit Damage
   notes:
   - label: Attributes
-    text: "Weapon Crit Chance + Weapon Crit Damage on all six gear pieces, and Weapon Crit Damage + Weapon Damage on both guns. The defense comes from talents and sets: 63 to 64% Damage Reduction behind Smart Cover, on paper, without a Damage Reduction roll."
+    text: "Weapon Crit Chance + Weapon Crit Damage on all six gear pieces, and Weapon Crit Damage + Weapon Damage on both guns. Your talents and sets handle defense, hitting 63 to 64% Damage Reduction behind Smart Cover on paper without a single Damage Reduction roll."
 ---
 
 A Commando that never stops shooting. **Hits refill the magazine, firing piles on Damage Reduction, and every skill works from behind your cover.**

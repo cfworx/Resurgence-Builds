@@ -16,7 +16,7 @@ faqs:
   - question: "What is multi-shot chance in Division Resurgence?"
     answer: "TikTokAndy's explanation of Weapon Multi-Shot Chance: when it triggers, one bullet 'actually hits the enemy 2 times instead of 1.' Skill Multi-Shot Chance is the skill-side version of the same idea. It's the closest thing this game has to a buy-one-get-one deal."
   - question: "Is there a damage reduction cap in Division Resurgence?"
-    answer: "Yes. Ubisoft's June 26, 2026 hotfix capped damage reduction at a maximum of 80%, as a server-side change, with the visual feedback on your stats screen 'to be added at a later date.' So your sheet can show more than 80%, but the server stops counting there. Getting there takes more than the cards suggest, because Damage Reduction multiplies: on LtFoe's Double Agent sheet, a gun with an 8.23% roll took 20.08% to 26.65%, not 28.31%."
+    answer: "Yes. Ubisoft's June 26, 2026 hotfix capped damage reduction at a maximum of 80%, as a server-side change, with the visual feedback on your stats screen 'to be added at a later date.' So your sheet can show more than 80%, but the server stops counting there. Hitting 80% takes more rolls than the cards make it look, because Damage Reduction multiplies: on LtFoe's Double Agent sheet, an 8.23% weapon roll bumped 20.08% to 26.65% instead of 28.31%."
   - question: "Should I stack crit chance or crit damage first?"
     answer: "Crit chance first. AgentHuntzman's rule is at least 50% Critical Hit Chance before you invest everything into Critical Hit Damage, because a thousand percent crit damage at one percent crit chance only matters once every hundred shots. Remember that skills and buffs add crit chance during fights: TikTokAndy's Commando sits at 51% on the sheet and about 90% with Scanning Pulse and Tactical Link up."
   - question: "What's the difference between a talent and its II version?"
@@ -89,7 +89,7 @@ Then there's **damage reduction**. Ubisoft's June 26, 2026 hotfix:
 
 So your sheet can show more than 80%, but the server stops counting at 80. Details in our [June 26 hotfix coverage](/news/server-hotfix-june-26-2026/).
 
-**Damage Reduction multiplies instead of adding up.** Each roll takes its percentage off the damage that still gets through. LtFoe's [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) reads 20.08%, and 26.65% with a gun that rolled 8.23%. Added up, that would be 28.31%. [SannoNYC's sheet](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=58s) reads 9.75% with no Damage Reduction roll on the gear or guns, which is what two 5% module stages make. At 50%, another 5% roll brings you to 52.5%. At 80%, roll Armor or Health instead.
+**Damage Reduction multiplies instead of adding up.** Each source shaves its percentage off whatever damage still gets through, so at 50% another 5% roll only moves you to 52.5%. On LtFoe's [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/), an 8.23% gun roll lifted his sheet from 20.08% to 26.65% instead of 28.31%. [SannoNYC's sheet](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=58s) sits at 9.75% with no Damage Reduction rolls on gear or guns, matching two 5% module stages. If you still manage to reach 80%, roll Armor or Health instead.
 
 ## Rules of thumb from creators
 
