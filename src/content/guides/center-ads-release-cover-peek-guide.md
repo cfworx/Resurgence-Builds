@@ -10,23 +10,6 @@ featuredImage: "/images/division-resurgence-center-ads-cover-peek-guide-hero.png
 imageAlt: "Division Resurgence agent performing the Center-ADS Release cover-peek technique in PvP combat in the Dark Zone"
 shareTitle: "Cover-Peek Tech Exposed"
 shareText: "The top Conflict streamers' cover-peek technique uses 14 settings and one tap input. Here's the whole playbook."
-howTo:
-  name: "How to Perform a Center-ADS Release Cover Peek"
-  description: "Five-input technique for peeking from cover, firing a controlled burst, and returning to cover without exposing your character."
-  totalTime: "PT2M"
-  tool:
-    - "Any rifle, marksman rifle, or LMG with iron sights or red dot"
-  steps:
-    - name: "Hold cover"
-      text: "Press and hold the cover button against a piece of cover until your character is fully attached."
-    - name: "Pre-aim"
-      text: "Drag the right thumbstick or aim area toward the target's expected position before pressing ADS."
-    - name: "Tap ADS"
-      text: "Briefly tap the ADS button (do not hold it) to peek out of cover."
-    - name: "Fire on release"
-      text: "Fire your controlled burst in the moment your character is peeking, then release ADS."
-    - name: "Return to cover"
-      text: "Releasing ADS automatically returns your character to cover. Do not re-press cover."
 faqs:
   - question: "What is Center-ADS Release in Division Resurgence?"
     answer: "A cover peek technique that lets you pop out of cover, land a shot, and get back in so fast the enemy's brain hasn't finished the word 'there.' Community testing puts the exposure window at roughly three frames. Our best theory is that it lives in the gap between the cover camera and the ADS camera, where you're visible to the server but not for long enough to eat accurate return fire. Ubisoft has never documented any of this, so treat the 'why' as theory and the 'how' as practice."

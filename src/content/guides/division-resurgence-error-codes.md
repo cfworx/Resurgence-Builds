@@ -1,76 +1,52 @@
 ---
-title: "All Error Codes | Division Resurgence 2026"
+title: "Division Resurgence Error Codes and Fixes"
 category: "General"
 publishDate: 2026-05-28
 lastUpdated: 2026-10-28T12:00:00Z
 tags: ["error-codes", "troubleshooting", "network-error", "error-271581191", "error-6000010", "connection-error", "bug-fix", "division-resurgence-errors"]
-description: "Every Division Resurgence error code and its fix. Error 271581191, 6000010, Network Failure, stuck at 99%, and more."
+description: "Fixes for Division Resurgence errors 271581191 and 6000010, the Network Failure popup, an update stuck at 99% and no sound on Android or iOS."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-error-codes-fix-guide-hero.jpg"
-imageAlt: "Division Resurgence error codes troubleshooting guide covering error 271581191, 6000010, network failure, and common fixes"
+imageAlt: "A crying agent in a bucket hat and a plaid jacket under a bedsheet banner that reads Please Help, on a snowy street in Division Resurgence"
 shareTitle: "Stop restarting your router blindly"
-shareText: "Every Division Resurgence error code and the fix that actually works. Bookmark this before you reinstall."
-howTo:
-  name: "How to Fix Division Resurgence Connection Errors"
-  description: "General troubleshooting steps to resolve network and connection errors in Tom Clancy's The Division Resurgence."
-  totalTime: "PT5M"
-  tool:
-    - "Division Resurgence (installed)"
-    - "Wi-Fi and/or mobile data connection"
-    - "VPN app (optional)"
-  steps:
-    - name: "Fully close the game"
-      text: "Swipe Division Resurgence out of recent apps completely. Do not just background it."
-    - name: "Toggle airplane mode"
-      text: "Turn airplane mode on for 30 seconds, then off. This forces a fresh network connection."
-    - name: "Switch between Wi-Fi and mobile data"
-      text: "If you were on Wi-Fi, switch to mobile data, or vice versa. ISP-level routing issues are the most common cause."
-    - name: "Restart the device"
-      text: "A full device restart clears stale network caches and background processes."
-    - name: "Connect to a VPN"
-      text: "Use a VPN connected to a US, UK, France, Germany, or Netherlands server. Disconnect after reaching the main menu."
-    - name: "File a support ticket if needed"
-      text: "Use the in-game Support button with your device model, OS version, error screenshot, and steps to reproduce."
+shareText: "Error 271581191, error 6000010, Network Failure, stuck at 99%: what each one means and what to try before you reinstall."
 faqs:
-  - question: "What is the most common Division Resurgence error code?"
-    answer: "Error 6000010 (Network connection error) is the most reported error. It hits at login, during matchmaking, and inside instances. The fix is almost always a network switch or VPN connection."
+  - question: "What does Division Resurgence error 6000010 mean?"
+    answer: "The game lost its connection: the popup reads 'Network connection error.' Players report it at login, during matchmaking and inside instances. Switch between Wi-Fi and mobile data first, then try airplane mode or a VPN."
   - question: "How do I fix error 271581191 in Division Resurgence?"
-    answer: "Spam the retry button, switch between Wi-Fi and mobile data, or connect to a VPN in the UK, France, Germany, the Netherlands, or the US (the regions the community fix thread recommends). One of those three resolves it for the vast majority of players. Reinstalling is not one of the three, no matter what your gut says."
+    answer: "Spam the retry button, switch between Wi-Fi and mobile data, or connect to a VPN in the UK, France, Germany, the Netherlands, or the US (the regions the community fix thread recommends). Reinstalling is not on that list, no matter what your gut says."
   - question: "Why does Division Resurgence keep disconnecting me in missions?"
-    answer: "Most likely error 6000010. Switch networks, toggle airplane mode, or use a VPN. If everyone in your region is reporting it, it's a Ubisoft server issue and you just wait it out."
+    answer: "If the popup says 'Network connection error', that's error 6000010. Switch networks, toggle airplane mode, or use a VPN. If everyone in your region is reporting it, it's the servers, and you just wait it out."
   - question: "Is there an in-game error code lookup in Division Resurgence?"
-    answer: "No. Errors display a numeric code in the popup, but the game does not link out to documentation. The in-game Support button is the closest thing, and it routes you to a chat ticket system. Ubisoft's official bug reporter website is the other place to check whether your problem is already a known issue. Or you can keep this page open, which is what it's for."
+    answer: "No. Errors display a numeric code in the popup, but the game does not link out to documentation. The in-game Support button is the closest thing, and it routes you to a chat ticket system. Ubisoft's official bug reporter website is the other place to check whether your problem is already a known issue."
   - question: "Will Ubisoft refund items lost to bugs?"
-    answer: "Sometimes. Patch 1.2.1 (May 20) came with 500,000 Basic Credits and 750 Phoenix Credits for every account, alongside fixes for vendor, inventory, and Ops Pass purchase bugs. For individual item losses, file a support ticket with screenshots and a description. Screenshots are your receipts. No receipts, no refund, same as at the hardware store."
+    answer: "Patch 1.2.1 (May 20) gave each account 500,000 Basic Credits and 750 Phoenix Credits, alongside fixes for vendor, inventory, and Ops Pass purchase bugs. For your own lost items, file a support ticket with screenshots and a description. Screenshots are your receipts, same as at the hardware store."
   - question: "Does using a VPN get my account banned?"
     answer: "Ubisoft hasn't officially blessed using a VPN, so treat it as a workaround and turn it off once you're connected. The game launched globally on March 31, 2026, so you're not sneaking past a geo-lock. If you ever do get banned, Ubisoft's Help Center says to appeal through the in-game contact button, that support 'cannot make exceptions to remove sanctions,' and that false appeals 'might cause an extension on the ban durations.'"
   - question: "How do I avoid losing my progress when reinstalling?"
     answer: "Your character and progress live on your Ubisoft Connect account, not the local install. As long as you log back into the same Ubisoft account, everything comes back. The one exception is an unlinked guest account: Ubisoft tells guests to link to Ubisoft Connect ('Link to Ubisoft Connect' in the options), so do that before you reinstall or switch devices. Otherwise the only thing you lose is the download time."
 ---
 
-> [!INFO] Update (October 2026)
-> Since this page was last updated, Patch 1.1.2.2 (May 29) fixed the "Network Failure" popup for roaming accounts and the missing Shotgun TAM reward from the Dark Zone "Ringleaders" mission, the game launched on Steam (August 5) alongside Ubisoft Connect, and Ubisoft opened an official [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) that its Help Center points PC players to. The sections below are updated where those changes matter, including a new PC section.
-
 Quick answer:
 
-- **Error 271581191** ("Dynamic batch download failed") happens during install or major patch downloads. Fix: spam retry, switch network, or use a VPN.
-- **Error 6000010** ("Network connection error") happens at login or during instances. Fix: switch between Wi-Fi and mobile data, toggle airplane mode, or use a VPN.
-- **"Network Failure" popup** at launch: Patch 1.1.2.2 fixed it for roaming accounts, but Ubisoft says other issues can still cause it. Fix: full app close, switch network, relaunch.
-- **Stuck at 99%** on the program update bar is a verification hang. Fix: free up 5+ GB of storage and switch to mobile data for the final stretch.
-- **No sound on Android or iOS** has an official Ubisoft workaround. We have the steps below.
-- **Playing on PC (Steam or Ubisoft Connect)?** The phone tricks don't apply. See the [PC section](#playing-on-pc-steam-or-ubisoft-connect) below.
+- **Error 271581191** ("Dynamic batch download failed") happens during install or major patch downloads. Try: spam retry, switch network, or use a VPN.
+- **Error 6000010** ("Network connection error") happens at login or during instances. Try: switch between Wi-Fi and mobile data, toggle airplane mode, or use a VPN.
+- **"Network Failure" popup** at launch: Patch 1.1.2.2 fixed it for roaming accounts, but Ubisoft says other issues can still cause it. Try: full app close, switch network, relaunch.
+- **Stuck at 99%** on the program update bar. Try: check your storage, switch networks, restart the device.
+- **No sound?** Ubisoft has published steps for [Android](#no-audio-on-android) and for [iOS](#no-audio-on-ios).
+- **Playing on PC (Steam or Ubisoft Connect)?** The phone tricks don't apply. Go to the [PC section](#playing-on-pc-steam-or-ubisoft-connect).
 
 ---
 
-## The Complete Error Code Table
+## Division Resurgence Error Code Table
 
-| Code / Symptom | What it means | Most common fix |
+| Code / Symptom | What it means | What to try |
 |---|---|---|
 | **271581191** | Dynamic batch download failed during install or patch | Spam retry, switch network, VPN to EU or US region |
 | **6000010** | Network connection error at login or during instances | Toggle Wi-Fi / mobile data, airplane mode reset, VPN |
 | **Network Failure popup** | Login failure on relaunch | Force close, switch network, relaunch |
-| **Stuck at 99%** | Patch verification hanging | Free up 5+ GB storage, switch to mobile data for final 1% |
-| **Connection error in instances** | Drops you when entering missions | Same as 6000010, also reported on the first-gen 11-inch iPad Pro |
+| **Stuck at 99%** | The update bar stops just before the end | Check storage, switch networks, restart |
+| **Connection error in instances** | Drops you when entering missions | Same as 6000010 |
 | **No audio (Android)** | Silent gameplay | Use the in-game Mic / Speaker toggle workaround |
 | **No audio (iOS)** | Silent gameplay | Turn off silent mode: the side switch, or the Control Center |
 | **Hitbar / damage not registering** | Bullets visibly hit but no damage applies | Full app close and relogin |
@@ -87,16 +63,16 @@ Quick answer:
 
 > "Dynamic batch download failed. Please check the network environment or restart the client."
 
-This one shows up during the initial install or any big patch download. Players have been hitting it since launch week.
+This one shows up during the initial install or any big patch download.
 
-### Verified Fixes
+### What to Try
 
-1. **Spam the Retry button.** Sounds dumb. Works often. The download is choking on a specific batch, and forcing it to try again pushes through. The [r/thedivisionresurgence community thread](https://www.reddit.com/r/thedivisionresurgence/comments/1s9fq67/fixes_for_error_code_271581191/) confirms this as fix number one.
-2. **Switch your network.** Wi-Fi to mobile data, or the other way around. ISP-level filtering or a flaky DNS is the most common root cause.
-3. **Toggle Wi-Fi on and off repeatedly.** One Reddit user reported this worked when nothing else did: turn Wi-Fi off, start the download on mobile data, then toggle Wi-Fi back on and off until the download completes. We can't explain it either. It works.
-4. **Use a VPN.** Specifically connect to a UK, France, Germany, Netherlands, or US server. Multiple players have confirmed this resolves the issue when network switching fails. Once you reach the main menu, you can usually disconnect the VPN.
+1. **Spam the Retry button.** Sounds dumb, and it's fix number one in the [r/thedivisionresurgence community thread](https://www.reddit.com/r/thedivisionresurgence/comments/1s9fq67/fixes_for_error_code_271581191/).
+2. **Switch your network.** Wi-Fi to mobile data, or the other way around. The popup asks for a network check, and this is the quickest one.
+3. **Toggle Wi-Fi on and off repeatedly.** One Reddit user reported this worked when nothing else did: turn Wi-Fi off, start the download on mobile data, then toggle Wi-Fi back on and off until the download completes. We can't explain it either.
+4. **Use a VPN.** Connect to a UK, France, Germany, Netherlands, or US server, the regions that thread recommends. Once you reach the main menu, you can usually disconnect the VPN.
 
-If you're stuck at this error and have already tried all four, you're looking at a deeper account or device issue. File a ticket through the in-game support button.
+Tried all four and still stuck? Restart the device, check your storage, then file a ticket through the in-game support button.
 
 ---
 
@@ -106,27 +82,27 @@ If you're stuck at this error and have already tried all four, you're looking at
 
 > "Network connection error. Please check your network connection and try again or exit the game."
 
-The most common error in Division Resurgence. Happens at login, during matchmaking, when entering instances, and randomly mid-mission. Some players incorrectly report this as **error 600100** (one digit short, same code).
+Players report it at login, during matchmaking, when entering instances, and randomly mid-mission. Some write it as **error 600100**, which looks like the same code with a digit missing.
 
-### Verified Fixes
+### What to Try
 
-1. **Switch between Wi-Fi and mobile data.** Same logic as 271581191. If you're on Wi-Fi, kill the app, switch to data, relaunch. Most fixes start here.
-2. **Airplane mode reset.** Toggle airplane mode on for 30 seconds, off, relaunch. Forces your device to grab a fresh IP and clear stale routing.
-3. **VPN.** Connect to a server in the US, France, Germany, Netherlands, or the UK. Those are the regions the community fix threads recommend. After the game reaches the main menu, you can usually disconnect.
-4. **Fully close the game first.** Not just background it. Swipe it out of recent apps. Then relaunch. The connection state gets cached and a soft restart often won't clear it.
-5. **Check your free storage.** This error can also trigger when the game can't write session data. Make sure you have at least **5 GB of free space** on your device.
+1. **Switch between Wi-Fi and mobile data.** If you're on Wi-Fi, close the app, switch to data, relaunch.
+2. **Airplane mode reset.** Toggle airplane mode on for 30 seconds, off, relaunch. Your phone has to build a new connection.
+3. **VPN.** Connect to a server in the US, France, Germany, Netherlands, or the UK, the regions the community fix thread recommends. After the game reaches the main menu, you can usually disconnect.
+4. **Fully close the game first.** Not just background it. Swipe it out of recent apps, then relaunch.
+5. **Install any waiting update.** Patch 1.1.2.2 and Season 1 Phase 3 each fixed a network error.
 
 ### When It Isn't Your Network
 
-If 6000010 hits everyone at the same time and the official [@TheDivMobile](https://x.com/TheDivMobile) X account has posted maintenance windows, it's a server issue. Ubisoft ran scheduled maintenance windows on **April 15, May 12, May 26 and December 1, 2026**, and the other big update days (Season 1 Phase 3 in late June, Season 2 Phase 1 and the Steam launch on August 5, Season 2 Phase 2 on September 16) are the usual suspects for downtime. Check the social channels before you reset your router for the fourth time.
+If 6000010 hits everyone at the same time and the official [@TheDivMobile](https://x.com/TheDivMobile) X account has posted maintenance, it's the servers. The dates so far are in the [maintenance list](#when-the-error-isnt-your-fault-server-maintenance). Check X before you reset your router for the fourth time.
 
 ---
 
-## “Network Failure” Popup on Launch
+## "Network Failure" Popup on Launch
 
-This is the one the [Ultimate Bug List on r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/) flagged as Mid to High priority back on May 19. It hits during relaunch and locks you out before you reach character select.
+This is the one the [Ultimate Bug List on r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/) flagged as Mid to High priority back on May 19. It hits during relaunch and locks you out before you reach character select. Ubisoft had it on its own [known-issues board](/news/division-resurgence-known-issues-trello-board-breakdown/) in June, too.
 
-### Verified Fixes
+### What to Try
 
 1. Force-close the app fully from recent apps.
 2. Toggle airplane mode for 30 seconds.
@@ -139,28 +115,25 @@ If it persists after three retries, restart the device entirely. Patch 1.1.2.2 (
 
 ## Stuck at 99% on the Program Update
 
-Most reported during launch week and again right after Phase 2 dropped in mid-May. The bar inches up, hits 99%, and refuses to finish.
+The bar inches up, hits 99%, and refuses to finish.
 
-### Verified Fixes
+### What to Try
 
-1. **Free up at least 5 GB of storage.** The game needs buffer space to write final verification files. [Ubisoft's own help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/) recommends **17 GB total available space** even though the game is around 10.5 GB.
-2. **Switch to mobile data for the final 1%.** Wi-Fi networks sometimes drop the small verification packets the game needs to confirm the install. Mobile data tends to push them through.
-3. **Restart the device** if step 2 fails. Reboot, relaunch the App Store or Play Store, and let the update resume.
-4. **Reinstall as a last resort.** Painful, but it works when nothing else does. You will not lose your account because progress is tied to Ubisoft Connect, not the local install. Just log back in. (Still on an unlinked guest account? Link it to Ubisoft Connect from the options menu first.)
+1. **Check your storage.** [Ubisoft's own help page](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/) recommends **17 GB of available space** for a game that takes around 10.5 GB.
+2. **Switch networks for the last 1%.** Wi-Fi to mobile data, or the other way around.
+3. **Restart the device.** Reboot, relaunch the App Store or Play Store, and let the update resume.
+4. **Reinstall as a last resort.** Painful, because the whole download starts over. You will not lose your account: progress is tied to Ubisoft Connect, not the local install. Just log back in. (Still on an unlinked guest account? Link it to Ubisoft Connect from the options menu first.)
 
 ---
 
 ## Connection Drops When Entering Instances
 
-Reported on [April 6, 2026](https://www.reddit.com/r/thedivisionresurgence/comments/1sdt22h/connection_error/) by multiple players. Open world is fine, but the moment you enter a mission or instance you get booted. Some players reported error 600100 (the 6000010 typo) when this happened.
+Reported on [April 6, 2026](https://www.reddit.com/r/thedivisionresurgence/comments/1sdt22h/connection_error/) by multiple players. Open world is fine, but the moment you enter a mission or instance you get booted. Some of them wrote the code as 600100.
 
-### Verified Fixes
+### What to Try
 
-1. The standard 6000010 stack: switch network, airplane mode, VPN.
-2. If you're on an older supported iOS device (the first-gen 11-inch iPad Pro, iPhone 11 and earlier), this can also be a memory issue. Close background apps before launching.
-3. Multiple players reported the issue cleared on its own within 12 to 24 hours when it was a server-side congestion problem during peak hours.
-
-If you're getting kicked specifically out of the Dark Zone after looting, that's a different known issue tracked separately. Do not extract until you're confident your connection is stable, or that god roll goes into the void.
+1. The 6000010 steps: switch network, airplane mode, VPN.
+2. Give it a day. Some of those players said it cleared on its own within 12 to 24 hours.
 
 ---
 
@@ -180,7 +153,7 @@ Once you've reached multiplayer:
 4. Open the menu again and turn **Mic** and **Speaker off**.
 5. Audio should return.
 
-If audio still doesn't return, **minimize the app and reopen it**. This has restored sound for several players per Ubisoft's note.
+If audio still doesn't return, **minimize the app and reopen it**. Ubisoft's page says that helped some players.
 
 [Hotfix 1.1.1 on April 13](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2494-patch-note---1-1-1-hotfix-13-apr-2026/) fixed a sound issue on many devices (often VIVO phones), and Season 1 Phase 3 added a proper audio settings menu with toggles and sliders, so check that menu before anything else. If you're still affected, report it through the in-game support button so Ubisoft can log your device details.
 
@@ -194,17 +167,15 @@ Different cause than Android: Ubisoft's [help page](https://ubisoft-mobile.helps
 
 ## Hitbar / Damage Not Registering
 
-You shoot, the bullets visibly hit, no damage applies. Listed in the [Ultimate Bug List](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/) as a known issue.
+You shoot, the bullets visibly hit, no damage applies. Players put it on the [Ultimate Bug List](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/), and say it starts after the app sat in the background for a long time or after a dropped connection.
 
-### Verified Fix
-
-The bug activates when you leave the app open in the background for a long time without re-logging, or after a connection drop and reconnect mid-session. The fix is simple:
+### What to Try
 
 1. **Fully close the game.**
 2. Wait five seconds.
-3. Relaunch.
+3. Relaunch, so you start a fresh session.
 
-You'll be on a fresh session and damage will register correctly. It's the closest Division Resurgence has to "turn it off and on again," which we know isn't the satisfying answer, but it works every time.
+It's the closest Division Resurgence has to "turn it off and on again," which we know isn't the satisfying answer.
 
 ---
 
@@ -220,7 +191,7 @@ The next hotfix looks like the fix. [Patch 1.1.2.2](/patch-notes/patch-1-1-2-2/)
 
 ## Visual Only: Locked Golden OS Icon
 
-You equip a Golden OS Protocol and the icon shows as locked in the Character Menu. The OS still works perfectly. Damage applies, talent triggers, everything fine. It's a purely cosmetic bug listed in the Ultimate Bug List with no fix needed and no fix coming as a priority. Ignore it and keep playing.
+You equip a Golden OS Protocol and the icon shows as locked in the Character Menu. According to the [Ultimate Bug List](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/) it's cosmetic: the damage applies and the talent triggers. Ignore it and keep playing.
 
 ---
 
@@ -246,9 +217,8 @@ Log into the PC client once with the same Ubisoft account, then go back to your 
 
 ## When the Error Isn't Your Fault: Server Maintenance
 
-Some "errors" are just Ubisoft taking the servers down on purpose. Confirmed maintenance windows and big update days so far in 2026:
+Some "errors" are just maintenance. Maintenance windows and big update days so far in 2026:
 
-- **April 15, 2026** at 9 AM CET, all servers, 30 minutes
 - **May 12, 2026** at launch of Phase 2
 - **May 26, 2026** at 1 PM CET, Asian servers only (server relocation to reduce latency)
 - **June 23-24, 2026** Season 1 Phase 3 update, plus a **June 26** [server hotfix](/news/server-hotfix-june-26-2026/)
@@ -256,29 +226,30 @@ Some "errors" are just Ubisoft taking the servers down on purpose. Confirmed mai
 - **September 16, 2026** Season 2 Phase 2
 - **December 1, 2026** at 10 AM CET, several hours, for the [Winter Blossom update](/patch-notes/winter-blossom-update/)
 
-The one-minute version of this check is on our [server status page](/guides/division-resurgence-server-status/). Before you reset your router, check the official [@TheDivMobile](https://x.com/TheDivMobile) X account, the [Resurgence Discord](https://discord.gg/vDPvEU69jw), and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues). If a maintenance is in progress, no fix on your end will change anything. Make a sandwich and check back in an hour.
+The one-minute version of this check is on our [server status page](/guides/division-resurgence-server-status/). Before you reset your router, check the official [@TheDivMobile](https://x.com/TheDivMobile) X account, the [Resurgence Discord](https://discord.gg/vDPvEU69jw), and Ubisoft's [bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues). If maintenance is in progress, no fix on your end will change anything. Make a sandwich and check back in an hour.
 
 ---
 
 ## General Troubleshooting Stack (When You Don't Know the Code)
 
-If you're getting an error message that doesn't show a number, work through these in order. In our experience, most connectivity issues clear on one of the first three steps.
+If you're getting an error message that doesn't show a number, work through these in order.
 
 1. **Fully close the game.** Swipe it out of recent apps, not just background it.
 2. **Toggle airplane mode** for 30 seconds.
 3. **Switch between Wi-Fi and mobile data.**
 4. **Restart the device.**
 5. **Connect to a VPN** (US, UK, France, Germany, or Netherlands server).
-6. **Free up 5 GB of storage** if you're getting download or patch errors.
+6. **Check your storage** if you're getting download or patch errors: Ubisoft recommends 17 GB for the game.
 7. **Check official channels** for maintenance announcements.
-8. **File a support ticket** through the in-game support button with your transaction ID, device model, and a screenshot of the error.
+8. **File a support ticket** through the in-game support button with your device model, a screenshot of the error, and the transaction ID if a purchase went wrong.
 
 ---
 
 ## Playing on PC (Steam or Ubisoft Connect)
 
-The phone tricks above (mobile data, airplane mode) don't translate to a desktop. Here's what Ubisoft's [Help Center PC article](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) says, plus one PC bug worth knowing about:
+The phone tricks (mobile data, airplane mode) don't translate to a desktop. Ubisoft's [Help Center PC article](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/) covers the setup, and it has a page on [verifying the game files](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2577-verifying-game-files-for-the-division-resurgence-on-pc-ubisoft-connect-pc-and-steam/):
 
+- **Crashes or won't start?** Verify the game files. That restores missing or corrupted ones. In Ubisoft Connect, open your Library, pick the game, click the cog next to Play, then Manage and Verify files.
 - **Steam installs a sidekick.** Install the game normally and you'll be prompted to add a light version of the Ubisoft Connect launcher. That's expected.
 - **Storage:** the PC version is around 17 GB, and Ubisoft recommends keeping at least 30 GB free.
 - **Missing progress?** You need the same Ubisoft Connect account you used on mobile. If you started on mobile, log into Ubisoft Connect there first, then sign into that same account on PC.
@@ -289,7 +260,7 @@ Full setup walkthrough: our [Steam PC guide](/guides/division-resurgence-steam-p
 
 ---
 
-## How to File a Bug or Error Report That Ubisoft Will Actually Read
+## How to File a Bug or Error Report With Ubisoft
 
 There are two official routes now. The in-game **Support** button gets you Player Support (tickets), and Ubisoft's official [Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues) lets you upvote known issues, add details, screenshots, or video, and report new ones. Ubisoft's Help Center points PC players to the bug reporter first. (Ubisoft's June [Trello known-issues board](/news/division-resurgence-known-issues-trello-board-breakdown/) came first; the Help Center now points to the bug reporter instead.) Don't post on Reddit and hope. Ubisoft's [bug report guidelines](https://www.reddit.com/r/thedivisionresurgence/comments/1s86hpn/the_division_resurgence_bug_report_feedback/) ask for:
 
@@ -302,7 +273,7 @@ There are two official routes now. The in-game **Support** button gets you Playe
 - **Reproduction rate** (every time / sometimes / once)
 - **System specs** (device model, OS version)
 
-Tickets with a screenshot and reproduction steps get triaged faster than tickets without. If you also have a transaction ID for purchase issues, include it.
+For a purchase problem, add the transaction ID.
 
 ---
 
@@ -314,14 +285,20 @@ Tickets with a screenshot and reproduction steps get triaged faster than tickets
 - [Division Resurgence Codes](/guides/division-resurgence-codes/)
 - [Season 1-3 Roadmap](/news/season-1-2-3-roadmap/)
 
-**Sources:**
+## Sources
+
 - [Ubisoft Mobile Help Center for Division Resurgence](https://ubisoft-mobile.helpshift.com/hc/app/41-the-division-resurgence/)
+- [Ubisoft Help Center: How much storage space do I need on my device?](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2468-how-much-storage-space-do-i-need-on-my-device/)
+- [Ubisoft Help Center: Verifying game files on PC](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2577-verifying-game-files-for-the-division-resurgence-on-pc-ubisoft-connect-pc-and-steam/)
 - [Ubisoft Help Center: Play on PC (Steam or Ubisoft Connect)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2509-play-on-pc-steam-or-ubisoft-connect-all-you-need-to-know/)
 - [Ubisoft: The Division Resurgence bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues)
 - [Ubisoft Hotfix 1.1.1 (April 13, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2494-patch-note---1-1-1-hotfix-13-apr-2026/)
 - [Ubisoft Patch Note 1.1.2.2 (May 29, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/)
 - [Ubisoft Patch Note 1.1.2 (April 28, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2508-patch-note---1-1-2-update-28-apr-2026/)
 - [Ubisoft No Audio Android workaround](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2492-why-is-there-no-sound-audio-on-my-android-device/)
+- [Ubisoft Help Center: No sound on iOS](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2493-why-is-there-no-sound-audio-on-my-ios-device/)
+- [Ubisoft Patch Note, Season 1 Phase 3](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2521-patch-note---season-1-phase-3/)
+- [Ubisoft known-issues Trello board](https://trello.com/b/qTP1a9cv) (read in June 2026)
 - [Ubisoft Patch Note 1.2.1 (May 20, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2513-patch-note---1-2-1-update-20-may-2026/)
 - [Ubisoft Patch Note, Season 2 Phase 2 (September 16, 2026)](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2566-patch-note---season-2-phase-2/)
 - [r/thedivisionresurgence Ultimate Bug List (May 19, 2026)](https://www.reddit.com/r/thedivisionresurgence/comments/1thnk8e/ultimate_bug_list_at_the_moment/)

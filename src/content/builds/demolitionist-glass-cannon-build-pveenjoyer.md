@@ -8,7 +8,7 @@ pvp: false
 lastUpdated: 2026-10-28T00:00:00Z
 patch: "1.1.2.2"
 tags: ["Demolitionist", "Fire Cycle", "Jackpot", "Pressing Matter", "Warlord", "StG 44", "Glass Cannon", "PVE Enjoyer", "Toymaker", "Skill Multi-Shot", "Artillery Turret", "Explosive Seeker Mine"]
-description: "PVE Enjoyer's verified Demolitionist build: 333k DPS, 4pc Fire Cycle T2, Pressing Matter OS, Toymaker II glass-cannon range. Full gear, talents, weapons."
+description: "PVE Enjoyer's Demolitionist build: 333k DPS, 4pc Fire Cycle T2, Pressing Matter OS, Toymaker II at glass-cannon range. Full gear, talents, weapons."
 author: "RapidF5 (via PVE Enjoyer)"
 featuredImage: "/images/division-resurgence-demolitionist-glass-cannon-build-pveenjoyer.webp"
 imageAlt: "Division Resurgence Demolitionist Glass Cannon build stats from PVE Enjoyer showing 333k DPS with Fire Cycle and Jackpot gear sets"
@@ -39,30 +39,6 @@ videoTitle: "PVE Enjoyer: Demolitionist Build Guide"
 videoChannel: "PVE Enjoyer"
 videoUploadDate: "2026-04-18T14:24:44-07:00"
 videoDuration: "PT9M25S"
-howTo:
-  name: "How to Stack Skill Multi-Shot Chance on a Demolitionist Build"
-  description: "Step-by-step guide to stacking 35-45% Skill Multi-Shot Chance on a Division Resurgence Demolitionist using Fire Cycle T2, Toymaker II, and the right weapon and firmware rolls."
-  totalTime: "PT2H"
-  tool:
-    - "Fire Cycle T2 gear set (4 pieces)"
-    - "Jackpot gear set (2 pieces)"
-    - "Toymaker II body armor talent"
-    - "StG 44 Assault Rifle"
-    - "Frag Grenades firmware set"
-    - "Applied Demolitions firmware set"
-  steps:
-    - name: "Equip 4pc Fire Cycle T2 for the +12% base"
-      text: "The Fire Cycle 4-piece set bonus grants +12% Skill Multi-Shot Chance passively. This is the single largest passive source on the build. Fire Cycle only drops from Tier 2 content."
-    - name: "Slot Toymaker II on Body Armor for +21% at range"
-      text: "Toymaker II grants +21% Skill Multi-Shot Chance when no enemies are within 20 meters. Maintain glass-cannon distance to keep this active."
-    - name: "Roll Skill Multi-Shot Chance on gear sub-attributes"
-      text: "Target Skill Multi-Shot Chance as a sub-attribute on your mask (+2.69%), Body Armor (+3.5%), and knee pads. These stack additively with the set bonus."
-    - name: "Use StG 44 with Skill Multi-Shot Chance weapon attribute"
-      text: "The StG 44 can roll Skill Multi-Shot Chance +7.81% as a weapon attribute. This adds directly to your total."
-    - name: "Equip Applied Demolitions firmware for Seeker Mine"
-      text: "The Applied Demolitions 3pc firmware rolls Skill Multi-Shot Chance +2.47% on the Seeker Mine mods."
-    - name: "Equip Frag Grenades firmware for Artillery Turret stacking"
-      text: "Frag Grenades 3pc grants +1% Skill Multi-Shot Chance per Artillery Turret damage tick for 10 seconds, stacking up to 5 times for +5% during combat."
 loadout:
   statsFrom: "PVE Enjoyer's sheet"
   stats:
