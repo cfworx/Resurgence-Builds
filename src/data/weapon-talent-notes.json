@@ -85,7 +85,7 @@
     ]
   },
   "surgical": {
-    "usageNotes": "Surgical pays for headshots: +7% Weapon Critical Hit Damage for each one, up to +35% at five stacks. The buff lasts 5 seconds, so a run of body shots empties the pile. SMGs and LMGs can't roll it: the game's Source list names 12 weapons, and they are assault rifles, rifles, shotguns and marksman rifles. Critical Hit Damage counts on crits, so bring Critical Hit Chance from the rest of your sheet. Precise Crit gives you and the squad +15% after ten hits anywhere on the body, so Surgical pays more than double to anyone who can find a head five times. Don't mix it up with Surgical Engineering, the OS Protocol that stacks Skill Critical Damage on RogueMadras's Tactical Pharma build. None of the published builds wears the weapon talent, so if your aim is as good as you tell your squad, here's your chance to prove it.",
+    "usageNotes": "Surgical pays for headshots: +7% Weapon Critical Hit Damage for each one, up to +35% at five stacks. The buff lasts 5 seconds, so a run of body shots empties the pile. SMGs and LMGs can't roll it: the game's Source list names 12 weapons, and they are assault rifles, rifles, shotguns and marksman rifles. Critical Hit Damage counts on crits, so bring Critical Hit Chance from the rest of your sheet. Precise Crit gives allies within 40 meters +15% after ten hits anywhere on the body, so Surgical pays more than double to anyone who can find a head five times. Don't mix it up with Surgical Engineering, the OS Protocol that stacks Skill Critical Damage on RogueMadras's Tactical Pharma build. None of the published builds wears the weapon talent, so if your aim is as good as you tell your squad, here's your chance to prove it.",
     "metaBuilds": []
   },
   "backup-battery": {
@@ -217,7 +217,7 @@
     ]
   },
   "tactical-reload": {
-    "usageNotes": "Tactical Reload turns reloads into shorter cooldowns: each one gives +2.60% Skill Cooldown Recovery for 10 seconds, up to five stacks, so +13% in total. Rank II reads +3.50% on Afflicted Gamer's level 20 Deadlock, which makes +17.50% with all five. The card asks for a reload, not for an empty magazine the way Take a Breath does. If you reload after every single shot out of habit, this is the talent that finally pays you for it.",
+    "usageNotes": "Tactical Reload turns reloads into shorter cooldowns: each one gives +2.60% Skill Cooldown Recovery for 10 seconds, up to five stacks. Rank II reads +3.50% a stack on Afflicted Gamer's level 20 Deadlock. The card asks for a reload, not for an empty magazine the way Take a Breath does. If you reload after every single shot out of habit, this is the talent that finally pays you for it.",
     "metaBuilds": []
   }
 }
