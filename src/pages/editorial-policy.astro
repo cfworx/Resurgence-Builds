@@ -7,14 +7,14 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 
 const breadcrumbItems = [{ name: 'Editorial Policy', url: '/editorial-policy/' }];
 const title = 'Editorial Policy: How Resurgence Builds Checks Its Facts';
-const description = 'Where every fact on Resurgence Builds comes from: the game itself, official Ubisoft sources or a named creator. How builds, tier lists, news and reviews are checked, how corrections work, and how ads and affiliate links are kept apart from what we write.';
-const UPDATED = '2026-12-12';
+const description = 'Where the facts on Resurgence Builds come from, how builds, tier lists, news and reviews are checked, and how corrections, ads and paid links work.';
+const UPDATED = '2026-12-31';
 const updatedLong = new Date(`${UPDATED}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 
 const faqs = [
   {
     question: 'Where does Resurgence Builds get its information?',
-    answer: 'From three places only: the game itself (our own screen recordings and screenshots), official Ubisoft sources (patch notes, news posts, the help center, the store pages), and creators, whose claims are attributed to them by name and marked as theirs. Facts from The Division or The Division 2 are never used as facts about Resurgence.',
+    answer: 'From the game itself (our own screen recordings and screenshots), official Ubisoft sources (patch notes, news posts, the help center, the store pages) and named creators, whose claims are marked as theirs. Facts about a phone, a controller, an emulator or a book come from its maker or a named publication. Facts from The Division or The Division 2 are never used as facts about Resurgence.',
   },
   {
     question: 'How do I report a mistake on Resurgence Builds?',
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     question: 'How often are builds and guides updated?',
-    answer: 'Patch notes are covered as soon as Ubisoft publishes them. Builds and guides are re-checked when a patch touches them, and every page shows its last updated date and the patch it was checked against.',
+    answer: 'Patch notes are covered as soon as Ubisoft publishes them. Builds and guides are re-checked when a patch touches them. Both show their last updated date, and a build also shows the patch it was checked against.',
   },
   {
     question: 'How is the Resurgence Builds database checked?',
@@ -56,16 +56,21 @@ const pageLd = {
         revised {updatedLong}.
       </p>
 
-      <h2 id="sources">Three sources, in this order</h2>
+      <h2 id="sources">Where our facts come from</h2>
       <ol>
         <li><strong>The game itself.</strong> RapidF5 plays the game and records it. What the game shows on screen (a talent's Source list, an Armory card, a loadout, a mission screen) outranks everything else, including our own earlier pages.</li>
         <li><strong>Official Ubisoft sources.</strong> Patch notes, news posts, the help center, the store pages and Ubisoft's official accounts. We link the original and give its date.</li>
         <li><strong>Named creators and players.</strong> When a number or a claim comes from a creator's video or a player's post, the page says whose it is and does not present it as our own test.</li>
+        <li><strong>Makers and named publications.</strong> Facts about a phone, a controller, an emulator or a book come from its maker or a named outlet, and the page links them.</li>
       </ol>
       <p>
         When a claim cannot be checked yet, we say less instead of guessing. Mechanics, numbers and names from
         <em>The Division</em> and <em>The Division 2</em> are never used as facts about Resurgence: the games share
         names, not rules.
+      </p>
+      <p>
+        We use AI tools to help with research, drafting and translation. The rule above doesn't change: a game fact
+        needs one of these sources, and RapidF5 answers for what's published.
       </p>
 
       <h2 id="rolls">What can roll on what</h2>
@@ -107,8 +112,8 @@ const pageLd = {
 
       <h2 id="news">News and patch notes</h2>
       <p>
-        News comes from official posts, and each article links the post it is based on. We do not publish anything
-        datamined from the game files. Something unannounced is reported only when it has been seen in public (in the
+        News comes from official posts, the game itself or named players and outlets, and each article links what it is
+        based on. We do not publish anything datamined from the game files. Something unannounced is reported only when it has been seen in public (in the
         game's own screens or in an official post), and it is labeled unconfirmed until Ubisoft confirms it. When
         Ubisoft has not said when something is coming, our pages say exactly that. Patch notes are covered as soon as
         Ubisoft publishes them, and the "Where the game is now" box on the <a href="/patch-notes/">patch notes page</a>
