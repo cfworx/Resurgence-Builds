@@ -8,12 +8,12 @@ pvp: false
 lastUpdated: 2026-10-28T12:00:00Z
 patch: "1.2.1"
 tags: ["Recon", "vanguard", "support", "engineering", "smart-cover", "tactical-link", "scanning-pulse", "fully-charged", "team-dps"]
-description: "The Vanguard Recon build that triples your team's DPS through Smart Cover, Scanning Pulse, and Fully Charged stacking."
+description: "AgentHuntzman's Vanguard Recon build: two guns stack Engineering, Smart Cover turns it into squad Weapon Damage, and Scanning Pulse marks targets."
 author: "RapidF5 via AgentHuntzman"
 featuredImage: "/images/division-resurgence-vanguard-scout-build.png"
 imageAlt: "Division Resurgence Vanguard Recon build with Smart Cover and Scanning Pulse buffing team damage"
 shareTitle: "The Silent Carry Build"
-shareText: "Your DPS looks mid. Your team's DPS triples. Vanguard Recon support is the most impactful build in Resurgence and nobody is talking about it."
+shareText: "Your DPS looks mid. AgentHuntzman says the team's goes from 100,000 to almost 300,000. Vanguard Recon support, for people who don't need the credit."
 sources:
   - '<a href="https://www.youtube.com/watch?v=b1ZjnGeeRKI">AgentHuntzman, Best Scout Build in Division Resurgence (Vanguard Meta)</a>, April 26, 2026.'
   - 'In-game Division Resurgence Build Database, verified May 2026.'
@@ -21,7 +21,7 @@ sources:
 plannerHash: "s=Vanguard&sc=Recon&n=Vanguard+Recon+Support&ms=gs-10&m1=scr&m2=sdu&gs=gs-12&g1=sdu&g2=scr&hs=gs-10&h1=sace&h2=sdu&cs=gs-12&ct=ba-20&c1=arm&c2=dr&ps=gs-12&pt=bp-2&p1=sdu&p2=scr&ks=gs-12&k1=scr&k2=wd&w1s=sw-2&w1t=wt-66&w1t2=wt-42&w1b1=wd&w1b2=si&w2s=sw-45&w2t=wt-66&w2t2=wt-20&w2b1=wd&w2b2=si&os=os-14&sm1=smc-72&sm2=smc-57&sm3=smc-59"
 faqs:
   - question: "Why does my DPS look terrible on this build?"
-    answer: "Because you're reading the wrong number, champ. Your stats show YOUR damage. It does not show the Weapon Damage you're pumping into every teammate through Smart Cover, the roughly +20% vulnerability from Scanning Pulse, or the rate-of-fire buff from Tactical Link. Your team's total DPS is tripling. Yours just isn't the one doing it. Think of yourself as the guy who brought the aux cord to the party. Nobody thanks the DJ, but the party dies without him."
+    answer: "Because you're reading the wrong number, champ. Your stats show YOUR damage. It does not show the Weapon Damage you're pumping into the teammates behind your Smart Cover, or the 20% vulnerability AgentHuntzman's Scanning Pulse puts on its targets. By AgentHuntzman's count the team goes \"from 100,000 to almost 200,000. Almost 300,000.\" Think of yourself as whoever brought the aux cord to the party. Nobody thanks the DJ, but the party dies without one."
   - question: "Can I run this build solo?"
     answer: "You can also eat soup with a fork. Technically possible, practically miserable. This build is designed to multiply other people's damage. If there are no other people, you are multiplying zero. For solo content, run a Vanguard Commando DPS build instead and come back to Recon when you have friends. Or matchmake. We don't judge."
   - question: "Is the P90 actually better than an LMG for this build?"
