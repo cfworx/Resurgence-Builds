@@ -18,7 +18,7 @@ faqs:
   - question: "Is the Xiaomi Pad 8 a good tablet for games?"
     answer: "Reviewers think so. Notebookcheck rated it 87% and found no limits for gaming and only moderate throttling under long loads, Expert Reviews measured 16 hours 49 minutes in its video playback test, and Tech Advisor calls it the value pick among Android tablets."
   - question: "Which other Xiaomi tablets run The Division Resurgence?"
-    answer: "Ubisoft's list also names the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro, Pad Mini and Mi Pad 3, and the Redmi Pad, Redmi Pad SE, Redmi Pad SE 4G, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad Pro and REDMI K Pad."
+    answer: "Ubisoft's list also names the Xiaomi Pad 8 Pro, Pad 7, Pad 7 Pro, Pad 7 Ultra, Pad 7S Pro 12.5, Pad 6, Pad 6 Pro, Pad 6 Max 14, Pad 6S Pro 12.4, Pad 5, Pad 5 Pro, Pad 5 Pro 5G, Pad Mini and Mi Pad 3, and the Redmi Pad, Redmi Pad SE, Redmi Pad SE 4G, Redmi Pad 2 (Wi-Fi + Cellular), Redmi Pad 2 Pro, Redmi Pad 2 Pro 5G, Redmi Pad Pro, Redmi Pad Pro 5G and REDMI K Pad."
 ---
 
 **Yes, The Division Resurgence runs on the Xiaomi Pad 8.** Ubisoft's own compatible device list names it, a creator's test after Xiaomi's HyperOS 4 update plays a whole mission on it with the touch controls, and reviewers rate it among the best Android tablets for the money. Here's what the test shows, the specs that matter for the game, and what to know before you buy.
@@ -94,7 +94,7 @@ As of December 31, 2026, grouped by chip the way Ubisoft lists them:
 | Xiaomi Pad 6S Pro 12.4 | QTI SM8550 |
 | Xiaomi Pad 6 Pro, Pad 6 Max 14 | QTI SM8475 |
 | Xiaomi Pad 6, Pad 5 Pro | Qualcomm SM8250 |
-| Xiaomi Pad 5 Pro 5G | Qualcomm SM8250Pro |
+| Xiaomi Pad 5 Pro, Pad 5 Pro 5G | Qualcomm SM8250Pro |
 | Xiaomi Pad 5 | Qualcomm SM8150 |
 | Xiaomi Pad Mini, REDMI K Pad | Mediatek MT8799 |
 | Xiaomi Mi Pad 3 | Mediatek MT8176A |

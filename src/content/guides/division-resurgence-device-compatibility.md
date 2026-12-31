@@ -75,7 +75,7 @@ The entire iPad Pro lineup back to the original 11-inch and the 3rd gen 12.9-inc
 **What does not work on iOS:**
 
 - iPhone X (the non-S one), iPhone 8 series, and anything older. A11 Bionic and below are out.
-- iPad models with chips older than A12.
+- iPad models with chips older than A12. Ubisoft's list still names the 10.5-inch iPad Pro (A10X), but the App Store listing rules it out.
 
 A few things worth knowing if you are on iOS:
 
@@ -93,11 +93,11 @@ The chip families on the list, with some of their phones:
 
 ### Qualcomm Snapdragon
 
-Supported Snapdragon chips range from the 400 series (the Snapdragon 460, SM4250) up to the **Snapdragon 8 Elite Gen 5 (SM8850)**:
+Supported Snapdragon chips range from the 400 series (the Snapdragon 425, MSM8917) up to the **Snapdragon 8 Elite Gen 5 (SM8850)**:
 
-- **Flagship tier:** Samsung Galaxy S22 / S23 / S24 / S25 / S26 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 / 5 series, Asus ROG Phone 3, 5, 6, 7 and 9, Red Magic 5G through Red Magic 11 Pro+.
+- **Flagship tier:** Samsung Galaxy S22 / S23 / S24 / S25 / S26 series, OnePlus 8 through OnePlus 15, Xiaomi 11 through Xiaomi 17, Sony Xperia 1 / 5 series, Asus ROG Phone 3, 5, 6, 7 and 9, Red Magic 5G, 7, 7 Pro, 9, 10 Air, 10 Pro and 11 Pro+.
 - **Mid-range:** Pixel 4a, Pixel 5, OnePlus Nord series, POCO X3 / X5 / X6, Redmi Note 10 Pro and up, motorola edge / razr lines, Nothing Phone (1) / (2) / (3).
-- **Older but still on the list:** Snapdragon 845 phones like the OnePlus 6 and 6T, the Xiaomi Mi 8 family, Galaxy Note 9 and Galaxy S9+, and the Snapdragon 855 Pixel 4 and 4 XL. The Pixel 3 isn't on it.
+- **Older but still on the list:** Snapdragon 845 phones like the OnePlus 6 and 6T, the Xiaomi Mi 8, Galaxy Note 9 and Galaxy S9+, and the Snapdragon 855 Pixel 4 and 4 XL. The Pixel 3 isn't on it.
 
 ### Samsung Exynos
 
@@ -107,16 +107,16 @@ Supported Snapdragon chips range from the 400 series (the Snapdragon 460, SM4250
 | Z Flip7 | s5e9955 |
 | S24, S24+, S24 FE, S25 FE, Z Flip7 FE | s5e9945 |
 | S22, S22+, S22 Ultra, S23 FE | s5e9925 |
-| S21, S21+, S21 Ultra, S21 FE | 2100 |
-| S20, S20+, S20 Ultra, S20 FE, Note 20, Note 20 Ultra | 990 |
-| Note 10, Note 10+, F62, M62 | 9825 |
-| S10, S10e, S10+ | 9820 |
+| S21 5G, S21+ 5G, S21 Ultra 5G, S21 FE 5G | 2100 |
+| S20, S20+ 5G, S20 Ultra 5G, S20 FE, Note 20, Note 20 Ultra 5G | 990 |
+| Note 10, Note 10 5G, Note 10+, Note 10+ 5G, F62, M62 | 9825 |
+| S10, S10 5G, S10e, S10+ | 9820 |
 | S9+, Note 9, Note 10 Lite | 9810 |
 | Note 8 | 8895 |
 | A57 5G | s5e8865 |
-| A56 5G, Tab S10 FE, Tab S10 FE+ | s5e8855 |
+| A56 5G, Tab S10 FE, Tab S10 FE 5G, Tab S10 FE+, Tab S10 FE+ 5G | s5e8855 |
 | A37 5G, A55 5G, M56 5G | s5e8845 |
-| A26 5G, A35 5G, A54 5G, F54 5G, M35 5G, Jump4, Tab S9 FE, Tab S9 FE+, Tab S10 Lite, Tab Active5 | s5e8835 |
+| A26 5G, A35 5G, A54 5G, F54 5G, M35 5G, Jump4, Tab S9 FE, Tab S9 FE 5G, Tab S9 FE+, Tab S9 FE+ 5G, Tab S10 Lite, Tab S10 Lite 5G, Tab Active5, Tab Active5 5G | s5e8835 |
 | A25 5G, A26 5G, A33 5G, A53 5G, M33 5G, M34 5G | s5e8825 |
 | M14 5G, Wide8 | s5e8535 |
 | A51 5G, A71 5G | 980 |
