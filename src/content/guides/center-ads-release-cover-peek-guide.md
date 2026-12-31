@@ -1,162 +1,126 @@
 ---
-title: "Cover-Peek Trick | Division Resurgence PvP"
-category: "PvP"
+title: "Division Resurgence Cover Guide and Settings"
+category: "General"
 publishDate: 2026-05-23
 lastUpdated: 2026-10-24T12:00:00Z
+reviewed: 2026-12-31
 tags: ["pvp", "cover-peek", "center-ads-release", "conflict", "dark-zone", "settings-guide", "frame-tech", "aim-mode"]
-description: "Master the Center-ADS Release cover-peek technique every top PvP player uses. Full settings checklist, step-by-step input, and practice drill."
+description: "How cover works in The Division Resurgence: the button on PC, controller and phone, how to turn off auto cover, and every talent that needs cover."
 author: "RapidF5"
-featuredImage: "/images/division-resurgence-center-ads-cover-peek-guide-hero.png"
-imageAlt: "Division Resurgence agent performing the Center-ADS Release cover-peek technique in PvP combat in the Dark Zone"
-shareTitle: "Cover-Peek Tech Exposed"
-shareText: "The top Conflict streamers' cover-peek technique uses 14 settings and one tap input. Here's the whole playbook."
+featuredImage: "/images/guides/division-resurgence-cover-settings-entering-cover-manual-quick-settings-1200.webp"
+imageAlt: "Quick Settings in The Division Resurgence on PC showing Entering Cover set to Manual next to Auto and greyed-out Custom, ADS View on Mixed, and Aim Assist on"
+shareTitle: "Stop hugging walls in Division Resurgence"
+shareText: "The cover button on PC, controller and phone, how to turn off auto cover, and the nine talents and OS Protocols that work behind cover."
 faqs:
-  - question: "What is Center-ADS Release in Division Resurgence?"
-    answer: "A cover peek technique that lets you pop out of cover, land a shot, and get back in so fast the enemy's brain hasn't finished the word 'there.' Community testing puts the exposure window at roughly three frames. Our best theory is that it lives in the gap between the cover camera and the ADS camera, where you're visible to the server but not for long enough to eat accurate return fire. Ubisoft has never documented any of this, so treat the 'why' as theory and the 'how' as practice."
-  - question: "Is the cover peek technique considered an exploit?"
-    answer: "Not as far as anyone can tell. You're pressing buttons the game gives you, in an order the game allows, with settings the game ships. Ubisoft has never called it an exploit, and none of the official patch notes through Season 2 Phase 2 mention it. Use it guilt-free, at least until a patch note says otherwise."
-  - question: "Can I do Center-ADS on mobile or only on PC?"
-    answer: "Both, but mobile is significantly harder because you're doing precise timing on a touchscreen. PC players with a mouse have a massive advantage for cover peeking, and since the August 5 Steam launch there are a lot more of them. Season 2 Phase 1 added a crossplay matchmaking selector and lets mobile-only groups stay in mobile Dark Zone instances, so you can at least choose your battles. If you're on mobile, consider a controller or a tablet with a bigger screen. The difference between a clean peek and a sloppy one is milliseconds, and fat-fingering on a 6-inch screen adds milliseconds you can't afford."
-  - question: "Why do streamers kill so fast from cover in Division Resurgence?"
-    answer: "Because they've mastered Center-ADS Release and you haven't. That's literally the entire gap. They're using the same weapons, the same builds, and the same cover system. They're just executing the peek 10x faster because they've practiced it until the input sequence is muscle memory. Good news: you can learn it too. Bad news: it takes practice. We know that word scares you."
-  - question: "Does Center-ADS work in Division Resurgence PvP?"
-    answer: "It's MANDATORY in PvP. At any competitive level of Conflict or Dark Zone PvP, every player is cover peeking. If you're not doing it, you're the one dying in every lane fight wondering why the enemy seems to kill you without ever being exposed. They are being exposed. For three frames. Learn the technique or accept that PvP will remain a frustrating mystery forever."
+  - question: "How do I change the cover button in Division Resurgence?"
+    answer: "On PC, open Settings, pick the keyboard and mouse icon, and rebind Enter/Exit Cover on the Keyboard + mouse Mapping tab. Each key holds one action, so the old one drops to None. On a phone, open Control Mode, tap Customize layout, and drag the cover button where your thumb rests."
+  - question: "What is Smart Cover in Division Resurgence?"
+    answer: "Smart Cover is a Vanguard skill that buffs cover for you and your squad. Commando gives allies behind it Damage Reduction and a chance to get fired bullets back. Recon boosts Weapon Damage instead. Ubisoft swapped it in for the old Mobile Cover ability in 2023."
+  - question: "Does hip firing from cover count for weapon proficiency in Division Resurgence?"
+    answer: "Yes. Died Again Gaming got hip-fire proficiency credit by shooting from cover without aiming, and with a Bulwark shield up too."
+  - question: "Which OS Protocol should I run behind cover in Division Resurgence?"
+    answer: "Cover Shooter has the highest upside: three stacks from cover crits hit +48% Weapon Critical Hit Damage. Trench Fighter is simpler, giving a flat +30% while behind cover. Tight Grouping also reaches +30%, but each crit only has a 5% chance to add a stack."
 ---
 
-> [!INFO] Update (October 2026)
-> Season 2 Phase 1 (August 5) added a field of view slider, a proper PC resolution selector with borderless and windowed modes, and a crossplay matchmaking selector. Mobile-only groups can now stay in mobile Dark Zone instances instead of getting thrown in with PC players, which matters because the game launched on Steam the same day. If a menu has moved since, trust the menu. Full notes: [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/).
-
-> **Q: Why do I keep dying the instant I peek?**
-> A: Because your Entering Cover is set to Auto, your Auto-ADS is on Enable All, and your ADS View isn't on Mixed. Fix the settings, then learn the input. In that order. Anything else is cope.
-
-You've watched the top Conflict streamers do it. They sit in cover, *something* twitches, and the enemy on the other side of the lane is just… dead. No long ADS animation. No exposure window. The peek is so fast it looks like a cheat.
-
-It isn't. It's called **Center-ADS Release**: a frame-tech that uses a roughly 3-frame ghost-peek window from inside cover, where (as best we can tell) you become visible to the server *just* long enough to land a shot but *not* long enough for the enemy AI (or, in PvP, for the netcode) to register damage back at you.
-
-Here's the part nobody writes down: **the input doesn't work on default settings.** If you've tried this and quit because "it's not real," it's real. Your settings are blocking it. And you've probably been blaming your thumbs for two months like a civilized adult.
+Press Space on PC, A on a controller, or the enter cover button on your phone to take cover in The Division Resurgence. To turn off auto cover, set **Entering Cover** to **Manual**.
 
 ---
 
-## Why This Is the Most Underrated Tech in the Game
+## Which button takes cover?
 
-Resurgence is a mobile-first looter-shooter with full cross-play to PC. That means the engine has to handle both touchscreen aim and a 144Hz mouse trying to micro-adjust mid-peek. The engine's compromise is a stack of "assistance" settings that are on by default and that quietly fight you the moment you try to do anything precise.
+Space takes cover on PC. A does it on a controller, and phone players tap the enter cover button on the HUD.
 
-Top players turn the assistance off and flip the camera and ADS toggles into their "Mixed" modes. That's when they discover the cover camera and the ADS toggle don't share the same frame budget on the default setup, and that gap is where the peek lives.
+| In-game action | PC key | Controller |
+|---|---|---|
+| Enter/Exit Cover | Space | A (enter, switch cover) |
+| Climb/Vault | Left Ctrl | B |
+| Aim/ADS | Right Mouse Button | LT |
+| Fire | Left Mouse Button | RT |
+| Toggle Shoulder/Scope mode | Middle Mouse Button | R3 while aiming |
 
-This isn't speculation. Every leaderboard PvP player I've watched is running some version of the same settings layout, and every one of them is exploiting the same window. The community just hasn't written it down in one place, partly because writing guides doesn't earn DZ credits. So here it is, free of charge.
-
----
-
-## The Settings Checklist (Do This First)
-
-Walk this list top to bottom. The cover toggles live in **Combat Settings** and **Quick Settings**; the ADS settings live in **Quick Settings → Weapon** or **Weapon Settings**; the graphics settings live in **Graphics Settings**. If any one of these is wrong, the input below will not work. Don't skip ahead. Yes, there are 14. Yes, all of them matter. Welcome to the Division.
-
-| # | Where | Setting | Set to | Why |
-|---|---|---|---|---|
-| 1 | Quick Settings → Cover Control | **Entering Cover** | **Crouch Mode** | Manual is too slow for the peek; Auto yanks your character into cover when you don't want it. Crouch Mode is the goldilocks: you stay in the light/camera-cover state where Mixed ADS can do its work. |
-| 2 | Combat Settings → Customize Covers | **Auto Enter Cover** | **No** | This is the actual "auto-cover" everyone complains about. With it on, the game will pull you into the nearest cover whenever you crouch near one, including mid-peek. Off, always. If you leave this on, don't @ me when you die. |
-| 3 | Combat Settings → Customize Covers | **Auto Enter High Cover** | **No** | Same reason as above, but for chest-high cover. High cover also kills the camera-cover blend, which is exactly what the tech needs. |
-| 4 | Quick Settings → Auto-ADS | **Auto-ADS** | **Mixed** (or Disable All) | Default is *Enable All*, which auto-zooms you on every shoulder-fire. That auto-zoom eats the same frame budget Center-ADS Release needs. **Mixed** lets you choose which weapons auto-ADS; **Disable All** is the safest answer if you don't want to think about it. |
-| 5 | Quick Settings → Weapon | **ADS View** | **Mixed** | This is the "Mixed ADS" the top players talk about: it lets your cover camera and your ADS camera share frames instead of fighting each other. Without Mixed here, the peek window collapses to zero. See the explainer below. |
-| 6 | Weapon Settings | **Aim Mode** | **Tap** | This is the actual "First-Person ADS Toggle" the older guides reference. Hold and Mixed both force continuous touch on the ADS button during the release frame, which means your shot physically cannot land on release. Tap is non-negotiable for this tech. If you skip this one, the rest of the list is decoration. |
-| 7 | Settings → Sensitivity → Touchscreen Sensitivity | **Sensitivity Acceleration (X)** | **Minimum** | Sensitivity Acceleration is a numeric slider, not a toggle; defaults can ship as high as X:200/Y:150. Drop both X and Y to the slider's lowest stop. Repeat for the Firing Sensitivity block in the same menu. Any acceleration means your tap of ADS travels a different distance every time. The peek requires consistency. |
-| 8 | Settings → Sensitivity → Touchscreen Sensitivity | **Sensitivity Acceleration (Y)** | **Minimum** | Same reason, vertical axis. Both axes must be at their slider minimum. If you left one on default for months and just now discovered it, yes, that explains a lot of your career decisions in Conflict. |
-| 9 | Graphics Settings | **Framerate** | **Unlimited** if your menu offers it, otherwise the highest your device sustains | Higher framerate = smaller, more precise input windows. On phones, Ubisoft's Season 1 Phase 2 notes put the ceiling at up to 60 FPS on supported high-end devices. If your phone overheats and starts dropping into the 30s, step it down a notch. A stable lower framerate beats a thermal-throttled high one. |
-| 10 | Graphics Settings | **Resolution** | **High** (or Standard if you're thermal-throttling) | Sharper edges = better cover reference points. Drop to Standard if you need the headroom to keep framerate stable. |
-| 11 | Graphics Settings | **Shadow Quality** | **Low** | Shadow rendering is the single biggest frame-time spender on mobile. Drop it to keep your framerate stable in 8-man fights. On PC this matters less, but your PC probably doesn't thermal-throttle on your lap at a Denny's. |
-| 12 | Graphics Settings | **VFX Quality** | **Low** or **Medium** | Default is Very High. Muzzle flash, smoke, and impact effects love to obscure the exact cover edge you're using as a reference. Drop it. Your eyes are aging; help them out. |
-| 13 | Graphics Settings | **Bloom** | **Off** | Bloom blooms bright sources (lights, muzzle flashes) into your line of sight during a peek. Pure visual clarity wins here. |
-| 14 | Graphics Settings | **Shoulder Aim Depth of Field** | **Off** | This blurs everything around the target reticle when you ADS. Looks cinematic, hides exactly the peripheral cover edge you need to track. Off. You're not filming a Marvel movie; you're farming rogues. |
-
-That's the checklist. If you got this far and just realized Auto Enter Cover has been *Yes* on your account for two months: yes, that's why. Welcome. You're one of us now.
-
-One newcomer: Season 2 Phase 1 added a **field of view slider** after we wrote this list, so it isn't one of the 14. Set it wherever you can see the cover edge without everything turning into a fish-eye lens.
+Those were the untouched defaults on [TeleKey's new PC account](https://www.youtube.com/watch?v=BwUHynx-D_k&t=304s) in December 2026. PC keys hold one action each, so rebinding can wipe cover: moving Climb/Vault to Space dropped Enter/Exit Cover to "None". Check it after any swap. The [PC guide](/guides/division-resurgence-steam-pc-guide/#pc-controls-every-key-binding) lists all 36 keys, and the [controller guide](/guides/division-resurgence-controller-guide/) has every button.
 
 ---
 
-## What "Mixed" Actually Does (And Why the Menu Doesn't Explain It)
+## How do you leave cover?
 
-Resurgence has two settings with "Mixed" as an option, and confusing them is why half the people who try this tech give up:
-
-- **Auto-ADS → Mixed** controls *which weapons auto-zoom for you*. This is convenience; not the magic toggle. You can run this as Mixed or Disable All. Your call.
-- **ADS View → Mixed** is the actual frame-tech toggle. It controls how your cover camera and your ADS camera share input frames. **This is the one that matters.**
-
-Here's what ADS View Mixed actually does:
-
-- **Third Person:** Cover camera and ADS camera are two separate states. Switching costs you a transition animation: a noticeable beat of "I am visible but I cannot shoot yet." Death sentence in Conflict. Might as well send the enemy a calendar invite.
-- **First Person:** ADS is fast but you lose the cover camera entirely, which means no peek frames at all.
-- **Mixed:** The two cameras share input frames. You can be in cover camera and your bullets can land *during the transition out*, not after it. That transition is the Center-ADS Release.
-
-The peek window itself is tight: anecdotally a small handful of frames. Narrow enough that bad sensitivity acceleration will blow right through it, but wide enough that with a clean tap input, you can land a shot before the enemy client even renders you.
-
-This is also why the tech is camera-cover-dependent. If you're locked into hard cover (Auto Enter High Cover = Yes does this to you constantly), the cover camera isn't active and Mixed has nothing to blend. You need Entering Cover on Crouch Mode and Auto Enter High Cover off.
+Press Space again on PC. On a phone, tap the exit cover button or push the move stick away. TikTokAndy hides that button (**Display Exit Cover Button** on **No**) and uses the stick, calling it the quickest way in and out.
 
 ---
 
-## The Center-ADS Release Input, Step by Step
+## How do you turn off auto cover?
 
-Once your settings are right, the input itself is dead simple. The difficulty is timing, not complexity. If you can double-tap your phone to zoom into a photo, you can do this.
+Set **Entering Cover** to **Manual** under Cover Control in Quick Settings. Then open Combat Settings and check that **Auto Enter Cover** is **No** under Customize Covers. Your agent waits for the button now.
 
-1. **Hold light cover.** Approach a cover edge, slide into it, but do not press the hard-cover button. You should still be able to swivel the camera freely.
-2. **Center your crosshair.** Pre-aim where the enemy's head will be. The peek is too short to acquire and shoot. You have to acquire *first*, then peek. This is not a gunfight; it's a magic trick. The reveal comes after the setup.
-3. **Tap ADS.** Not hold. Tap. Press and release in the same input cycle. On controller this is a quick squeeze of left trigger; on touch, a single tap of the ADS button. Aim Mode must be on **Tap** for the release to register as an input; Hold and Mixed eat the release frame.
-4. **Fire on release.** Your shot lands during the release frames, not the press frames. This is the part everyone gets backwards on their first 50 tries.
-5. **Already back in cover.** Because you released ADS instead of holding, your character animates back into cover automatically. The enemy sees: nothing, muzzle flash, nothing. They type "hacker" in chat. You type nothing, because you're already aiming at the next target.
+![Customize Covers in The Division Resurgence's Combat Settings: Auto Enter Cover on No, with Auto Enter High Cover greyed out below it](/images/guides/division-resurgence-combat-settings-auto-enter-cover-may-2026.webp "Combat Settings, May 2026")
 
-That's the whole tech. If steps 2 to 4 feel like they need to happen in a single motion, that's because they do. Think of it as one input with a beat in the middle.
+TikTokAndy runs [both this way](https://www.youtube.com/watch?v=leZcmMuO5ik&t=158s) on phone, and TeleKey's PC account came set like it. Auto still works on touch if your thumbs are busy. In TechRadar's [April 2026 interview](https://www.techradar.com/gaming/mobile-gaming/the-division-resurgence-developer-says-theyre-very-satisfied-with-the-touch-controls-of-the-more-tactical-game), Ubisoft said automatic cover "simplifies the number of inputs needed". Try it on an easy mission first.
 
 ---
 
-## Practice Drill: 5 Minutes to Muscle Memory
+## How do you shoot from cover?
 
-Go to any Hostile Nest on Normal. Find a piece of waist-high cover with a clear sightline to a spawn point. Sit on it. Tell your clan you're "theory-crafting."
+Aim down sights first, or tap fire to hip-fire. **Auto-ADS** sets that per weapon class: on aims before the shot, off fires right away.
 
-- **Minutes 1 to 2:** Just tap ADS in and out from cover. No shooting. Get used to the camera not fighting you. This is also when you'll catch any settings you missed: if the camera feels like it's wrestling you, something from the checklist is still on default.
-- **Minutes 3 to 4:** Pre-aim at a spawning enemy's head height, tap-release, fire on release. Don't aim adjust mid-peek. That's what sensitivity acceleration was for, and you turned it off, so trust the pre-aim.
-- **Minute 5:** Chain three peeks in a row on three different enemies without leaving cover. If you can do this consistently, you have the tech. If you can do it while your kid asks you what's for dinner, you have mastery.
+| Setting | TikTokAndy, touch | Lordsly999, controller |
+|---|---|---|
+| Cover Corner input | Aim | Aim |
+| ADS View | Third Person | Third Person |
+| ADS Perspective Quick Change | Off | Off |
+| Left Fire Button | Always on | Always on |
+| Aim Assist | On | On |
+| Auto-ADS | On for rifles, marksman rifles | Disable All |
+| Release to Fire | Rifles, marksman, shotguns | Marksman rifles |
+| Reload Interruption | On | Off |
 
-You will miss a lot on the first day. That's fine. The settings are the actual unlock. Once those are right, the input is just reps. It's like learning to ride a bike, except the bike is your phone and the pavement is the Conflict leaderboard.
-
----
-
-## Weapons That Benefit Most
-
-Center-ADS Release is weapon-agnostic in theory, but in practice the payoff scales hard with damage-per-shot. You only get one or two bullets per peek, so make them count.
-
-- **Bolt-action snipers and DMRs** are the perfect home for this tech. One shot, one peek, one kill. Pair them with the gold [Cover Shooter](/database/os-protocols/cover-shooter/) OS Protocol: +15% Weapon Damage, and critical hits behind cover have an 80% chance of granting +16% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks.
-- **High-damage ARs** like the Warlord work if you can discipline yourself to fire two- to three-round bursts instead of holding the trigger. The peek is too short for sustained fire anyway. Trigger discipline is the real endgame boss. The **Bighorn** (Season 2 Phase 1's exotic AR) looks made for this on paper: Ubisoft says it switches to semi-auto when you aim down sights and stacks a damage bonus with every headshot.
-- **Shotguns** are the wildcard. Double Barrel in particular benefits because the entire payload lands in the release window, but only at close-to-mid range, which means you're picking your cover spots carefully. [TikTokAndy's Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) runs one with Cover Shooter.
-
-Avoid full-auto LMGs and SMGs for this specifically. Their DPS is in sustained fire, and sustained fire is what Center-ADS Release explicitly avoids. If you're holding the trigger down, you're not peeking. You're posing.
+TikTokAndy picks Third Person because First Person makes moving targets harder to track. He leaves the left fire button on so one thumb aims and the other shoots, which he finds more precise with rifles from cover. The rest of his touch setup is in the [mobile settings guide](/guides/division-resurgence-best-mobile-settings/). [Lordsly999's setup](https://youtu.be/sarsqRVuH8M?t=20) uses an earlier mobile build.
 
 ---
 
-## Why This Works (The Boring Frame-Data Part)
+## Which talents and OS Protocols need cover?
 
-If you stayed for the boring part, respect. This is our working theory, not gospel. Here's the short version:
+Six talents and three OS Protocols need cover, nine in total.
 
-Our read is that Resurgence's netcode validates damage against your character's visibility state on the server tick that the damage event arrives. When you're in cover camera, your character model is server-side flagged as "in cover." When you ADS, that flag clears, but only after the camera transition completes. With Mixed ADS enabled, your bullets register against the *enemy's* hitbox during the transition, but your *own* hitbox is still flagged in-cover for those same frames.
+| Name | Slot | Effect |
+|---|---|---|
+| [Calm and Collected](/database/weapon-talents/calm-and-collected/) | Weapon | +30% Reload Speed while behind cover |
+| [Last Stand](/database/weapon-talents/last-stand/) | Weapon | Hits behind cover grant +24% Skill Duration for 10 seconds |
+| [Joint Strike](/database/weapon-talents/joint-strike/) | Weapon | Headshots behind cover grant +15% Skill Intensity for 10 seconds |
+| [Accelerated Charge](/database/body-armor-talents/#accelerated-charge) | Body armor | Kills and assists behind cover grant +30% Signature Ability Charge Efficiency for 8 seconds |
+| [Hidden Impact](/database/backpack-talents/#hidden-impact) | Backpack | +18% Weapon Critical Hit Chance after 3 seconds behind cover |
+| [Overwatch](/database/backpack-talents/#overwatch) | Backpack | +15% Skill Damage after 3 seconds behind cover |
+| [Cover Shooter](/database/os-protocols/cover-shooter/) | OS Protocol | Critical hits behind cover have an 80% chance of +16% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks |
+| [Trench Fighter](/database/os-protocols/trench-fighter/) | OS Protocol | +30% Weapon Critical Hit Damage behind cover |
+| [Tight Grouping](/database/os-protocols/tight-grouping/) | OS Protocol | Weapon critical hits behind cover have a 5% chance of +10% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks |
 
-In practice that means: you can shoot them, but for those ~3 frames, they cannot shoot you. Then the transition completes, your in-cover flag clears, you're vulnerable, except you've already released ADS and the animation is pulling you back into cover. By the time anyone's bullet reaches your hitbox, you're gone again.
+These are rank I with no Talent Upgrades. Rank II pays about 1.4 times more: Calm and Collected II reads +42% Reload Speed on [Demø2x's Scorpio](https://www.youtube.com/watch?v=qFG1it9DFBA&t=730s). Hidden Impact and Overwatch wait 3 seconds to start. An OS Protocol's main stat works anywhere; only its talent needs cover.
 
-This is also why sensitivity acceleration ruins it. The tap-release has to be a clean, repeatable input. Any acceleration means the camera is still moving on the release frame, which means your shot lands on whatever happened to be under the crosshair instead of where you pre-aimed. The slider defaults (X:200 / Y:150) are insane for precision work. Drop both to minimum.
+On Vanguard, drop Smart Cover where your squad shoots. [GGReborn's Commando card](https://www.youtube.com/watch?v=i85WYzmiTuw&t=535s) shows 40% Damage Reduction and a 15% bullet refund chance for allies behind it. Six Vanguard [skill mod sets](/database/skill-mod-combos/) add to it: Optimized Armor, Armored Train, Effective Deterrent, Top Off, Field Bastion, and Advanced Position.
 
----
-
-## Common Failure Modes
-
-If you're doing everything right and it still doesn't work, run through this list before you post "this doesn't work" in the Discord:
-
-- **"My character keeps snapping into cover."** Auto Enter Cover is still on Yes. Go back to setting #2. It's in **Combat Settings**, not Quick Settings. That trips up a lot of people.
-- **"My character keeps locking into the tall cover I didn't want."** Auto Enter High Cover is on. Setting #3.
-- **"I peek but I can't get the shot off in time."** You're acquiring during the peek instead of pre-aiming. Center your crosshair first, then tap ADS.
-- **"I tap ADS and nothing happens on release."** Aim Mode is set to Hold or Mixed. Switch it to **Tap** in Weapon Settings. This is setting #6: the one that physically enables "fire on release."
-- **"The first peek works but the third one gets me killed."** Your sensitivity acceleration isn't at minimum. Check both X and Y sliders. One of them is probably still at the factory-default 200.
-- **"I'm on ADS View First Person and it still doesn't work."** First Person kills the cover camera. Switch to Mixed.
-- **"I'm doing it in the Dark Zone and it just doesn't work."** Latency. DZ servers are noisier than mission instances. The frame window is the same but variance is higher. Stick to Conflict and PvE to learn it, then take it to DZ.
-- **"My phone is throttling and the peeks feel inconsistent."** Drop Framerate a notch and Resolution to Standard. A stable framerate beats a thermal-throttled rollercoaster every time. Also maybe stop playing in the car on your lunch break with the sun beating on your screen. Or don't. I'm not your dad.
+Builds already playing this way: TikTokAndy's [Double Barrel Commando](/builds/misdirection-double-barrel-commando-build-tiktokandy/) stacks Cover Shooter behind Smart Cover. GGReborn's [four-shell Vanguard](/builds/four-shell-double-barrel-vanguard-build-ggreborn/) starts Last Stand with a rifle from cover. Our [Jackpot Striker Drone](/builds/jackpot-striker-drone-tech-operator-build/) gets +15% Skill Damage from Overwatch.
 
 ---
 
+## When should you change cover?
 
-*Got the tech working? Tag us on X or drop a clip on Reddit. We want to see your cleanest cover clears. Got a settings combo that works better than the one above? Even more interested. Got a therapist who specializes in mobile game addiction? DM me. Signed, RapidF5*
+Move when fire pauses, or before enemies lock onto your spot. In [GGReborn's walkthrough](https://www.youtube.com/watch?v=isES53jOtpU), the game's training says a smart agent will "move from cover to cover to outmaneuver and flank the enemy". When a turret stops firing, it tells you to counterattack or shift cover.
+
+One lane lets enemies dig in. AgentHuntzman opens a second angle so they rotate out of cover. See the [hidden mechanics guide](/guides/hidden-mechanics-explained/#why-does-positioning-matter-in-legendary) for more. On Demolitionist, the Explosive Seeker Mine card [GGReborn shows at 0:42](https://www.youtube.com/watch?v=dv2QX6U-pWM&t=42s) "excels at driving enemies out of cover".
+
+Cover counts for quests too. Both the M1 and Lightweight M4 have [proficiency quests](/guides/division-resurgence-weapon-proficiency-guide/#which-quests-does-a-weapon-ask-for) for kills or assists behind cover. In Lone Wolf Challenge, cover crits can trigger the [Veteran buff](/guides/division-resurgence-lone-wolf-challenge-guide/#when-does-it-reset-and-how-do-the-buffs-work): +20% Weapon Critical Hit Damage for 5 seconds, up to 5 stacks. Practice on the sandbags at the Base of Operations shooting range first.
+
+## Sources
+
+- [TeleKey: This is Disappointing | The Division Resurgence (YouTube, December 2026)](https://www.youtube.com/watch?v=BwUHynx-D_k) (Quick Settings and Combat Settings from 4:53, the Controller Mapping tab at 5:04, the key list from 5:06)
+- [TikTokAndy: The Division Resurgence BEST 2-Finger Mobile Settings! (YouTube, December 5, 2026)](https://www.youtube.com/watch?v=leZcmMuO5ik) (Quick Settings at 2:38)
+- [Lordsly999: The Division Resurgence, My Controller Settings (YouTube)](https://youtu.be/sarsqRVuH8M) (Quick, Combat, and Weapon Settings from 0:20 to 0:50, an earlier mobile build)
+- [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw) (the Commando Smart Cover card at 8:55)
+- [GGReborn: The Division Resurgence Gameplay Walkthrough Part-1 (YouTube, April 18, 2026)](https://www.youtube.com/watch?v=isES53jOtpU) (the game's cover training)
+- [GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)](https://www.youtube.com/watch?v=dv2QX6U-pWM) (the Explosive Seeker Mine card at 0:42)
+- [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (Calm and Collected II at 12:10)
+- [Level Zero Dad: Back to the Lone Wolf Challenge! Levels 10-12 (YouTube)](https://youtu.be/SbBkFdVL36M) (the Veteran buff at 1:25)
+- [AgentHuntzman: Why Good Players NEVER Fight Fair (YouTube, May 13, 2026)](https://www.youtube.com/watch?v=E6msESpjVq4)
+- [Died Again Gaming: Unlock 20% Damage, New Agent Guide to Proficiency (YouTube, June 15, 2026)](https://www.youtube.com/watch?v=p64B2L1FWDg)
+- [TechRadar: The Division Resurgence developer says they're 'very satisfied with the touch controls' of the 'more tactical' game](https://www.techradar.com/gaming/mobile-gaming/the-division-resurgence-developer-says-theyre-very-satisfied-with-the-touch-controls-of-the-more-tactical-game), April 2, 2026
+- [Ubisoft: Dev Diary, Regional Beta 2 Updates & New Features](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/6MPDW2GKm4TN9GaBE4n7GJ), November 7, 2023 (Smart Cover in place of Mobile Cover)
+- Talent and OS Protocol texts: the in-game cards, read October 28, 2026

@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-06-15
 lastUpdated: 2026-10-26T12:00:00Z
 tags: ["Steam", "PC", "Steam Deck", "Ubisoft Connect", "Crossplay", "Cross-Progression", "System Requirements", "Controller", "Free to Play", "division-resurgence-steam", "division-resurgence-pc"]
-description: "The Division Resurgence on PC, free on Steam and Ubisoft Connect: PC requirements, Steam Deck, crossplay with mobile, moving your progress and controllers."
+description: "The Division Resurgence on PC, free on Steam and Ubisoft Connect: PC requirements, keys, Steam Deck, crossplay and how to move your mobile progress."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-steam-pc-guide-hero.webp"
 imageAlt: "A Division agent in a red flannel shirt playing on a Steam Deck next to the words Coming to Steam"
@@ -134,13 +134,13 @@ Most of these arrived with Season 2 Phase 1, alongside the full PC launch:
 - **Crossplay selector** for matchmaking.
 - Earlier, Season 1 Phase 3 fixed the framerate being capped at 30 FPS in windowed mode, and in September Ubisoft's bug reporter marked a "framerate locked to 30fps after recent BP patch fix" issue as Done ([details](/news/bug-reporter-fixes-september-22/)). If you're stuck at 30 FPS, check your display mode and the bug reporter.
 
-Our [center-ADS peek guide](/guides/center-ads-release-cover-peek-guide/) covers the control settings that matter in fights.
+For the cover button, turning off auto cover, and two creators' aiming setups, see the [cover guide](/guides/center-ads-release-cover-peek-guide/).
 
 ## PC controls: every key binding
 
 Open the agent menu (Esc), click the gear in its bottom left corner, then the keyboard and mouse icon on the right side of the settings screen. It has two tabs, **Keyboard + mouse Mapping** and **Mouse Sensitivity**. This is the mapping tab as a new PC account showed it in December 2026, before any key was changed ([TeleKey's first-hours video](https://www.youtube.com/watch?v=BwUHynx-D_k&t=306s), at 5:06):
 
-![The Keyboard + mouse Mapping tab in The Division Resurgence's PC settings, with the first rows of the key list: Fire on Left Mouse Button, Aim/ADS on Right Mouse Button, Move Forward on W, Move Backward on S, Move to the Left on A, Move to the Right on D and Sprint on Left Shift](/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys.webp "The top of the key list in the PC settings. It scrolls; all 36 rows are in the table below.")
+![The Keyboard + mouse Mapping tab in The Division Resurgence's PC settings, with the first rows of the key list: Fire on Left Mouse Button, Aim/ADS on Right Mouse Button, Move Forward on W, Move Backward on S, Move to the Left on A, Move to the Right on D and Sprint on Left Shift](/images/guides/division-resurgence-pc-keyboard-mouse-mapping-default-keys.webp)
 
 | Action | Key |
 |---|---|
@@ -183,19 +183,19 @@ Open the agent menu (Esc), click the gear in its bottom left corner, then the ke
 
 What the same video shows about changing them:
 
-- **Keys can be rebound.** He selects Climb/Vault and sets it to Space. Agent Menu (Esc) and Show Cursor (Left Alt) carry a lock icon and can't be changed.
-- **A key holds one action at a time.** Enter/Exit Cover, which had Space, dropped to "None" the moment Space went to Climb/Vault. He gave cover Left Ctrl, and the key hints on the HUD swapped to match. If you move a key, check the action you took it from.
+- **Keys can be rebound.** TeleKey selects Climb/Vault and sets it to Space. Agent Menu (Esc) and Show Cursor (Left Alt) carry a lock icon and can't be changed.
+- **A key holds one action at a time.** Enter/Exit Cover, which had Space, dropped to "None" the moment Space went to Climb/Vault. TeleKey gave cover Left Ctrl, and the key hints on the HUD swapped to match. If you move a key, check the action you took it from.
 - **The Quick Wheel is hold and release.** Hold Tab, point at a slot and let go; the wheel's own hint reads "Tab: Release to confirm".
 
-The gear icon's **Quick Settings** tab has the options that change how the game handles: Entering Cover (Manual or Auto, plus a greyed-out Custom option), ADS View (Third Person, First Person or Mixed), Aim Assist (On or Off), Vaulting options (Full Auto, Semi-Auto or Manual) and Auto-climb (Yes or No). On that new account they read Manual, Mixed, On, Manual and No. What each one does is in our [settings guide](/guides/division-resurgence-best-mobile-settings/); it was written from the phone version, and these options carry the same names there.
+The gear icon's **Quick Settings** tab has the options that change how the game handles: Entering Cover (Manual or Auto, plus a greyed-out Custom option), ADS View (Third Person, First Person or Mixed), Aim Assist (On or Off), Vaulting options (Full Auto, Semi-Auto or Manual) and Auto-climb (Yes or No). On that new account they read Manual, Mixed, On, Manual and No. What each one does is in the [settings guide](/guides/division-resurgence-best-mobile-settings/), under the same names.
 
 ## Controllers, mouse and keyboard
 
-Ubisoft's Help Center says you can play with **mouse and keyboard or a controller** on PC, without listing specific pads. (On phones, Ubisoft officially supports PlayStation, Xbox and Backbone controllers; see the [device compatibility guide](/guides/division-resurgence-device-compatibility/).) The UI was designed for touch first, so some menus feel chunky on a monitor, but in our play, combat, inventory and the map work fine on mouse and keyboard (some Steam reviewers did report mouse bugs; see below). The key list is [above](#pc-controls-every-key-binding).
+Ubisoft's Help Center says you can play with **mouse and keyboard or a controller** on PC, without listing specific pads. (On phones, Ubisoft officially supports PlayStation, Xbox and Backbone controllers; see the [device compatibility guide](/guides/division-resurgence-device-compatibility/).)
 
 *As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.*
 
-Everything Ubisoft has said about controllers, on PC and on phones, is in the [controller guide](/guides/division-resurgence-controller-guide/). Ubisoft does not name pads for PC. Of the controllers it names for the game, Xbox and PlayStation 5 pads also connect to a Windows PC, according to Microsoft and Sony: the [Xbox wireless controller](https://www.amazon.com/dp/B08DF248LD?tag=resurgencebuilds-20) and the [DualSense](https://www.amazon.com/dp/B0CQKLS4RP?tag=resurgencebuilds-20). Those two links go to Amazon and earn us a commission.
+Everything Ubisoft has said about controllers, on PC and on phones, is in the [controller guide](/guides/division-resurgence-controller-guide/). Ubisoft does not name pads for PC. Of the controllers it names for the game, Xbox and PlayStation 5 pads also connect to a Windows PC, according to Microsoft and Sony: the [Xbox wireless controller](https://www.amazon.com/dp/B08DF248LD?tag=resurgencebuilds-20) and the [DualSense](https://www.amazon.com/dp/B0CQKLS4RP?tag=resurgencebuilds-20).
 
 ## Steam Deck
 

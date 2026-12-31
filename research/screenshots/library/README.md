@@ -132,7 +132,7 @@ frames from this video are in `masters/guides/` (see `README.md`).
 | `level-up-military-416-level-2.webp` | 11:29 | The "Level Up" screen: the Military 416 on the bench, "Level up to Level 2", Power Score 385, Blast Damage 126 (1920 x 770). | |
 | `main-mission-2-starts-solo-or-team-dialog.webp` | 14:08 | The "Main Mission 2 Starts" dialog with Solo Start and Team Matchmaking (1040 x 540). Cursor on the text. | |
 | `agents-reporting-for-duty-8-day-login-event.webp` | 8:53 | The 8-Day Login Event: days 3 to 8 (ACOG Scope (4x), Regular SHD Key, Phoenix Credits x160, Navy parade). Days 1 and 2 are behind the avatar, so the crop starts at x 575 and cuts the agent art (1325 x 1040). | |
-| `pc-quick-settings-entering-cover-ads-view-aim-assist.webp` | 4:55 | PC Quick Settings: Entering Cover, ADS View, Aim Assist, the Unstuck button and the section icons (1490 x 924). Cursor near First Person. | |
+| `pc-quick-settings-entering-cover-ads-view-aim-assist.webp` | 4:55 | PC Quick Settings: Entering Cover, ADS View, Aim Assist, the Unstuck button and the section icons (1490 x 924). Cursor near First Person. | Cover guide (`division-resurgence-cover-settings-entering-cover-manual-quick-settings`) |
 
 ## pym-gamecat-2026-12/
 
