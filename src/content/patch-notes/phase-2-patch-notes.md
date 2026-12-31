@@ -79,9 +79,9 @@ The notes describe the three speedruns as revisits of main-story missions on Cha
 
 The Strawberry Milkshake exotic gets the spotlight in Phase 2, but the economy tweaks do more for you over time. Getting Encrypted Data instead of Clan Credits from Tactical Augmentation Modules changes what's worth dismantling, and the bigger Dark Zone Credit payout gives you a reason to break down Blue, Purple and Yellow skill mods instead of leaving them alone.
 
-The [Warlord](/database/exotic-weapons/) being added to the Dark Zone Vendor was, from what we saw, the most requested change from Phase 1. Before that, the main path to this [exotic AR](/database/exotic-weapons/) was the Season 1 battle pass, where AgentHuntzman believed in April that it unlocked free around level 40, or at level 10 if you bought the pass. Now you can buy it directly, but in our experience you should switch to your [Vanguard specialization](/guides/which-specialization-to-pick/) before purchasing so the rolls land on Firepower stats.
+The [Warlord](/database/exotic-weapons/warlord/) joined the Dark Zone Vendor. Before that, the main path to this [exotic AR](/database/exotic-weapons/) was the Season 1 battle pass, where AgentHuntzman believed in April that it unlocked free around level 40, or at level 10 if you bought the pass. Since Phase 2 you can buy it directly.
 
-The 60 FPS unlock on select devices changes how the game feels at endgame. If your [device supports it](/guides/division-resurgence-device-compatibility/), in our experience cover-peek timing and hit registration feel noticeably better. Check our [cover-peek guide](/guides/center-ads-release-cover-peek-guide/) for the full settings breakdown.
+Phase 2 also raised some high-end devices to 60 FPS. Our [device guide](/guides/division-resurgence-device-compatibility/) has the supported phones and tablets, and our [cover-peek guide](/guides/center-ads-release-cover-peek-guide/) has the settings breakdown.
 
 For the full list of what was still broken after this patch, see the [Patch 1.2.1 hotfix notes](/patch-notes/patch-1-2-1/) that followed on May 20.
 
