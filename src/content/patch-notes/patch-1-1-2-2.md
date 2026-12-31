@@ -12,52 +12,51 @@ shareText: "Patch 1.1.2.2 fixed four bugs, then the vendor got weird for some pl
 
 faqs:
   - question: "What is Division Resurgence Patch 1.1.2.2?"
-    answer: "Patch 1.1.2.2 is the May 29, 2026 update. Per the official notes it fixed an audio bug that caused crashes, guest account information being lost when logging in, players not receiving the Shotgun Tactical Augmentation reward for the Dark Zone 'Ringleaders' mission, and a 'Network Failure' popup on roaming accounts, plus 'a few minor bugs and issues'. It arrived in a maintenance window that caught players mid-grind, controller in hand, staring at a login screen."
+    answer: "Patch 1.1.2.2 is the May 29, 2026 update. According to Ubisoft's notes, it fixed an audio crash bug, guest account data disappearing at login, the missing Shotgun Tactical Augmentation reward from the Dark Zone 'Ringleaders' mission, and a 'Network Failure' popup on roaming accounts, plus 'a few minor bugs and issues.' It dropped during an unannounced maintenance window that caught plenty of players mid-run."
   - question: "What was the GM permissions bug in Division Resurgence on May 29, 2026?"
-    answer: "Per Reddit reports and Discord screenshots, some players who logged in after Patch 1.1.2.2 found they had access to in-game GM (Game Master) tools that had been left enabled, and servers went down a second time so the team could lock them back out. Ubisoft community moderator Ubi_Ticksy confirmed the downtime on the official Discord and called it 'an easy mistake'. Moderator messaging there said players who used the GM tools would face account action. None of this is in the official patch notes."
+    answer: "Based on Reddit threads and Discord screenshots, some players logged back in after Patch 1.1.2.2 and found in-game GM (Game Master) tools unlocked, prompting a second server downtime to close them off. Ubisoft community moderator Ubi_Ticksy confirmed the downtime on the official Discord, called it 'an easy mistake,' and Discord moderators warned that anyone who used the GM tools would face account action. None of this appears in the official patch notes."
   - question: "Is the vendor still broken after the May 29 patch?"
-    answer: "Some players reported on Reddit that the sell window showed only locked items right after the patch. The fix they shared: close the game fully, clear the cache if your platform allows it, and start again. One of them wrote that the sell option came back that way. Turning it off and on again remains undefeated."
+    answer: "Right after the patch, some Reddit players reported the vendor sell screen showing only locked items. Their workaround was to close the game all the way, clear the cache if their platform allowed it, and relaunch; one player reported that brought the sell option right back."
   - question: "Did the patch fix Outpost Annihilation?"
     answer: "Not this one. After 1.1.2.2 the side mission was still on the under-investigation list, and the notes only said Ubisoft was aware of more issues with the DZ missions and working on them. The fix landed in Season 1 Phase 3 on June 24, 2026, whose official notes list Outpost Annihilation objectives not advancing as fixed. If you were stuck, go finish it. It has been waiting for you."
   - question: "Will players who used the GM bug be banned?"
-    answer: "Per Ubisoft's Discord community moderators, players who exploited the GM access would face account action. At the time, no specific bans were publicly confirmed and no rollback was announced. If you gave yourself a god roll that day, we hope the screenshot was worth it."
+    answer: "Ubisoft's Discord moderators warned that anyone who exploited the GM access would face account action. No specific bans were publicly confirmed at the time, and Ubisoft announced no rollback."
   - question: "Where can I find the official Patch 1.1.2.2 notes?"
     answer: "The official Patch 1.1.2.2 notes are posted on the Ubisoft Mobile Helpshift support portal and mirrored on r/thedivisionresurgence."
 ---
 
-Patch 1.1.2.2 went live on May 29, 2026 in a surprise maintenance window. It fixed an audio bug that caused crashes, lost guest account data, a missing Dark Zone reward and a "Network Failure" popup. Then, according to players on Reddit and Discord, some people logged back in and found GM (Game Master) tools within reach, and the servers went down *again*.
+Patch 1.1.2.2 hit live servers on May 29, 2026 during an unannounced maintenance window. The official fixes covered an audio crash, lost guest account data, a missing Dark Zone reward, and a "Network Failure" popup. Right after servers came back, though, players on Reddit and Discord reported that GM (Game Master) tools had been left open, and the servers went down *again*.
 
 > [!INFO] Update (October 2026)
-> Outpost Annihilation, still broken on May 29, was fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) on June 24, 2026. The GM-tools story rests on Reddit reports and Discord posts by a Ubisoft community moderator. The official patch notes don't mention it.
+> Outpost Annihilation stayed broken on May 29 and was fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) on June 24, 2026. Everything below about the GM tools comes from Reddit reports and Discord posts by a Ubisoft community moderator, not the official patch notes.
 
 ## TL;DR
 
-- **Patch 1.1.2.2 deployed May 29, 2026.** Players also reported a client update through the Play Store and App Store, which the official notes don't mention.
-- Four named fixes: the audio crash, guest account loss, the Shotgun Tactical Augmentation from the Dark Zone's "Ringleaders" mission, and the roaming Network Failure popup. Plus "a few minor bugs and issues".
-- **After the patch**, players reported access to GM developer tools, and the servers went down a second time. A Ubisoft community moderator on the official Discord called it "an easy mistake" and said players who used the tools would face account action.
-- The vendor "can't sell" bug **came back** for some players, per Reddit reports. A restart cleared it for some of them.
+Patch 1.1.2.2 went live on May 29, 2026, alongside a Play Store and App Store client update that players noticed even though the official notes didn't mention it. Ubisoft listed four named fixes: the audio crash, guest account loss, the Shotgun Tactical Augmentation from the Dark Zone's "Ringleaders" mission, and the roaming Network Failure popup. Plus "a few minor bugs and issues."
+
+After servers reopened, players reported access to GM developer tools and the game went down a second time. A Ubisoft community moderator on the official Discord called it "an easy mistake" and warned that anyone using the tools would face account action. Some Reddit players also saw the vendor "can't sell" bug return, though restarting cleared it for several of them.
 
 ---
 
 ## Patch 1.1.2.2: Official Fixes
 
-These are the notes from the [official Helpshift support portal](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/) and the [r/thedivisionresurgence PSA thread](https://www.reddit.com/r/thedivisionresurgence/comments/1tr2uph/patch_note_1122_update_29may2026/).
+These notes come from Ubisoft's [official Helpshift support portal](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2517-patch-note---1-1-2-2-update-29-may-2026/) and the [r/thedivisionresurgence PSA thread](https://www.reddit.com/r/thedivisionresurgence/comments/1tr2uph/patch_note_1122_update_29may2026/).
 
 ### Stability and crashes
 
-- Fixed an audio bug that was causing **crashes in some cases**. The notes don't say where it triggered.
+- Fixed an audio bug causing **crashes in some cases**, though the notes don't specify what triggered it.
 
 ### Account and access
 
-- Fixed an issue where **guest account information could be lost when logging in**. Season 1 Phase 3 later fixed a second one: guest progress lost while linking an account.
+- Fixed an issue where **guest account information could be lost when logging in**. Season 1 Phase 3 later fixed a related bug where guest progress vanished while linking an account.
 
 ### Dark Zone rewards
 
-- Fixed an issue where players were **not receiving the Shotgun Tactical Augmentation reward** for the Dark Zone **"Ringleaders"** mission. Agents who had already finished Ringleaders were to get it in game soon after the patch.
+- Fixed an issue where players were **not receiving the Shotgun Tactical Augmentation reward** for the Dark Zone **"Ringleaders"** mission. Anyone who had already finished Ringleaders was set to receive it in game soon after the patch.
 
 ### Connectivity
 
-- Fixed an issue where **roaming accounts would get a Network Failure popup** in different scenarios. Ubisoft added that other issues can still cause the popup, so contact support if it keeps happening.
+- Fixed an issue where **roaming accounts would get a Network Failure popup** in different scenarios. Ubisoft noted that other issues can still trigger the popup, so contact support if it keeps showing up.
 
 ### Catch-all
 
@@ -67,22 +66,22 @@ These are the notes from the [official Helpshift support portal](https://ubisoft
 
 ## Known Issues That Stayed Open
 
-The dev team said it directly: *"We are aware of more issues regarding the DZ missions and are working on fixing these also."* From the five issues Ubisoft listed as open in [Patch 1.2.1](/patch-notes/patch-1-2-1/), this patch settled the Ringleaders shotgun module. These four waited for later updates:
+The dev team put it plainly: *"We are aware of more issues regarding the DZ missions and are working on fixing these also."* Out of the five open bugs Ubisoft listed in [Patch 1.2.1](/patch-notes/patch-1-2-1/), this update cleared the Ringleaders shotgun module. The other four waited for later patches:
 
-- **Outpost Annihilation**, the side mission west of Dante's Run that wouldn't progress: fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/)
-- Purchases that didn't arrive in game: Phase 3 fixed "some purchase issues"
-- Weapon proficiency blocked in some cases: [Season 2 Phase 2](/patch-notes/season-2-phase-2/) fixed Armory levels staying locked
-- Gamepad support on iOS: Season 2 Phase 2 improved controller navigation ([controller guide](/guides/division-resurgence-controller-guide/))
+- **Outpost Annihilation**, the side mission west of Dante's Run that wouldn't progress, was fixed in [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/).
+- Purchases failing to show up in game saw "some purchase issues" fixed in Phase 3.
+- Blocked weapon proficiency got addressed when [Season 2 Phase 2](/patch-notes/season-2-phase-2/) fixed Armory levels staying locked.
+- Gamepad support on iOS improved with Season 2 Phase 2's controller navigation updates ([controller guide](/guides/division-resurgence-controller-guide/)).
 
 ---
 
 ## The GM Permissions Incident: What Players Reported
 
-None of this is in the official patch notes. It comes from Reddit threads and from the official Discord.
+None of this appears in the official patch notes; it comes from Reddit threads and the official Discord.
 
 ### What happened
 
-Patch 1.1.2.2 deployed, the servers came back up, and some players noticed they could open GM developer tools. The servers went down a **second time**, and the tools were locked away again. In order: maintenance → patch → servers up → GM access found → servers down → servers up for good.
+Patch 1.1.2.2 went live, servers came up, and some players realized they could open GM developer tools. The servers went down a **second time** so the team could lock them back out. The timeline: maintenance, patch, servers up, GM access spotted, servers down again, then back up for good.
 
 ### How we know
 
@@ -95,27 +94,27 @@ In a follow-up reply, Ubi_Ticksy called it "an easy mistake" and added that "the
 
 ### What about the players who used it?
 
-Per moderator messaging on the same Discord, **players who used the GM menu would face account action.** Everyone else had nothing to do. Missing items or credit changes you can't explain are a case for the in-game support button.
+Discord moderators warned that **players who used the GM menu would face account action.** Everyone else didn't need to do anything, though missing items or unexplained credit changes are worth reporting through the in-game support button.
 
 ---
 
 ## What Players Posted That Day
 
-From [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/) on patch day:
+Threads from [r/thedivisionresurgence](https://www.reddit.com/r/thedivisionresurgence/) on patch day:
 
-- **u/IllIZEROlIIl, "Salesman broken again after patch update"** ([source](https://www.reddit.com/r/thedivisionresurgence/comments/1tr5vnb/salesman_broken_again_after_patch_update/)): the sell window showed only locked items. The fix shared there: close the game, clear the cache, restart.
-- **u/JA_Guyyy, "New patch update… old bugs returned 😂"** ([source](https://www.reddit.com/r/thedivisionresurgence/comments/1tr30ak/new_patch_update_old_bugs_returned/)): same vendor issue, same fix. *"Closed and reopened the game and somehow the sell option is working again."* Turning it off and on again is canon now.
-- **u/tjking83, "May 29th update still ain't fix network issues smh I give up"** ([source](https://www.reddit.com/r/thedivisionresurgence/comments/1tr37zj/may_29th_update_still_aint_fix_network_issues_smh/)): posted with a Network Failure screenshot. The patch went after the popup on *roaming* accounts.
-- **u/mercury_1967, "Update woes"** ([source](https://www.reddit.com/r/thedivisionresurgence/comments/1trfv46/update_woes/)): the "please fix Outpost Annihilation" agent. The wish came true 26 days later.
-- **u/saskurenai13, "Sudden Update"** ([source](https://www.reddit.com/r/thedivisionresurgence/comments/1tr0ptv/sudden_update/)): *"Did Ubi announce the update today?"* We know that login-screen stare.
+- u/IllIZEROlIIl's ["Salesman broken again after patch update"](https://www.reddit.com/r/thedivisionresurgence/comments/1tr5vnb/salesman_broken_again_after_patch_update/) flagged the sell window showing only locked items, along with the restart-and-clear-cache fix.
+- u/JA_Guyyy's ["New patch update… old bugs returned 😂"](https://www.reddit.com/r/thedivisionresurgence/comments/1tr30ak/new_patch_update_old_bugs_returned/) hit the same vendor bug and fixed it the same way: *"Closed and reopened the game and somehow the sell option is working again."*
+- u/tjking83's ["May 29th update still ain't fix network issues smh I give up"](https://www.reddit.com/r/thedivisionresurgence/comments/1tr37zj/may_29th_update_still_aint_fix_network_issues_smh/) shared a Network Failure screenshot; Patch 1.1.2.2 targeted the popup on *roaming* accounts.
+- u/mercury_1967's ["Update woes"](https://www.reddit.com/r/thedivisionresurgence/comments/1trfv46/update_woes/) asked to "please fix Outpost Annihilation," which happened 26 days later.
+- u/saskurenai13's ["Sudden Update"](https://www.reddit.com/r/thedivisionresurgence/comments/1tr0ptv/sudden_update/) summed up the surprise downtime: *"Did Ubi announce the update today?"*
 
 ---
 
 ## Vendor Bug or Missing Reward: What to Do
 
-1. **The vendor shows only locked items:** close the game, clear the cache if your platform supports it, restart. That's the fix from the two threads above.
-2. **The Ringleaders Shotgun Tactical Augmentation never came:** file a support ticket with your account ID and the mission name.
-3. **You bought the Classified Ops Pass and got nothing:** [Patch 1.2.1](/patch-notes/patch-1-2-1/) (May 20) fixed purchases that didn't arrive and levels that cost more than listed. For an older purchase, contact in-game support and have the receipt ready.
+If your vendor shows only locked items, close the game, clear the cache if your platform lets you, and relaunch. That cleared it in both Reddit threads above.
+
+If your Ringleaders Shotgun Tactical Augmentation never showed up, open a support ticket with your account ID and the mission name. And if you bought the Classified Ops Pass and never received it, [Patch 1.2.1](/patch-notes/patch-1-2-1/) (May 20) fixed missing pass deliveries and wrong level pricing, so reach out to in-game support with your receipt for any older purchase.
 
 ---
 

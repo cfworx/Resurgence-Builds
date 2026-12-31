@@ -12,14 +12,14 @@ shareText: "The disappearing loot bug got a server-side fix. Here's the full bre
 
 faqs:
   - question: "Did Ubisoft fix the disappearing inventory bug in Division Resurgence?"
-    answer: "Yes. Per the dev team's Reddit update, a May 21 server-side patch addressed the out-of-bounds index behind the inventory wipes. In non-developer terms: the inventory system was trying to reach a storage slot that didn't exist, and your god-rolled Lady Death fell into the digital void. Season 1 Phase 3 (June 24) shipped one more fix for items disappearing from inventory, so the demon needed a second exorcism. Previously lost items are handled through support tickets, so include screenshots and dates."
+    answer: "Yes. According to the dev team's Reddit update, a May 21 server-side patch fixed the out-of-bounds index behind the inventory wipes. The inventory system was reaching for a storage slot that didn't exist, swallowing gear like your god-rolled Lady Death. Season 1 Phase 3 on June 24 shipped one more fix for vanishing items, and if you already lost gear, file a support ticket with screenshots and dates."
   - question: "Will I get my lost items back from the inventory bug?"
-    answer: "Every player got the patch 1.2.1 blanket compensation: 500,000 Basic Credits and 750 Phoenix Credits. For specific lost items, submit a ticket through Player Support (the in-game support icon). If you lost a max-rolled Warlord, our condolences, and our suggestion to submit that ticket with screenshots."
+    answer: "Every player received Patch 1.2.1's blanket payout of 500,000 Basic Credits and 750 Phoenix Credits. To try getting a specific missing item back, open a ticket through the in-game Player Support icon and attach screenshots with the date."
   - question: "Is it safe to play Division Resurgence now or will my items disappear again?"
-    answer: "Ubisoft has gone after the bug three times: in Patch 1.2.1 on May 20, on the server on May 21 and in Season 1 Phase 3 on June 24. It also warned that other issues may have a similar effect, so if something vanishes, contact Player Support with screenshots. Live service games will always find new ways to surprise you. That's the deal we signed up for."
+    answer: "Ubisoft patched this bug three times: in Patch 1.2.1 on May 20, with the May 21 server fix, and again in Season 1 Phase 3 on June 24. The team also warned that other issues could look similar, so if anything else disappears, send screenshots to Player Support right away."
 ---
 
-On May 21, 2026, Ubisoft pushed a server-side fix for the bug that deleted items from inventories in The Division Resurgence. The dev team named the cause on Reddit: an out-of-bounds index. [Patch 1.2.1](/patch-notes/patch-1-2-1/) had gone after the same bug one day earlier, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) shipped one more fix on June 24.
+Ubisoft pushed a server-side fix on May 21, 2026 for the bug wiping items out of Division Resurgence inventories, tracing it on Reddit to an out-of-bounds index. [Patch 1.2.1](/patch-notes/patch-1-2-1/) had already targeted the bug a day earlier, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) shipped one more fix on June 24.
 
 > [!INFO] Update (October 2026)
 > Correction: crafting took 24 hours in May 2026, not the 2 hours we first wrote.
@@ -28,7 +28,7 @@ On May 21, 2026, Ubisoft pushed a server-side fix for the bug that deleted items
 
 ## The Inventory Bug Was an Index-Out-of-Bounds Error
 
-Log in, open your inventory, and your god-rolled Lady Death has ceased to exist. The [dev team's update](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/) put it down to "an issue with the index being out of bounds." In non-developer terms: the inventory reached for a slot that didn't exist.
+Log in, check your bag, and your god-rolled Lady Death is just gone. The [dev team's update](https://reddit.com/r/thedivisionresurgence/comments/1tjto41/item_disappearing_fix_update/) blamed "an issue with the index being out of bounds." In plain terms, the inventory reached for a storage slot that didn't exist.
 
 The May 21 server patch listed three fixes:
 
@@ -36,17 +36,17 @@ The May 21 server patch listed three fixes:
 - The inventory bag not saving all items into the database
 - Items randomly disappearing
 
-Patch 1.2.1 had described the same bug as items vanishing at random, "generally when the inventory is full."
+Patch 1.2.1 had described the same problem as gear vanishing at random, "generally when the inventory is full."
 
 ## Can You Get Lost Items Back?
 
-Ubisoft sent every player 500,000 Basic Credits and 750 Phoenix Credits with Patch 1.2.1. A single lost item takes a support ticket: press the in-game support button, then add screenshots and the date.
+Ubisoft mailed every player 500,000 Basic Credits and 750 Phoenix Credits with Patch 1.2.1. Individual missing items take a support ticket, so tap the in-game support button and include screenshots along with the date.
 
 ---
 
 ## Strawberry Milkshake: The Pestilence Comparisons
 
-Creators RogueGold and DJ Tickle compared the new [exotic LMG](/database/exotic-weapons/strawberry-milkshake/) to Pestilence from The Division 2 ([their videos are in our May roundup](/news/community-sentiment-phase-2/)). Patch 1.2.1 fixed the tooltip of its Anarchy talent, so it shows the real debuff: 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks. About the perks players called underwhelming, Ubisoft wrote that it was "looking into how this may be addressed."
+RogueGold and DJ Tickle both compared the new [exotic LMG](/database/exotic-weapons/strawberry-milkshake/) to Pestilence from The Division 2 ([their videos are in our May roundup](/news/community-sentiment-phase-2/)). Patch 1.2.1 fixed its Anarchy tooltip so it shows the real debuff: 2.40% Weapon Damage over 4.50 seconds, up to 50 stacks. As for the perks players called underwhelming, Ubisoft said it was "looking into how this may be addressed."
 
 ---
 
@@ -65,7 +65,7 @@ Creators RogueGold and DJ Tickle compared the new [exotic LMG](/database/exotic-
 
 ## Derelict Store Speedrun and Phase 3
 
-The Derelict Store speedrun ran from May 29 to June 2, 2026, and [the store reopened in September and November](/news/derelict-store-flash-clearance-barons-pride/). Season 1 Phase 3 arrived on June 24 with the Scorpio [exotic shotgun](/database/exotic-weapons/scorpio/), the Freemen Apparel Set and the Boombox weapon skin.
+The Derelict Store speedrun ran May 29 to June 2, 2026, and [the store reopened in September and November](/news/derelict-store-flash-clearance-barons-pride/). Season 1 Phase 3 landed on June 24 with the Scorpio [exotic shotgun](/database/exotic-weapons/scorpio/), the Freemen Apparel Set, and the Boombox weapon skin.
 
 ---
 

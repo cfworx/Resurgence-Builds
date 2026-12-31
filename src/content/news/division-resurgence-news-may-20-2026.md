@@ -12,47 +12,40 @@ shareText: "Patch 1.2.1, the Strawberry Milkshake complaints and the roadmap of 
 
 faqs:
   - question: "What happened in Division Resurgence in the week of May 20, 2026?"
-    answer: "Ubisoft shipped Patch 1.2.1 on May 20 with fixes for vendors, disappearing items and Classified Ops Pass purchases, and sent every player 500,000 Basic Credits and 750 Phoenix Credits. It also said it was looking into the Strawberry Milkshake's perks. A server-side fix went after the disappearing items again on May 21, because some bugs need to be told twice."
+    answer: "Ubisoft dropped Patch 1.2.1 on May 20 with fixes for broken vendors, vanishing inventory items, and Classified Ops Pass purchase bugs, plus 500,000 Basic Credits and 750 Phoenix Credits for every player. Ubisoft also acknowledged complaints about the Strawberry Milkshake's perks, then followed up on May 21 with a server-side fix for the disappearing items."
   - question: "Did the Division Resurgence roadmap hold up in 2026?"
-    answer: "Mostly. Season 1 Phase 3 arrived on June 24, and Season 2 came with the full PC launch on August 5, both in the months Ubisoft had named. Season 3 is the open one: the April roadmap said 'this winter', and it had no date as of December 2026. We've waited longer for a god roll."
+    answer: "Mostly. Season 1 Phase 3 launched on June 24 and Season 2 brought the full PC release on August 5, both right in the months Ubisoft promised. Season 3 is the piece still missing: the April roadmap targeted 'this winter,' and by December 2026 it still had no date."
   - question: "When did Season 1 Phase 3 come out in Division Resurgence?"
-    answer: "June 24, 2026, under the name 'A New Fire'. It brought the Scorpio exotic shotgun on the premium pass track (the free track had its Tactical Augmentation Module), the Freemen apparel set and the Boombox skin. No new PvP mode came with it, whatever we guessed back in May."
+    answer: "June 24, 2026, under the name 'A New Fire.' It added the Scorpio exotic shotgun on the premium pass track (with its Tactical Augmentation Module on the free track), plus the Freemen apparel set and the Boombox skin. No new PvP mode arrived with it, despite our May guesses."
 ---
 
-On May 20, 2026, Ubisoft released Patch 1.2.1 for The Division Resurgence, eight days after Season 1 Phase 2, and sent every player 500,000 Basic Credits and 750 Phoenix Credits. Vanishing items and a disappointing exotic were the talk of that week.
+Ubisoft released Patch 1.2.1 for The Division Resurgence on May 20, 2026, eight days after Season 1 Phase 2, and sent every player 500,000 Basic Credits and 750 Phoenix Credits. That week revolved around vanishing gear and a disappointing exotic LMG.
 
 ## What Patch 1.2.1 Fixed
 
-- **Vendors:** sellable items showed up again, and locked or favorited gear could no longer be sold by accident.
-- **Inventory:** a bug that made items disappear at random, "generally when the inventory is full."
-- **Classified Ops Pass:** purchases that never arrived, and pass levels that cost more than the listed price.
-- **Lone Wolf Challenge:** the reset schedule.
-- **Text:** missing translations in the store and at the Dark Zone vendor.
+This cleanup patch made no balance changes and added no content. It brought back sellable vendor items, blocked selling locked or favorited gear, hit a bug wiping items ("generally when the inventory is full"), fixed missing or overpriced Classified Ops Pass purchases, repaired the Lone Wolf Challenge reset, and added missing store and Dark Zone vendor text.
 
-It had no balance changes and no new content. The [full Patch 1.2.1 notes](/patch-notes/patch-1-2-1/) also show what became of the five bugs that Ubisoft left open that day.
+Five bugs stayed open; our [full Patch 1.2.1 notes](/patch-notes/patch-1-2-1/) track what happened to each.
 
 ## Strawberry Milkshake: Ubisoft Was "Looking Into" It
 
-The free exotic LMG of the Phase 2 pass got a cold welcome. Ubisoft wrote that "many players report underwhelming perks for the weapon" and that it was "looking into how this may be addressed." Patch 1.2.1 fixed the tooltip of its Anarchy talent and let the Exotic Manuals and Booklets from Weekly Missions drop its recalibration material. Its stats stayed the same.
+The Phase 2 pass exotic LMG landed flat. Ubisoft wrote that "many players report underwhelming perks for the weapon" and it was "looking into how this may be addressed." Patch 1.2.1 fixed the Anarchy tooltip and let Weekly Mission Exotic Manuals and Booklets drop its recalibration material. Stats didn't budge.
 
-What came of it:
+Later patches only fixed bugs on it. On June 24, [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed level 1 talents, corrected its Armory damage type, and promised an updated copy. On August 5, [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) stopped its debuff from applying on heal. By December 2026, no patch note had raised its stats.
 
-- **June 24:** [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed its level 1 talents and the wrong damage type in the Armory, and promised owners an updated copy.
-- **August 5:** [Season 2 Phase 1](/patch-notes/season-2-phase-1-the-call/) fixed a debuff that applied on heal.
-- **By December 2026:** no patch note has raised its stats.
-
-Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) shows how to use the gun anyway, and the [Strawberry Milkshake page](/database/exotic-weapons/strawberry-milkshake/) has its numbers.
+Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) covers how to run it, and the [Strawberry Milkshake page](/database/exotic-weapons/strawberry-milkshake/) lists its numbers.
 
 ## What Players Were Reporting in May
 
-- **Vanishing items:** one player compared screenshots from before and after the Phase 2 patch and [counted 16 missing items](https://www.reddit.com/r/thedivisionresurgence/comments/1tb08uh/thanks_ubisoft/), a god-rolled Double Barrel among them. Ubisoft followed Patch 1.2.1 with [a server-side fix on May 21](/news/inventory-bug-fixed-may-21-2026/).
-- **Outpost Annihilation:** the side mission wouldn't progress, and [one player wrote](https://www.reddit.com/r/thedivisionresurgence/comments/1tclvcg/everythings_cool_they_understand_the_frustration/) that people had called it broken since the beta. Season 1 Phase 3 fixed it.
-- **Weapon proficiency:** [a player who quit in mid-May](https://www.reddit.com/r/thedivisionresurgence/comments/1tesqqc/retired_from_the_game/) named the Warlord's proficiency bug as one reason. Ubisoft listed blocked proficiency as under investigation, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) fixed Armory levels that stayed locked.
-- **60 FPS:** the good news of the month. Top GamePlayz [showed the game at 60 FPS and max settings](https://www.youtube.com/watch?v=MIyomnJpKyg).
+Missing gear led the subreddit. One player compared screenshots across Phase 2 and [counted 16 missing items](https://www.reddit.com/r/thedivisionresurgence/comments/1tb08uh/thanks_ubisoft/), including a god-rolled Double Barrel. Ubisoft followed with [a May 21 server fix](/news/inventory-bug-fixed-may-21-2026/).
+
+Outpost Annihilation wouldn't progress; [one player wrote](https://www.reddit.com/r/thedivisionresurgence/comments/1tclvcg/everythings_cool_they_understand_the_frustration/) people called it broken since beta before Season 1 Phase 3 fixed it. A [player who quit in mid-May](https://www.reddit.com/r/thedivisionresurgence/comments/1tesqqc/retired_from_the_game/) cited the Warlord's proficiency bug. Ubisoft flagged blocked proficiency, and [Season 2 Phase 2](/patch-notes/season-2-phase-2/) fixed locked Armory levels.
+
+One bright spot: Top GamePlayz [showed 60 FPS at max settings](https://www.youtube.com/watch?v=MIyomnJpKyg).
 
 ## Event Dates in May and June 2026
 
-[Season 1 Phase 2](/patch-notes/phase-2-patch-notes/) came with four timed events:
+[Season 1 Phase 2](/patch-notes/phase-2-patch-notes/) ran four timed events:
 
 | Event | Dates |
 |---|---|
@@ -63,15 +56,15 @@ Our [Milkshake Machine build](/builds/milkshake-machine-strawberry-milkshake-lmg
 
 ## The Roadmap in May, and What Came True
 
-Ubisoft's April 28 roadmap planned a new phase every six weeks and a new season every four months.
+Ubisoft's April 28 roadmap laid out a new phase every six weeks and a new season every four months.
 
 | The plan | What happened |
 |---|---|
-| Season 1 Phase 3 in June, with the Scorpio as a free exotic | June 24. The Scorpio sat on the premium track, and the free track had its Tactical Augmentation Module |
+| Season 1 Phase 3 in June, with the Scorpio as a free exotic | June 24. The Scorpio landed on the premium track, and the free track got its Tactical Augmentation Module |
 | Season 2 in August, with the full PC launch | August 5, on Steam and Ubisoft Connect |
-| Season 3 this winter, with a major story expansion | No date as of December 2026. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) in October, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) followed on December 1 |
+| Season 3 this winter, with a major story expansion | Still no date as of December 2026. Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extended/) in October, and the [Winter Blossom update](/patch-notes/winter-blossom-update/) arrived on December 1 |
 
-The [Season 1 to 3 roadmap](/news/season-1-2-3-roadmap/) lists every phase with its content.
+Our [Season 1 to 3 roadmap](/news/season-1-2-3-roadmap/) breaks down every phase and what shipped in it.
 
 ---
 

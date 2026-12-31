@@ -31,7 +31,7 @@ faqs:
   - question: "How do I farm two Chatzatz Chests with different talents?"
     answer: "Same drop pool, pure RNG on the talent roll. You need Glass Cannon II on one and Duality II on the other. Both must be Jackpot set. That is the longest farm in the build. Consider it the price of admission for plug-and-play."
   - question: "Was Brains Over Brawn nerfed?"
-    answer: "It got a bug fix, which your damage numbers may have filed under nerf. Pour one out. Ubisoft's Season 1 Phase 2 notes (May 12, 2026) fixed its 'scaling of the wrong stats in some situations.' LtFoe sent us this build in June, after that fix, and says it 'really outshines any of the purple OS available.' Season 1 Phase 3 (June 24) then fixed Aegis Operation dealing more damage than expected, so plan on lower burst numbers than the ones on LtFoe's screenshots."
+    answer: "Officially it was a bug fix, even if it felt like a nerf. Ubisoft's Season 1 Phase 2 notes on May 12, 2026 fixed it 'scaling of the wrong stats in some situations.' LtFoe sent this build in June, after that fix, and still says it 'really outshines any of the purple OS available.' Season 1 Phase 3 on June 24 later fixed Aegis Operation doing more damage than expected, so expect smaller bursts than what shows up in LtFoe's screenshots."
   - question: "Is Division Resurgence pay-to-win?"
     answer: "No. Every piece in this build drops from gameplay. The Warlord comes from the DZ vendor. Brains Over Brawn comes from weekly bounties. All gear sets are standard loot pool drops. The only thing money cannot buy is the talent roll grind and the game sense to not stand in the open with Glass Cannon active."
 loadout:
@@ -106,7 +106,7 @@ loadout:
   - label: Attributes
     text: "Skill Crit Chance, Skill Crit Damage and Skill Multi-Shot Chance on almost every roll."
 ---
-LtFoe's Double Agent is two Tech Operator builds sharing one loadout. **Jackpot, Brains Over Brawn and three Skill Crit Chance rolls make about two of three skill hits crit, Engineering buffs make the crits hurt, and swapping the chest and backpack turns the glass cannon into a brick.**
+LtFoe's Double Agent is two Tech Operator setups on one loadout. **Jackpot, Brains Over Brawn, and three Skill Crit Chance rolls crit roughly two skill hits out of three, Engineering buffs push those crits higher, and swapping the chest and backpack turns the glass cannon into a brick.**
 
 Build by **LtFoe** (Clan TruthAbove), sent to our Discord as 30+ in-game screenshots in June 2026, on Patch 1.1.2.2.
 
