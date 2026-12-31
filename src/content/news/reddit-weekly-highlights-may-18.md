@@ -23,7 +23,7 @@ noindex: true
 Every week, the Division Resurgence subreddit delivers a masterclass in communal suffering, accidental comedy, and the kind of raw, unfiltered gamer rage that would make a therapist retire early. We read it all so you don't have to. Here are the 10 best posts from the last two weeks, ranked by how hard they made us laugh, cry, or both.
 
 > [!INFO] Update (October 2026)
-> The headline bugs in this roundup got fixed: [patch 1.2.1](/news/division-resurgence-news-may-20-2026/) on May 20 fixed the vendor sell bug and items vanishing from full inventories and sent every player 500,000 Basic Credits and 750 Phoenix Credits, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed Outpost Annihilation and the Strawberry Milkshake's level 1 talents. Bug reports now go through Ubisoft's [official bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues).
+> The headline bugs in this roundup got fixed: [patch 1.2.1](/patch-notes/patch-1-2-1/) on May 20 fixed the vendor sell bug and items vanishing from full inventories and sent every player 500,000 Basic Credits and 750 Phoenix Credits, and [Season 1 Phase 3](/patch-notes/season-1-phase-3-a-new-fire/) fixed Outpost Annihilation and the Strawberry Milkshake's level 1 talents. Bug reports now go through Ubisoft's [official bug reporter](https://www.ubisoft.com/en-us/game/the-division/the-division-resurgence/bug-reporter/issues).
 
 ---
 
