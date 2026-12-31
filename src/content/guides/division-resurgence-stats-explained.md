@@ -16,7 +16,7 @@ faqs:
   - question: "What is multi-shot chance in Division Resurgence?"
     answer: "TikTokAndy's explanation of Weapon Multi-Shot Chance: when it triggers, one bullet 'actually hits the enemy 2 times instead of 1.' Skill Multi-Shot Chance is the skill-side version of the same idea. It's the closest thing this game has to a buy-one-get-one deal."
   - question: "Is there a damage reduction cap in Division Resurgence?"
-    answer: "Yes. Ubisoft's June 26, 2026 hotfix capped damage reduction at a maximum of 80%, as a server-side change, with the visual feedback on your stats screen 'to be added at a later date.' So your sheet can show more than 80%, but the server stops counting there. Stacking past it is like adding a fourth lock to a screen door."
+    answer: "Yes. Ubisoft's June 26, 2026 hotfix capped damage reduction at a maximum of 80%, as a server-side change, with the visual feedback on your stats screen 'to be added at a later date.' So your sheet can show more than 80%, but the server stops counting there. Getting there takes more than the cards suggest, because Damage Reduction multiplies: on LtFoe's Double Agent sheet, a gun with an 8.23% roll took 20.08% to 26.65%, not 28.31%."
   - question: "Should I stack crit chance or crit damage first?"
     answer: "Crit chance first. AgentHuntzman's rule is at least 50% Critical Hit Chance before you invest everything into Critical Hit Damage, because a thousand percent crit damage at one percent crit chance only matters once every hundred shots. Remember that skills and buffs add crit chance during fights: TikTokAndy's Commando sits at 51% on the sheet and about 90% with Scanning Pulse and Tactical Link up."
   - question: "What's the difference between a talent and its II version?"
@@ -68,7 +68,7 @@ By what they do, the stats fall into three groups:
 |---|---|---|
 | **Weapon** | Weapon damage, Critical Hit Chance and Damage, Headshot Damage, Rate of Fire, Reload Speed, Magazine Size, Optimal Range, Accuracy, Stability, Multi-Shot Chance, damage to elites | Gun builds |
 | **Skill** | Skill damage, Skill Intensity, Duration, Radius, Cooldown Recovery, Skill Critical Chance and Damage, Skill Multi-Shot, Signature Ability Charge Efficiency | Skill and healer builds |
-| **Defensive** | Health, Armor, Damage Reduction, Healing Intensity, Received Healing, Movement Speed | Tanks, medics, and anyone who has died recently |
+| **Defensive** | Health, Armor, Damage Reduction, Healing Intensity, Received Healing, Movement Speed | Tanks and medics |
 
 ### What the less obvious ones mean
 
@@ -87,7 +87,9 @@ Then there's **damage reduction**. Ubisoft's June 26, 2026 hotfix:
 
 > "Damage reduction has been capped at a maximum of 80%. Please note that this is a server-based change with player-facing visual feedback to be added at a later date."
 
-So your sheet can show more than 80%, but the server stops counting at 80. If you're stacking Damage Reduction past that, those rolls want to be Armor or Health instead. Details in our [June 26 hotfix coverage](/news/server-hotfix-june-26-2026/).
+So your sheet can show more than 80%, but the server stops counting at 80. Details in our [June 26 hotfix coverage](/news/server-hotfix-june-26-2026/).
+
+**Damage Reduction multiplies instead of adding up.** Each roll takes its percentage off the damage that still gets through. LtFoe's [Double Agent](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) reads 20.08%, and 26.65% with a gun that rolled 8.23%. Added up, that would be 28.31%. [SannoNYC's sheet](https://www.youtube.com/watch?v=RVgOTMB4B8o&t=58s) reads 9.75% with no Damage Reduction roll on the gear or guns, which is what two 5% module stages make. At 50%, another 5% roll brings you to 52.5%. At 80%, roll Armor or Health instead.
 
 ## Rules of thumb from creators
 
@@ -230,11 +232,12 @@ For browsing outside the game, our [database](/database/) collects gear sets, ta
 - [TikTokAndy: Most Overpowered Team Healer Build (YouTube, October 10, 2026)](https://www.youtube.com/watch?v=VHKfmW4BtEk) (Skill Intensity on an Aegis healer; Recursive Treatment at level 42, at 21:28)
 - [TikTokAndy: Toxic Pharma Sucks...PvP Is Even Worse (YouTube, October 15, 2026)](https://www.youtube.com/watch?v=f20v8_cv9Ls)
 - Our [Muscular Nurse build](/builds/muscular-nurse-combat-medicine-build-nadie/) (Nadie's Precise Support II screenshots)
+- Our [Double Agent build](/builds/aegis-chad-glass-cannon-tech-operator-build-ifozzy/) (LtFoe's Damage Reduction with and without the Black Market AK-74, June 2026 screenshots)
 - [TikTokAndy: Vanguard - Commando With A Lightweight M4 (YouTube, October 27, 2026)](https://www.youtube.com/watch?v=RYtZyN_0P0Y) (Precise Support II tooltip at 1:00, Explosive Round at level 45 at 6:47)
 - [GGReborn: BEST Vanguard DB Spamming Build! (YouTube, October 31, 2026)](https://www.youtube.com/watch?v=NBB6j05PvsE) (the Attributes screen; Close Quarters Menace and Assault Charge at level 50; Inspiration II)
 - [GGReborn: COMPLETE Beginner's Guide, 7 Things You MUST Understand (YouTube)](https://www.youtube.com/watch?v=i85WYzmiTuw) (the Core Attributes popup at 1:37; seven of his OS Protocols from 6:25)
 - [Demø2x: Triple Threat Aegis Hybrid build (YouTube)](https://www.youtube.com/watch?v=qFG1it9DFBA) (Calm and Collected II at 12:10, Collateral Damage at level 50 at 11:20)
-- [SannoNYC: The Division Resurgence Vanguard Build (YouTube)](https://www.youtube.com/watch?v=RVgOTMB4B8o) (the sheet changing with the gun in hand; Performer II and Emergency Measures II; Close Quarters Menace at five of five)
+- [SannoNYC: The Division Resurgence Vanguard Build (YouTube)](https://www.youtube.com/watch?v=RVgOTMB4B8o) (the sheet changing with the gun in hand; 9.75% Damage Reduction at 0:58; Performer II and Emergency Measures II; Close Quarters Menace at five of five)
 - [PYM GameCat: Tactical Pharma Build & Tactics (YouTube)](https://www.youtube.com/watch?v=-yH8RNiWBKQ) (Multitasking II at 0:22, Deep Focus II at 0:49)
 - [SannoNYC: The Division Resurgence Vanguard Build 2026 (YouTube)](https://www.youtube.com/watch?v=0c6ZAYPDsEE) (the same build later, with its full skill attributes at 0:25)
 - [GGReborn: Demolitionist Made Legendary Even Easier! (YouTube, December 8, 2026)](https://www.youtube.com/watch?v=ReacXkcaPRI) (Health with each gun and with the M32A1 launcher in hand, at 0:01, 2:31 and 2:41)

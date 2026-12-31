@@ -6,6 +6,19 @@ it" lines. The gaps live here instead. Check this list during every audit: when 
 update the pages it names, add the reading to `build-database/creator-readings.json` and `.csv`, and delete the item
 here. Each item says what would settle it, so the owner knows what to record.
 
+## Damage Reduction
+
+Pages: the stats guide (`#health-armor-and-the-80-cap`) and the Perpetual Motion, Muscular Nurse and Unflinching builds,
+whose totals are "on paper".
+
+- **Do talents and buffs multiply like the rolls do?** Gear and gun rolls do: LtFoe's sheet of June 2026 went from 20.08%
+  to 26.65% with an 8.23% roll. Steady Suppression, Overwhelming Power, Provocateur's stacks and Tough Customer's "Weapon
+  Damage Reduction" don't show on any sheet we have. Settles it: a test with the same enemy, with and without one of these
+  talents, or the shield tab of the Attributes screen before and during a talent.
+- **Where SannoNYC's 9.75% comes from.** Two 5% module stages (mask and knee pads) make 9.75%, and no gear or gun card in
+  `RVgOTMB4B8o` has a Damage Reduction roll; only the mask's stage (2/3) is readable. Settles it: the knee pads' card and
+  the skill mods of that build.
+
 ## Weekly Bounties
 
 Pages: `/guides/division-resurgence-weekly-bounties-guide/` (and the summary in endgame tips).
