@@ -20,9 +20,9 @@ faqs:
   - question: "What is the best Field Medic build in Division Resurgence?"
     answer: "Tactical Pharma, if you want damage. RogueMadras's Season 2 sheet hits 1.01m DPS, and GGReborn soloed Legendary missions in the same Jackpot and Fire Cycle core while Chemical Trap, Oxidizing Hive and Oxidizing Swarm melt the room. Dead enemies can't hurt your squad. If you actually want to heal teammates, play Combat Medicine and start with the Muscular Nurse build."
   - question: "Should I run Surgical Engineering or Tactical Layering on Tactical Pharma?"
-    answer: "Either works. Just match the backpack to whichever stat the protocol skips. Surgical Engineering stacks Skill Crit Damage, so RogueMadras pairs it with Prime Engineer for Engineering. Tactical Layering adds Engineering, so he swaps to Minion Training for Skill Crit Damage. Don't judge by sheet DPS: the 1.57m Tactical Layering clip had Engineering buffs running, while the 1.01m Surgical Engineering screen did not."
+    answer: "Either works as long as your backpack covers whichever stat the protocol leaves out. Surgical Engineering stacks Skill Crit Damage, so RogueMadras pairs it with Prime Engineer for Engineering. Tactical Layering brings Engineering, so pair it with Minion Training for Skill Crit Damage instead. Don't go by sheet DPS, though: the 1.57m Tactical Layering clip had Engineering buffs active, while the 1.01m Surgical Engineering screen didn't."
   - question: "Why does this Tactical Pharma build wear a T0 body armor?"
-    answer: "RogueMadras's T0 Mechanized Infantry Armor rolled Glass Cannon II (+28% Damage). He'd rather keep that extra 8% than gain a second mod slot on a T2 chest. If a T2 Chatzatz Chest drops first with regular Glass Cannon (+20% Damage) and both slots, wear it."
+    answer: "Because that T0 Mechanized Infantry Armor rolled Glass Cannon II (+28% Damage), and RogueMadras prefers the extra 8% over a second mod slot on a T2 chest. If a T2 Chatzatz Chest drops first with regular Glass Cannon (+20% Damage) and both slots, wear it."
   - question: "Can I run this Tactical Pharma build in the Dark Zone?"
     answer: "Yes. Dropping a Chemical Trap on an extraction rope clears rogues fast. For PvP, RogueMadras swaps to Collateral Damage so Skill Damage splashes every enemy within 5 meters for 3,000% of your Engineering once every 10 seconds. Keep your distance, though. If someone rushes you with a Lady Death, a chemical cloud won't beat point-blank burst."
   - question: "Is Glass Cannon worth the risk on this Tactical Pharma build?"
@@ -104,7 +104,7 @@ loadout:
 ---
 RogueMadras's Season 2 **Tactical Pharma build** drops the old gun juggling for one rifle. **Empty the Lightweight M4 to stack Engineering, let Surgical Engineering and Jackpot pile up Skill Crit Damage, and leave the Chemical Trap and Oxidizing Hive to clear the room.**
 
-Built by **RogueMadras** (Rank 1 EU, per his August 2026 Season 2 Phase 1 video).
+Built by **RogueMadras** (Rank 1 EU, per the August 2026 Season 2 Phase 1 video).
 
 ## How This Tactical Pharma Build Works
 
@@ -139,9 +139,9 @@ Don't compare those two DPS numbers head-to-head. The 1.57m sheet popped up with
 
 ## Before You Copy It
 
-Ignore the Toughness and Armor mods in the video. RogueMadras only equipped them to show off Season 2 rolls. Put Engineering first on every mod and aim for roughly 2,200 unbuffed; he'd take 3,000 Engineering over 2,000 plus 20% Skill Crit Damage.
+Skip the Toughness and Armor mods from the video, which were only slotted to show off Season 2 rolls. Put Engineering first on every mod and aim for roughly 2,200 unbuffed, because RogueMadras rates 3,000 Engineering ahead of 2,000 plus 20% Skill Crit Damage.
 
-The T0 chest is only there for Glass Cannon II. You lose one mod slot compared to a T2 chest, which RogueMadras still thinks is worth it, though Jackpot's Chatzatz Chest (T2) and Athena Missile Vest (T1) roll regular Glass Cannon too. Rampart missed the cut because it wasn't working right for him and other players in August. By December, [GGReborn](/builds/tactical-pharma-season-2-build-ggreborn/#the-rampart-version) had cleared two Legendary missions solo with it.
+That T0 chest is only there for Glass Cannon II, which costs you one mod slot compared to a T2 piece. If you'd rather keep both slots, Jackpot's Chatzatz Chest (T2) and Athena Missile Vest (T1) roll regular Glass Cannon. Rampart missed the cut because it wasn't working right for RogueMadras and some other players in August. By December, [GGReborn](/builds/tactical-pharma-season-2-build-ggreborn/#the-rampart-version) had cleared two Legendary missions solo with it.
 
 Augment the Lightweight M4. Stage 1 gives +10% Weapon Damage and +10% Skill Intensity, the next four finish at +80% Damage, and all five cost [11 modules](/guides/tactical-augmentation-modules-guide/).
 
