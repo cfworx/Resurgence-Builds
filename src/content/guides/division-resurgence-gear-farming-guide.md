@@ -30,7 +30,7 @@ faqs:
   - question: "How much Power Score do you need for Elite missions?"
     answer: "The Elite Mission Challenge asks for 19.2k on Legendary and Heroic main missions ask for 15.7k. The game's tooltip says under target is very hard, above it is expected difficulty, and far above it gets much easier. AgentHuntzman says you can run under it if your stats are close to perfect."
   - question: "Should I upgrade gear before level 40?"
-    answer: "Creators split on this. Oldfartsgaming (October) says the materials to take items to level 40 are plentiful, so upgrade freely to 40, then save the hard-to-find purple materials for keepers going from 40 to 50. AgentHuntzman, who ran out of resources in the pre-launch beta, said in April that he upgrades a set once, when it gives him the bonus he needs. Either way, items only go up to 10 levels above your own level, he says."
+    answer: "Up to item level 40, you have room to spend, though creators don't agree on how much. In October, Oldfartsgaming said materials up to 40 are plentiful, so upgrade freely there and save the scarce purple materials for pushing keepers from 40 to 50. AgentHuntzman ran out of resources in the pre-launch beta and took a safer line in April: upgrade a set once when it gives you the bonus you need. Either way, AgentHuntzman says items cap at 10 levels above your own."
 ---
 
 You hit level 40 in a patchwork of blues and yellows, and the game turns you loose to farm. If you're not 40 yet, our [beginner guide](/guides/division-resurgence-beginner-guide/) gets you there first.
@@ -50,9 +50,9 @@ You hit level 40 in a patchwork of blues and yellows, and the game turns you loo
 
 AgentHuntzman's rule of thumb for the climb:
 
-- **T0** comes from the story. It's not the worst gear in the game, he says, just not what you want to keep. It gets replaced constantly while you level, so don't invest in it.
-- **T1** starts dropping around Challenging difficulty (he puts that near level 30 to 36, by his own estimate) and turns up much more often on Heroic. This is the tier to build your first real set on.
-- **T2** is the final tier for now, and it's what endgame builds are made of. His advice: get your build working on T1 before you start chasing T2.
+- **T0** drops during the story. It's "not exactly the worst" gear, just stuff you'll outgrow quickly while leveling, so don't waste materials on it.
+- **T1** shows up around Challenging difficulty (roughly level 30 to 36, by AgentHuntzman's estimate) and drops far more often on Heroic. Build your first real set here.
+- **T2** is the endgame ceiling for now. Get your build running on T1 first before you start chasing T2 pieces.
 
 One difference the tooltip won't shout about: mod slots. Died Again Gaming (June 7) counts one mod slot on T0 gear and two from T1 up, and four on T0 weapons against five on T1 and T2. So a T0 piece with slightly better stats usually loses to a T1 once that extra slot is filled.
 
@@ -66,7 +66,7 @@ Tier also controls which gear sets can roll. Every slot in the in-game Armory sh
 - **From T1 up (4):** One Shot One Kill, Dr. Medic, Mechanical Expert and Self-Propelled Shield.
 - **T2 only (4):** Gunny Johnny, Mechanical Enemy, Fire Cycle and Healing Elites.
 
-So if your build is written around a T2-only set, you'll need a bridge while you farm. PVE Enjoyer's pick for his [Fire Cycle Demolitionist](/builds/demolitionist-glass-cannon-build-pveenjoyer/) is 4pc Jackpot. Each set's page in our [gear set database](/database/gear-set-effects/) lists the exact pieces that can carry it at each tier.
+If your build relies on a T2-only set, you'll need a bridge set while you farm. For the [Fire Cycle Demolitionist](/builds/demolitionist-glass-cannon-build-pveenjoyer/), PVE Enjoyer fills that gap with 4pc Jackpot. Check our [gear set database](/database/gear-set-effects/) to see which exact pieces can roll each set at every tier.
 
 ---
 
@@ -76,7 +76,7 @@ There's no best mission for masks or backpacks anymore. The December 1, 2026 [Wi
 
 Use **Targeted Loot** in the [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) instead. You pick one weapon class or gear piece before you queue, and the game bumps its drop odds during the run. With all three modifiers on, 15 solo Heroic clears averaged [about nine gold pieces each, two of them T2](/guides/division-resurgence-main-mission-playlist-guide/#what-a-heroic-run-pays).
 
-If you're starting from scratch, AgentHuntzman recommends targeting your backpack and body armor first, since those are the only two slots that roll a talent. Plain Heroic mission replays still pay out too after Season 2 Phase 2 bumped their weapon and gear rewards: TikTokAndy likes Chinatown Rescue for Superior Fabric, random T1 gear and the weapon components that push guns to level 50, which he soloed with his [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
+If you're starting from scratch, AgentHuntzman recommends targeting backpacks and body armor first because they're the only two slots that roll a talent. Standard Heroic mission replays are worth running too since Season 2 Phase 2 boosted their weapon and gear drops. TikTokAndy likes Chinatown Rescue for Superior Fabric, random T1 gear and the weapon components that push guns to level 50, and cleared it solo with the [Any-Weapon Commando](/builds/any-weapon-commando-beginner-vanguard-build-tiktokandy/).
 
 ---
 
@@ -92,8 +92,8 @@ If you're starting from scratch, AgentHuntzman recommends targeting your backpac
 | Main Mission daily quests | Official (Season 2 Phase 2): random weapons and gear, same T2 chance at level 40 |
 | Field Proficiency Cache | Winter Blossom added two gold T1 pieces "with a chance of T2" per cache, though none of the 24 pieces in [twelve caches RogueMadras opened](https://www.youtube.com/watch?v=TDH3imYJkYo&t=185s) rolled T2. Character XP fills the bar at level 40 ([how fast it fills](/guides/division-resurgence-endgame-tips/#what-changes-at-level-40-officially)) |
 | Dark Zone enemy leaders | AgentHuntzman calls the Heroic enemy leader and his cache the best Dark Zone farm for it |
-| Dark Zone Heroic landmarks | Rare. AgentHuntzman says the Q Building, the Heroic landmark, gives the most, and by June he'd had two T2 pieces from it. Died Again Gaming (June) calls it a very small chance |
-| [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) | One-time floor rewards that Died Again Gaming saw drop random T2 gear in June and on his October 25 stream. It resets every three weeks per the [Season 1 Phase 2 notes](/patch-notes/phase-2-patch-notes/), so treat it as an occasional bonus instead of a farm |
+| Dark Zone Heroic landmarks | Rare. AgentHuntzman says the Q Building Heroic landmark pays the most, though that only meant two T2 pieces by June. Died Again Gaming called it a very small chance in June |
+| [Lone Wolf Challenge](/guides/division-resurgence-lone-wolf-challenge-guide/) | One-time floor rewards that dropped random T2 gear for Died Again Gaming in June and again on an October 25 stream. Because it resets every three weeks per the [Season 1 Phase 2 notes](/patch-notes/phase-2-patch-notes/), treat it as a bonus rather than a farm |
 
 ![The About Weekly Rewards window of the Elite Mission Challenge in The Division Resurgence: Completing 2 Legendary Challenges grant the following rewards, with 10500 credits, two T2 pieces, three red items, two purple metal and two purple fabric](/images/guides/division-resurgence-elite-mission-challenge-weekly-rewards-two-clears.webp "The second weekly chest of the Elite Mission Challenge. Frame from RogueMadras's video.")
 
@@ -116,9 +116,9 @@ Both of TeckDeckV2's empty clears showed "XP bonus expired" on the end screen an
 
 On both [RogueMadras's August 23 stream](https://www.youtube.com/watch?v=KNgtd0m4QP4) and [TikTokAndy's November 14 run](https://www.youtube.com/watch?v=4GoB017732U&t=1347s), the weekly Elite Mission Challenge was On The Radio: co-op for 1 to 4 players at a recommended 19.2k Power Score, with two weekly chests (the second takes two Legendary clears). It also turns on **No Respawn**, meaning only teammates can pick you up when you go down, and **Multi-Armored Enemy**, where every fight mixes three armor types so you'll want two damage types on hand (our [damage types guide](/guides/damage-types-color-bar-weakness-guide/) breaks down the bars).
 
-Before you launch, the Team Information checklist checks your weapons against the mission's armor types (Blast, Piercing and Shredding for On The Radio) and warns you if your squad lacks a tank, a healer, DPS or four players. When TikTokAndy queued solo with a Shredding MK46 and a Piercing Copperhead, the panel flagged him for missing Blast damage, a healing specialization, a DPS specialization and a full team of four.
+Before you launch, the Team Information panel compares your weapons against the mission's armor types (Blast, Piercing and Shredding for On The Radio) and warns you if your squad lacks a tank, a healer, DPS or four players. When TikTokAndy queued solo with a Shredding MK46 and a Piercing Copperhead, it flagged four gaps: Blast damage, a healing specialization, a DPS specialization and a full squad of four.
 
-The Dark Zone side of this (contamination, extraction, what the Q Building is) is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/). TikTokAndy says the level 40 Dark Zone is where he got access to T0, T1 and T2 gear.
+The Dark Zone side of this (contamination, extraction and the Q Building) is in our [Dark Zone guide](/guides/division-resurgence-dark-zone-guide/). TikTokAndy notes that once you enter the level 40 Dark Zone, you have access to T0, T1 and T2 gear.
 
 ---
 
@@ -126,11 +126,11 @@ The Dark Zone side of this (contamination, extraction, what the Q Building is) i
 
 You don't have to wait for a T2 copy of your favorite gun to drop. The Armory can raise a weapon's tier with a **Weapon Enhancement Kit**, once enough of your guns are at max proficiency. On December 12 Deadlock's Power Tier Enhancement tab asked us to "Reach max Proficiency Level of 6 Power Tier 2 Weapons" plus one Exotic Weapon Enhancement Kit for T2, which would raise its base Piercing Damage from 242 to 290 and each core attribute from 42 to 50. A standard gun asks for the same six plus one regular kit: on [GGReborn's T1 Copperhead](https://www.youtube.com/watch?v=RLycRfnUVtU&t=52s), Piercing Damage would go from 151-387 to 181-464.
 
-- **Where:** open the weapon in the Armory and go to **Power Tier Enhancement**. One kit takes a gun from T0 to T1 or from T1 to T2. T0 straight to T2 costs two, as on [GGReborn's Vector 45 ACP](https://www.youtube.com/watch?v=X7YMhbiyTZs&t=427s). The upgrade removes the Tactical Augmentation Modules slotted in the weapon, so [extract them](/guides/tactical-augmentation-modules-guide/#can-you-move-modules-to-another-gun) first.
-- **The gate:** first you need **six weapons of the target tier at max proficiency (level 10)**. Six maxed T1 guns open T0 to T1, and six maxed T2 guns open T2. Any weapon class counts, says Died Again Gaming, so keep the T2 guns that drop, even the ugly ones, and level them.
-- **The bonus:** once you enhance a weapon, he says future drops of that gun come at the new tier. His advice is to spend kits on your favorite guns instead of hoarding them.
-- **Kits:** the Armory's reward list pays one at Proficiency Level 10 and at every fifth level after that up to 100, 19 in all. Some levels displayed two until the [October 14 hotfix](/patch-notes/october-2026-hotfixes/), but they paid one. The kit's Where to Find list names the weekly quest as well (and the clan vendor, which Died Again Gaming doubted), and since Winter Blossom the Main Mission Playlist's daily caches can hold them.
-- **Exotics:** he believes they all drop as T1 (he took his Lady Death to T2). They need an **Exotic Weapon Enhancement Kit** plus the same six maxed T2 guns (the game's own text on the kit: "Upgrade material used to Enhance an Exotic Weapon to the current highest Power Tier possible, which scales its Attributes to their maximum potential."), and Ubisoft's notes list those kits in the Dark Zone vendor's stock (one added in Season 1 Phase 2, another in Season 2 Phase 1). Enhance an exotic, he says, and later copies drop at T2 too.
+Open the weapon in the Armory and go to **Power Tier Enhancement**. One kit takes a gun from T0 to T1 or from T1 to T2, while T0 straight to T2 costs two, as on [GGReborn's Vector 45 ACP](https://www.youtube.com/watch?v=X7YMhbiyTZs&t=427s). The upgrade strips any slotted Tactical Augmentation Modules, so [extract them](/guides/tactical-augmentation-modules-guide/#can-you-move-modules-to-another-gun) first. Before you can enhance, you need **six weapons of the target tier at max proficiency (level 10)**: six maxed T1 guns unlock T0 to T1, and six maxed T2 guns unlock T2. Any weapon class counts, says Died Again Gaming, so keep the T2 guns that drop, even the ugly ones, and level them.
+
+Once you enhance a gun, Died Again Gaming says future drops of it come at the new tier, so spend kits on your favorite weapons instead of hoarding them. The Armory's reward list pays one kit at Proficiency Level 10 and every fifth level after that up to 100 (19 in all). Some levels displayed two until the [October 14 hotfix](/patch-notes/october-2026-hotfixes/), though they only paid one. The kit's Where to Find list also names the weekly quest (and the clan vendor, which Died Again Gaming doubted), and since Winter Blossom the Main Mission Playlist's daily caches can hold them too.
+
+Exotics take an **Exotic Weapon Enhancement Kit** plus the same six maxed T2 guns. Died Again Gaming believes exotics all drop as T1, took a Lady Death to T2, and says later copies of an enhanced exotic drop at T2 too. The kit's own text reads: "Upgrade material used to Enhance an Exotic Weapon to the current highest Power Tier possible, which scales its Attributes to their maximum potential." Ubisoft's notes list those kits in the Dark Zone vendor's stock, with one added in Season 1 Phase 2 and another in Season 2 Phase 1.
 
 Short version: maxed guns are the key to the T2 door. Our [weapon proficiency guide](/guides/division-resurgence-weapon-proficiency-guide/) covers the quests and the grind.
 
@@ -145,15 +145,17 @@ This is the part AgentHuntzman says people ignore. Weapon and gear mods add a lo
 
 That matters because missions check your Power Score against the recommended target, and good mods give you real stats on top of it. Check our [Power Score guide](/guides/division-resurgence-power-score-guide/#what-adds-power-score) for what the rest of your gear adds.
 
-Where to get them: Heroic Hostile Nests. His trick is to run the nest again as soon as you finish, instead of leaving: the repeat still pays out the purple rewards he uses to level mods faster, and he credits repeats for the five gold mods he had in June. Ubisoft increased Hostile Nest mod rewards in Season 2 Phase 2, and our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has TikTokAndy's favorite nest.
+Farm Heroic Hostile Nests for mods, and don't leave once you clear one. Running the nest again right away still pays out the purple rewards that level your mods faster, and AgentHuntzman had five gold mods from repeats by June. Ubisoft bumped Hostile Nest mod rewards in Season 2 Phase 2, and our [mod farming guide](/guides/how-to-farm-purple-gold-mods/) has TikTokAndy's favorite nest.
 
 ---
 
 ## What to Upgrade, and When
 
-- **Before level 40:** Oldfartsgaming upgrades freely to item level 40. AgentHuntzman is more careful: in April he upgraded a set once, when its bonus was what he needed, after running out of resources in the beta. Items can go up to 10 levels above your own level, he says; that holds at 40 (item level 50), but the cap starts lower: a new account at character level 2 read "Upgrade Cap: Level 3", and the Upgrade Station says the cap rises with Character Level.
-- **At level 40:** take your keepers to 50. That stretch needs the purple materials (he names Superior Metal Components and Superior Fabric), which mostly come from repeating Heroic missions.
-- **What's a keeper?** Oldfartsgaming's answer for his skill build: a tier one piece from the right set, with Engineering (his core stat) and at least one skill-related stat. When one drops, upgrade it as high as you can. Everything else waits. Our [endgame tips](/guides/division-resurgence-endgame-tips/) have the full list.
+Oldfartsgaming upgrades freely all the way to item level 40. AgentHuntzman ran out of resources in the beta and was more careful in April, upgrading a set once when it gives you the bonus you need. AgentHuntzman also says items can go up to 10 levels above your own. That holds at 40 (item level 50), though the cap starts lower: a new account at character level 2 read "Upgrade Cap: Level 3", and the Upgrade Station says the cap rises with Character Level.
+
+At level 40, push only your keepers to 50. That stretch takes purple materials (Superior Metal Components and Superior Fabric), which mostly come from repeating Heroic missions.
+
+For a skill build, Oldfartsgaming counts a keeper as a tier one piece from the right set with Engineering as its core stat and at least one skill-related stat. When one drops, upgrade it as high as you can and leave everything else alone. Our [endgame tips](/guides/division-resurgence-endgame-tips/) have the full list.
 
 If a keeper drops with one bad line, fix it through [recalibration](/guides/division-resurgence-recalibration-guide/). Two bad lines means farming another copy, since you only get one line per item.
 
@@ -161,8 +163,9 @@ If a keeper drops with one bad line, fix it through [recalibration](/guides/divi
 
 ## What to Do With Everything Else
 
-- **Dismantle before you sell.** Dismantling gear gives the components and fabric that upgrades eat. AgentHuntzman only sells gear that's no use to any build he plays.
-- **Sell the white junk.** The plain white items that pile up from activities, caches and missions sell for credits. In April, AgentHuntzman sold about half his stack every Friday, at 150 credits apiece by his count. That was before Season 2, so check the vendor price yourself.
+Dismantle spare gear before you sell it, because dismantling pays the components and fabric your upgrades eat. AgentHuntzman's rule is simple: only sell gear that has no use in any build you play.
+
+For credits, sell the plain white items that pile up from activities, caches and missions. Back in April, AgentHuntzman cleared out about half of them every Friday for 150 credits apiece. That was before Season 2, so check the vendor price before you cash out.
 
 ---
 

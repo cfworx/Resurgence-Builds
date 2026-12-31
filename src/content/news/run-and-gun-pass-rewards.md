@@ -21,7 +21,7 @@ faqs:
     answer: "50, with a free and a premium reward at every level. You spend stored Pass XP on the pass you choose, and Ubisoft says there's no deadline to reach tier 50."
 ---
 
-**Afflicted Gamer clicked through all 50 levels of Classified Ops: Run & Gun** in his review on update day, and the game names each reward when you select it. So we read a free and a premium reward at each level off his screen. Here's the whole track, where Deadlock and each of its parts unlock, and what the premium track costs.
+**Afflicted Gamer clicked through all 50 levels of Classified Ops: Run & Gun** on update day, and selecting each tier shows the item's exact name. Every level carries a free reward and a premium one, Deadlock and its parts included.
 
 > [!INFO] Quick answers
 > **Deadlock** unlocks at **level 25 of the free track** or **level 5 of the premium track**. It's an **SMG** with Piercing Damage and 700 RPM. Its Magazine, Muzzle, Barrel, Grip and two Tactical Augmentation Modules are on the free track too. The premium track costs **600 Premium Credits**.
@@ -44,12 +44,12 @@ The free track gets you the gun at 25 and its Magazine, Muzzle, Barrel and Grip 
 
 ![The Deadlock exotic's inventory card in The Division Resurgence: Deadlock, Level 20, SMG, Power Score 1750, Piercing Damage 413, RPM 700, MAG 60, attribute bonuses Headshot Damage +16.72% and Skill Multi-Shot Chance +4.0%, next to a list of the player's other weapons](/images/news/division-resurgence-run-and-gun-deadlock-smg-card.webp "Deadlock's card in Afflicted Gamer's inventory. Level 20, no attachments yet.")
 
-Afflicted Gamer already had the gun when he recorded (he thanks Ubisoft for providing the pass), and his inventory card settles what the trailers didn't: **Deadlock is an SMG with Piercing Damage**. His copy is level 20, and he says it has no attachments yet.
+Afflicted Gamer already had Deadlock on update day (Ubisoft provided the pass, per the video), and the inventory card clears up what the trailers left out: **Deadlock is an SMG with Piercing Damage**. That copy is level 20 with no attachments on it yet.
 
-| Stat | His copy |
+| Stat | Level 20 copy |
 |---|---|
 | Class | SMG |
-| Damage | 413 Piercing (level 20, Power Score 1750) |
+| Damage | 413 Piercing (Power Score 1750) |
 | RPM | 700 |
 | Magazine | 60 |
 | Attribute bonuses | Headshot Damage +16.72%, Skill Multi-Shot Chance +4.0% |
@@ -58,7 +58,7 @@ A level 1 copy in AimersX Remanzo's December 5 video reads Power Score 1601, 242
 
 That same video shows two of the pass mods in action. The **Deadlock Grip** (Underbarrel) reads "Increases Weapon Handling by 12.0%", and **Modified Optics** reads "Increases Critical Hit Chance by 7.2%"; slotting the Optics raised Weapon Critical Hit Chance by the full 7.2%.
 
-Afflicted Gamer's mission video on December 1 scrolls further down the card to the talent, **Incessant Chatter**: on his level 20 copy, reloading grants +4% Rate of Fire for each enemy within 20 meters until the magazine is empty, up to 5 stacks, and kills refill 10% of the current magazine. Everything else we know is in [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), and the other exotics are on our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
+In a December 1 mission video, Afflicted Gamer scrolls further down that same level 20 card to show the talent, **Incessant Chatter**. Reloading gives +4% Rate of Fire per enemy within 20 meters until you empty the magazine (up to 5 stacks), and kills refill 10% of your current magazine. For the rest of the weapon's details, check [Deadlock: what we know](/news/deadlock-exotic-what-we-know/), or browse our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
 ## The rewards, level by level
 
