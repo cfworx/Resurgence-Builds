@@ -132,7 +132,7 @@ As of December 31, 2026, Ubisoft's list stops at Tensor G5 and the Pixel 10 seri
 
 A long list of Dimensity-powered phones from Infinix, TECNO, Redmi, POCO, OPPO, Realme, and others are supported. Includes recent budget hitters like the **Galaxy A16 5G** (yes, it is on the list under the MT6835V chipset entry, even though some players reported the official checker failing).
 
-On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). At [0:10](https://youtu.be/J7OfXX56skw?t=10), the settings screen shows FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing and Volumetric Lighting off.
+On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). The settings screen ([0:08](https://youtu.be/J7OfXX56skw?t=8), [0:10](https://youtu.be/J7OfXX56skw?t=10)) shows Graphics and VFX Quality on Very High, Resolution and Framerate on High, FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing, Volumetric Lighting and Shoulder Aim Depth of Field off.
 
 ### HiSilicon Kirin
 
@@ -280,6 +280,6 @@ What to try:
 - [Xiaomi Pad 8 Gaming Test After HyperOS 4 ft. The Division Resurgence (YouTube)](https://www.youtube.com/watch?v=jEaExLmkw_M) (Game Turbo at 60 FPS at 0:02, Liberty and Justice for All with touch controls from 0:40)
 - [UNCUT MOBILE: The Division Resurgence on Google Pixel 11 Pro XL, Tensor G6 (YouTube)](https://youtu.be/jOhzS0RwXGQ) (graphics settings at [0:50](https://youtu.be/jOhzS0RwXGQ?t=50), performance overlay at 40-45 FPS from [0:50](https://youtu.be/jOhzS0RwXGQ?t=50) to [5:15](https://youtu.be/jOhzS0RwXGQ?t=315))
 - [Retro Game Testing: Tom Clancy's The Division Resurgence on AYN Thor, Retroid Pocket 5/6 & Flip 2 and AYN Odin 2 Portal (YouTube, April 1, 2026)](https://www.youtube.com/watch?v=g4asgpLn-rw) (six Android handhelds)
-- [Brutuz Mobile: The Division Resurgence on a POCO X7 Pro (YouTube, December 2026, in Portuguese)](https://youtu.be/J7OfXX56skw) (settings at 0:10, overlay from 0:00 to 15:40, the 35 FPS low at 12:25)
+- [Brutuz Mobile: The Division Resurgence on a POCO X7 Pro (YouTube, December 2026, in Portuguese)](https://youtu.be/J7OfXX56skw) (settings at 0:08 and 0:10, overlay from 0:00 to 15:40, the 35 FPS low at 12:25)
 - [POCO: POCO X7 Pro specs](https://www.mi.com/global/product/poco-x7-pro/specs/) (the chip)
 - Player reports on r/thedivisionresurgence: [the compatibility checker](https://www.reddit.com/r/thedivisionresurgence/comments/1s8wo47/the_division_resurgence_website_said_that_my/) and [the iOS controller layout](https://www.reddit.com/r/thedivisionresurgence/comments/1szvyut/band_aid_while_waiting_controller_interface_for/) (spring 2026), [Vulkan vs OpenGL](https://www.reddit.com/r/thedivisionresurgence/comments/1wxq4pc/vulkan_vs_opengl/) (October 4, 2026)

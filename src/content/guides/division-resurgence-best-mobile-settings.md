@@ -23,9 +23,10 @@ faqs:
     answer: "Open Settings: the Unstuck button sits in the bottom right corner of the settings screens. It resets your character with a short loading screen, and it has a cooldown: right after use it counts down from about 155 seconds."
 sources:
   - '<a href="https://www.youtube.com/watch?v=leZcmMuO5ik" target="_blank" rel="noopener noreferrer">TikTokAndy: The Division Resurgence BEST 2-Finger Mobile Settings! (Controls, Sensitivity, HUD Guide)</a>, YouTube, December 5, 2026 (settings, picks and reasons)'
+  - '<a href="https://youtu.be/J7OfXX56skw" target="_blank" rel="noopener noreferrer">Brutuz Mobile: The Division Resurgence on a POCO X7 Pro (YouTube, December 2026, in Portuguese)</a> (Graphics Settings at 0:08 and 0:10, performance overlay from 0:00 to 15:40)'
 ---
 
-Set Entering Cover to Manual, Aim Mode to Tap and Field of View to 75, then turn Auto-ADS off for everything except rifles and marksman rifles. That's the core setup **TikTokAndy** has stuck with for months using **two thumbs and no trigger buttons**. If you play with three or four fingers or shoulder triggers, he warns a few of those picks won't fit you, Aim Mode above all.
+Set Entering Cover to Manual, Aim Mode to Tap and Field of View to 75, then turn Auto-ADS off for everything except rifles and marksman rifles. That's the core setup **TikTokAndy** has stuck with for months using **two thumbs and no trigger buttons**. If you play with three or four fingers or shoulder triggers, TikTokAndy warns a few of those picks won't fit you, Aim Mode above all.
 
 > [!INFO] Quick answers
 > **Open it:** the agent menu, then the gear in its bottom left corner. **Cover:** Entering Cover on Manual. **Aiming:** Aim Mode on Tap, Left Fire Button always on, ADS View Third Person, Aim Assist on. **Auto-ADS:** Custom, off for every class except rifles and marksman rifles. **Sensitivity:** Toggle when aiming, smoothing on, camera 105 and firing 100 with no scope. **Field of View:** 75.
@@ -79,11 +80,11 @@ On Manual you press the enter cover button each time instead of snapping into co
 
 Why TikTokAndy runs them that way:
 
-- **Tap to aim.** One tap aims in and another aims out, so two thumbs never have to hold a button down just to stay aimed. You feel the difference on the double barrel shotgun and SMGs, which he hip-fires on the move.
-- **Left fire button always on.** Put it on the left side of the screen, clear of the move stick, so your right thumb aims and your left thumb shoots. He finds that much steadier with rifles from cover.
+- **Tap to aim.** One tap aims in and another aims out, so two thumbs never have to hold a button down just to stay aimed. You feel the difference on the double barrel shotgun and SMGs, which TikTokAndy hip-fires on the move.
+- **Left fire button always on.** Put it on the left side of the screen, clear of the move stick, so your right thumb aims and your left thumb shoots. TikTokAndy finds that much steadier with rifles from cover.
 - **Third person.** First Person snaps the camera in every time you aim, which makes moving targets harder to track.
 - **Reload Interruption on,** so you can cut a reload short to finish an enemy instead of waiting for the full animation.
-- **Auto-ADS off for close-range guns.** Pressing fire on an SMG or shotgun hip-fires right away instead of stopping to aim, which he says makes the difference in PvP. Rifles and marksman rifles still aim in first.
+- **Auto-ADS off for close-range guns.** Pressing fire on an SMG or shotgun hip-fires right away instead of stopping to aim, which TikTokAndy says makes the difference in PvP. Rifles and marksman rifles still aim in first.
 
 ## Movement, grenades and melee
 
@@ -108,7 +109,7 @@ Full Auto vaulting carries you over barricades while you sprint without a button
 | Preferred UI Mode | Dynamic, Keyboard & Mouse, Controller | **Dynamic** |
 | Profanity Filter | Yes, No | **No** |
 
-On Crossplay, TikTokAndy's understanding is that switching it off limits Dark Zone matchmaking to your own platform while main missions still match across platforms: off when he wants quiet servers to farm, on for PvP. With the bigger inventory from Winter Blossom, he now auto loots every rarity.
+On Crossplay, TikTokAndy's understanding is that switching it off limits Dark Zone matchmaking to your own platform while main missions still match across platforms: off for quiet farming servers, on for PvP. With the bigger inventory from Winter Blossom, TikTokAndy now auto loots every rarity.
 
 ## Control Mode and layout
 
@@ -127,7 +128,7 @@ Then tap **Customize layout**. You can move, resize and change the opacity of ea
 
 ![The Touchscreen Sensitivity tab in The Division Resurgence: Third-Person Aim Horizontal and Vertical Sensitivity at 70, and 1x Scope X-Axis and Y-Axis at 60](/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity.webp)
 
-**Overall Settings:** Global Sensitivity on **Custom** (the presets are Low, Medium and High), Sensitivity Toggle Mode on **Toggle when aiming** (the others are Switch after Aiming and Switch while Aiming), and **Enable Smoothing On**. TikTokAndy calls Toggle when aiming the first thing to change so your lower aimed-in sensitivity kicks in the instant you aim. The game's note says smoothing reduces camera shake for a tiny bit of input lag, though he hasn't felt any.
+**Overall Settings:** Global Sensitivity on **Custom** (the presets are Low, Medium and High), Sensitivity Toggle Mode on **Toggle when aiming** (the others are Switch after Aiming and Switch while Aiming), and **Enable Smoothing On**. TikTokAndy calls Toggle when aiming the first thing to change so your lower aimed-in sensitivity kicks in the instant you aim. The game's note says smoothing reduces camera shake for a tiny bit of input lag, though TikTokAndy hasn't felt any.
 
 **Touchscreen Sensitivity** has two groups, Camera Sensitivity (moving the view) and Firing Sensitivity (while shooting). TikTokAndy's numbers, with X and Y set the same:
 
@@ -164,6 +165,8 @@ TikTokAndy's last word on it: once a sensitivity feels close, leave it there. A 
 | Field of View | Slider | **75** |
 | Dynamic Resolution | On, Off | **On** |
 
-**Field of View** is the one TikTokAndy says to change on day one. At 100 you see the widest view, but the camera pans in and out as you move, which feels disorienting indoors and in the subway. At 50 to 60 you lose too much peripheral view, so he landed on 75.
+**Field of View** is the one TikTokAndy says to change on day one. At 100 you see the widest view, but the camera pans in and out as you move, which feels disorienting indoors and in the subway. At 50 to 60 you lose too much peripheral view, so TikTokAndy landed on 75.
 
 Medium graphics with high resolution and frame rate is TikTokAndy's balance on an ordinary phone, with a clip-on cooling fan to keep it from getting hot. For what the game needs to run at all, see our [device requirements guide](/guides/division-resurgence-device-compatibility/), and for pads, our [controller guide](/guides/division-resurgence-controller-guide/).
+
+For a higher-settings comparison, Brutuz Mobile recorded a 15-minute Water is Life run on a POCO X7 Pro (Dimensity 8400-Ultra) with Graphics and VFX Quality on Very High, Resolution and Framerate on High ([0:08](https://youtu.be/J7OfXX56skw?t=8)), FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing, Volumetric Lighting and Shoulder Aim Depth of Field off ([0:10](https://youtu.be/J7OfXX56skw?t=10)). On those settings, the on-screen counter ran between 35 and 59 FPS and averaged about 49 FPS.
