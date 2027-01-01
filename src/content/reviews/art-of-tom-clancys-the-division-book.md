@@ -3,7 +3,7 @@ title: "The Art of Tom Clancy's The Division Review: 192 Pages of Snowbound New 
 kind: "Art book"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "A look inside our copy of The Art of Tom Clancy's The Division from Titan Books: the concept art, the artists' notes, what it does not cover, and who it makes a good gift for."
+description: "Inside The Art of Tom Clancy's The Division from Titan Books: the concept art, the artists' notes, what it doesn't cover and who it makes a gift for."
 author: "RapidF5"
 featuredImage: "/images/reviews/art-of-the-division-church-concept-art-1200.webp"
 imageAlt: "The Art of Tom Clancy's The Division open at a spread of concept art showing a church on a dark, wrecked New York street with a lit doorway"

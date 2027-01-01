@@ -15,7 +15,7 @@ faqs:
   - question: "How do I change the cover button in Division Resurgence?"
     answer: "On PC, open Settings, pick the keyboard and mouse icon, and rebind Enter/Exit Cover on the Keyboard + mouse Mapping tab. Each key holds one action, so the old one drops to None. On a phone, open Control Mode, tap Customize layout, and drag the cover button where your thumb rests."
   - question: "What is Smart Cover in Division Resurgence?"
-    answer: "Smart Cover is a Vanguard skill that buffs cover for you and your squad. Commando gives allies behind it Damage Reduction and a chance to get fired bullets back. Recon boosts Weapon Damage instead. Ubisoft swapped it in for the old Mobile Cover ability in 2023."
+    answer: "Smart Cover is a Vanguard skill that buffs allies fighting behind it. Commando gives them Damage Reduction and a chance to refund fired bullets, while Recon boosts Weapon Damage instead. Ubisoft swapped it in for Mobile Cover back in 2023."
   - question: "Does hip firing from cover count for weapon proficiency in Division Resurgence?"
     answer: "Yes. Died Again Gaming got hip-fire proficiency credit by shooting from cover without aiming, and with a Bulwark shield up too."
   - question: "Which OS Protocol should I run behind cover in Division Resurgence?"
@@ -73,7 +73,7 @@ Aim down sights first, or tap fire to hip-fire. **Auto-ADS** sets that per weapo
 | Release to Fire | Rifles, marksman, shotguns | Marksman rifles |
 | Reload Interruption | On | Off |
 
-TikTokAndy picks Third Person because First Person makes moving targets harder to track. He leaves the left fire button on so one thumb aims and the other shoots, which he finds more precise with rifles from cover. The rest of his touch setup is in the [mobile settings guide](/guides/division-resurgence-best-mobile-settings/). [Lordsly999's setup](https://youtu.be/sarsqRVuH8M?t=20) uses an earlier mobile build.
+TikTokAndy runs Third Person because First Person makes moving targets harder to track, and leaves the left fire button on so one thumb aims while the other shoots, which he finds steadier with rifles from cover. The rest of that touch setup is in the [mobile settings guide](/guides/division-resurgence-best-mobile-settings/). [Lordsly999's setup](https://youtu.be/sarsqRVuH8M?t=20) uses an earlier mobile build.
 
 ---
 
@@ -93,7 +93,7 @@ Six talents and three OS Protocols need cover, nine in total.
 | [Trench Fighter](/database/os-protocols/trench-fighter/) | OS Protocol | +30% Weapon Critical Hit Damage behind cover |
 | [Tight Grouping](/database/os-protocols/tight-grouping/) | OS Protocol | Weapon critical hits behind cover have a 5% chance of +10% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks |
 
-These are rank I with no Talent Upgrades. Rank II pays about 1.4 times more: Calm and Collected II reads +42% Reload Speed on [Demø2x's Scorpio](https://www.youtube.com/watch?v=qFG1it9DFBA&t=730s). Hidden Impact and Overwatch wait 3 seconds to start. An OS Protocol's main stat works anywhere; only its talent needs cover.
+These are rank I with no Talent Upgrades. Rank II pays about 1.4 times as much: Calm and Collected II reads +42% Reload Speed on [Demø2x's Scorpio](https://www.youtube.com/watch?v=qFG1it9DFBA&t=730s). Hidden Impact and Overwatch wait 3 seconds to start. An OS Protocol's main stat works anywhere; only its talent needs cover.
 
 On Vanguard, drop Smart Cover where your squad shoots. [GGReborn's Commando card](https://www.youtube.com/watch?v=i85WYzmiTuw&t=535s) shows 40% Damage Reduction and a 15% bullet refund chance for allies behind it. Six Vanguard [skill mod sets](/database/skill-mod-combos/) add to it: Optimized Armor, Armored Train, Effective Deterrent, Top Off, Field Bastion, and Advanced Position.
 

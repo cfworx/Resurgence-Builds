@@ -137,7 +137,7 @@ const breadcrumbItems = [
 ];
 
 const title = `${displayTag}: Division Resurgence Guides`;
-const description = `All Division Resurgence content tagged "${displayTag}": builds, guides, and news. ${posts.length} article${posts.length !== 1 ? 's' : ''} covering ${displayTag.toLowerCase()}.`;
+const description = tagIntro?.description ?? `All Division Resurgence content tagged "${displayTag}": builds, guides, and news. ${posts.length} article${posts.length !== 1 ? 's' : ''} covering ${displayTag.toLowerCase()}.`;
 
 ---
 

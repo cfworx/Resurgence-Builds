@@ -4,7 +4,7 @@ publishDate: "2026-05-28T21:00:00Z"
 updatedDate: 2026-10-24
 author: "RapidF5"
 featuredImage: "/images/news/reddit-weekly-highlights-may-28-hero.jpg"
-imageAlt: "Division Resurgence Reddit weekly community highlights for late May 2026 featuring vendor fixes, compensation, and Dark Zone drama"
+imageAlt: "Division Resurgence agent in a bucket hat and plaid shirt smiles at an orange hologram of the Reddit mascot rising from a wrist device"
 description: "10 funniest Reddit posts from r/thedivisionresurgence this week. 500K comeback, vendor rage, NYC janitor lore, and more."
 tags: ["Community", "Reddit", "Humor", "Weekly"]
 shareTitle: "Share the chaos"

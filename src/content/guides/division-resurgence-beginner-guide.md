@@ -26,8 +26,6 @@ faqs:
 
 Welcome, agent. The Division Resurgence is Ubisoft's free-to-play Division game for iOS, Android and PC: it launched on mobile on **March 31, 2026**, opened PC early access on Ubisoft Connect on **April 28** and launched in full on PC, Steam included, on **August 5**, with cross-play and cross-progression on one Ubisoft Connect account ([our accounts and servers guide](/guides/division-resurgence-account-server-guide/) has the fine print). It plays like a Division game, and it is **not** The Division 2: different specializations, different gear sets, different talents, different math. Advice written for the other games will lie to you here.
 
-This guide is the order of operations from level 1 to your first real build at level 40.
-
 > [!INFO] Update (December 2026)
 > [Winter Blossom](/patch-notes/winter-blossom-update/) (December 1) made starting out easier: all six Classified Ops Passes stay open with no end date, and inventory holds 300 equipment and 700 mods instead of 150 and 400.
 

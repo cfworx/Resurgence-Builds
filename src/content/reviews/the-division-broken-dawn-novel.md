@@ -3,7 +3,7 @@ title: "The Division: Broken Dawn: What the Novel Covers and Where It Fits"
 kind: "Novel"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "Tom Clancy's The Division: Broken Dawn by Alex Irvine: the premise, where it sits between The Division and The Division 2, how it follows New York Collapse, and which edition to buy. With photos of our copy."
+description: "Tom Clancy's The Division: Broken Dawn by Alex Irvine: the premise, where the novel sits between the two games, and which edition to buy."
 author: "RapidF5"
 featuredImage: "/images/reviews/broken-dawn-front-back-cover-1200.webp"
 imageAlt: "Front and back covers of the paperback novel Tom Clancy's The Division: Broken Dawn by Alex Irvine, the front showing two figures with backpacks walking toward a wrecked town"
@@ -63,7 +63,7 @@ sources:
   - '<a href="https://www.worldofbooks.com/products/tom-clancy-s-the-division-broken-dawn-book-alex-irvine-9781789091878" target="_blank" rel="noopener noreferrer">World of Books: UK edition</a>'
 ---
 
-**Checked November 15, 2026.** Broken Dawn is the series' novel for the months between the two console games. It is written by Alex Irvine, the author behind [New York Collapse](/reviews/new-york-collapse-division-book/), and one of its two leads is April Kelleher, the woman whose handwritten notes fill that book. This page covers what the book is and where it fits. It is not a verdict on the writing.
+**Checked November 15, 2026.** Broken Dawn is the series' novel for the months between the two console games. It is written by Alex Irvine, the author behind [New York Collapse](/reviews/new-york-collapse-division-book/), and one of its two leads is April Kelleher, the woman whose handwritten notes fill that book. This is not a verdict on the writing.
 
 ![Front and back covers of the paperback Tom Clancy's The Division: Broken Dawn, with the back cover headed When society falls, we rise](/images/reviews/broken-dawn-front-back-cover.webp "Our copy is the US paperback. The front credits Alex Irvine as the author of New York Collapse.")
 

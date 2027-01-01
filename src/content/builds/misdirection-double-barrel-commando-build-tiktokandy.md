@@ -9,7 +9,7 @@ lastUpdated: 2026-10-28T12:00:00Z
 patch: "Season 2 · Phase 2"
 verified: false
 tags: ["vanguard", "build-guide", "Season 2", "Phalanx Attack", "Double Barrel"]
-description: "TikTokAndy's Season 2 Double Barrel Commando build: Misdirection Insurance, Still Alive II, Phalanx Attack + Gunny Johnny, three shells, Cover Shooter."
+description: "TikTokAndy's Double Barrel Commando build in Division Resurgence: three shells, Misdirection Insurance, Still Alive II, Phalanx Attack, Gunny Johnny."
 featuredImage: "/images/builds/division-resurgence-misdirection-double-barrel-commando-build-street-fight-1200.webp"
 imageAlt: "An agent trading fire with enemies on a snowy New York avenue in The Division Resurgence, damage numbers flying"
 author: "RapidF5 (via TikTokAndy)"

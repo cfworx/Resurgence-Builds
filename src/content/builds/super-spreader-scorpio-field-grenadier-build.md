@@ -10,7 +10,7 @@ patch: "Season 2 · Phase 2"
 verified: false
 original: true
 tags: ["Field Grenadier", "Scorpio", "Artillery Turret", "Mechanical Enemy", "Gunny Johnny", "Concerted Strike", "Contagion", "PPSH-41", "Demolitionist", "off-meta", "build-guide", "Season 2"]
-description: "Our own off-meta Field Grenadier build: the Scorpio makes them bleed, a Contagion Seeker Mine spreads it, and one Artillery Turret switches on five weapon buffs."
+description: "Off-meta Field Grenadier build: the Scorpio makes enemies bleed, a Contagion Seeker Mine spreads it, and one Artillery Turret switches on five buffs."
 featuredImage: "/images/builds/division-resurgence-super-spreader-n95-agent-lab-1200.webp"
 imageAlt: "An agent in a blue bucket hat and red goggles in a Division Resurgence lab, with an N95 mask we edited onto his face and a lab technician in a surgical mask behind him, under the title Super Spreader, Field Grenadier build"
 author: "RapidF5"

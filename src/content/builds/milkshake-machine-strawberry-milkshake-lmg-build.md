@@ -131,7 +131,7 @@ Seven enemies within 20 m max out Dominating Presence at its 35% base cap: 47% M
 ## Before You Copy It
 
 - **The Multi-Shot is tooltip math.** Until Season 2 Phase 1 Dominating Presence gave Armor instead of Weapon Multi-Shot Chance, so its Multi-Shot likely never applied when we first wrote this, and Season 2 Phase 2 capped it at 35% at base (70% fully upgraded).
-- **Newer Milkshakes read higher.** Season 1 Phase 3 fixed it dropping with LVL1 talents instead of LVL2 and reissued owned copies. LVL2 talents read about 1.4x on most we've checked; this page uses rank I values.
+- **Newer Milkshakes read higher.** Season 1 Phase 3 fixed it dropping with LVL1 talents instead of LVL2 and promised owners an updated copy. LVL2 talents read about 1.4x on most we've checked; the talent numbers here are rank I.
 - **Old copies can carry dead rolls.** Season 2 Phase 1 pulled Blast, Shredding and Piercing damage bonuses off weapons. If yours still carries Piercing Damage + Skill Intensity, reroll toward Weapon Damage + Weapon Crit Damage.
 
 ## Swaps

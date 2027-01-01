@@ -5,7 +5,7 @@ publishDate: 2026-05-24
 lastUpdated: 2026-10-28T12:00:00Z
 reviewed: 2026-12-23
 tags: ["damage-types", "piercing", "shredding", "blast", "mechanics", "beginner", "warlord", "lady-death", "color-bar"]
-description: "Orange armor is weak to Blast, green to Shredding, blue to Piercing. Where Division Resurgence shows a mission's weakness, and every weapon by damage type."
+description: "Orange armor is weak to Blast, green to Shredding, blue to Piercing. Where Division Resurgence shows a mission's weakness, and guns by damage type."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-armor-colors-orange-green-blue-on-the-radio-1200.webp"
 imageAlt: "Tony Barr on the theater stage in The Division Resurgence with an orange armor strip over a green one; the enemies around the stage have green, orange and blue strips, and Blast hits show an orange burst"

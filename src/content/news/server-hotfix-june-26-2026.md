@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence Server Hotfix Live (June 26, 2026)"
 publishDate: "2026-06-26"
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 author: "RapidF5"
 tags: ["Alert", "hotfix", "update"]
 description: "Division Resurgence June 26, 2026 server hotfix: iOS crash fix, latency fix, 80% damage reduction cap, Pummeling Shield stun nerf, General Chat back."

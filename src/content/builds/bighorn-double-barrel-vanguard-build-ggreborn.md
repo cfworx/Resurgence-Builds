@@ -133,7 +133,7 @@ A later GGReborn video, "SOLO VANGUARD BUILD!", is this build again with the **s
 - **His sheet:** 26.59k Power Score, 1.07m DPS, 13,363 Armor, 117,268 Health. His Attributes screen reads 54.44% Weapon Critical Hit Chance, 168.93% Critical Hit Damage, 38.04% Multi-Shot Chance, 55.60% Headshot Damage, 64.69% Weapon Damage, 23.00% Reload Speed and the same 45.00% Magazine Size.
 - **The Bighorn's card** shows its exotic talent Big Game Hunter with Target Acquisition II and Adaptation II.
 
-So if you've set up this page's build, his solo video needs one change: Compound Effect on Scanning Pulse once you have it.
+If you've set up the main build, the solo version needs one change: Compound Effect on Scanning Pulse, once you have it.
 
 **Close Quarters Menace or Explosive Round?** GGReborn put two Wall Street Woes runs side by side in ["Explosive Round vs Close Quarters Menace"](https://www.youtube.com/watch?v=UPZPHKU9qfE): the same Double Barrel and Bighorn kit, one with a level 50 gold Explosive Round, one with a level 50 purple Close Quarters Menace. The Explosive Round run reaches Mission Completed at 11:29 while the Close Quarters Menace run is still fighting. GGReborn gives no verdict and no damage numbers, and the two runs don't play out identically, so take it as one comparison, not a test. A later video, ["Close Quarters Menace MAXED!"](https://www.youtube.com/watch?v=E9-oAJJ2BNE), runs the same kit with Close Quarters Menace solo through Wall Street Woes on Legendary in 12:41. The December 2026 ["Close Quarters Menace vs Overwhelming Power" comparison](https://youtu.be/Z48_Vxx81LA) (0:20) opens that maxed level 50 purple card (5 of 5 upgrades): 2,053 Power Score, +36.00% Firepower, +358 Firepower, +286 All Weapon Damage, +9,402 Health and +30% Skill Intensity and Weapon Damage with enemies within 20 meters (double the +15% base).
 
@@ -228,7 +228,7 @@ More from GGReborn on [his creator page](/creators/ggreborn/), his October versi
 
 ## Sources
 
-- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8). Every card, caption and number on this page is from this video except the "His Solo Version" and "His Overwhelming Power Version (December 2026)" sections; the loadout picture and the gameplay frame are taken from it.
+- [GGReborn: BEST Vanguard Build UPDATED! High DPS & Survivability (YouTube, November 16, 2026)](https://www.youtube.com/watch?v=Lw8_IyC1WJ8) (the main build: cards, captions, numbers, the loadout picture and the gameplay frame)
 - [GGReborn: BEST Vanguard DB Spamming Build! (YouTube, October 31, 2026)](https://www.youtube.com/watch?v=NBB6j05PvsE), for the October numbers.
 - [GGReborn: Close Quarters Menace MAXED! (YouTube)](https://www.youtube.com/watch?v=E9-oAJJ2BNE), gameplay only; Wall Street Woes Legendary 12:41 at 13:00.
 - [GGReborn: 4 Bullets, 1 Vanguard! Solo Legendary Wall Street Woes (YouTube)](https://www.youtube.com/watch?v=4ikGBfSeEIA), gameplay only.

@@ -3,7 +3,7 @@ title: "New York Collapse Review: The Division Survival Guide With a Story in th
 kind: "Book"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "A look inside our copy of Tom Clancy's The Division: New York Collapse: the survival guide, April Kelleher's handwritten notes, the pull-out map and poster, and what it costs to find one now."
+description: "Inside New York Collapse, The Division's survival guide: April Kelleher's handwritten notes, the pull-out map and poster, and what a copy costs now."
 author: "RapidF5"
 featuredImage: "/images/reviews/new-york-collapse-front-back-cover-1200.webp"
 imageAlt: "Front and back covers of New York Collapse: a scuffed red cover with hazard stripes and a burning Statue of Liberty, and a back cover with handwriting that reads Property of April Kelleher"

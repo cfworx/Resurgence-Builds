@@ -4,7 +4,7 @@ category: "General"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
 tags: ["Crossplay", "Cross-Progression", "PC", "Steam"]
-description: "Yes: The Division Resurgence has full crossplay and cross-progression between iPhone, Android and PC. The two conditions Ubisoft sets, whether crossplay can be switched off, and what does not carry over."
+description: "Yes, The Division Resurgence has full crossplay and cross-progression on iPhone, Android and PC. The two conditions, and what doesn't carry over."
 author: "RapidF5"
 featuredImage: "/images/guides/division-resurgence-crossplay-guide-cavern-safe-house-1200.webp"
 imageAlt: "An agent seen from behind in The Cavern safe house in The Division Resurgence, under strings of lights, with the title Crossplay"

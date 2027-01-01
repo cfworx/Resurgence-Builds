@@ -2,7 +2,7 @@
 title: "Hotfix 1.1.1 Notes"
 version: "1.1.1"
 patchDate: "2026-04-13"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 summary: "Hotfix 1.1.1 was a small, fast-shipping fix focused on sound and UI bugs reported in the first two weeks after launch."
 featuredImage: "/images/patch-notes/division-resurgence-hotfix-1-1-1-locker-room-1200.webp"

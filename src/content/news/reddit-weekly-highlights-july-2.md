@@ -3,7 +3,7 @@ title: "Reddit Highlights June 17 to July 2 | Division Resurgence"
 publishDate: "2026-07-02"
 updatedDate: 2026-10-24
 author: "RapidF5"
-description: "Best posts from r/thedivisionresurgence between June 17 and July 2, 2026. Phase 3 launch reactions, Kelly's Betrayal discovery, Outpost Annihilation relief, and a healer who won DPS gear."
+description: "Best r/thedivisionresurgence posts, June 17 to July 2, 2026: Phase 3 reactions, the Kelly's Betrayal find, and a healer who won DPS gear."
 featuredImage: "/images/news/division-resurgence-reddit-highlights-july-2-notice-board-1200.webp"
 imageAlt: "A notice board covered in papers above supply crates in The Division Resurgence's Base of Operations, with the title Reddit Highlights"
 tags: ["Community", "Reddit", "Weekly"]

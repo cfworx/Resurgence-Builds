@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence Hits PC: Free, Cross-Play, Cross-Save"
 publishDate: "2026-04-28"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 description: "The Division Resurgence hit PC in early access on April 28, 2026 via Ubisoft Connect, with cross-play, shared progress and controller support."
 tags: ["PC", "Early Access", "Cross-Play"]

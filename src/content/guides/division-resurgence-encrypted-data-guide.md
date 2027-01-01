@@ -23,7 +23,7 @@ faqs:
     answer: "No. Encrypted Data sits in its own slot in the store's currency bar next to Phoenix Credits and Premium Credits, and the Premium Credits packs don't sell it. Three currencies, one wallet, zero regrets (some regrets)."
 ---
 
-**Encrypted Data is the currency you collect without noticing and then wish you had more of.** It drops from daily chests, falls out of dismantled exotics and Tactical Augmentation Modules, turns up in Sealed Caches and on the pass, and it buys the closest thing Division Resurgence has to a sure thing: a guaranteed exotic. This guide lists every source the patch notes and the game's screens show, what the Encrypted Store sells, and how long a big purchase takes.
+**Encrypted Data is the currency you collect without noticing and then wish you had more of.** It drops from daily chests, falls out of dismantled exotics and Tactical Augmentation Modules, turns up in Sealed Caches and on the pass, and it buys the closest thing Division Resurgence has to a sure thing: a guaranteed exotic.
 
 > [!INFO] The short version
 > - **What it is:** a special currency for the Encrypted Store (the tooltip calls it the Decryption Store). Duplicate Sealed Cache items turn into it.
@@ -57,7 +57,7 @@ It has its own slot in the store's currency bar, beside Phoenix Credits and Prem
 
 The [Main Mission Playlist](/guides/division-resurgence-main-mission-playlist-guide/) arrived with Winter Blossom, and its lobby shows two **Daily Rewards** chests. The game's panel says "Completing 1 Main Mission Playlist session grants the following rewards" and lists **25 Encrypted Data** first, then 12,000 credits, an Optimization Cache, a mystery cache and crafting materials. In TikTokAndy's video both chests read Claimed after two runs.
 
-That's **50 a day**. TikTokAndy puts it at **350 Encrypted Data a week**, which is his math (25 times two times seven), not a number the game shows. It assumes you run two Playlist sessions every single day, which assumes you have a job that respects your hobbies.
+That's **50 a day**. TikTokAndy puts it at **350 Encrypted Data a week**. That's 25 times two times seven, not a number the game shows. It assumes you run two Playlist sessions every single day, which assumes you have a job that respects your hobbies.
 
 ### Dismantling: the duplicates pay rent
 
@@ -93,7 +93,7 @@ The Run & Gun pass has **50 Encrypted Data at level 3** on the premium track and
 | **Regular SHD Key** | **100** | ZinedammzyRamzy, December 2 (German client) |
 | **Crafting materials** | **100 to 120** | Two purple materials (x3) at 120, five a month each; a green material (x10) at 100, ten a month |
 
-The store prices are read off creators' screens (TikTokAndy's Tactical Augmentation Module tab at 18:40 of his December 3 video, and ZinedammzyRamzy's December 2 store walkthrough from 11:55), except the Exotic Weapon Cache, which comes straight from Ubisoft's Winter Blossom notes.
+The store prices are read off creators' screens (TikTokAndy's Tactical Augmentation Module tab at 18:40 of the December 3 video, and ZinedammzyRamzy's December 2 store walkthrough from 11:55), except the Exotic Weapon Cache, which comes straight from Ubisoft's Winter Blossom notes.
 
 ## What to save for
 
