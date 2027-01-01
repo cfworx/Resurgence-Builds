@@ -3,6 +3,7 @@ title: "The Division Resurgence Download: iOS, Android, PC and Size"
 category: "General"
 publishDate: 2026-11-16
 lastUpdated: 2026-11-16
+reviewed: 2027-01-01
 tags: ["Download", "PC", "Steam", "System Requirements"]
 description: "Where to download The Division Resurgence: official App Store, Google Play, Steam and Ubisoft Connect links, its size, and why there's no APK."
 author: "RapidF5"
@@ -12,7 +13,7 @@ shareTitle: "The four official downloads"
 shareText: "The Division Resurgence is free on iPhone, Android and PC. These are the only four official download links, with sizes."
 faqs:
   - question: "Where can I download The Division Resurgence?"
-    answer: "From four official places: the App Store for iPhone and iPad, Google Play for Android, and Steam or Ubisoft Connect for Windows PC. Those are the stores Ubisoft's own game page links to. The game is free on all of them."
+    answer: "From four official places: the App Store for iPhone and iPad, Google Play for Android, and Steam or Ubisoft Connect for Windows PC. Ubisoft's game page links to the App Store, Google Play and the Ubisoft Store, and the game is also free on Steam."
   - question: "How big is The Division Resurgence download?"
     answer: "On phones, Ubisoft said at launch that the game needs around 10.5 GB and recommended 17 GB of free space; the App Store lists the app itself at about 4 GB. On PC, Ubisoft says the download is around 17 GB and recommends at least 30 GB free."
   - question: "Is there an official The Division Resurgence APK?"
@@ -24,9 +25,9 @@ faqs:
   - question: "Which countries is The Division Resurgence not available in?"
     answer: "Ubisoft's launch press release of March 30, 2026 said the game was not available in Belarus, China, Cuba, Iran, Russia, Sudan and Vietnam."
 sources:
-  - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: The Division Resurgence game page</a> (the store links), read November 16, 2026'
-  - '<a href="https://apps.apple.com/us/app/the-division-resurgence/id1606349410" target="_blank" rel="noopener noreferrer">App Store listing</a>, read November 16, 2026'
-  - '<a href="https://store.steampowered.com/app/3749720/The_Division_Resurgence/" target="_blank" rel="noopener noreferrer">Steam store page</a>, read November 16, 2026'
+  - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence" target="_blank" rel="noopener noreferrer">Ubisoft: The Division Resurgence game page</a> (the store links), read January 1, 2027'
+  - '<a href="https://apps.apple.com/us/app/the-division-resurgence/id1606349410" target="_blank" rel="noopener noreferrer">App Store listing</a>, read January 1, 2027'
+  - '<a href="https://store.steampowered.com/app/3749720/The_Division_Resurgence/" target="_blank" rel="noopener noreferrer">Steam store page</a>, read January 1, 2027'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/0OaDLfM9lS5xceFt1lRDA/resurgence-launch-community-update" target="_blank" rel="noopener noreferrer">Ubisoft: Resurgence launch community update</a>, March 28, 2026'
   - '<a href="https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1rUYWPgMV9hXYZ6FcLOkpX/play-resurgence-on-pc-all-you-need-to-know" target="_blank" rel="noopener noreferrer">Ubisoft: Play Resurgence on PC, all you need to know</a>, April 28, 2026'
   - '<a href="https://ubisoft-mobile.helpshift.com/hc/faq/2456-the-division-resurgence-compatible-device-list/" target="_blank" rel="noopener noreferrer">Ubisoft help center: compatible device list</a>'
@@ -34,7 +35,7 @@ sources:
   - '<a href="https://secure.businesswire.com/news/home/20260330606957/en/Tom-Clancys-The-Division-Resurgence-Now-Available-Worldwide-on-iOS-and-Android-Devices" target="_blank" rel="noopener noreferrer">Ubisoft press release: now available worldwide on iOS and Android</a>, March 30, 2026'
 ---
 
-**Checked November 16, 2026.** The Division Resurgence is a free download on iPhone and iPad, on Android, and on Windows PC through Steam or Ubisoft Connect. Those four are the only downloads Ubisoft's own game page links to, and one Ubisoft Connect account carries your character between them.
+**Checked January 1, 2027.** The Division Resurgence is a free download on iPhone and iPad, on Android, and on Windows PC through Steam or Ubisoft Connect. Ubisoft's game page links to the App Store, Google Play and the Ubisoft Store, the PC release is also on Steam, and one Ubisoft Connect account carries your character between them.
 
 | Platform | Official download | What it needs | Space |
 |---|---|---|---|
@@ -72,7 +73,7 @@ Everywhere else, the thing to know is that servers are regional. You can switch 
 
 - **Mac:** no Mac version. Steam lists Windows only.
 - **PlayStation, Xbox, Switch:** no console version has been announced. A console controller does work on phone and PC: see [which controllers work](/guides/division-resurgence-controller-guide/).
-- **Other app stores:** Ubisoft's game page does not link to any store other than the four above.
+- **Other app stores:** Ubisoft lists no other mobile or PC store beyond the App Store, Google Play, Steam and Ubisoft Connect.
 
 ## After you install
 

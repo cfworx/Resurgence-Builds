@@ -5,7 +5,7 @@
 // (src/content/guides/which-specialization-to-pick.md) or the patch notes: no new opinion goes in here.
 import type { Tier } from '../utils/votes';
 
-export const CLASS_TIERS_CHECKED = '2026-12-11';
+export const CLASS_TIERS_CHECKED = '2027-01-01';
 export const CLASS_TIERS_PUBLISHED = '2026-11-15T12:00:00.000Z';
 
 export type ClassEntry = { id: string; name: string; role: string; ours?: boolean; read: string };
