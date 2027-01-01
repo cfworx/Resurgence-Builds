@@ -15,7 +15,7 @@ const UPDATED = '2026-12-31T12:00:00.000Z';
 const builds = (await getCollection('builds')).sort((a, b) => b.data.lastUpdated.getTime() - a.data.lastUpdated.getTime());
 
 const title = 'Best OS Protocol Per Class: Build Guide';
-const description = `The best OS Protocol for every class in Division Resurgence, with a backup, the talent numbers and what all ${builds.length} builds on this site wear.`;
+const description = `The best OS Protocol for every class in Division Resurgence, with backup picks, talent numbers and what all ${builds.length} builds here wear.`;
 
 const breadcrumbs = [
   { name: 'Guides', url: '/guides/' },
@@ -42,17 +42,17 @@ const classes = [
       {
         badge: 'Primary',
         name: 'Cover Shooter',
-        text: `For Commando damage: +15% Weapon Damage, and Critical Hits from behind cover have an 80% chance to grant +16% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks. TikTokAndy ${out('https://www.youtube.com/watch?v=D3yrRSUwhq0', 'soloed Precious Cargo on Legendary')} with it on October 6 and calls it second to none for PvE with a Double Barrel.`,
+        text: `Commando damage builds want Cover Shooter for its +15% Weapon Damage and crit spikes behind cover, where Critical Hits have an 80% chance to add +16% Weapon Critical Hit Damage for 5 seconds, stacking 3 times. TikTokAndy ${out('https://www.youtube.com/watch?v=D3yrRSUwhq0', 'soloed Precious Cargo on Legendary')} with it on October 6 and calls it second to none for PvE with a Double Barrel.`,
       },
       {
         badge: 'Backup',
         name: 'Close Quarters Menace',
-        text: `The purple you can max: +15% Weapon Damage and Skill Intensity while enemies are within 20 meters, +30% at five of five upgrades. Both of GGReborn's Double Barrel builds run it. In ${out('https://youtu.be/Z48_Vxx81LA?t=35', "GGReborn's December comparison")} the maxed purple read 1.21m DPS on the stat screen, and the gold Overwhelming Power, at two of five upgrades, read ${out('https://youtu.be/Z48_Vxx81LA?t=335', '1.19m')} with slightly different gear.`,
+        text: `If you'd rather max a purple than chase gold duplicates, Close Quarters Menace gives +15% Weapon Damage and Skill Intensity while enemies are within 20 meters, climbing to +30% at five of five upgrades. Both of GGReborn's Double Barrel builds use it. In ${out('https://youtu.be/Z48_Vxx81LA?t=35', "GGReborn's December comparison")}, his maxed purple read 1.21m DPS on the stat screen against ${out('https://youtu.be/Z48_Vxx81LA?t=335', '1.19m')} for a gold Overwhelming Power at two of five upgrades on slightly different gear.`,
       },
       {
         badge: 'Support',
         name: 'Pressing Matter',
-        text: `For a Recon support: +12% Skill Intensity and +10% Skill Cooldown Recovery, worn on AgentHuntzman's leaderboard build. The gold for the same job is <a href="${protocol('Strategic Assistance').href}">Strategic Assistance</a>: assists grant +4.80% Signature Ability Charge Efficiency for 10 seconds and take 2.40% off Skill Cooldown, up to 5 stacks.`,
+        text: `AgentHuntzman's leaderboard Recon support build runs Pressing Matter for +12% Skill Intensity and +10% Skill Cooldown Recovery. If you want a gold for the same support slot, <a href="${protocol('Strategic Assistance').href}">Strategic Assistance</a> rewards assists with +4.80% Signature Ability Charge Efficiency for 10 seconds and takes 2.40% off Skill Cooldown, up to 5 stacks.`,
       },
     ],
   },
@@ -62,17 +62,17 @@ const classes = [
       {
         badge: 'Primary',
         name: 'Brains Over Brawn',
-        text: `For Tactical Pharma: +10.80% Skill Critical Chance, and hits deal additional damage equal to 24% of your Engineering. It's a blue that hangs with the rarer ones. In ${out('https://www.youtube.com/watch?v=Kz9YlTUl_1s', "GGReborn's October 23 Lone Wolf test")} it finished five seconds behind Chain Reaction and two behind Collateral Damage and Tactical Persistence, so if you own one of those, keep it. GGReborn's ${out('https://youtu.be/ke1hPFTdUec?t=235', 'rule of thumb')}: with about 50 to 55% Skill Critical Chance on your sheet, wear a protocol that raises it.`,
+        text: `Don't let the blue border fool you on Tactical Pharma: Brains Over Brawn brings +10.80% Skill Critical Chance and adds extra damage on hits equal to 24% of your Engineering. In ${out('https://www.youtube.com/watch?v=Kz9YlTUl_1s', "GGReborn's October 23 Lone Wolf test")}, it finished five seconds behind Chain Reaction and two behind Collateral Damage and Tactical Persistence, so keep any of those if you already own one. Following GGReborn's ${out('https://youtu.be/ke1hPFTdUec?t=235', 'rule of thumb')}, if your sheet sits around 50 to 55% Skill Critical Chance, wear a protocol that raises it.`,
       },
       {
         badge: 'Backup',
         name: 'Tactical Layering',
-        text: `The gold on PYM GameCat's Tactical Pharma build: +15% Skill Intensity, and each skill you deploy grants +15% Engineering, up to 3 stacks.`,
+        text: `PYM GameCat's Tactical Pharma build goes gold with Tactical Layering, which pairs +15% Skill Intensity with +15% Engineering every time you deploy a skill, up to 3 stacks.`,
       },
       {
         badge: 'Healer',
         name: 'Medical Excellence',
-        text: `For Combat Medicine: +20% Healing Intensity. Heal an ally above half Health and the team gets extra healing equal to 5% of Max Health. Heal one below half and that ally gets 12.50%. The talent has a 5-second cooldown. Nadie's Muscular Nurse, a tank medic, wears Pummeling Shield instead.`,
+        text: `Pure Combat Medicine healers get +20% Healing Intensity here, plus a bonus heal on a 5-second cooldown: heal someone above half Health and the whole team gets 5% of Max Health back, or patch up an ally below half and they get 12.50%. If you're building a tank medic like Nadie's Muscular Nurse, wear Pummeling Shield instead.`,
       },
     ],
   },
@@ -82,17 +82,17 @@ const classes = [
       {
         badge: 'Primary',
         name: 'Blitz Tactics',
-        text: `For a Juggernaut tank: +12% Incoming Healing for each enemy within 20 meters who is targeting you, and taking Weapon Damage restores 8% of your Max Health on a 5-second cooldown. Banjru and TikTokAndy both run it in Season 2. TikTokAndy's ${out('https://youtu.be/4GoB017732U?t=2002', 'level 50 copy')}, at three of five upgrades, reads +19.20% and 12.80%.`,
+        text: `Both Banjru and TikTokAndy run Blitz Tactics on their Season 2 Juggernaut tanks. It pays +12% Incoming Healing for every enemy within 20 meters targeting you, and taking Weapon Damage gives back 8% of your Max Health on a 5-second cooldown. At three of five upgrades, TikTokAndy's ${out('https://youtu.be/4GoB017732U?t=2002', 'level 50 copy')} scales those to +19.20% and 12.80%.`,
       },
       {
         badge: 'Backup',
         name: 'Pummeling Shield',
-        text: `For stuns: while you have Extra Health, every 10 hits stun, and getting hit at Max Health grants Extra Health equal to 2400% of your Firepower. Since the <a href="/news/server-hotfix-june-26-2026/">June 26, 2026 hotfix</a> the stun lasts 1.5 seconds on a 10-second cooldown. Nadie's Involuntary Nap Time Juggernaut wears it.`,
+        text: `Nadie's Involuntary Nap Time Juggernaut wears Pummeling Shield to stun targets: taking a hit at Max Health grants Extra Health equal to 2400% of your Firepower, and while that Extra Health holds, every 10 hits stun. Since the <a href="/news/server-hotfix-june-26-2026/">June 26, 2026 hotfix</a>, that stun lasts 1.5 seconds on a 10-second cooldown.`,
       },
       {
         badge: 'Breacher',
         name: 'Death From Afar',
-        text: `For a shield build that shoots: it turns 12% of your Headshot Damage into Firepower, capped at +54%, on top of +12% Weapon Damage. Saiynergy's 334k DPS Breacher from April wears it at level 50.`,
+        text: `If your shield build shoots back, Death From Afar adds +12% Weapon Damage and converts 12% of your Headshot Damage into Firepower, up to a +54% cap. Saiynergy's 334k DPS Breacher from April wears a level 50 copy.`,
       },
     ],
   },
@@ -102,17 +102,17 @@ const classes = [
       {
         badge: 'Primary',
         name: 'Collateral Damage',
-        text: `For HE Munitions: Skill Damage also deals damage equal to 3000% of your Engineering to enemies within 5 meters of the target, on a 10-second cooldown. ${out('https://youtu.be/dv2QX6U-pWM?t=58', "GGReborn's December 10 build")} has a level 50 copy at three of five upgrades, which reads 4800%. A crowd doesn't thin it out: one proc with no upgrades hit ${out('https://youtu.be/Q92ubR8ab_w?t=617', 'five enemies for 82,080 each')}.`,
+        text: `HE Munitions builds love Collateral Damage because every 10 seconds your Skill Damage splashes 3000% of your Engineering to enemies within 5 meters of the target. ${out('https://youtu.be/dv2QX6U-pWM?t=58', "GGReborn's December 10 build")} runs a level 50 copy at three of five upgrades, which hits 4800%. Crowds don't split the blast either: one proc with no upgrades hit ${out('https://youtu.be/Q92ubR8ab_w?t=617', 'five enemies for 82,080 each')}.`,
       },
       {
         badge: 'Backup',
         name: 'Rampart',
-        text: `+18% Skill Critical Chance, and standing still stacks +5% Damage up to 6 times. Move and it resets. GGReborn wears it in the ${out('https://youtu.be/pwpeBjd0NOk?t=395', 'December farming guide')} and calls it one of the strongest for the class. On one of GGReborn's builds the stat screen read 86.93% Skill Critical Chance ${out('https://youtu.be/HXw72y6Fqp8?t=345', 'with Rampart')} and 50.93% ${out('https://youtu.be/HXw72y6Fqp8?t=365', 'with Collateral Damage')}.`,
+        text: `If you can plant your feet, Rampart gives +18% Skill Critical Chance and stacks +5% Damage up to 6 times while you stand still, resetting the moment you move. GGReborn wears it in his ${out('https://youtu.be/pwpeBjd0NOk?t=395', 'December farming guide')} and calls it one of the strongest for the class. On one of his setups, the stat screen jumped from 50.93% Skill Critical Chance ${out('https://youtu.be/HXw72y6Fqp8?t=365', 'with Collateral Damage')} to 86.93% ${out('https://youtu.be/HXw72y6Fqp8?t=345', 'with Rampart')}.`,
       },
       {
         badge: 'Field Grenadier',
         name: 'Concerted Strike',
-        text: `For a Firepower Demolitionist: +15% Weapon Damage, and Skill Hits within 20 meters grant +8% Damage for 10 seconds, up to 3 stacks. Our Super Spreader build feeds it with an Artillery Turret, whose shots count as Skill Hits.`,
+        text: `Firepower Demolitionists get +15% Weapon Damage here, plus +8% Damage for 10 seconds whenever Skill Hits land within 20 meters, stacking 3 times. Our Super Spreader build keeps it stacked with an Artillery Turret, since turret shots count as Skill Hits.`,
       },
     ],
   },
@@ -122,17 +122,17 @@ const classes = [
       {
         badge: 'Primary',
         name: 'Recursive Treatment',
-        text: `For an Aegis healer: +18% Engineering, and healing or granting Extra Health grants +20% Skill Intensity. It's on ${out('https://www.youtube.com/watch?v=VHKfmW4BtEk&t=1288s', "TikTokAndy's October 10 Aegis Team Healer")}, where two of five upgrades bring that to +28%.`,
+        text: `Aegis healers get +18% Engineering and a +20% Skill Intensity bump whenever they heal or grant Extra Health. ${out('https://www.youtube.com/watch?v=VHKfmW4BtEk&t=1288s', "TikTokAndy's October 10 Aegis Team Healer")} wears it at two of five upgrades, pushing that bonus to +28%.`,
       },
       {
         badge: 'Backup',
         name: 'Brains Over Brawn',
-        text: `For skill crits: +10.80% Skill Critical Chance at level 1, +21.60% at level 50. LtFoe's Double Agent and Tampishach's Tech Aegis both wear a maxed one. Both builds are from before Season 2.`,
+        text: `Tech Operators chasing skill crits can lean on the same blue protocol: +10.80% Skill Critical Chance at level 1 and +21.60% at level 50. LtFoe's Double Agent and Tampishach's Tech Aegis both wear maxed copies, though both builds are from before Season 2.`,
       },
       {
         badge: 'Drones',
         name: 'Rampart',
-        text: `For Offensive Operations: six stacks add +30% Damage while you stand still, +60% on a maxed copy. Our Jackpot Striker Drone build runs it, with Surgical Engineering as the stand-in.`,
+        text: `Offensive Operations drone setups do well in cover: six stacks add +30% Damage while you stay put, or +60% on a maxed copy. Our Jackpot Striker Drone build runs it, with Surgical Engineering as the stand-in.`,
       },
     ],
   },
@@ -155,15 +155,15 @@ const leaders = [...worn].filter(([, n]) => n === most).map(([name]) => name);
 const faqs = [
   {
     question: 'Which OS Protocol do most Division Resurgence builds use?',
-    answer: `${leaders.length === 1 ? `${leaders[0]}, on ${most}` : `${leaders.join(' and ')}, each on ${most}`} of the ${builds.length} builds on this site. The rest spread out: those builds wear ${worn.size} different protocols, so match yours to your class and your skills.`,
+    answer: `${leaders.length === 1 ? `${leaders[0]}, worn on ${most}` : `${leaders.join(' and ')}, each on ${most}`} of the ${builds.length} builds here. Nothing dominates the list: those builds spread across ${worn.size} different protocols, so pick for your class and skills.`,
   },
   {
     question: 'Is a gold OS Protocol better than a purple one?',
-    answer: "Not until you can upgrade it. At level 1 a gold's main stat is higher: +22.50% Engineering against +18% on a purple. But talent upgrades eat duplicates, and in Ubisoft's published OS Protocol Cache odds any one gold is 0.13% per pull and any one purple 0.40%. In GGReborn's December comparison, a maxed purple Close Quarters Menace read 1.21m DPS on the stat screen and a gold Overwhelming Power at two of five upgrades read 1.19m.",
+    answer: "Not until you can feed it duplicates. A level 1 gold starts with a bigger main stat (+22.50% Engineering versus +18% on a purple), but talent upgrades need extra copies, and Ubisoft's published OS Protocol Cache odds put any specific gold at 0.13% per pull against 0.40% for a purple. In GGReborn's December comparison, a maxed purple Close Quarters Menace read 1.21m DPS on the stat screen while a gold Overwhelming Power at two of five upgrades sat at 1.19m.",
   },
   {
     question: 'Can any class equip any OS Protocol?',
-    answer: "Going by the builds here, yes: Brains Over Brawn sits on a Field Medic and two Tech Operators, and Pummeling Shield on a Bulwark and a Field Medic. Died Again Gaming adds that your agent's level doesn't matter either: you can equip any rarity.",
+    answer: "Yes, going by the builds here: Brains Over Brawn runs on a Field Medic and two Tech Operators, and Pummeling Shield shows up on both a Bulwark and a Field Medic. Died Again Gaming notes that agent level doesn't lock you out either, so you can slot any rarity.",
   },
 ];
 
@@ -224,7 +224,7 @@ const sections = [
     {/* In-article ads go between the direct children of .build-article, sidebar ads under the Contents list (DESIGN.md, "Ads") */}
     <div class="build-article">
     <p class="os-intro">
-      Wear Cover Shooter on a damage Vanguard, Brains Over Brawn on a Tactical Pharma Field Medic, Blitz Tactics on a Bulwark tank, Collateral Damage on an HE Munitions Demolitionist, and Recursive Treatment on an Aegis healer. Numbers are for a level 1 card with no upgrades unless a creator's copy is named, and players rank all {osProtocols.length} on the <a href="/tier-list/os-protocols/">OS Protocol tier list</a>.
+      The best OS Protocol for each class comes down to your build: Cover Shooter on a damage Vanguard, Brains Over Brawn on Tactical Pharma Field Medic, Blitz Tactics on a Bulwark tank, Collateral Damage on HE Munitions Demolitionist, and Recursive Treatment on an Aegis healer. Every number below is from a level 1 card with no upgrades unless a creator's copy is named. Players rank all {osProtocols.length} on the <a href="/tier-list/os-protocols/">OS Protocol tier list</a>.
     </p>
 
     {classes.map((cls) => (
