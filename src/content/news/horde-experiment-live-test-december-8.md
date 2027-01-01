@@ -23,7 +23,7 @@ faqs:
   - question: "Are there bosses in the Horde Experiment?"
     answer: "Yes. Ubisoft says bosses show up at regular intervals, and on December 8 Afflicted Gamer's solo run met Lena Kowalski, the napalm-throwing Cleaner boss from the Water is Life mission, in wave 3. She was level 42, with a skull and her name over her health bar, where regular enemies show only their level."
   - question: "Can you change specialization or gear during a Horde Experiment run?"
-    answer: "Gear yes, specialization no. Afflicted Gamer swapped their LMG for an assault rifle from inventory in the break after wave 3, but when they tried to switch to Tech Operator the game said: You can't change Specialization while in an Instance."
+    answer: "Gear yes, specialization no. Afflicted Gamer swapped an LMG for an assault rifle from their inventory in the break after wave 3, but when they tried to switch to Tech Operator the game said: You can't change Specialization while in an Instance."
   - question: "How does the Horde Experiment leaderboard work?"
     answer: "During the test, the Horde Experiment tab in the Events Center had a Solo Leaderboard and a Team Leaderboard, each listing a player's Time Spent and the Wave reached. On the first day the top four solo entries had all cleared wave 20, in 4min 1s to 5min 23s, and the record fell from 4min 48s to 4min 1s within hours."
   - question: "Can I play Horde Experiment if I wasn't selected?"
@@ -101,8 +101,8 @@ Two more first-day videos fill in the rest. Both show the countdown on the Event
 ![Horde Experiment wave 3 in The Division Resurgence: a fireball bursts around the level 42 boss Lena Kowalski, marked with a skull, her name and a health bar, beside a dark military truck at a street crossing, with two more level 42 enemies marked to the left and the agent behind a green crate](/images/news/division-resurgence-horde-experiment-lena-kowalski-wave-3.webp "Lena Kowalski, level 42, in wave 3. Frame from Afflicted Gamer's video.")
 
 - **You can lose.** Afflicted Gamer went in solo. Their waves took from 30 seconds (wave 1) to just over two minutes (waves 3 and 5), with a break of 10 to 20 seconds between them, and about a minute into **wave 6** they went down: "Objective Failed", then a screen offering "Go to Agent Progression Hub" (to learn how to raise your Power Score), **Leave** or **Retry**.
-- **Swap guns, not specializations.** In the break after wave 3 Afflicted Gamer opened inventory and swapped their LMG for an assault rifle. When they tried to switch to Tech Operator during wave 5, the game refused: "You can't change Specialization while in an Instance." So pick your specialization before you hit Challenge.
-- **Squads get a damage table.** AgentHuntzman played it as a duo. A **Total Damage** panel ranks each agent's damage through the run (52 million for AgentHuntzman by wave 20, about 20 million for their partner), the team list keeps an **Invite** slot open, and ISAC's "An agent needs assistance." came up as their partner went down in the last wave. Their run reached **wave 20** about 36 minutes into AgentHuntzman's video.
+- **Swap guns, not specializations.** In the break after wave 3, Afflicted Gamer opened the inventory and swapped an LMG for an assault rifle. When they tried to switch to Tech Operator during wave 5, the game refused: "You can't change Specialization while in an Instance." So pick your specialization before you hit Challenge.
+- **Squads get a damage table.** AgentHuntzman ran it as a duo. A **Total Damage** panel ranks each agent's damage across the run (52 million for AgentHuntzman by wave 20, about 20 million for the partner), the team list keeps an **Invite** slot open, and ISAC's "An agent needs assistance." fired when the partner went down in the last wave. The duo reached **wave 20** about 36 minutes into the video.
 
 ## What's different about a test run
 

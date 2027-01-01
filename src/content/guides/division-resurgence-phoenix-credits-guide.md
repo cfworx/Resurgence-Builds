@@ -87,7 +87,7 @@ What that means in practice: caches can hold gear, so spending can buy more roll
 
 ## How to spend Phoenix Credits without regret
 
-1. **Decide what you're saving for.** Creator GGReborn lists spending Phoenix Credits without thinking as an early mistake, and GGReborn's rule is to ask whether a purchase actually helps your build first. More in our [endgame tips](/guides/division-resurgence-endgame-tips/).
+1. **Decide what you're saving for.** GGReborn flags spending Phoenix Credits without thinking as an early mistake: ask whether a purchase actually helps your build first. More in our [endgame tips](/guides/division-resurgence-endgame-tips/).
 2. **Spend on the character you'll keep.** Currency belongs to the character that earned it and can't be transferred, and purchases stay on their server ([Ubisoft](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2487-can-i-transfer-loot-equipment-skins-or-currency-from-one-character-to-another/?p=all)). Pick your server with your squad before you spend. Our [accounts and servers guide](/guides/division-resurgence-account-server-guide/) explains why.
 3. **Check the free route first.** Before you chase an exotic in caches, check the Dark Zone vendor and the pass. Our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/) says where each one comes from.
 4. **Read the odds before you open.** Ubisoft publishes them, and we keep them searchable in the [drop rates database](/database/drop-rates/).

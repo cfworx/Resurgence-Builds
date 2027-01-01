@@ -93,7 +93,7 @@ The sole Combat Medicine sheet, [Nadie's Muscular Nurse](/builds/muscular-nurse-
 
 ### Bulwark (4 sheets: 7 of 18 combos used)
 
-Every Bulwark Juggernaut tank sheet (3 of 3) runs **Anchored** on Breach Combo so hits restore both Shield Health and Agent Health. [Banjru's Bulwark Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/) and [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) pair Anchored with **Last Moment** (emergency shield heal at 10% Shield Health) and **Reciprocal Charge** (health restore below 50% Health, Weapon Crit Damage above 50%). [TikTokAndy's Unflinching Bulwark Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) swaps to **Provocateur** on Phalanx Shield (20m taunt plus stacking Damage Reduction) and [Camp Fire](/database/skill-mod-combos/#camp-fire) on Shockwave Spike Mk.3 (+14% base Armor within 10m; +28% on TikTokAndy's two-gold copy).
+Every Bulwark Juggernaut tank sheet (3 of 3) runs **Anchored** on Breach Combo so hits restore both Shield Health and Agent Health. [Banjru's Bulwark Juggernaut](/builds/bulwark-juggernaut-tank-dps-build-banjru/) and [Nadie's Involuntary Nap Time](/builds/involuntary-nap-time-bulwark-juggernaut-build/) pair Anchored with **Last Moment** (emergency shield heal at 10% Shield Health) and **Reciprocal Charge** (health restore below 50% Health, Weapon Crit Damage above 50%). [TikTokAndy's Unflinching Bulwark Juggernaut](/builds/unflinching-bulwark-juggernaut-build-tiktokandy/) swaps to **Provocateur** on Phalanx Shield (20m taunt plus stacking Damage Reduction) and [Camp Fire](/database/skill-mod-combos/#camp-fire) on Shockwave Spike Mk.3 (+14% base Armor within 10m; +28% on a two-gold copy).
 
 The fourth Bulwark build, [Saiynergy's Bulwark Breacher](/builds/bulwark-breacher-build-saiynergy/), pairs **Provocateur** with [King of the Pit](/database/skill-mod-combos/king-of-the-pit/) and [Positive Feedback](/database/skill-mod-combos/#positive-feedback).
 
@@ -133,7 +133,7 @@ Every combat skill and signature ability holds three skill mod slots: **Firmware
 
 Stack counts can climb faster: PYM GameCat's Fly Trap with three gold pieces applies 4 stacks of Corrosive on a hit and 12 on a headshot, against 1 and 4 on the base card.
 
-Ubisoft has not published the exact tier formula, so check your own tooltip when swapping pieces. Sub-stats still matter too: GGReborn kept purple Software and Chipset pieces in the Optimized Armor set on the November 16 card because their rolled attributes beat the gold drops.
+Ubisoft hasn't published the exact tier formula, so check your own tooltip when swapping pieces. Sub-stats still matter too: on the November 16 card, GGReborn kept purple Software and Chipset pieces in Optimized Armor because their rolled attributes beat the gold drops.
 
 ## The current patch
 
