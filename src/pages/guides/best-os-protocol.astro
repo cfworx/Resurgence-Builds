@@ -1,160 +1,268 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import SectionTag from '../../components/SectionTag.astro';
 import ArticleRail from '../../components/ArticleRail.astro';
+import Byline from '../../components/Byline.astro';
+import osProtocols from '../../data/os-protocols.json';
+import { osProtocolHref } from '../../utils/indexability.mjs';
+import { postImage, srcsetAttr, HERO_SIZES } from '../../utils/post-images';
 
-const title = "Best OS Protocol Per Class: Build Guide";
-const description = "The best OS Protocol for every class in Division Resurgence for Season 2 Phase 2, with primary and backup picks from creator builds and results.";
+const PUBLISHED = '2026-05-29T12:00:00.000Z';
+const UPDATED = '2026-12-31T12:00:00.000Z';
+
+const builds = (await getCollection('builds')).sort((a, b) => b.data.lastUpdated.getTime() - a.data.lastUpdated.getTime());
+
+const title = 'Best OS Protocol Per Class: Build Guide';
+const description = `The best OS Protocol for every class in Division Resurgence, with a backup, the talent numbers and what all ${builds.length} builds on this site wear.`;
 
 const breadcrumbs = [
   { name: 'Guides', url: '/guides/' },
-  { name: 'Best OS Protocol', url: '/guides/best-os-protocol/' }
+  { name: 'Best OS Protocol', url: '/guides/best-os-protocol/' },
 ];
+
+const featuredImage = '/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-1200.webp';
+const imageAlt = 'Collateral Damage OS Protocol card in Division Resurgence: level 50, Engineering +45.00%, three of five talent upgrades, 4800% Engineering';
+const heroImg = postImage(featuredImage);
+
+// Focus, rarity and address come from the in-game database, so a pick can't disagree with its card.
+const slugify = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const protocol = (name: string) => {
+  const p = (osProtocols as any[]).find((o) => o.name === name);
+  if (!p) throw new Error(`best-os-protocol: no OS Protocol named "${name}" in os-protocols.json`);
+  return { name, href: osProtocolHref(slugify(name)), chip: `${p.specialization} · ${p.rarity}` };
+};
+const out = (href: string, text: string) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
 
 const classes = [
   {
     name: 'Vanguard',
-    tagClass: 'tag--vanguard',
-    primary: {
-      name: 'Cover Shooter',
-      spec: 'Firepower',
-      slug: 'cover-shooter',
-      explanation: 'Cover Shooter is the Season 2 creator pick for Commando damage. TikTokAndy switched his Double Barrel build to it in early October, soloed Precious Cargo on Legendary with it on October 6, and calls it second to none for PvE with that gun. It adds +15% Weapon Damage, and Critical Hits from behind cover have an 80% chance of granting +16% Weapon Critical Hit Damage, stacking 3 times. His October 27 Lightweight M4 build tries Explosive Round instead and took it to six stars on Lone Wolf floor 20. GGReborn\'s two Double Barrel builds run Close Quarters Menace, a purple that gives +15% Weapon Damage and Skill Intensity with enemies within 20 meters (+30% at 5 of 5 upgrades), and in December 2026 he also posted an Overwhelming Power version of the same Double Barrel kit (level 50, 2 of 5 upgrades: +60.00% Weapon Critical Hit Damage, +8.40% Weapon Damage per stack up to 6 stacks and +50% Damage Reduction after 2 seconds of shooting, reaching 1.19m sheet DPS).'
-    },
-    backup: {
-      name: 'Strategic Assistance',
-      spec: 'Engineering',
-      slug: 'strategic-assistance',
-      explanation: 'For a support Vanguard, Strategic Assistance is our earlier pick: assists grant Signature Ability Charge Efficiency and reduce Skill Cooldown, which feeds Tactical Link and Scanning Pulse uptime. AgentHuntzman\'s Recon support build does the same cooldown job with Pressing Matter.'
-    }
+    picks: [
+      {
+        badge: 'Primary',
+        name: 'Cover Shooter',
+        text: `For Commando damage: +15% Weapon Damage, and Critical Hits from behind cover have an 80% chance to grant +16% Weapon Critical Hit Damage for 5 seconds, up to 3 stacks. TikTokAndy ${out('https://www.youtube.com/watch?v=D3yrRSUwhq0', 'soloed Precious Cargo on Legendary')} with it on October 6 and calls it second to none for PvE with a Double Barrel.`,
+      },
+      {
+        badge: 'Backup',
+        name: 'Close Quarters Menace',
+        text: `The purple you can max: +15% Weapon Damage and Skill Intensity while enemies are within 20 meters, +30% at five of five upgrades. Both of GGReborn's Double Barrel builds run it. In ${out('https://youtu.be/Z48_Vxx81LA?t=35', "GGReborn's December comparison")} the maxed purple read 1.21m DPS on the stat screen, and the gold Overwhelming Power, at two of five upgrades, read ${out('https://youtu.be/Z48_Vxx81LA?t=335', '1.19m')} with slightly different gear.`,
+      },
+      {
+        badge: 'Support',
+        name: 'Pressing Matter',
+        text: `For a Recon support: +12% Skill Intensity and +10% Skill Cooldown Recovery, worn on AgentHuntzman's leaderboard build. The gold for the same job is <a href="${protocol('Strategic Assistance').href}">Strategic Assistance</a>: assists grant +4.80% Signature Ability Charge Efficiency for 10 seconds and take 2.40% off Skill Cooldown, up to 5 stacks.`,
+      },
+    ],
   },
   {
     name: 'Field Medic',
-    tagClass: 'tag--medic',
-    primary: {
-      name: 'Brains Over Brawn',
-      spec: 'Engineering',
-      slug: 'brains-over-brawn',
-      explanation: 'Brains Over Brawn is the pick on GGReborn\'s Season 2 Tactical Pharma build: Skill Critical Chance as the main stat, and hits deal extra damage equal to 24% of your Engineering. It\'s only a Specialized (blue) protocol, which is good news for your Phoenix Credits. In his October 23 Lone Wolf test, Chain Reaction, Collateral Damage and Tactical Persistence all finished within five seconds of it (Brains Over Brawn actually had the least time left of the four), so if you already own one of those, keep it. GGReborn\'s rule in <a href="https://youtu.be/ke1hPFTdUec?t=235" target="_blank" rel="noopener noreferrer">a video on Tactical Pharma mistakes</a>: with about 50 to 55% Skill Critical Chance on your sheet, wear a protocol that raises it, such as Brains Over Brawn or Chain Reaction. PYM GameCat\'s Season 2 Tactical Pharma build runs Tactical Layering: +15% Engineering for each skill you deploy, up to 3 stacks.'
-    },
-    backup: {
-      name: 'Medical Excellence',
-      spec: 'Toughness',
-      slug: 'medical-excellence',
-      explanation: 'For a Combat Medicine healer, Medical Excellence: healing an ally above half Health gives the team extra healing equal to 5% Max Health, and healing one below half gives the target 12.5% Max Health. Nadie\'s tank-medic build runs Pummeling Shield instead, because a medic who can\'t die heals for longer.'
-    }
+    picks: [
+      {
+        badge: 'Primary',
+        name: 'Brains Over Brawn',
+        text: `For Tactical Pharma: +10.80% Skill Critical Chance, and hits deal additional damage equal to 24% of your Engineering. It's a blue that hangs with the rarer ones. In ${out('https://www.youtube.com/watch?v=Kz9YlTUl_1s', "GGReborn's October 23 Lone Wolf test")} it finished five seconds behind Chain Reaction and two behind Collateral Damage and Tactical Persistence, so if you own one of those, keep it. GGReborn's ${out('https://youtu.be/ke1hPFTdUec?t=235', 'rule of thumb')}: with about 50 to 55% Skill Critical Chance on your sheet, wear a protocol that raises it.`,
+      },
+      {
+        badge: 'Backup',
+        name: 'Tactical Layering',
+        text: `The gold on PYM GameCat's Tactical Pharma build: +15% Skill Intensity, and each skill you deploy grants +15% Engineering, up to 3 stacks.`,
+      },
+      {
+        badge: 'Healer',
+        name: 'Medical Excellence',
+        text: `For Combat Medicine: +20% Healing Intensity. Heal an ally above half Health and the team gets extra healing equal to 5% of Max Health. Heal one below half and that ally gets 12.50%. The talent has a 5-second cooldown. Nadie's Muscular Nurse, a tank medic, wears Pummeling Shield instead.`,
+      },
+    ],
   },
   {
     name: 'Bulwark',
-    tagClass: 'tag--bulwark',
-    primary: {
-      name: 'Blitz Tactics',
-      spec: 'Toughness',
-      slug: 'blitz-tactics',
-      explanation: 'Blitz Tactics is on both Season 2 Bulwark builds here, Banjru\'s Juggernaut and TikTokAndy\'s Unflinching Juggernaut. It grants +12% Incoming Healing for each enemy within 20 meters who is targeting you, and taking Weapon Damage restores 8% of your Max Health on a 5-second cooldown. It\'s a purple, so the duplicates for its talent upgrades are easier to find than a gold\'s: TikTokAndy\'s copy, at three of five upgrades, gives +19.2% and 12.8%.'
-    },
-    backup: {
-      name: 'Pummeling Shield',
-      spec: 'Toughness',
-      slug: 'pummeling-shield',
-      explanation: 'For stuns, Pummeling Shield, which Nadie runs on his Involuntary Nap Time Juggernaut from June. While you have Extra Health, every 10 hits apply a stun, and at Max Health getting hit grants Extra Health equal to 2400% of your Firepower. Since the June 26, 2026 hotfix the stun lasts 1.5 seconds (down from 2) on a 10-second cooldown, so it interrupts instead of stun-locking. Heavy Armor also pays for Extra Health: +14.4% Damage while you have it. For DPS Breacher builds, Death From Afar converts Headshot Damage into Firepower (see Saiynergy\'s 334k DPS Breacher build).'
-    }
+    picks: [
+      {
+        badge: 'Primary',
+        name: 'Blitz Tactics',
+        text: `For a Juggernaut tank: +12% Incoming Healing for each enemy within 20 meters who is targeting you, and taking Weapon Damage restores 8% of your Max Health on a 5-second cooldown. Banjru and TikTokAndy both run it in Season 2. TikTokAndy's ${out('https://youtu.be/4GoB017732U?t=2002', 'level 50 copy')}, at three of five upgrades, reads +19.20% and 12.80%.`,
+      },
+      {
+        badge: 'Backup',
+        name: 'Pummeling Shield',
+        text: `For stuns: while you have Extra Health, every 10 hits stun, and getting hit at Max Health grants Extra Health equal to 2400% of your Firepower. Since the <a href="/news/server-hotfix-june-26-2026/">June 26, 2026 hotfix</a> the stun lasts 1.5 seconds on a 10-second cooldown. Nadie's Involuntary Nap Time Juggernaut wears it.`,
+      },
+      {
+        badge: 'Breacher',
+        name: 'Death From Afar',
+        text: `For a shield build that shoots: it turns 12% of your Headshot Damage into Firepower, capped at +54%, on top of +12% Weapon Damage. Saiynergy's 334k DPS Breacher from April wears it at level 50.`,
+      },
+    ],
   },
   {
     name: 'Demolitionist',
-    tagClass: 'tag--demo',
-    primary: {
-      name: 'Collateral Damage',
-      spec: 'Engineering',
-      slug: 'collateral-damage',
-      explanation: 'Collateral Damage is on GGReborn\'s HE Munitions build, the one he opened card by card on December 10, after the Winter Blossom buffs. Dealing Skill Damage also deals damage equal to 3000% Engineering to enemies within 5 meters of the target, on a 10-second cooldown. His copy, at three of five upgrades, reaches 4800%. More enemies don\'t thin it out: on GGReborn\'s Tactical Pharma one proc of a base copy hit <a href="https://youtu.be/Q92ubR8ab_w?t=615" target="_blank" rel="noopener noreferrer">five enemies for 82,080 each</a>. It also tied for second in his October 23 test of four protocols on a Tactical Pharma build.'
-    },
-    backup: {
-      name: 'Rampart',
-      spec: 'Engineering',
-      slug: 'rampart',
-      explanation: 'GGReborn wears Rampart in his <a href="https://youtu.be/pwpeBjd0NOk?t=395" target="_blank" rel="noopener noreferrer">December farming guide</a> and calls it one of the strongest for the class: +5% Damage while you stand still, up to 6 stacks, and moving resets it. When he swapped the two on one build, his stat screen read 86.93% Skill Critical Chance with Rampart and 50.93% with Collateral Damage. For cooldowns, Pressing Matter: +10% Skill Cooldown Recovery. Our Super Spreader build, a Field Grenadier with a Scorpio, runs Concerted Strike: +8% Damage from Skill Hits within 20 meters, up to 3 stacks.'
-    }
+    picks: [
+      {
+        badge: 'Primary',
+        name: 'Collateral Damage',
+        text: `For HE Munitions: Skill Damage also deals damage equal to 3000% of your Engineering to enemies within 5 meters of the target, on a 10-second cooldown. ${out('https://youtu.be/dv2QX6U-pWM?t=58', "GGReborn's December 10 build")} has a level 50 copy at three of five upgrades, which reads 4800%. A crowd doesn't thin it out: one proc with no upgrades hit ${out('https://youtu.be/Q92ubR8ab_w?t=617', 'five enemies for 82,080 each')}.`,
+      },
+      {
+        badge: 'Backup',
+        name: 'Rampart',
+        text: `+18% Skill Critical Chance, and standing still stacks +5% Damage up to 6 times. Move and it resets. GGReborn wears it in the ${out('https://youtu.be/pwpeBjd0NOk?t=395', 'December farming guide')} and calls it one of the strongest for the class. On one of GGReborn's builds the stat screen read 86.93% Skill Critical Chance ${out('https://youtu.be/HXw72y6Fqp8?t=345', 'with Rampart')} and 50.93% ${out('https://youtu.be/HXw72y6Fqp8?t=365', 'with Collateral Damage')}.`,
+      },
+      {
+        badge: 'Field Grenadier',
+        name: 'Concerted Strike',
+        text: `For a Firepower Demolitionist: +15% Weapon Damage, and Skill Hits within 20 meters grant +8% Damage for 10 seconds, up to 3 stacks. Our Super Spreader build feeds it with an Artillery Turret, whose shots count as Skill Hits.`,
+      },
+    ],
   },
   {
     name: 'Tech Operator',
-    tagClass: 'tag--tech',
-    primary: {
-      name: 'Recursive Treatment',
-      spec: 'Engineering',
-      slug: 'recursive-treatment',
-      explanation: 'For an Aegis healer, Recursive Treatment is TikTokAndy\'s pick on his October 10 Aegis Team Healer build, which he called his favorite PvE build. Healing or granting Extra Health grants +20% Skill Intensity, on top of an Engineering main stat, and an Aegis kit is built around healing.'
-    },
-    backup: {
-      name: 'Brains Over Brawn',
-      spec: 'Engineering',
-      slug: 'brains-over-brawn',
-      explanation: 'For skill-crit damage, Brains Over Brawn is the pick on LtFoe\'s and Tampishach\'s damage-focused Aegis builds (both from before Season 2). Demø2x\'s Season 2 Triple Threat, an Aegis build that tanks, heals and deals damage, runs Collateral Damage. Offensive Operations drone builds have their own options: our Jackpot Striker Drone build runs Rampart, and Tactical Layering (+15% Engineering per skill deployment, up to 3 stacks) suits Striker Drone rotations.'
-    }
-  }
-];
+    picks: [
+      {
+        badge: 'Primary',
+        name: 'Recursive Treatment',
+        text: `For an Aegis healer: +18% Engineering, and healing or granting Extra Health grants +20% Skill Intensity. It's on ${out('https://www.youtube.com/watch?v=VHKfmW4BtEk&t=1288s', "TikTokAndy's October 10 Aegis Team Healer")}, where two of five upgrades bring that to +28%.`,
+      },
+      {
+        badge: 'Backup',
+        name: 'Brains Over Brawn',
+        text: `For skill crits: +10.80% Skill Critical Chance at level 1, +21.60% at level 50. LtFoe's Double Agent and Tampishach's Tech Aegis both wear a maxed one. Both builds are from before Season 2.`,
+      },
+      {
+        badge: 'Drones',
+        name: 'Rampart',
+        text: `For Offensive Operations: six stacks add +30% Damage while you stand still, +60% on a maxed copy. Our Jackpot Striker Drone build runs it, with Surgical Engineering as the stand-in.`,
+      },
+    ],
+  },
+].map((c) => ({
+  ...c,
+  id: c.name.toLowerCase().replace(/ /g, '-'),
+  picks: c.picks.map((p) => ({ ...p, ...protocol(p.name) })),
+  builds: builds.filter((b) => b.data.specialization === c.name && b.data.loadout?.os?.name),
+}));
+
+// How often each protocol is worn, counted from the builds themselves
+const worn = new Map<string, number>();
+for (const b of builds) {
+  const name = b.data.loadout?.os?.name;
+  if (name) worn.set(name, (worn.get(name) ?? 0) + 1);
+}
+const most = Math.max(...worn.values());
+const leaders = [...worn].filter(([, n]) => n === most).map(([name]) => name);
 
 const faqs = [
-  { question: "What is the best OS Protocol in Division Resurgence?", answer: "Going by Season 2 Phase 2 creator results, Brains Over Brawn and Cover Shooter. Brains Over Brawn is on GGReborn's Season 2 Tactical Pharma build, and Cover Shooter is what TikTokAndy ran when he soloed Precious Cargo on Legendary with his Double Barrel Commando. The best one for you still depends on your class, so each class has its own pick here, and players rank all 66 on our OS Protocol tier list." },
-  { question: "How do OS Protocols work in Division Resurgence?", answer: "OS Protocols are unique gear-talent items that slot into your Operating System loadout. Each provides a main stat, three sub-stats, and a unique Talent that triggers under specific combat conditions. Died Again Gaming points out that any agent level can equip any rarity; higher rarities just roll bigger stats and better talents." },
-  { question: "How do you upgrade OS Protocols?", answer: "Two separate ways. Leveling raises the stats: you feed a protocol Algorithm Data from bounties and open-world activities, or spare protocols, and creator readings show level 50 doubling the percentage main stat, with on-screen readings in between that fit +10% of the base every five levels. Talent Upgrade raises the talent: you donate duplicates of the same protocol, and Ubisoft's published ladders climb in five steps of 20% of the base value, ending at double. Purple duplicates are far easier to find than gold ones, so a purple you can actually max is often the better bet." },
-  { question: "What is the best OS Protocol for Vanguard?", answer: "For a Commando damage build, Cover Shooter (Firepower, High-End), TikTokAndy's Double Barrel pick since early October; his October 27 Lightweight M4 build runs Explosive Round instead, and GGReborn's two Double Barrel builds run Close Quarters Menace. For team support, Strategic Assistance from our earlier ranking: its assists feed Signature Ability Charge Efficiency and Skill Cooldown reduction." },
-  { question: "What is the best OS Protocol for Field Medic?", answer: "For Tactical Pharma, Brains Over Brawn (Engineering, Specialized), which GGReborn runs on his Season 2 build; Chain Reaction, Collateral Damage and Tactical Persistence finished within five seconds of it in his October 23 Lone Wolf test, all slightly ahead. PYM GameCat's Tactical Pharma build runs Tactical Layering. For a Combat Medicine healer, Medical Excellence, while Nadie's tank medic runs Pummeling Shield." },
-  { question: "What is the best OS Protocol for Bulwark?", answer: "For a Juggernaut tank, Blitz Tactics (Toughness, Superior), on both Season 2 Bulwark builds here: more Incoming Healing for each enemy close to you who is targeting you, and Max Health back when you take Weapon Damage. For stuns, Pummeling Shield (Toughness, High-End): every 10 hits while you have Extra Health, for 1.5 seconds on a 10-second cooldown since the June 26, 2026 hotfix." },
-  { question: "What is the best OS Protocol for Demolitionist?", answer: "For HE Munitions, Collateral Damage (Engineering, High-End), on GGReborn's December build: Skill Damage also hits enemies within 5 meters for 3000% of your Engineering, and for 4800% on his copy with three of its five upgrades. In his December farming guide he wears Rampart instead: +5% Damage while you stand still, up to 6 stacks. Field Grenadier is the Demolitionist's Firepower focus, and our Super Spreader build runs Concerted Strike there." },
-  { question: "What is the best OS Protocol for Tech Operator?", answer: "For an Aegis healer, Recursive Treatment, TikTokAndy's pick on his October Aegis Team Healer build. For skill-crit damage, Brains Over Brawn, the pick on two damage-focused Aegis builds from before Season 2. Demø2x's Season 2 Triple Threat hybrid runs Collateral Damage. Offensive Operations drone builds run Rampart (our Jackpot Striker Drone) or Tactical Layering." },
+  {
+    question: 'Which OS Protocol do most Division Resurgence builds use?',
+    answer: `${leaders.length === 1 ? `${leaders[0]}, on ${most}` : `${leaders.join(' and ')}, each on ${most}`} of the ${builds.length} builds on this site. The rest spread out: those builds wear ${worn.size} different protocols, so match yours to your class and your skills.`,
+  },
+  {
+    question: 'Is a gold OS Protocol better than a purple one?',
+    answer: "Not until you can upgrade it. At level 1 a gold's main stat is higher: +22.50% Engineering against +18% on a purple. But talent upgrades eat duplicates, and in Ubisoft's published OS Protocol Cache odds any one gold is 0.13% per pull and any one purple 0.40%. In GGReborn's December comparison, a maxed purple Close Quarters Menace read 1.21m DPS on the stat screen and a gold Overwhelming Power at two of five upgrades read 1.19m.",
+  },
+  {
+    question: 'Can any class equip any OS Protocol?',
+    answer: "Going by the builds here, yes: Brains Over Brawn sits on a Field Medic and two Tech Operators, and Pummeling Shield on a Bulwark and a Field Medic. Died Again Gaming adds that your agent's level doesn't matter either: you can equip any rarity.",
+  },
+];
+
+const sources = [
+  ['https://www.youtube.com/watch?v=D3yrRSUwhq0', "TikTokAndy: Precious Cargo Legendary Difficulty But I'm Solo (YouTube, October 6, 2026)", 'Cover Shooter'],
+  ['https://youtu.be/Z48_Vxx81LA', 'GGReborn: Close Quarters Menace vs Overwhelming Power (YouTube, December 2026)', 'the two stat screens at 0:35 and 5:35'],
+  ['https://www.youtube.com/watch?v=Kz9YlTUl_1s', 'GGReborn: Which OS Protocol Is BEST? Testing 4 Protocols (YouTube, October 23, 2026)', 'the Lone Wolf test'],
+  ['https://youtu.be/ke1hPFTdUec', 'GGReborn: 5 Mistakes Almost Every Tactical Pharma Player Makes (YouTube)', 'the 50 to 55% rule at 3:55'],
+  ['https://www.youtube.com/watch?v=4GoB017732U', 'TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)', 'Blitz Tactics at 33:22'],
+  ['https://www.youtube.com/watch?v=dv2QX6U-pWM', 'GGReborn: Demolitionist Build and Test (YouTube, December 10, 2026)', 'Collateral Damage at 0:58'],
+  ['https://youtu.be/VMirtGcjeSU?t=91', 'GGReborn: Tried Both OS Protocols in the Same Run... Something Interesting Happened! (YouTube)', 'the card in the picture, at 1:31'],
+  ['https://www.youtube.com/watch?v=Q92ubR8ab_w', 'GGReborn: How Does Collateral Damage Work With This Build? (YouTube)', 'five enemies at 10:17'],
+  ['https://youtu.be/pwpeBjd0NOk', 'GGReborn: BEST Demolitionist HE Munitions Build & Farming Guide! (YouTube, December 2026)', 'Rampart at 6:35'],
+  ['https://youtu.be/HXw72y6Fqp8', 'GGReborn: Did I Find THE BEST Demolitionist Build? (YouTube)', 'the two stat screens at 5:45 and 6:05'],
+  ['https://www.youtube.com/watch?v=VHKfmW4BtEk', 'TikTokAndy: Most Overpowered Team Healer Build - Striker - Aegis (YouTube, October 10, 2026)', 'Recursive Treatment at 21:28'],
+  ['https://www.youtube.com/watch?v=FZC6fNHUn2g', 'Died Again Gaming: OS PROTOCOL, How To Get Golds (YouTube, June 5, 2026)', 'any level can equip any rarity'],
+  ['https://x.com/TheDivMobile/status/2070483985642197252', 'Official @TheDivMobile hotfix post (X, June 26, 2026)', 'Pummeling Shield'],
+  ['https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2522-drop-rates/', 'Ubisoft Mobile Help Center: Drop rates', 'the OS Protocol Cache'],
 ];
 
 // The page's own headings, for the Contents list in the side column
-const anchor = (name: string) => name.toLowerCase().replace(/ /g, '-');
-const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })), { slug: 'faq', text: 'Frequently Asked Questions' }]
-  .map((s) => ({ ...s, depth: 2 }));
+const sections = [
+  ...classes.map((c) => ({ slug: c.id, text: c.name })),
+  { slug: 'faq', text: 'Frequently Asked Questions' },
+  { slug: 'sources', text: 'Sources' },
+].map((s) => ({ ...s, depth: 2 }));
 ---
 
-<BaseLayout {title} {description} breadcrumbs={breadcrumbs} faqs={faqs}>
+<BaseLayout
+  {title}
+  {description}
+  breadcrumbs={breadcrumbs}
+  faqs={faqs}
+  ogType="article"
+  ogImage={featuredImage}
+  article={{ publishDate: PUBLISHED, modifiedDate: UPDATED, author: 'RapidF5', tags: ['OS Protocols', 'Division Resurgence'] }}
+>
   <div class="container section">
     <Breadcrumbs items={breadcrumbs} />
     <SectionTag label="Guide" />
     <h1 class="heading-accent">Best OS Protocol Per Class</h1>
-    {/* In-article ads go between the direct children of .build-article, sidebar ads under the Contents list (DESIGN.md, "Ads") */}
+    <p class="os-byline"><Byline updated={UPDATED} /></p>
     <div class="build-main post-main">
-    <div class="post-main__col build-article">
-    <p style="color:var(--ink-muted);margin-bottom:var(--sp-8);">
-      A primary and a backup OS Protocol for every class in Division Resurgence, matched to the Season 2 creator builds. Players rank all 66 on our <a href="/tier-list/os-protocols/" style="color: var(--accent);">OS Protocol tier list</a>.
+    <div class="post-main__col">
+    <div class="guide-hero">
+      <img
+        src={featuredImage}
+        srcset={srcsetAttr(heroImg)}
+        sizes={heroImg ? HERO_SIZES : undefined}
+        alt={imageAlt}
+        width={heroImg?.width || 1200}
+        height={heroImg?.height || 675}
+        loading="eager"
+        decoding="sync"
+        fetchpriority="high"
+      />
+    </div>
+    {/* In-article ads go between the direct children of .build-article, sidebar ads under the Contents list (DESIGN.md, "Ads") */}
+    <div class="build-article">
+    <p class="os-intro">
+      Wear Cover Shooter on a damage Vanguard, Brains Over Brawn on a Tactical Pharma Field Medic, Blitz Tactics on a Bulwark tank, Collateral Damage on an HE Munitions Demolitionist, and Recursive Treatment on an Aegis healer. Numbers are for a level 1 card with no upgrades unless a creator's copy is named, and players rank all {osProtocols.length} on the <a href="/tier-list/os-protocols/">OS Protocol tier list</a>.
     </p>
-
 
     {classes.map((cls) => (
         <div class="class-section">
           <div class="class-section__header">
-            <h2 class="class-section__name" id={anchor(cls.name)}>{cls.name}</h2>
-            <span class={`tag ${cls.tagClass}`}>{cls.name}</span>
+            <h2 class="class-section__name" id={cls.id}>Best OS Protocol for {cls.name}</h2>
           </div>
 
-          <!-- Primary Pick -->
-          <div class="protocol-pick protocol-pick--primary">
-            <div class="protocol-pick__badge">Primary</div>
-            <div class="protocol-pick__content">
-              <h3 class="protocol-pick__name">
-                <a href={`/database/os-protocols/#${cls.primary.slug}`}>{cls.primary.name}</a>
-                <span class="protocol-pick__spec">{cls.primary.spec}</span>
-              </h3>
-              <p class="protocol-pick__explanation" set:html={cls.primary.explanation} />
+          {cls.picks.map((p, i) => (
+            <div class={`protocol-pick ${i === 0 ? 'protocol-pick--primary' : 'protocol-pick--backup'}`}>
+              <div class={`protocol-pick__badge${i === 0 ? '' : ' protocol-pick__badge--backup'}`}>{p.badge}</div>
+              <div class="protocol-pick__content">
+                <h3 class="protocol-pick__name">
+                  <a href={p.href}>{p.name}</a>
+                  <span class="protocol-pick__spec">{p.chip}</span>
+                </h3>
+                <p class="protocol-pick__explanation"><Fragment set:html={p.text} /></p>
+              </div>
             </div>
-          </div>
+          ))}
 
-          <!-- Backup Pick -->
-          <div class="protocol-pick protocol-pick--backup">
-            <div class="protocol-pick__badge protocol-pick__badge--backup">Backup</div>
-            <div class="protocol-pick__content">
-              <h3 class="protocol-pick__name">
-                <a href={`/database/os-protocols/#${cls.backup.slug}`}>{cls.backup.name}</a>
-                <span class="protocol-pick__spec">{cls.backup.spec}</span>
-              </h3>
-              <p class="protocol-pick__explanation" set:html={cls.backup.explanation} />
-            </div>
-          </div>
+          <table class="os-worn">
+            <caption class="sr-only">OS Protocols on the {cls.name} builds</caption>
+            <thead>
+              <tr><th scope="col">{cls.name} build</th><th scope="col">OS Protocol</th></tr>
+            </thead>
+            <tbody>
+              {cls.builds.map((b) => {
+                const name = b.data.loadout.os.name;
+                return (
+                  <tr>
+                    <td><a href={`/builds/${b.id}/`}>{b.data.title}</a></td>
+                    <td>{cls.picks.some((p) => p.name === name) ? name : <a href={protocol(name).href}>{name}</a>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
     ))}
 
@@ -169,6 +277,15 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
           </details>
         ))}
       </div>
+    </div>
+
+    <div class="os-sources">
+      <h2 id="sources">Sources</h2>
+      <ul>
+        {sources.map(([href, text, what]) => (
+          <li><a href={href} target="_blank" rel="noopener noreferrer">{text}</a> ({what})</li>
+        ))}
+      </ul>
     </div>
 
     <!-- Related Links -->
@@ -186,6 +303,7 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
       </div>
     </div>
     </div>
+    </div>
     <ArticleRail headings={sections} />
     </div>
 
@@ -193,6 +311,18 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
 </BaseLayout>
 
 <style>
+  .os-byline { margin: 0 0 var(--sp-6); }
+  .guide-hero { margin: 0 0 var(--sp-6); border-radius: var(--border-radius); overflow: hidden; background: var(--surface); }
+  .guide-hero img { display: block; width: 100%; height: auto; }
+  .os-intro { margin-bottom: var(--sp-8); color: var(--ink-muted); }
+  .os-intro a, .os-worn a, .os-sources a, .protocol-pick__explanation :global(a) { color: var(--accent); }
+  .os-worn { display: table; margin-bottom: 0; }
+  .class-section > :global(.table-scroll) { margin: var(--sp-5) 0 0; }
+  .os-sources { margin-top: var(--sp-8); }
+  .os-sources h2 { margin-bottom: var(--sp-4); font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 800; }
+  .os-sources ul { margin: 0; padding-left: var(--inset); list-style: disc; color: var(--ink-muted); font-size: var(--text-sm); }
+  .os-sources li { margin-bottom: var(--sp-2); }
+
   .class-section {
     background: linear-gradient(145deg, rgba(30,30,36,0.9) 0%, rgba(20,20,24,0.95) 100%);
     border: 1px solid rgba(255,255,255,0.08);
@@ -207,7 +337,7 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
 
   .class-section__header {
     display: flex;
-    flex-wrap: wrap; /* the class tag drops under the name on narrow phones instead of sticking out */
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--sp-2) var(--sp-3);
     padding-bottom: var(--sp-4);
@@ -359,5 +489,6 @@ const sections = [...classes.map((c) => ({ slug: anchor(c.name), text: c.name })
       flex-direction: column;
       gap: var(--sp-3);
     }
+    .protocol-pick__badge { align-self: flex-start; }
   }
 </style>
