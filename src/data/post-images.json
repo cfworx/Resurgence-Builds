@@ -1484,6 +1484,30 @@
   "thumb": "/images/guides/division-resurgence-codes-redeem-guide-hero-thumb.webp",
   "legacy": true
  },
+ "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-1200.webp": {
+  "width": 1200,
+  "height": 675,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-collateral-damage-os-protocol-level-50-card-thumb.webp"
+ },
  "/images/guides/division-resurgence-collectibles-guide-mysteries-screen-1200.webp": {
   "width": 1200,
   "height": 675,
@@ -3181,6 +3205,30 @@
   ],
   "small": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-480.webp",
   "thumb": "/images/guides/division-resurgence-upgrade-station-recalibration-character-level-20-thumb.webp"
+ },
+ "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-1200.webp": {
+  "width": 1200,
+  "height": 562,
+  "srcset": [
+   [
+    480,
+    "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-480.webp"
+   ],
+   [
+    800,
+    "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-800.webp"
+   ],
+   [
+    1200,
+    "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-1200.webp"
+   ],
+   [
+    1600,
+    "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-1600.webp"
+   ]
+  ],
+  "small": "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-480.webp",
+  "thumb": "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-thumb.webp"
  },
  "/images/guides/division-resurgence-water-is-life-elite-mission-challenge-card-1075.webp": {
   "width": 1075,

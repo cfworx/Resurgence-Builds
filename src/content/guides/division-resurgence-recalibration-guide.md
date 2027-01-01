@@ -6,8 +6,8 @@ lastUpdated: 2026-12-30T20:30:00Z
 tags: ["endgame", "recalibration", "Season 2"]
 description: "How recalibration works in The Division Resurgence: level 20 unlock, roll costs, rank II talent odds and what to reroll first."
 author: "RapidF5"
-featuredImage: "/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage-1034.webp"
-imageAlt: "A level 50 T2 Jackpot mask in The Division Resurgence, with a crossed wrench and screwdriver beside its Skill Critical Damage +8.4% bonus"
+featuredImage: "/images/guides/division-resurgence-vector-45-acp-recalibrate-button-weapon-card-1200.webp"
+imageAlt: "The Vector 45 ACP at level 40, T2, in The Division Resurgence: two attribute bonuses, a talent, and the Recalibrate and Upgrade buttons"
 shareTitle: "Recalibration costs, odds and what to reroll"
 shareText: "You only get one reroll slot per item in Division Resurgence. Here is what a roll costs, the real odds of a rank II talent and what creators reroll."
 faqs:
@@ -37,6 +37,8 @@ faqs:
 ![The lower part of a gun's card in The Division Resurgence: Attribute Bonuses with Weapon Shredding Damage +9.78% and Weapon Piercing Damage +8.15%, the Backup Battery talent, and the buttons Recalibrate and Upgrade](/images/guides/division-resurgence-recalibrate-and-upgrade-buttons.webp)
 
 Your piece needs "advanced" quality or better, translating the tutorial on [Porps's Portuguese client](https://www.youtube.com/watch?v=FOrckQW_S8c&t=21760s). Once rerolled, a crossed wrench and screwdriver marks that line beside a bonus or under a talent icon.
+
+![A level 50 T2 Jackpot mask in The Division Resurgence, with a crossed wrench and screwdriver beside its Skill Critical Damage +8.4% bonus](/images/guides/division-resurgence-recalibrated-mask-skill-critical-damage.webp)
 
 ![Part of a backpack's card in The Division Resurgence: the Fire Cycle set bonus (2/4), and the talent Minion Training II with a crossed wrench and screwdriver under its icon, granting +50% Skill Critical Hit Damage for 12 seconds](/images/guides/division-resurgence-recalibrated-talent-mark-minion-training.webp)
 
