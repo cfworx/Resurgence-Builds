@@ -36,7 +36,7 @@ We followed it through Afflicted Gamer's first run, recorded on update day, and 
 
 Ambushed follows the last main mission, Precious Cargo, where you pulled Gabrielle Liu out of the Freemen's hands. The door at Madison Square Garden reads **Requires Level 40**, and the lobby recommends a **20.7k Power Score**, so check your loadout before you walk in.
 
-In his run, a short main mission came first. **Reverse Engineering** starts with "Meet Moss in his workshop": Moss wants undamaged Freemen gear to take apart. The second step asks you to **defeat Freemen with headshots** and collect **10 Freemen equipment pieces**. Not every kill drops one, so it takes a while. With ten in the bag, Investigations starts: its first step sends you back to Moss, who takes the gear in the same conversation.
+In Afflicted Gamer's run, a short main mission came first. **Reverse Engineering** starts with "Meet Moss in his workshop": Moss wants undamaged Freemen gear to take apart. The second step asks you to **defeat Freemen with headshots** and collect **10 Freemen equipment pieces**. Not every kill drops one, so it takes a while. With ten in the bag, Investigations starts: its first step sends you back to Moss, who takes the gear in the same conversation.
 
 ## Investigations: five steps in Spring Blossom Settlement
 
@@ -56,7 +56,7 @@ The mission log files Investigations under **Main Missions** with the line "Ange
 
 ![A dialogue choice in The Division Resurgence: the player's agent in a silver hooded jacket and yellow headphones, with two options, Trust Draper and Don't trust Draper](/images/guides/division-resurgence-ambushed-trust-draper-choice.webp "Step 4: the game asks you to trust Draper or not.")
 
-At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper and said he hadn't expected a choice at all, and so did the duo in a December stream. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up.
+At step 4 you get two answers: **Trust Draper** or **Don't trust Draper**. Afflicted Gamer picked Don't trust Draper (surprised there was a choice at all), and so did the duo in a December stream. Draper shrugged it off ("I'm not sure you'll do any better than me, but what the hell") and said he'd join once the doctor had patched him up.
 
 ## Ambushed: three objectives inside the Garden
 
@@ -77,10 +77,10 @@ The lobby shows level 40 enemies, the 20.7k Recommended Power Score and the same
 ### Tips for the ambush
 
 - **Get to 20.7k first.** That's the recommended Power Score on Story. Afflicted Gamer showed up at 18.16k with the new Deadlock on and swapped to stronger guns at the door to hit it. Check our [Power Score guide](/guides/division-resurgence-power-score-guide/#how-to-raise-your-power-score) to see what each upgrade adds.
-- **The EMP devices are part of the objective.** Around them the screen glitches and a "System jammed" warning pops up, so they're worth hitting early. They cost you your skills too: in Sergey Savchenko's Heroic replay his Artillery Turrets stayed down until he found and destroyed the device, and he tracked one he couldn't see by its sound.
+- **The EMP devices are part of the objective.** Around them the screen glitches and a "System jammed" warning pops up, so hit them early. They shut down your skills too: in Sergey Savchenko's Heroic replay, the Artillery Turrets stayed down until the device was destroyed, including a hidden one tracked by sound.
 - **Watch for No Respawn Zone warnings.** The fight flashes "WARNING! No Respawn Zone" in places, and a "Checkpoint reached" banner marks the saves. In a zone like that a teammate's revive is your way back, and the revive bug there was fixed in October ([our news](/news/revive-bug-no-respawn-zones-fixed/)).
 - **Chimera is the target.** The named enemy you have to neutralize taunts you through the fight, so follow the voice.
-- **Chimera's grenades come in threes.** In Sergey Savchenko's replay they came in a series of three before the shooting started, and he says some of the walls you hide behind don't stop the shots.
+- **Chimera's grenades come in threes.** Sergey Savchenko shows three landing before the shooting starts and says some of the walls you hide behind don't stop the shots.
 
 ![A fight inside the Madison Square Garden field hospital in The Division Resurgence: the agent aims over a CERA barrier at enemies under a FIELD HOSPITAL banner, with the objective Survive the ambush, Neutralize Chimera, Secure the area, and the subtitle Chimera: You should've taken Kelly's offer!](/images/guides/division-resurgence-ambushed-chimera-emp-fight.webp "Step 2: Survive the ambush. Chimera is the named enemy you have to neutralize.")
 
@@ -103,7 +103,7 @@ The first clear numbers are from the Investigations log and the Ambushed lobby, 
 
 Once you've finished it, **Ambushed joins the Mission Instance list** on the map, after Precious Cargo. Selecting it opens a **Mission Replay** card with a difficulty picker. On Heroic it lists level 40 enemies and a **15.7k** Recommended Power Score, the same as the other replays we saw on that list, with Team Matchmaking, Solo Start and Fast Travel.
 
-The card also has an **Armor Weakness** row, the damage types the mission's enemies are weak to, and it changes over time: on [Sergey Savchenko's Heroic card](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=910s) in the week of December 6 it showed Piercing and Shredding, and the Enemy Info panel read "Armor Weaknesses refresh in: 1 Days 14 Hours". He points out one difference from the story run: there the game holds you at the ECHOs until you've played them, while a replay lets you walk on. His Demolitionist, at 19.7k, took **49:24** to clear Heroic, and the end screen paid 250 Pass XP, **16 level 40 items** (seven High-End: six T1, among them two body armors, knee pads and three guns, and a pair of T0 knee pads; and nine Superior T1 pieces), crafting materials and +58,789 XP.
+The card also has an **Armor Weakness** row, the damage types the mission's enemies are weak to, and it changes over time: on [Sergey Savchenko's Heroic card](https://www.youtube.com/watch?v=tsdeat1Q3Zc&t=910s) in the week of December 6 it showed Piercing and Shredding, and the Enemy Info panel read "Armor Weaknesses refresh in: 1 Days 14 Hours". Sergey Savchenko points out one difference from the story run: there the game holds you at the ECHOs until you've played them, while a replay lets you walk on. That 19.7k Demolitionist took **49:24** to clear Heroic, and the end screen paid 250 Pass XP, **16 level 40 items** (seven High-End: six T1, among them two body armors, knee pads and three guns, and a pair of T0 knee pads; and nine Superior T1 pieces), crafting materials and +58,789 XP.
 
 Mission Replay has its own weekly quests, like "Complete Mission Replay on any difficulty" and "Assist in killing 30 enemy personnel using weapons in Mission Replay on any difficulty". The kill quest ticked up during Afflicted Gamer's first, story run of Ambushed too. If you'd rather have the game pick the mission and add modifiers, the Main Mission Playlist does that, with targeted loot on top: see our [Main Mission Playlist guide](/guides/division-resurgence-main-mission-playlist-guide/).
 
