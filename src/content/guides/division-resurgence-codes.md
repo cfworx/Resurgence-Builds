@@ -1,9 +1,9 @@
 ---
-title: "Division Resurgence Redeem Codes: Dec 2026"
+title: "Division Resurgence Redeem Codes: Jan 2027"
 category: "General"
 publishDate: 2026-05-28
 lastUpdated: 2026-10-28T12:00:00Z
-reviewed: 2026-12-29
+reviewed: 2027-01-01
 tags: ["codes", "redeem-codes", "promo-codes", "backbone", "twitch-drops", "free-rewards", "ubisoft-connect", "division-resurgence-codes"]
 description: "Ubisoft has released no public redeem code for Division Resurgence yet. See what is free right now and where to redeem a code."
 author: "RapidF5"
@@ -13,7 +13,7 @@ shareTitle: "Division Resurgence: what is free right now"
 shareText: "No public redeem code so far. Here is what you can claim for free, and where to type a code if you have one."
 faqs:
   - question: "Are there any active Division Resurgence codes right now?"
-    answer: "No public ones. As of December 29, 2026, Ubisoft hasn't released a redeem code for The Division Resurgence that anyone can type in. Free right now: the Backbone bundle, the Horde Experiment sign-up gift and three items for Division 2 players."
+    answer: "No public ones. As of January 1, 2027, Ubisoft hasn't released a redeem code for The Division Resurgence that anyone can type in. Free right now: the Backbone bundle, the Horde Experiment sign-up gift and three items for Division 2 players."
   - question: "What is the official Division Resurgence code redemption URL?"
     answer: "redeem.ubisoft.com/thedivisionresurgence. That is Ubisoft's own page for the game. There's no code box in the game itself."
   - question: "How do I redeem a code in Division Resurgence?"
@@ -26,22 +26,22 @@ faqs:
     answer: "Ubisoft hasn't announced one. Its giveaways go out on the official @TheDivMobile X account, the official Discord, Ubisoft's news posts and Twitch streams."
 ---
 
-**Checked December 29, 2026.** There is no public redeem code for The Division Resurgence, and Ubisoft hasn't released one since the game launched on March 31, 2026. Free right now: the Backbone bundle, the Horde Experiment sign-up gift and three items for Division 2 players.
+**Checked January 1, 2027.** There is no public redeem code for The Division Resurgence, and Ubisoft hasn't released one since the game launched on March 31, 2026. Free right now: the Backbone bundle, the Horde Experiment sign-up gift and three items for Division 2 players.
 
 If you have a code, redeem it at [redeem.ubisoft.com/thedivisionresurgence](https://redeem.ubisoft.com/thedivisionresurgence/). For the four digits of a locked crate, see [all 21 Division Resurgence safe codes](/guides/division-resurgence-safe-codes/).
 
-## Active Codes: December 2026
+## Active Codes: January 2027
 
 | Reward | Status | How to get it |
 |---|---|---|
 | Public redeem code | **None released** | Nothing to redeem |
-| Backbone bundle: Ericht Chest System, Small Laser Pointer, Maxillan Respirator | Offer still up on December 29, no end date given | Claim it in the Backbone app, which emails you a code ([steps](#how-to-claim-the-backbone-bundle)) |
-| Horde Experiment sign-up gift: Empty File weapon spray, Grey Puffer Jacket | Sign-up page still open on December 29, 2026 | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/) |
+| Backbone bundle: Ericht Chest System, Small Laser Pointer, Maxillan Respirator | Offer still up on January 1, 2027, no end date given | Claim it in the Backbone app, which emails you a code ([steps](#how-to-claim-the-backbone-bundle)) |
+| Horde Experiment sign-up gift: Empty File weapon spray, Grey Puffer Jacket | Sign-up page still open on January 1, 2027 | Register on [Ubisoft's Horde Experiment page](https://register.ubisoft.com/TDR-horde-experiment); details in our [Horde Experiment post](/news/horde-experiment-live-test-december-8/) |
 | For Division 2 players: Trekking Elite Pack, Legacy Jacket, Washington D.C. Cap | Ubisoft: "available for a limited time", no end date given | Play Division 2 on the same Ubisoft account, then claim in the Events tab |
 
 ---
 
-## The Partner Reward Code: Backbone Collab (Last Checked December 2026)
+## The Partner Reward Code: Backbone Collab (Last Checked January 2027)
 
 Backbone announced it on April 24, 2026 ([TechRadar covered it on May 5](https://www.techradar.com/gaming/ubisoft-teams-up-with-backbone-to-offer-the-division-resurgence-players-exclusive-in-game-rewards-heres-how-you-can-claim-yours)). It was the first partner code since the global launch: three Superior-tier perks, free to anyone with the Backbone app:
 
@@ -49,7 +49,7 @@ Backbone announced it on April 24, 2026 ([TechRadar covered it on May 5](https:/
 - **Small Laser Pointer**
 - **Maxillan Respirator**
 
-Per TechRadar, you claim it through the Backbone app and then use the rewards in the mobile game. On December 29, 2026, [Backbone's own announcement](https://backbone.com/blogs/news/backbone-x-the-division-resurgence-exclusive-in-game-rewards) was still live with the same claim steps. Its fine print says the code is redeemable once per account "for a limited time" and names no end date. You claim the perk in the Backbone app, so check there before you count on it.
+Per TechRadar, you claim it through the Backbone app and then use the rewards in the mobile game. On January 1, 2027, [Backbone's own announcement](https://backbone.com/blogs/news/backbone-x-the-division-resurgence-exclusive-in-game-rewards) was still live with the same claim steps. Its fine print says the code is redeemable once per account "for a limited time" and names no end date. You claim the perk in the Backbone app, so check there before you count on it.
 
 ### How to Claim the Backbone Bundle
 
@@ -200,10 +200,10 @@ Different issue. Open the in-game **Support** button, file a ticket with your tr
 | Launch week login | NYC Firefighter Set, Pure Gold weapon skins | Launch week 2026 | Ended |
 | PC Early Access Twitch Drops | Activated, Field, Veteran and Elite Agent tiers | From April 28, 2026 | Ended |
 | Twitch Drops rerun | Launch-era drops, duplicates converted to Outfit Fragments | Early May 2026 | Ended |
-| Backbone collab | Ericht Chest System, Small Laser Pointer, Maxillan Respirator | From April 24, 2026 | Backbone's post still up on December 29, 2026; no end date given |
+| Backbone collab | Ericht Chest System, Small Laser Pointer, Maxillan Respirator | From April 24, 2026 | Backbone's post still up on January 1, 2027; no end date given |
 | Steam launch gifts | 5 Regular + 5 Exclusive SHD Keys; FYNC Parade set + 10 + 10 SHD Keys | August 5, 2026 | Granted to all players |
 | Steam launch Twitch Drops | Drops campaign ending in the Red Puffer Jacket | August 2026 | Ended |
-| Horde Experiment sign-up | Empty File weapon spray, Grey Puffer Jacket | Announced November 30, 2026; test ran December 8 to 23 | Sign-up page still open on December 29, 2026 |
+| Horde Experiment sign-up | Empty File weapon spray, Grey Puffer Jacket | Announced November 30, 2026; test ran December 8 to 23 | Sign-up page still open on January 1, 2027 |
 | Holiday Twitch Drops | Holly, Gift Paper, Santa Jacket, Santa Hat | December 1 to 28, 2026 | Ended |
 
 ---
@@ -225,7 +225,7 @@ Different issue. Open the in-game **Support** button, file a ticket with your tr
 - [Backbone: Backbone x The Division Resurgence, claim steps and fine print](https://backbone.com/blogs/news/backbone-x-the-division-resurgence-exclusive-in-game-rewards)
 - [TechRadar coverage of the Backbone x Division Resurgence collab (May 5, 2026)](https://www.techradar.com/gaming/ubisoft-teams-up-with-backbone-to-offer-the-division-resurgence-players-exclusive-in-game-rewards-heres-how-you-can-claim-yours)
 - [GamingonPhone launch rewards breakdown](https://gamingonphone.com/news/all-the-rewards-coming-with-the-division-resurgence-global-launch/)
-- [twitchdrops.app Division Resurgence campaign history](https://twitchdrops.app/game/tom-clancys-the-division-resurgence) (the December 1 to 28 Holiday Twitch Drops campaign and its rewards; checked December 29, 2026, no active campaign listed)
+- [twitchdrops.app Division Resurgence campaign history](https://twitchdrops.app/game/tom-clancys-the-division-resurgence) (the December 1 to 28 Holiday Twitch Drops campaign and its rewards; checked January 1, 2027, no active campaign listed)
 - [Ubisoft: Now available on Steam (launch gifts and Twitch Drops)](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1dqH85Pad1ydYGwCOdlDp7/now-available-on-steam)
 - [Ubisoft: Season 2 has just begun](https://www.ubisoft.com/en-us/game/the-division/resurgence/news-updates/1R5zWiBS0MQZNcWGYkroYT/season-2-has-just-begun)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026; Horde Experiment sign-up gift)](https://store.steampowered.com/news/app/3749720)
