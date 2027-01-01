@@ -44,7 +44,7 @@ On October 21, Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extend
 
 So this is that update. December 1 also keeps the promise of "later this year" with a month to spare.
 
-Ubisoft also said "the blog post and full patch notes will be published right after the showcase." That meant players were scheduled to get the full list of changes on November 30, a day before the update went live, instead of finding out what changed by noticing that their build hit differently.
+Ubisoft also said "the blog post and full patch notes will be published right after the showcase." That put the full changelog out on November 30, a day before launch, instead of making you discover a nerf halfway through a fight.
 
 ## What to do before December 1
 

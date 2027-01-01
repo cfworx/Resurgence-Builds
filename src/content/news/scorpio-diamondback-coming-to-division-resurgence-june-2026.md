@@ -75,7 +75,7 @@ A quick word on the name. In Division 2 on PC and console, the Scorpio name is a
 
 What we can reasonably say about a shotgun slot in the current Resurgence meta:
 
-- Shotguns in Resurgence had limited exotic representation at the time, when the pass exotics were the Warlord AR and Strawberry Milkshake LMG
+- Resurgence had few exotic shotguns back then, with the Warlord AR and Strawberry Milkshake LMG carrying the pass slots
 - Close-range Vanguard and Demolitionist builds get another exotic shotgun to try in Hostile Nests and tight Weekly Bounty corridors
 - Putting it on the free pass means anyone who plays during Phase 3 and grinds the tiers gets a copy
 
@@ -91,7 +91,7 @@ What the leak suggested:
 
 - A second exotic appearing alongside the Scorpio in Phase 3 would line up with how Phase 2 expanded the loot pool beyond just the pass exotic (Phase 2 added Dark Zone vendor exotics and Warlord rotated in alongside the new Strawberry Milkshake)
 - A Weekly Bounty Key Reward slot is a separate delivery channel from the pass, which would make the Diamondback available to anyone who can clear the bounty regardless of pass ownership
-- The Clinton/Riker mission in the screenshot was not in the live bounty rotation in May, which was consistent with a Phase 3 bounty being staged for the next content drop
+- That Clinton/Riker mission wasn't in May's bounty rotation, which fit the idea of a Phase 3 bounty waiting for the next drop
 
 It turned out to be an exotic rifle with the Agonizing Bite talent, released with Season 2 Phase 2 on September 16; its full card is in our [exotic weapons list](/guides/division-resurgence-exotic-weapons-list-2026/).
 
@@ -113,7 +113,7 @@ For the Scorpio specifically, the Classified Ops Pass 1.3 will go live with Phas
 
 For the Diamondback specifically, if the leak holds and it does end up as a Weekly Bounty Key Reward, the Clinton/Riker bounty in the leak screenshot is the one to watch when Phase 3 goes live. Recommended Power Score in the screenshot was 19.2k, which most players in the 22k Power Score range should already be set up to clear. Stock up on Encrypted Data, get a clean baseline build running, and be ready to spam the bounty refresh on Phase 3 launch day.
 
-If you do not yet have a working weapon-damage chassis to test the Diamondback with before it arrived, the [Milkshake Machine LMG build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) is the closest weapon-damage Vanguard template we have published (our [Tactical Pharma build (RogueMadras)](/builds/tactical-pharma-800k-dps-rank-1-global-build/) hits harder, but it scales skill damage, so it's the wrong base for a new gun). It doubles as the shotgun-friendly Vanguard chassis to absorb the Scorpio the day it lands, and it's the closest current reference for how a free-pass exotic plugs into a meta Vanguard setup.
+If you still need a weapon-damage setup for the Diamondback, the [Milkshake Machine LMG build](/builds/milkshake-machine-strawberry-milkshake-lmg-build/) is the closest Vanguard template we've published (our [Tactical Pharma build (RogueMadras)](/builds/tactical-pharma-800k-dps-rank-1-global-build/) hits harder, but it scales skill damage, so it's the wrong fit for a gun build). It works as a shotgun-friendly Vanguard frame for the Scorpio too, and it shows how a pass exotic plugs into a Vanguard setup.
 
 ---
 
