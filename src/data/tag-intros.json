@@ -3,24 +3,24 @@
     "slug": "glass-cannon",
     "title": "Glass Cannon",
     "description": "Glass cannon builds for Division Resurgence: Tech Operator, Demolitionist and Field Medic loadouts with every gear piece, roll, talent and skill mod.",
-    "intro": "Glass cannon builds in Division Resurgence give up protection for damage. It's also the name of a body armor talent: Glass Cannon gives +20% Damage at the cost of 10% Damage Reduction, and rank II gives +28% for the same 10%. LtFoe's Double Agent wears it on a Tech Operator, RogueMadras on a Tactical Pharma Field Medic. PVE Enjoyer's Demolitionist gets there with Toymaker II instead: +21% Skill Multi-Shot Chance while no enemy is within 20 meters."
+    "intro": "Glass cannon builds in Division Resurgence trade defense for damage. Glass Cannon is also a body armor talent: +20% Damage for -10% Damage Reduction, or +28% for the same -10% at rank II. LtFoe's Double Agent runs it on Tech Operator, and RogueMadras runs it on Tactical Pharma Field Medic. PVE Enjoyer's Demolitionist hits the same idea with Toymaker II: +21% Skill Multi-Shot Chance when no enemy is within 20 meters."
   },
   "exotic": {
     "slug": "exotic",
     "title": "Exotic",
     "description": "Division Resurgence exotic weapons: how The Bighorn, Diamondback and Deadlock arrived, Exotic Sealed Cache odds and a Strawberry Milkshake build.",
-    "intro": "Exotic weapons in Division Resurgence each carry a talent of their own that can't roll on a standard gun. There are seven: Lady Death, Warlord, Strawberry Milkshake, Scorpio, The Bighorn, Diamondback and Deadlock. Each of the six Classified Ops Passes has one, and since December 1, 2026 all six passes stay open with no timer. The Dark Zone vendor sells older ones for 15,000 DZ Credits, and Exotic Sealed Caches drop them too."
+    "intro": "Every exotic weapon in Division Resurgence carries a fixed talent you can't roll on a standard gun. Seven are live: Lady Death, Warlord, Strawberry Milkshake, Scorpio, The Bighorn, Diamondback and Deadlock. Six come from the six Classified Ops Passes, and since December 1, 2026 all six stay open with no timer. Older exotics also turn up at the Dark Zone vendor for 15,000 DZ Credits and in Exotic Sealed Caches."
   },
   "build-guide": {
     "slug": "build-guide",
     "title": "Build Guide",
     "description": "Division Resurgence build guides for all five classes: gear with rolls, weapons, talents, OS Protocol and skill mods, plus stat and farming guides.",
-    "intro": "Full Division Resurgence loadouts for Vanguard, Bulwark, Field Medic, Demolitionist and Tech Operator: all six gear pieces with their rolls, two weapons with talents, an OS Protocol and skill mods. Most come from creators and carry their names. Open one in the Build Planner to swap pieces before you farm. For the stats behind them and where to farm the gear and mods, start with the guides."
+    "intro": "Full Division Resurgence loadouts for Vanguard, Bulwark, Field Medic, Demolitionist and Tech Operator: all six gear pieces with their rolls, two weapons with talents, an OS Protocol and skill mods. Most come straight from creators and carry their names. Open any loadout in the Build Planner to test swaps before you farm. The guides here cover the stats behind them and where to farm the gear and mods."
   },
   "beginner": {
     "slug": "beginner",
     "title": "Beginner",
     "description": "New to Division Resurgence? Which class to pick, how to level to 40, damage types, clans, Phoenix Credits and a starter build for any weapon.",
-    "intro": "New to Division Resurgence? Pick one of the five classes and play it to level 40, where your gear can go to item level 50 and the real builds start. Clans open at level 10. Orange armor is weak to Blast, green to Shredding and blue to Piercing, so carry two guns of different types. Phoenix Credits also come free, from daily quests and encrypted crate commendations. TikTokAndy's any-weapon Vanguard build works with whatever gun you have."
+    "intro": "Pick one of the five classes and run it to level 40, where your gear upgrades to item level 50 and real builds start. Join a clan once you hit level 10. Orange armor is weak to Blast, green to Shredding and blue to Piercing, so carry two guns of different types. Phoenix Credits also come free from daily quests and encrypted crate commendations. TikTokAndy's any-weapon Vanguard build works with whatever gun drops."
   }
 }

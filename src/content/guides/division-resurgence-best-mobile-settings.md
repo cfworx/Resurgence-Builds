@@ -12,20 +12,20 @@ shareTitle: "Two thumbs, one setup"
 shareText: "Where every setting lives in The Division Resurgence on phone, and the exact 2-finger setup TikTokAndy has used for months."
 faqs:
   - question: "What are the best settings for The Division Resurgence on mobile?"
-    answer: "There's no official best. TikTokAndy plays with two thumbs and no trigger buttons on these settings: Entering Cover on Manual, Aim Mode on Tap, Left Fire Button always on, ADS View on Third Person, Aim Assist on, Auto-ADS off for everything except rifles and marksman rifles, and a 75 Field of View. With no scope, camera sensitivity is 105 and firing sensitivity 100."
+    answer: "There's no official best, so start with TikTokAndy's two-thumb setup (no trigger buttons): Entering Cover on Manual, Aim Mode on Tap, Left Fire Button always on, ADS View on Third Person, Aim Assist on, Auto-ADS off except for rifles and marksman rifles, and 75 Field of View. No-scope camera sensitivity sits at 105, firing sensitivity at 100."
   - question: "Should I turn aim assist on in The Division Resurgence?"
     answer: "The setting is an On/Off switch under Quick Settings and Weapon Settings. TikTokAndy keeps it on and says turning it off just puts you at a disadvantage against everyone who has it on. Ubisoft doesn't publish how strong it is."
   - question: "What does Auto-ADS do?"
     answer: "With Auto-ADS on for a weapon class, pressing fire aims down sights first. Set it to Custom and you choose per class. TikTokAndy turns it off for assault rifles, SMGs and shotguns so they hip-fire, and on for rifles and marksman rifles."
   - question: "What field of view should I use on mobile?"
-    answer: "Field of View is a slider under Graphics Settings. TikTokAndy runs 75, because 100 shows the most but makes the camera pan in and out as you move, especially indoors, and 50 to 60 shows less around you."
+    answer: "Field of View is a slider under Graphics Settings. TikTokAndy runs 75 because 100 makes the camera pan in and out as you move, especially indoors, while 50 to 60 cuts down what you can see around you."
   - question: "How do I get unstuck in The Division Resurgence?"
     answer: "Open Settings: the Unstuck button sits in the bottom right corner of the settings screens. It resets your character with a short loading screen, and it has a cooldown: right after use it counts down from about 155 seconds."
 sources:
   - '<a href="https://www.youtube.com/watch?v=leZcmMuO5ik" target="_blank" rel="noopener noreferrer">TikTokAndy: The Division Resurgence BEST 2-Finger Mobile Settings! (Controls, Sensitivity, HUD Guide)</a>, YouTube, December 5, 2026 (settings, picks and reasons)'
 ---
 
-Set Entering Cover to Manual, Aim Mode to Tap and Field of View to 75, and turn Auto-ADS off for everything except rifles and marksman rifles. That's the core of the setup **TikTokAndy** has kept for months with **two thumbs and no trigger buttons**. If you play with three or four fingers or a phone with shoulder triggers, TikTokAndy says some of these choices won't suit you, Aim Mode above all.
+Set Entering Cover to Manual, Aim Mode to Tap and Field of View to 75, then turn Auto-ADS off for everything except rifles and marksman rifles. That's the core setup **TikTokAndy** has stuck with for months using **two thumbs and no trigger buttons**. If you play with three or four fingers or shoulder triggers, he warns a few of those picks won't fit you, Aim Mode above all.
 
 > [!INFO] Quick answers
 > **Open it:** the agent menu, then the gear in its bottom left corner. **Cover:** Entering Cover on Manual. **Aiming:** Aim Mode on Tap, Left Fire Button always on, ADS View Third Person, Aim Assist on. **Auto-ADS:** Custom, off for every class except rifles and marksman rifles. **Sensitivity:** Toggle when aiming, smoothing on, camera 105 and firing 100 with no scope. **Field of View:** 75.
@@ -77,13 +77,13 @@ On Manual you press the enter cover button each time instead of snapping into co
 | Auto-ADS Immediate Fire | On, Off | **On** |
 | End of Auto-ADS trigger | Keep Aiming, Quit Aiming | Full Auto Weapon **Quit Aiming**, Semi-auto Weapon **Keep Aiming**, self-loading weapon **Quit Aiming** |
 
-Why TikTokAndy sets them this way:
+Why TikTokAndy runs them that way:
 
-- **Tap to aim.** One tap aims in, another aims out, so with two thumbs you're never holding a button down just to stay aimed. It matters most with the double barrel shotgun and SMGs, which TikTokAndy hip-fires on the move.
-- **Left fire button always on.** It sits on the left side of the screen, clear of the move stick, so the right thumb aims and the left one shoots. TikTokAndy finds that far more precise with rifles from cover.
-- **Third person.** First Person swaps the camera whenever you aim, and TikTokAndy finds moving targets much harder to track that way.
+- **Tap to aim.** One tap aims in and another aims out, so two thumbs never have to hold a button down just to stay aimed. You feel the difference on the double barrel shotgun and SMGs, which he hip-fires on the move.
+- **Left fire button always on.** Put it on the left side of the screen, clear of the move stick, so your right thumb aims and your left thumb shoots. He finds that much steadier with rifles from cover.
+- **Third person.** First Person snaps the camera in every time you aim, which makes moving targets harder to track.
 - **Reload Interruption on,** so you can cut a reload short to finish an enemy instead of waiting for the full animation.
-- **Auto-ADS off for close-range guns.** With it off, pressing fire on an SMG or shotgun hip-fires straight away, which TikTokAndy says is the difference in PvP. Rifles and marksman rifles aim in first.
+- **Auto-ADS off for close-range guns.** Pressing fire on an SMG or shotgun hip-fires right away instead of stopping to aim, which he says makes the difference in PvP. Rifles and marksman rifles still aim in first.
 
 ## Movement, grenades and melee
 
@@ -108,7 +108,7 @@ Full Auto vaulting carries you over barricades while you sprint without a button
 | Preferred UI Mode | Dynamic, Keyboard & Mouse, Controller | **Dynamic** |
 | Profanity Filter | Yes, No | **No** |
 
-On Crossplay, TikTokAndy's understanding is that turning it off keeps your Dark Zone matchmaking to players on your own platform, while main missions still match across platforms: off for quiet servers to farm on, on for PvP. With the bigger inventory that came with Winter Blossom, TikTokAndy now auto loots every rarity.
+On Crossplay, TikTokAndy's understanding is that switching it off limits Dark Zone matchmaking to your own platform while main missions still match across platforms: off when he wants quiet servers to farm, on for PvP. With the bigger inventory from Winter Blossom, he now auto loots every rarity.
 
 ## Control Mode and layout
 
@@ -127,7 +127,7 @@ Then tap **Customize layout**. You can move, resize and change the opacity of ea
 
 ![The Touchscreen Sensitivity tab in The Division Resurgence: Third-Person Aim Horizontal and Vertical Sensitivity at 70, and 1x Scope X-Axis and Y-Axis at 60](/images/guides/division-resurgence-mobile-settings-touchscreen-sensitivity.webp)
 
-**Overall Settings:** Global Sensitivity on **Custom** (the presets are Low, Medium and High), Sensitivity Toggle Mode on **Toggle when aiming** (the others are Switch after Aiming and Switch while Aiming), and **Enable Smoothing On**. TikTokAndy calls Toggle when aiming the setting to change first: your aimed-in sensitivity, which should be lower, kicks in as soon as you start aiming. The game's note on smoothing says it cuts the shakiness of swiping the camera at the cost of a small amount of input lag. TikTokAndy hasn't noticed the lag.
+**Overall Settings:** Global Sensitivity on **Custom** (the presets are Low, Medium and High), Sensitivity Toggle Mode on **Toggle when aiming** (the others are Switch after Aiming and Switch while Aiming), and **Enable Smoothing On**. TikTokAndy calls Toggle when aiming the first thing to change so your lower aimed-in sensitivity kicks in the instant you aim. The game's note says smoothing reduces camera shake for a tiny bit of input lag, though he hasn't felt any.
 
 **Touchscreen Sensitivity** has two groups, Camera Sensitivity (moving the view) and Firing Sensitivity (while shooting). TikTokAndy's numbers, with X and Y set the same:
 
@@ -164,6 +164,6 @@ TikTokAndy's last word on it: once a sensitivity feels close, leave it there. A 
 | Field of View | Slider | **75** |
 | Dynamic Resolution | On, Off | **On** |
 
-**Field of View** is the one TikTokAndy says to change on day one. At 100 you see the most, but the camera pans in and out as you move, which gets disorienting indoors and in the subway. At 50 to 60 you see less around you. TikTokAndy settled on 75.
+**Field of View** is the one TikTokAndy says to change on day one. At 100 you see the widest view, but the camera pans in and out as you move, which feels disorienting indoors and in the subway. At 50 to 60 you lose too much peripheral view, so he landed on 75.
 
 Medium graphics with high resolution and frame rate is TikTokAndy's balance on an ordinary phone, with a clip-on cooling fan to keep it from getting hot. For what the game needs to run at all, see our [device requirements guide](/guides/division-resurgence-device-compatibility/), and for pads, our [controller guide](/guides/division-resurgence-controller-guide/).

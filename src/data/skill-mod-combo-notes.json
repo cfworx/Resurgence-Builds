@@ -35,7 +35,7 @@
     ]
   },
   "optimal-range": {
-    "usageNotes": "Optimal Range gives +12% Rate of Fire when you deploy Breach Combo, and hits within 10 meters return 1 bullet, once a second, up to 3. Breach Combo equips an RCS-12 shotgun behind the unfolded Phalanx Shield, so you're walking into that range anyway. On TikTokAndy's November card it runs for 22.28 seconds on a 37.51-second cooldown. The range check runs on each hit: step back past 10 meters and the refund stops until you close in again. Of the four Bulwark builds here, three put Anchored on Breach Combo (Banjru, Nadie and TikTokAndy), which restores your Health and the shield's on each hit. Saiynergy's Breacher runs Positive Feedback, a 40% chance on hits in the first 6 seconds to return a bullet. Optimal Range gives up that healing for fire rate, so it suits a Breacher better than a tank. Don't confuse it with the Optimal Range stat on weapon cards, the one that two pieces of Fury Strike raise by 10%.",
+    "usageNotes": "Optimal Range gives you +12% Rate of Fire when you pop Breach Combo, and hits inside 10 meters return 1 bullet once a second, up to 3. Since Breach Combo pulls out an RCS-12 shotgun behind the unfolded Phalanx Shield, you're walking into face range anyway. On TikTokAndy's November card it lasts 22.28 seconds on a 37.51-second cooldown. Each shot checks your distance on impact, so backing past 10 meters shuts off the ammo refund until you close in again. Three of the four Bulwark builds on the site (Banjru, Nadie and TikTokAndy) run Anchored on Breach Combo instead to heal both your Health and the shield on every hit, while Saiynergy's Breacher takes Positive Feedback for a 40% chance to return a bullet on hits during the first 6 seconds. Optimal Range trades that healing for fire rate, which fits a Breacher more than a tank. Don't mix it up with the Optimal Range stat on weapon cards that two pieces of Fury Strike boost by 10%.",
     "metaBuilds": []
   },
   "bugle-call": {
@@ -56,7 +56,7 @@
     ]
   },
   "commando": {
-    "usageNotes": "With Commando on Tactical Link, each kill you take part in while the link is active adds 10.20% Weapon Critical Hit Chance for 10 seconds. Because the card says 'participate,' assists count too, so in a squad your teammates' kills feed the buff alongside your own. On a Vanguard gun build that feeds straight into itself, since Tactical Link already brings crit chance (20% on GGReborn's card) and each kill pushes it higher for the next target. You can only fit one three-piece set on a skill, so it shares the slot with Bugle Call. In September, TikTokAndy suggested starting on Commando and swapping to Bugle Call once your crit chance is high enough. The card never says whether the bonus stacks, only that each kill or assist triggers it. Get one every 10 seconds to keep it rolling, then hold or re-link between waves.",
+    "usageNotes": "Commando on Tactical Link adds 10.20% Weapon Critical Hit Chance for 10 seconds after every kill you help score while the link is up. Because the card says 'participate,' assists count too, so in a squad your teammates' kills feed the buff alongside your own. On a Vanguard gun build that feeds straight into itself, since Tactical Link already brings crit chance (20% on GGReborn's card) and each kill pushes it higher for the next target. You can only fit one three-piece set on a skill, so it shares the slot with Bugle Call. In September, TikTokAndy suggested starting on Commando and swapping to Bugle Call once your crit chance is high enough. The card never says whether the bonus stacks, only that each kill or assist triggers it. Get one every 10 seconds to keep it rolling, then hold or re-link between waves.",
     "metaBuilds": [
       {
         "title": "Any-Weapon Commando Beginner Vanguard (TikTokAndy)",
@@ -122,7 +122,7 @@
     ]
   },
   "optimized-targeting": {
-    "usageNotes": "For 30 seconds after Drone Overload, Optimized Targeting gives Striker Drone hits a 10% chance of +10.80% Skill Critical Hit Chance for 20 seconds. That window outlasts the Overload itself: on AgentHuntzman's level 24 agent it runs 19.77 seconds on a 40.50-second cooldown, with a 55% Drone Damage Bonus. A proc in the last seconds of the window still gets its full 20, so keep a Striker Drone shooting after the Overload ends. With no Striker Drone on the field, Drone Overload deploys one itself, so the set works from the first press. The Jackpot Striker Drone build wears it next to Stabilized Flight and Thermite Charge: the first adds Skill Critical Hit Chance when you apply Drone Lock, the second gives drone crits a chance to explode. Two pieces alone only give Skill Health, up to 8.0%.",
+    "usageNotes": "For 30 seconds after Drone Overload, Optimized Targeting gives Striker Drone hits a 10% chance of +10.80% Skill Critical Hit Chance for 20 seconds. That window runs longer than Overload itself, which lasts 19.77 seconds on a 40.50-second cooldown with a 55% Drone Damage Bonus on AgentHuntzman's level 24 agent. A proc right at the end still gets its full 20 seconds, so keep a Striker Drone firing after Overload drops. If you don't have a Striker Drone out yet, Drone Overload puts one up on its own, so the set works from the first tap. The Jackpot Striker Drone build pairs it with Stabilized Flight for Skill Critical Hit Chance on Drone Lock and Thermite Charge so drone crits can explode. Two pieces on their own only give you Skill Health, up to 8.0%.",
     "metaBuilds": [
       {
         "title": "Jackpot Striker Drone Tech Op",
@@ -131,7 +131,7 @@
     ]
   },
   "enhanced-formula": {
-    "usageNotes": "With Enhanced Formula on Oxidizing Swarm, enemies the swarm hits deal 12% less damage for 20 seconds. Kill one of them within 20 meters and you get Health back, worth 8% of your Missing Health for 20 seconds, so it pays most when you're hurt. Gold pieces raise the numbers: GGReborn's set read -18% Damage and 12% Missing Health with one gold piece, and -24% Damage with two. The 2-piece bonus tops out at +8.0% Skill Critical Damage. RogueMadras, GGReborn and PYM GameCat all wear it on the Swarm. Our Malpractice support takes Augmented Range there and switches to Enhanced Formula when the squad keeps dropping. The debuff lands on each enemy the swarm hits, so throw it at whoever is shooting your tank.",
+    "usageNotes": "Enhanced Formula on Oxidizing Swarm makes hit enemies deal 12% less damage for 20 seconds and heals you for 8% Missing Health on close kills. Kill a debuffed enemy within 20 meters and that Health restore runs for 20 seconds, so it kicks in hardest when you're already beat up. Gold mods push the numbers up: GGReborn's set read -18% Damage and 12% Missing Health with one gold piece, and -24% Damage with two, while the 2-piece bonus caps at +8.0% Skill Critical Damage. RogueMadras, GGReborn and PYM GameCat all run it on Oxidizing Swarm. Our Malpractice support wears Augmented Range by default and swaps to Enhanced Formula when the squad keeps going down. Since the debuff hits everything in the cloud, toss it on whoever is chewing through your tank.",
     "metaBuilds": [
       {
         "title": "Tactical Pharma Build (RogueMadras)",
@@ -178,7 +178,7 @@
     ]
   },
   "tactical-loop": {
-    "usageNotes": "Tactical Loop keeps Tactical Link running longer: while it's active, each hit has a 10% chance to add 0.30 seconds. Once the stacks max out, the effect goes on a 15-second cooldown. Each hit is a roll, so the more you hit during the link, the longer it lasts. At 8 stacks, the lowest tier on the card, that's 2.4 extra seconds; GGReborn's all-gold set, at 22, gets 6.6. GGReborn recommends it when you plan on long stretches of shooting with your signature ability. If the firing rate is the problem rather than the uptime, GGReborn points to Bugle Call instead, which trades the extension for +14.40% Rate of Fire, Damage Reduction and Movement Speed for 15 seconds. The 2-piece half shortens your Skill Cooldown by 2.0% to 4.0%.",
+    "usageNotes": "Tactical Loop stretches Tactical Link: while it's up, each hit has a 10% chance to add 0.30 seconds, with a 15-second cooldown once you cap out. Every hit rolls the dice, so steady gunfire keeps the link running longer. The base card caps at 8 stacks for 2.4 extra seconds, while GGReborn's all-gold set hits 22 stacks for 6.6. GGReborn recommends it when you expect long stretches of shooting during your signature ability. If fire rate is your bottleneck rather than uptime, he points to Bugle Call instead, which trades the extra duration for +14.40% Rate of Fire, Damage Reduction and Movement Speed for 15 seconds. The 2-piece bonus also shortens your Skill Cooldown by 2.0% to 4.0%.",
     "metaBuilds": [
       {
         "title": "Four-Shell Double Barrel (GGReborn)",
@@ -187,7 +187,7 @@
     ]
   },
   "field-mortar": {
-    "usageNotes": "Field Mortar adds 9.60% Weapon Damage against enemies your M32A1 hits for 20 seconds, and keeps your Artillery Turret out 2 seconds longer. Those are the lowest tier's numbers. GGReborn's set in the December 10 HE Munitions build, a gold firmware, a gold software and a purple chipset, reads 19.20% and 4 seconds, twice the card, with +9.3% Armor at the top of the 2-piece range. All three pieces roll M32A1 Grenade Launcher Radius as their main attribute, from +9.64% to +12.31%. The Weapon Damage half pays off when your guns follow the grenades onto the same enemies, and the turret half stacks with the turret's own sets: GGReborn runs it with Cooling System on the Artillery Turret and Cooling Device on the Explosive Seeker Mine.",
+    "usageNotes": "Field Mortar adds 9.60% Weapon Damage for 20 seconds against enemies your M32A1 hits, plus 2 extra seconds on your Artillery Turret. Those numbers are for the lowest tier. GGReborn's set in the December 10 HE Munitions build, a gold firmware, a gold software and a purple chipset, reads 19.20% and 4 seconds, twice the card, with +9.3% Armor at the top of the 2-piece range. All three pieces roll M32A1 Grenade Launcher Radius as their main attribute, from +9.64% to +12.31%. The Weapon Damage half pays off when your guns follow the grenades onto the same enemies, and the turret half stacks with the turret's own sets: GGReborn runs it with Cooling System on the Artillery Turret and Cooling Device on the Explosive Seeker Mine.",
     "metaBuilds": [
       {
         "title": "Demolitionist Jackpot Build (GGReborn)",

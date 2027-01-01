@@ -15,7 +15,7 @@ faqs:
   - question: "How do I change the cover button in Division Resurgence?"
     answer: "On PC, open Settings, pick the keyboard and mouse icon, and rebind Enter/Exit Cover on the Keyboard + mouse Mapping tab. Each key holds one action, so the old one drops to None. On a phone, open Control Mode, tap Customize layout, and drag the cover button where your thumb rests."
   - question: "What is Smart Cover in Division Resurgence?"
-    answer: "Smart Cover is a Vanguard skill that buffs the allies who fight behind it. On Commando they get Damage Reduction and a chance to get fired bullets back. Recon boosts Weapon Damage instead. Ubisoft swapped it in for the old Mobile Cover ability in 2023."
+    answer: "Smart Cover is a Vanguard skill that buffs allies fighting behind it. Commando gives them Damage Reduction and a chance to refund fired bullets, while Recon boosts Weapon Damage instead. Ubisoft swapped it in for Mobile Cover back in 2023."
   - question: "Does hip firing from cover count for weapon proficiency in Division Resurgence?"
     answer: "Yes. Died Again Gaming got hip-fire proficiency credit by shooting from cover without aiming, and with a Bulwark shield up too."
   - question: "Which OS Protocol should I run behind cover in Division Resurgence?"
@@ -73,7 +73,7 @@ Aim down sights first, or tap fire to hip-fire. **Auto-ADS** sets that per weapo
 | Release to Fire | Rifles, marksman, shotguns | Marksman rifles |
 | Reload Interruption | On | Off |
 
-TikTokAndy picks Third Person because First Person makes moving targets harder to track, and leaves the left fire button on so one thumb aims and the other shoots. TikTokAndy finds that more precise with rifles from cover. The rest of the touch setup is in the [mobile settings guide](/guides/division-resurgence-best-mobile-settings/). [Lordsly999's setup](https://youtu.be/sarsqRVuH8M?t=20) uses an earlier mobile build.
+TikTokAndy runs Third Person because First Person makes moving targets harder to track, and leaves the left fire button on so one thumb aims while the other shoots, which he finds steadier with rifles from cover. The rest of that touch setup is in the [mobile settings guide](/guides/division-resurgence-best-mobile-settings/). [Lordsly999's setup](https://youtu.be/sarsqRVuH8M?t=20) uses an earlier mobile build.
 
 ---
 

@@ -22,7 +22,7 @@
     ]
   },
   "swift-taunt": {
-    "usageNotes": "Hit three enemies within five seconds and Swift Taunt pulls the enemies near you onto you. For the next 10 seconds you also carry Extra Health worth 25% of your Max Health, or 35% at rank II. The bigger your health bar, the bigger the cushion: on Nadie's 336k-Health Bulwark Juggernaut, the rank II copy is worth about 118k. Nadie pairs it with the Pummeling Shield OS Protocol, which stuns every 10 hits while you have Extra Health. The Strawberry Milkshake build uses it to cover Glass Cannon's -10% Damage Reduction. TikTokAndy calls it more of a PvE talent that can still work in some PvP situations. Think twice before you put it on a fragile skill build: the taunt sends whatever is nearby your way.",
+    "usageNotes": "Tag three enemies within five seconds and Swift Taunt draws everyone nearby straight onto you while giving you 25% of your Max Health as Extra Health for 10 seconds, or 35% at rank II. That scales hard on a tank. On Nadie's 336k-Health Bulwark Juggernaut, rank II hands out about 118k Extra Health, and Nadie pairs it with the Pummeling Shield OS Protocol so every 10 hits stun while that buffer holds. The Strawberry Milkshake build runs it to absorb Glass Cannon's -10% Damage Reduction. Skip it on a fragile skill build unless you actually want the whole room turning your way.",
     "metaBuilds": [
       {
         "title": "Involuntary Nap Time: Bulwark Juggernaut",
