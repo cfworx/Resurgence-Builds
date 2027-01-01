@@ -132,7 +132,7 @@ As of December 31, 2026, Ubisoft's list stops at Tensor G5 and the Pixel 10 seri
 
 A long list of Dimensity-powered phones from Infinix, TECNO, Redmi, POCO, OPPO, Realme, and others are supported. Includes recent budget hitters like the **Galaxy A16 5G** (yes, it is on the list under the MT6835V chipset entry, even though some players reported the official checker failing).
 
-On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). The settings screen ([0:08](https://youtu.be/J7OfXX56skw?t=8), [0:10](https://youtu.be/J7OfXX56skw?t=10)) shows Graphics and VFX Quality on Very High, Resolution and Framerate on High, FOV 90, Bloom and Dynamic Resolution on, and Anti-Aliasing, Volumetric Lighting and Shoulder Aim Depth of Field off.
+On MediaTek hardware, Brutuz Mobile recorded a 15-minute Water is Life run on a **POCO X7 Pro** (Dimensity 8400-Ultra, listed as MT6899). The on-screen counter sat between 35 and 59 FPS, averaging about 49, with its 35 FPS low hitting during the Lena Kowalski fight ([12:25](https://youtu.be/J7OfXX56skw?t=745)). Graphics and VFX Quality were set to Very High with Resolution and Framerate on High ([0:08](https://youtu.be/J7OfXX56skw?t=8)). FOV was 90 with Bloom and Dynamic Resolution on, and Anti-Aliasing, Volumetric Lighting and Shoulder Aim Depth of Field were off ([0:10](https://youtu.be/J7OfXX56skw?t=10)).
 
 ### HiSilicon Kirin
 
