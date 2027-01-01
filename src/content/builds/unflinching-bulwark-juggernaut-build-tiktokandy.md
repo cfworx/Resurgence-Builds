@@ -210,5 +210,5 @@ Don't trust Tough Customer with your back until you read the card. TikTokAndy co
 
 ## Sources
 
-- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U). Every card, roll and number on this page is from this video, read card by card, and the loadout and body armor pictures are frames from it.
+- [TikTokAndy: Testing "Unflinching II" Talent With Bulwark! (YouTube, November 14, 2026)](https://www.youtube.com/watch?v=4GoB017732U) (cards, rolls, numbers, and the loadout and body armor pictures)
 - In-game Build-Making Database, recorded October 28 and 29, 2026. Browse it in our [database](/database/).

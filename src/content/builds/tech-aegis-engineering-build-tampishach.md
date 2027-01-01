@@ -11,7 +11,7 @@ tags: ["Tech Aegis", "Aegis Operations", "Long-term Effect", "Jackpot", "MPX", "
 description: "Tampishach's Tech Aegis build: 237k DPS, 53% Skill Crit, 4pc Long-term Effect, Brains Over Brawn OS. Full gear, talents, and weapons."
 author: "RapidF5 (via Tampishach)"
 featuredImage: "/images/builds/tech-aegis-engineering-build-tampishach-hero.jpg"
-imageAlt: "Division Resurgence Tech Aegis Engineering build 237k DPS by Tampishach showing 18.70k Power Score with Long-term Effect and Jackpot gear"
+imageAlt: "Tampishach's equipment screen in Division Resurgence: 18.70k Power Score, 237.52k DPS and 1.46k Engineering, with two weapons and six gear pieces"
 shareTitle: "Your drones do the killing"
 shareText: "237k DPS Tech Aegis build. 53% Skill Crit Chance. Your drones do more damage than your guns, and that is the point."
 sources:

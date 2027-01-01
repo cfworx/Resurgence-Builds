@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import SectionTag from '../../../components/SectionTag.astro';
-import { truncateDesc, fixPlurals, metaDescription } from '../../../utils/seo';
+import { fixPlurals, metaDescription } from '../../../utils/seo';
 import skillMods from '../../../data/skill-mod-combos.json';
 import smcNotes from '../../../data/skill-mod-combo-notes.json';
 import { isSkillModIndexable, skillModHref } from '../../../utils/indexability.mjs';
@@ -47,7 +47,16 @@ const notes: any = (smcNotes as any)[slug];
 const indexable = isSkillModIndexable(mod, notes);
 
 const title = `${mod.name}: ${mod.specialization} Skill Mod`;
-const description = metaDescription(notes?.usageNotes, `${mod.name} skill mod combo in The Division Resurgence: its 2-piece and 3-piece bonuses and the skill it changes.`);
+// The search description is the set's 3-piece effect, or the note's opening when the whole effect doesn't fit.
+const effect = bonus3 ? bonus3.split(/(?<=\.)\s+(?=[A-Z])/) : [];
+const leads = [`${mod.name} skill mod combo in Division Resurgence: `, `${mod.name} in Division Resurgence: `, `${mod.name}: `];
+const effects = effect.flatMap((_: string, i: number) => leads.map((lead) => lead + effect.slice(0, effect.length - i).join(' ')));
+const description = [
+  ...effects.slice(0, leads.length),
+  metaDescription(notes?.usageNotes, '', 149),
+  ...effects.slice(leads.length),
+  `${mod.name} skill mod combo in The Division Resurgence: its 2-piece and 3-piece bonuses and the skill it changes.`,
+].find((d) => d && d.length < 150)!;
 
 const breadcrumbs = [
   { name: 'Skill Mods', url: '/database/skill-mod-combos/' },

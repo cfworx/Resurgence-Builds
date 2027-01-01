@@ -4,7 +4,7 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import SectionTag from '../../../components/SectionTag.astro';
 import WeaponAttributes from '../../../components/WeaponAttributes.astro';
 import RandomizedAttributes from '../../../components/RandomizedAttributes.astro';
-import { truncateDesc, metaDescription } from '../../../utils/seo';
+import { metaDescription } from '../../../utils/seo';
 import standardWeapons from '../../../data/standard-weapons.json';
 import DbItemExtras from '../../../components/DbItemExtras.astro';
 import DbArticle from '../../../components/DbArticle.astro';
@@ -92,7 +92,7 @@ const onPage = [
   ...(weapon.rpm && weapon.mag ? [] : ['its Armory tier', 'damage type']),
   ...(usedIn.length ? ['the builds that use it'] : []),
 ];
-const description = metaDescription(weapon.summary, `${weapon.name} in The Division Resurgence: ${onPage.slice(0, -1).join(', ')} and ${onPage.at(-1)}.`);
+const description = metaDescription(weapon.summary, `${weapon.name} in Division Resurgence: ${onPage.slice(0, -1).join(', ')} and ${onPage.at(-1)}.`);
 
 const breadcrumbs = [
   { name: 'Weapons', url: '/database/weapons/' },

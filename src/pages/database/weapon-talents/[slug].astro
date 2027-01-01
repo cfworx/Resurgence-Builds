@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import SectionTag from '../../../components/SectionTag.astro';
-import { truncateDesc, metaDescription } from '../../../utils/seo';
+import { fixPlurals } from '../../../utils/seo';
 import weaponTalents from '../../../data/weapon-talents.json';
 import wtNotes from '../../../data/weapon-talent-notes.json';
 import { isWeaponTalentIndexable } from '../../../utils/indexability.mjs';
@@ -73,7 +73,13 @@ const notes: any = (wtNotes as any)[slug];
 const indexable = isWeaponTalentIndexable(talent, notes, sources);
 
 const title = `${talent.name}: Weapon Talent`;
-const description = metaDescription(notes?.usageNotes, `${talent.name} weapon talent in The Division Resurgence: what it does and which weapons can roll it.`);
+// The search description is the talent's own effect: as many of its sentences as fit, with the longest lead that leaves room.
+const effect = fixPlurals(talent.description).replace(' (based on Max Health)', '').replace('Every 1 kills and assists restores', 'Each kill or assist restores').split(/(?<=\.)\s+(?=[A-Z])/);
+const leads = [`${talent.name} weapon talent in Division Resurgence: `, `${talent.name} in Division Resurgence: `, `${talent.name}: `];
+const description = [
+  ...effect.flatMap((_: string, i: number) => leads.map((lead) => lead + effect.slice(0, effect.length - i).join(' '))),
+  `${talent.name} weapon talent in The Division Resurgence: what it does and which weapons can roll it.`,
+].find((d) => d.length < 150)!;
 
 const breadcrumbs = [
   { name: 'Weapon Talents', url: '/database/weapon-talents/' },

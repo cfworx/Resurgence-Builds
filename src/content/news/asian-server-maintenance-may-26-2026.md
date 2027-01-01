@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence Asian Server Maintenance, May 26"
 publishDate: "2026-05-25T18:57:00Z"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-asian-server-maintenance-bunks-1200.webp"
 imageAlt: "An agent by rows of bunk beds with settlers asleep in the Base of Operations in The Division Resurgence, with the title Server Maintenance"

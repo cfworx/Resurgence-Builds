@@ -22,7 +22,7 @@ faqs:
   - question: "Which weapon has the highest DPS in Division Resurgence?"
     answer: "The Enhanced AUG A3P leads the six T2 guns we compared, hitting about 2,630 damage per second on a top Level 1 roll with reloads counted. The Vector 45 ACP (2,580), P90 (2,560) and Lady Death (2,530) sit close behind. Our most-used gun, the Lightweight M4, lands at 2,200 before talents, mods or crits."
   - question: "Is there a weapon tier list for Division Resurgence?"
-    answer: "No. Players rank full builds on our build tier list, and this page counts the weapons inside those builds instead of grading individual guns without testing."
+    answer: "Not for single guns. Players rank full builds on our build tier list, and the guns those builds carry are the closest thing to one: the Lightweight M4 leads with 6 of 26."
 ---
 
 Every build on this site lists two weapons, giving 52 weapon slots across 26 builds. The numbers are a count of what those named builds actually run, not a subjective ranking.

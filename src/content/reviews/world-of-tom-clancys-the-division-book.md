@@ -3,7 +3,7 @@ title: "The World of Tom Clancy's The Division Review: The Lore Book, Inside and
 kind: "Book"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "A look inside our copy of The World of Tom Clancy's The Division, the Dark Horse lore book: what each part covers, who it suits, and why it is the one to start with if Resurgence was your first Division game."
+description: "Inside The World of Tom Clancy's The Division, the Dark Horse lore book: what each part covers, who it suits, and why new fans should start here."
 author: "RapidF5"
 featuredImage: "/images/reviews/world-of-the-division-chapter-3-activation-1200.webp"
 imageAlt: "The World of Tom Clancy's The Division open at Chapter 3, Activation and Deployment, with three Division agents walking through a snowy New York street on the left page"

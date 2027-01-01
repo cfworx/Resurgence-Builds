@@ -5,7 +5,7 @@ author: "RapidF5"
 shareTitle: "Round two, Joe?"
 shareText: "Angry Joe gave The Division Resurgence 30 minutes at level 10 and called it mobile game crap. Here's what the other 30 levels look like."
 tags: ["News", "Angry Joe", "Community", "PC", "Free-to-Play"]
-description: "Angry Joe called The Division Resurgence mobile game crap after 30 minutes at level 10. What he got right, what he missed, and why we want a round two."
+description: "Angry Joe called The Division Resurgence mobile game crap after 30 minutes at level 10. What he got right, what he missed, and our rematch offer."
 featuredImage: "/images/news/division-resurgence-angry-joe-response-penn-station-billboard-1200.webp"
 imageAlt: "An agent in a red jacket, bucket hat and red goggles holds a rifle and faces the camera outside Penn Station on a snowy night in The Division Resurgence, while the billboard behind him shows the thumbnail of Angry Joe's Mobile Game Crap video, under the title Mobile Game Crap? Our response to Angry Joe"
 faqs:

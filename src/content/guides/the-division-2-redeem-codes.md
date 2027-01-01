@@ -86,9 +86,9 @@ These codes are for The Division 2 on PC, PlayStation and Xbox. For the mobile a
 | Spearfall Season Pass, free track | The Spearfall season, from November 26, 2026 | 3 Arm Patches, White Tusk Turret Skill VFX, Stymphalian Outfit, Forward Observer Exotic Mask, the August Exotic Weapon, Convergent Universal Weapon Skin, 2 Named Weapons, 4 Named Gear Items, 2 Exotic Caches, 18 Spearfall Caches, 3 Named Item Caches | Earned by leveling the season's pass; the premium track costs 1,000 Premium Credits |
 | Veteran Rewards | November 26, 2026 to January 6, 2027 | The Quartermaster Rifle, plus weapon skins that depend on when you first played | Log in while the event runs |
 | Friend Referral | Ongoing | Cyclops Outfit for the first friend, Esprit de Corps Outfit for the second | Get your link on Ubisoft's [referral site](https://referral.ubisoft.com/the-division-2-referral/); each friend has to play at least 2 hours |
-| Cross-game rewards | Since March 31, 2026, "for a limited time" | Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost | See the next section |
+| Cross-game rewards | Since March 31, 2026, "for a limited time" | Resurgence Jacket, Resurgence Shirt, Resurgence Hat and a Level 40 boost | Launch both games once on the same Ubisoft account, then claim in the Rewards section of Ubisoft Connect |
 
-The weekly boost is SHD XP Boost (3x SHD XP) until December 29, then Tech Overdrive (+3 Skill Tiers, +50% Skill Damage, +50% Skill Duration, +25% Skill Health and +25% Skill Haste) until January 5.
+The weekly boost is Tech Overdrive (+3 Skill Tiers, +50% Skill Damage, +50% Skill Duration, +25% Skill Health and +25% Skill Haste) until January 5.
 
 ## The rewards for playing both Division games
 

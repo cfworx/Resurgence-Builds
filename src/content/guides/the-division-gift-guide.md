@@ -5,7 +5,7 @@ publishDate: 2026-11-15
 lastUpdated: 2026-11-15
 reviewed: 2026-12-11
 tags: ["gift-guide", "controllers", "the-division-books"]
-description: "Gift ideas for a Division Resurgence player or a Division fan: controllers that work with the game, the books and comics worth giving, and official SHD merch."
+description: "Gift ideas for Division Resurgence players and Division fans: controllers that work with the game, the books and comics worth giving, and SHD merch."
 author: "RapidF5"
 featuredImage: "/images/guides/the-division-gift-guide-books-and-controller-1200.webp"
 imageAlt: "The Division Resurgence being played on a phone in a GameSir controller, beside four Division books: New York Collapse, The Art of Tom Clancy's The Division, Extremis Malis and Broken Dawn"

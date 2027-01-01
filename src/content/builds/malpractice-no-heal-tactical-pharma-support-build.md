@@ -10,7 +10,7 @@ patch: "Season 2 · Phase 2"
 verified: false
 original: true
 tags: ["Tactical Pharma", "Field Medic", "Support", "Team Buffs", "Precise Crit", "Close and Personal", "Augmented Range", "Oxidizing Swarm", "PKM", "Mechanical Expert", "off-meta", "build-guide", "Season 2"]
-description: "Our own off-meta Field Medic that never heals: the PKM buffs the squad's crit damage, the Swarm cuts enemy Damage Reduction, and buffed allies power you up."
+description: "Our off-meta Field Medic that never heals: the PKM buffs the squad's crit damage, the Swarm cuts enemy Damage Reduction, buffed allies power you up."
 featuredImage: "/images/builds/division-resurgence-malpractice-no-heal-field-medic-clinic-team-1200.webp"
 imageAlt: "An agent in sunglasses and a blue bucket hat standing in a clinic in The Division Resurgence with a doctor in a white coat, a paramedic drinking coffee and a nurse in teal scrubs, with the title Malpractice, No-heal Field Medic build"
 author: "RapidF5"

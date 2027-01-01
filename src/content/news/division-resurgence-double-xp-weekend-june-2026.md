@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence Double XP Weekend"
 publishDate: "2026-06-13"
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-double-xp-weekend-street-fight-1200.webp"
 imageAlt: "Aiming at a hooded enemy on a snowy New York street in The Division Resurgence, with the title Double XP Weekend"
@@ -40,7 +40,7 @@ The in-game notice said the same: "all regular and Specialization Experience gai
 
 ## XP per Activity in June
 
-Eight days before the weekend, [Died Again Gaming's June 4 leveling guide](https://www.youtube.com/watch?v=OLJPNceH_jo) showed what repeatable activities paid. Back then, they gave [bonus Character XP up to a daily cap](https://youtu.be/OLJPNceH_jo?t=52) before dropping to the standard amount. His level 40 agent had a 543,500 XP cap that was half full, so the payouts shown on screen include that daily bonus:
+Eight days before the weekend, [Died Again Gaming's June 4 leveling guide](https://www.youtube.com/watch?v=OLJPNceH_jo) showed what repeatable activities paid. Back then, they gave [bonus Character XP up to a daily cap](https://youtu.be/OLJPNceH_jo?t=52) before dropping to the standard amount. The level 40 agent in the video had a 543,500 XP cap that was half full, so the payouts shown on screen include that daily bonus:
 
 | Activity | XP on screen |
 |---|---|

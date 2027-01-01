@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence News: May 20, 2026"
 publishDate: "2026-05-20"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-patch-1-2-1-news-strawberry-milkshake-1200.webp"
 imageAlt: "The Strawberry Milkshake exotic's card in The Division Resurgence Build-Making Database, with its mod slots, six TAM slots and the line You will suffer as we suffered"

@@ -1,7 +1,7 @@
 ---
 title: "Division Resurgence Inventory Bug Fixed and Phase 3 News"
 publishDate: "2026-05-23T23:59:59Z"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 featuredImage: "/images/news/division-resurgence-inventory-bug-fixed-may-2026-hero.webp"
 imageAlt: "The Warlord's item card in The Division Resurgence inventory, edited with a red Trashed stamp and two joke buttons, Complain and File A Bug Report"

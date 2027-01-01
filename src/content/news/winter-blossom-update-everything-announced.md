@@ -3,7 +3,7 @@ title: "Winter Blossom Update: Everything Ubisoft Announced"
 publishDate: 2026-11-30
 author: "RapidF5"
 tags: ["News", "Winter Blossom", "Winter Update", "Deadlock", "Dark Zone", "Classified Ops", "Horde Experiment"]
-description: "Division Resurgence Winter Blossom lands December 1: a new main mission, Dark Zone PvE, the Deadlock exotic, every Classified Ops Pass back, and Horde Experiment."
+description: "Division Resurgence Winter Blossom, out Dec 1, 2026: a new main mission, Dark Zone PvE, the Deadlock exotic, every Ops Pass back, Horde Experiment."
 featuredImage: "/images/news/division-resurgence-winter-blossom-dark-zone-pve-agents-snow-1200.webp"
 imageAlt: "Two Division agents advancing through falling snow in the Dark Zone, a woman aiming an AK-style rifle in front and a masked agent in a blue jacket aiming an SMG behind her, red light and a parked truck behind them, from Ubisoft's Winter Showcase"
 shareTitle: "Winter Blossom: Dark Zone PvE, Deadlock, and no more pass timers"

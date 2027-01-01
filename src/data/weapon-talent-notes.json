@@ -22,7 +22,7 @@
     ]
   },
   "swift-taunt": {
-    "usageNotes": "Swift Taunt reads like a tank talent but it's really a controlled-aggro tool: hit 3 enemies within 5 seconds, and nearby enemies taunt onto you while you pocket Extra Health worth 25% of Max Health. High-Toughness builds convert that 25% into a huge buffer: on a 300k-health tank-medic that's a 75k shield on demand. The trigger condition wants AoE-capable weapons or dense packs; LMG sweeps and shield-brawler multi-tags proc it almost passively. Be deliberate in group play: pulling aggro on a squishy skill build that only took Swift Taunt for the Extra Health is how you donate loot. The Extra Health arrives as a buffer on top of your bar rather than a heal, so it can't be wasted by being at full health. Pre-proc it off trash mobs right before a boss opener and you effectively walk in with a fourth armor plate.",
+    "usageNotes": "Hit three enemies within five seconds and Swift Taunt pulls the enemies near you onto you. For the next 10 seconds you also carry Extra Health worth 25% of your Max Health, or 35% at rank II. The bigger your health bar, the bigger the cushion: on Nadie's 336k-Health Bulwark Juggernaut, the rank II copy is worth about 118k. Nadie pairs it with the Pummeling Shield OS Protocol, which stuns every 10 hits while you have Extra Health. The Strawberry Milkshake build uses it to cover Glass Cannon's -10% Damage Reduction. TikTokAndy calls it more of a PvE talent that can still work in some PvP situations. Think twice before you put it on a fragile skill build: the taunt sends whatever is nearby your way.",
     "metaBuilds": [
       {
         "title": "Involuntary Nap Time: Bulwark Juggernaut",

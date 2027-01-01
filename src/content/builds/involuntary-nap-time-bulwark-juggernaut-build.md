@@ -8,7 +8,7 @@ pvp: true
 lastUpdated: 2026-10-28T00:00:00Z
 patch: "1.2"
 tags: ["Juggernaut", "Shield", "Stun", "Pummeling Shield", "Healing Elites", "Self-Propelled Shield", "PPSH-41", "FAMAS", "Nadie", "Bulwark", "Tank", "Involuntary Nap Time"]
-description: "Nadie's Immortal Stunner Bulwark Juggernaut build using the Pummeling Shield OS Protocol. Stun the biggest enemies, soak everything, and let your squad clean up. Asia Server Rank 16 Juggernaut. Full breakdown of gear, mods, weapons, skills, and stats."
+description: "Nadie's Bulwark Juggernaut stuns the biggest enemies with the Pummeling Shield OS Protocol and soaks hits while the squad kills. Full gear and stats."
 author: "RapidF5 (via Nadie)"
 featuredImage: "/images/builds/involuntary-nap-time-bulwark-juggernaut-build.webp"
 imageAlt: "Division Resurgence Involuntary Nap Time Bulwark Juggernaut build by Nadie showing 22.61k Power Score with Healing Elites gear and Pummeling Shield OS Protocol"

@@ -3,7 +3,7 @@ title: "The Division: Extremis Malis Review: The Comic Set Between the Two Games
 kind: "Comic"
 publishDate: 2026-11-15
 lastUpdated: 2026-11-15
-description: "A look inside our hardcover of Tom Clancy's The Division: Extremis Malis from Dark Horse: the story it tells, who made it, where it fits before The Division 2, and whether it is still easy to buy."
+description: "Inside our hardcover of The Division: Extremis Malis from Dark Horse: the story, who made it, where it fits before The Division 2 and where to buy."
 author: "RapidF5"
 featuredImage: "/images/reviews/extremis-malis-front-back-cover-1200.webp"
 imageAlt: "Front and back covers of the hardcover comic Tom Clancy's The Division: Extremis Malis, the front showing a Division agent holding a crossbow"

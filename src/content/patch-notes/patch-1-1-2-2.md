@@ -2,7 +2,7 @@
 title: "Patch 1.1.2.2 Notes | Division Resurgence"
 version: "1.1.2.2"
 patchDate: "2026-05-29"
-updatedDate: 2026-10-24
+updatedDate: 2026-12-31
 author: "RapidF5"
 summary: "Patch 1.1.2.2 (May 29, 2026): audio crash, guest account, Ringleaders TAM and Network Failure fixes, plus the GM-tools incident players reported."
 featuredImage: "/images/patch-notes/division-resurgence-patch-1-1-2-2-gm-bug-hero.jpg"
