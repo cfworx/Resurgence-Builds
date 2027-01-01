@@ -32,7 +32,7 @@ If you've been grinding the same Season 2 Phase 2 pass since September 16 and wo
 
 | Date | What | Details from Ubisoft |
 |---|---|---|
-| **Monday, November 30** | Agent Briefing (Winter Showcase 2026) | The next Dev Update Showcase, 6 PM CET on [twitch.tv/thedivisiongame](https://www.twitch.tv/thedivisiongame), and a [YouTube premiere](https://www.youtube.com/watch?v=WtdLpIB02Xc) titled "The Division Resurgence Winter Showcase 2026". "The team will walk you through everything coming in the update." |
+| **Monday, November 30** | Agent Briefing (Winter Showcase 2026) | The Dev Update Showcase, 6 PM CET on [twitch.tv/thedivisiongame](https://www.twitch.tv/thedivisiongame), and a [YouTube premiere](https://www.youtube.com/watch?v=WtdLpIB02Xc) titled "The Division Resurgence Winter Showcase 2026". "The team will walk you through everything coming in the update." |
 | **Tuesday, December 1** | Winter Update | “The biggest update yet comes to The Division Resurgence on December 1st, 2026.” |
 | **Thursday, December 3** | Dev Livestream | “Two days after launch, the team goes live to play the new content with you and answer your questions.” |
 
@@ -44,7 +44,7 @@ On October 21, Ubisoft [extended Season 2 Phase 2](/news/season-2-phase-2-extend
 
 So this is that update. December 1 also keeps the promise of "later this year" with a month to spare.
 
-Ubisoft also says "the blog post and full patch notes will be published right after the showcase." That means we should get the full list of changes on November 30, a day before it goes live, instead of finding out what changed by noticing that our build suddenly hits like a wet paper towel.
+Ubisoft also said "the blog post and full patch notes will be published right after the showcase." That meant players were scheduled to get the full list of changes on November 30, a day before the update went live, instead of finding out what changed by noticing that their build hit differently.
 
 ## What to do before December 1
 

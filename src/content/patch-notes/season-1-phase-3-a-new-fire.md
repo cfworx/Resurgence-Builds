@@ -24,7 +24,7 @@ faqs:
     answer: "Tier S went from 0.5 percent to 2.0 percent and Tier A from 7.5 percent to 10 percent across Standard, OS Protocol and Specialization Sealed Caches. The guaranteed Tier S pity dropped from 90 pulls to 50. RNG still hates you, just noticeably less at the top end."
 ---
 
-Phase 3 of Season 1 is live. The dev team shipped one of the chunkiest update lists Resurgence has seen since launch: a brand new exotic shotgun, a full Classified Ops Pass refresh, an OS Protocol buff that is going to flip the Demolitionist meta, a significant correction to several specialization damage profiles, and a long parade of bug fixes that finally close the door on cards the community has been watching on the [Trello board](https://trello.com/b/qTP1a9cv) since it went public on June 4.
+Phase 3 of Season 1 is live. The dev team shipped one of the chunkiest update lists Resurgence has seen since launch: a brand new exotic shotgun, a full Classified Ops Pass refresh, an OS Protocol buff for Demolitionist, a significant correction to several specialization damage profiles, and a long parade of bug fixes that finally close the door on cards the community has been watching on the [Trello board](https://trello.com/b/qTP1a9cv) since it went public on June 4.
 
 If you only have time for the headline: the Scorpio exotic shotgun headlines the new Ops Pass (premium track, tier 5; details below), the inventory disappearance bug is officially fixed, Dark Zone spawns now have a ten second immunity window, Applied Demolition almost doubled, and Thermobaric Grenades got brought back to earth. Now the rest.
 

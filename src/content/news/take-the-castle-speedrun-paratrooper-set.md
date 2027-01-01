@@ -4,7 +4,7 @@ publishDate: 2026-08-21
 updatedDate: 2026-10-24
 author: "RapidF5"
 tags: ["News", "Events", "Season 2"]
-description: "Division Resurgence Take the Castle speedrun runs Aug 21 to 25 with the Lightspeed Agent title, plus a limited paratrooper apparel set in the shop."
+description: "Division Resurgence Take the Castle speedrun ran Aug 21 to 25 with the Lightspeed Agent title, plus a limited paratrooper apparel set in the shop."
 imageAlt: "An agent with a flame-pattern backpack behind a barricade on a snowy street at night in The Division Resurgence, with the title Take the Castle"
 featuredImage: "/images/news/division-resurgence-take-the-castle-speedrun-street-1200.webp"
 shareTitle: "Ken Ito wants a rematch"
@@ -22,7 +22,7 @@ faqs:
     answer: "High Caliber asks you to complete quests using Assault Rifles, and Ubisoft calls the Bighorn an assault rifle, so in our understanding it counts. High Caliber ran August 5 to 31, 2026."
 ---
 
-**The Take the Castle speedrun runs from Friday, August 21 to Tuesday, August 25, 2026.** It's a harder version of the classic story mission with Ken Ito waiting for you, and finishing inside the time limit earns rewards including the **"Lightspeed Agent"** title. Ubisoft's Steam post also announced a **paratrooper-themed apparel set** in the shop for a limited time. And **High Caliber**, the Assault Rifle quest event, keeps running until August 31, which pairs nicely with the free Bighorn exotic assault rifle.
+**The Take the Castle speedrun ran from Friday, August 21 to Tuesday, August 25, 2026.** It's a harder version of the classic story mission with Ken Ito waiting for you, and finishing inside the time limit earned rewards including the **"Lightspeed Agent"** title. Ubisoft's Steam post also announced a **paratrooper-themed apparel set** in the shop for a limited time. And **High Caliber**, the Assault Rifle quest event, ran until August 31, which paired nicely with the free Bighorn exotic assault rifle.
 
 > [!INFO] Update (December 2026)
 > The next Season 2 Phase 1 events were the [Bighorn headshot weekend](/news/bighorn-headshot-weekend-event/) (August 28 to 30) and the [A New Enemy speedrun](/news/a-new-enemy-speedrun-september-2026/) (September 4 to 8). Season 2 Phase 2's event list, published September 16, didn't include Take the Castle, but the mission came back at the end of November as a Speedrun Challenge on Heroic. [RogueMadras's Events Center](https://www.youtube.com/watch?v=TDH3imYJkYo&t=124s) shows runs from November 29 to December 1, a best solo time of 4:23.88 and a timer that had run out.
@@ -46,23 +46,23 @@ What we'd do:
 
 ## The paratrooper apparel set
 
-Ubisoft describes the look as "an elite agent, skilled in paratrooping operations," and says it's in the shop for a limited time. The Steam post's headline, "Paratroopers storm the Castle," ties it to this weekend's speedrun, so the outfit and the event are a matched set. The post doesn't name the set, list a price or give an end date, so check the in-game store if you want it. We'll be over here pretending we don't already know which outfit our agent is wearing on Saturday.
+Ubisoft described the look as "an elite agent, skilled in paratrooping operations," and said it was in the shop for a limited time. The Steam post's headline, "Paratroopers storm the Castle," tied it to this weekend's speedrun, so the outfit and the event were a matched set. The post doesn't name the set, list a price or give an end date.
 
 ## High Caliber and the Bighorn
 
-- **High Caliber** runs August 5 to 31. Per Ubisoft's event list, agents complete a series of quests using Assault Rifles.
+- **High Caliber** ran August 5 to 31. Per Ubisoft's event list, agents completed a series of quests using Assault Rifles.
 - **The Bighorn is an assault rifle.** Ubisoft calls it "the Bighorn assault rifle," and it's on the free track of the Season 2 Phase 1 Classified Ops Pass (the premium track has it too).
 - **Does it count for High Caliber?** In our understanding an exotic AR is still an AR. Equip it and let the quests double-dip.
 - **The gimmick:** full auto from the hip, semi-auto when you aim down sights, and each headshot stacks extra damage. More in our [Season 2 launch coverage](/news/season-2-the-call-live-bighorn/).
 
 ## Season 2 Phase 1 events so far
 
-| Event | Dates (2026) | Status on Aug 21 |
+| Event | Dates (2026) | Status |
 |---|---|---|
-| High Caliber (Assault Rifle quests) | Aug 5 to 31 | Live |
+| High Caliber (Assault Rifle quests) | Aug 5 to 31 | Ended |
 | Wall Street Woes speedrun | Aug 7 to 11 | Ended |
-| Take the Castle speedrun | Aug 21 to 25 | Live |
-| A New Enemy speedrun | Sep 4 to 8 | Upcoming |
+| Take the Castle speedrun | Aug 21 to 25 | Ended |
+| A New Enemy speedrun | Sep 4 to 8 | Ended |
 
 That's ten days left on High Caliber and a free assault rifle that rewards headshots. RNG can't help you here. It's just you and your aim, which is either great news or a personal attack.
 

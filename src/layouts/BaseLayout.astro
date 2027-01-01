@@ -36,9 +36,12 @@ export interface Props {
   lang?: string;
   ogLocale?: string;
   alternates?: { hreflang: string; href: string }[];
+  /** Optional site-audit metadata (rulebook 2026-12-22 section 7). */
+  pageType?: string;
+  contentSource?: 'custom' | 'generated';
 }
 
-const { title, description, ogType, ogImage, article, keywords, breadcrumbs, jsonLd, faqs, noAds, adNotice, noindex, robots, canonical, lang = 'en', ogLocale, alternates } = Astro.props;
+const { title, description, ogType, ogImage, article, keywords, breadcrumbs, jsonLd, faqs, noAds, adNotice, noindex, robots, canonical, lang = 'en', ogLocale, alternates, pageType, contentSource } = Astro.props;
 // Ads (Journey by Mediavine) only run on pages with enough of our own content to carry them. A page kept
 // out of Google (noindex), a list of links (tag archives) or a short database card never loads the ad
 // script: pass noAds from those templates. scripts/audit-indexation.mjs fails the build when one slips through.
@@ -60,6 +63,7 @@ const consentDefault = JSON.stringify({
   <meta charset="utf-8" />
   <meta name="msvalidate.01" content="BE91A714DA465B973961FB903E416D0B" />
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, shrink-to-fit=no" />
+  {pageType && <meta name="page-type" content={pageType} />}
   {GA4_ID && (
     <>
       {/* Google tag (gtag.js): gtag() is global and its queue open from the first line of <head>, so consent mode and
@@ -160,7 +164,7 @@ gtag('config', '${GA4_ID}');
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
   <Header />
-  <main id="main-content">
+  <main id="main-content" data-content-source={contentSource}>
     <slot />
     {/* Tier list pages get the email signup here, so the tier list files themselves stay untouched. */}
     {Astro.url.pathname.startsWith('/tier-list') && (
