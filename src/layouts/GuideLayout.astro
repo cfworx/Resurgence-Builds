@@ -48,6 +48,9 @@ export interface Props {
   /** Language versions of this guide, English first (TRANSLATIONS.md), and the hreflang links for them. */
   versions?: { code: string; tag: string; name: string; path: string }[];
   alternates?: { hreflang: string; href: string }[];
+  /** Optional site-audit metadata (rulebook 2026-12-22 section 7). */
+  pageType?: string;
+  contentSource?: 'custom' | 'generated';
 }
 
 const {
@@ -79,6 +82,8 @@ const {
   about,
   versions = [],
   alternates,
+  pageType,
+  contentSource,
 } = Astro.props;
 const otherLanguages = versions.filter((v) => v.code !== 'en');
 const isGuide = section.url === '/guides/';
@@ -134,6 +139,8 @@ const howToLd = howTo ? {
   jsonLd={howToLd ? howToLd : undefined}
   faqs={faqs}
   alternates={alternates}
+  pageType={pageType}
+  contentSource={contentSource}
 >
   <div class="container section">
     <Breadcrumbs items={breadcrumbItems} />

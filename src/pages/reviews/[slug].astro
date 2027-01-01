@@ -45,6 +45,8 @@ const about = a && (a.type === 'Book'
   wordCount={wordCount}
   section={{ name: 'Reviews', url: '/reviews/', label: 'Review' }}
   about={about}
+  pageType="review"
+  contentSource="custom"
 >
   <ProductBox slot="intro" product={d.product} />
   <Content />
