@@ -24,7 +24,7 @@ faqs:
     answer: "Yes. Its scaling values were updated and its maximum scaling was reduced to 35/42/49/56/63/70%. That comes one phase after Season 2 Phase 1 fixed it giving Armor instead of Weapon Multi-Shot Chance, so any Multi-Shot math from Season 1 needs redoing."
 ---
 
-Season 2 Phase 2 went live on **Wednesday, September 16, 2026**, with the patch notes posted a day earlier on Steam and in Ubisoft's Help Center. The headliners: the **Diamondback** exotic on the free and premium pass tracks, **Exotic Sealed Caches** that bring back exotics from previous seasons, the biggest **Demolitionist** buff list since launch, no more **daily XP cap**, and a softer start for brand-new agents. Exotic mods also stopped coming pre-installed on exotic weapons, and Dark Zone exotics got 2,500 credits cheaper.
+Season 2 Phase 2 went live on **Wednesday, September 16, 2026**, with the patch notes posted a day earlier on Steam and in Ubisoft's Help Center. The headliners: the **Diamondback** exotic on the free and premium pass tracks, **Exotic Sealed Caches** that bring back exotics from previous seasons, a long list of **Demolitionist** buffs, no more **daily XP cap**, and a softer start for brand-new agents. Exotic mods also stopped coming pre-installed on exotic weapons, and Dark Zone exotics got 2,500 credits cheaper.
 
 > [!INFO] Update (December 2026)
 > On October 21 Ubisoft extended Season 2 Phase 2 "until we are ready to release a much bigger update later this year" ([what that meant](/news/season-2-phase-2-extended/)). The [Winter Blossom update](/patch-notes/winter-blossom-update/) launched on December 1, 2026. Our Season 2 Phase 2 launch-day news post is [here](/news/season-2-phase-2-live-diamondback/).

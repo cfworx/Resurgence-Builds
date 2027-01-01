@@ -131,7 +131,7 @@ It was the free exotic on the **Season 1 Phase 2** Classified Ops Pass (May 2026
 **Talent · Septicemia**
 "Hitting an enemy inflicts Venom for 2.50 seconds, up to 7 stacks. The target receives a debuff increasing in severity based on their number of Venom stacks: 1 - Inflicts Bleed for 10 seconds. 3 - Inflicts Confusion for 2 seconds. 6 - Inflicts Shock for 3 seconds. 7 - Deals additional damage equal to 10% of Damage Dealt for 10 seconds."
 
-The Season 1 Phase 3 exotic (June 2026). The Division 2 has a Scorpio too, with a different talent (Septic Shock). Septicemia is a debuff ladder: every hit climbs the Venom stacks, with Bleed at 1, Confusion at 3, Shock at 6, and at 7 stacks the target takes extra damage equal to 10% of damage dealt for 10 seconds. At 130 RPM with a 7-round tube, it's a deliberate close-range debuff platform, not a spray weapon. In his October Tactical Pharma video, TikTokAndy recommends a shotgun that confuses and then shocks its target for Dark Zone PvP, which is what Septicemia does (his variant and Dark Zone verdict are on [GGReborn's Season 2 Tactical Pharma build](/builds/tactical-pharma-season-2-build-ggreborn/) page).
+The Season 1 Phase 3 exotic (June 2026). The Division 2 has a Scorpio too, with a different talent (Septic Shock). Septicemia is a debuff ladder: every hit climbs the Venom stacks, with Bleed at 1, Confusion at 3, Shock at 6, and at 7 stacks the target takes extra damage equal to 10% of damage dealt for 10 seconds. At 130 RPM with a 7-round tube, it's a deliberate close-range debuff platform, not a spray weapon. In an October Tactical Pharma video, TikTokAndy recommends a shotgun that confuses and then shocks its target for Dark Zone PvP, which is what Septicemia does (TikTokAndy's variant and Dark Zone verdict are on [GGReborn's Season 2 Tactical Pharma build](/builds/tactical-pharma-season-2-build-ggreborn/) page).
 
 It launched at **tier 5 of the premium track** of Classified Ops Pass 1.3; the free track had its Tactical Augmentation Module.
 
@@ -165,7 +165,7 @@ Translation: hip-fire it like an assault rifle, or aim down sights and it turns 
 - **Known fixes:** a bug that forced first person on the Bighorn was marked Done on Ubisoft's official bug reporter on September 22 ([details](/news/bug-reporter-fixes-september-22/)).
 - **How to get it now:** since December 1, 2026 its pass is back with no timer as **Ops 4: Style and Substance**. Exotic Sealed Caches are the other route.
 
-In semi-auto, every aimed shot carries +300% Weapon Damage, and a full 50 stacks gives +165% Headshot Damage. TikTokAndy showed one in his September 16 video (at 13:00): a Level 1, T1 Bighorn with five level 1 mods fitted, reading 259 damage, Accuracy 62, Reload Speed 2.36s, Optimal Range 27m and Stability 62, plus 47 rounds from +18% Magazine Size on his gear (base is 40). He hit headshots of roughly 7,000 to 11,000 just before level 40, then mentions 15,000 to 17,000 in the level 40 Dark Zone. Its [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/) already gave 20% damage in that clip, with the next stage jumping to 40%. Ubisoft also ran a [Bighorn headshot community event](/news/bighorn-headshot-weekend-event/) in August.
+In semi-auto, every aimed shot carries +300% Weapon Damage, and a full 50 stacks gives +165% Headshot Damage. TikTokAndy showed one in a September 16 video (at 13:00): a Level 1, T1 Bighorn with five level 1 mods fitted, reading 259 damage, Accuracy 62, Reload Speed 2.36s, Optimal Range 27m and Stability 62, plus 47 rounds from +18% Magazine Size on the gear (base is 40). TikTokAndy hit headshots of roughly 7,000 to 11,000 just before level 40, then mentions 15,000 to 17,000 in the level 40 Dark Zone. Its [Tactical Augmentation](/guides/tactical-augmentation-modules-guide/) already gave 20% damage in that clip, with the next stage jumping to 40%. Ubisoft also ran a [Bighorn headshot community event](/news/bighorn-headshot-weekend-event/) in August.
 
 [Full Bighorn page](/database/exotic-weapons/the-bighorn/)
 
@@ -189,7 +189,7 @@ In semi-auto, every aimed shot carries +300% Weapon Damage, and a full 50 stacks
 - **Released:** Season 2 Phase 2, September 16, 2026.
 - **How to get it now:** since December 1, 2026 its pass is back with no timer as **Ops 5: Might and Blight** (the gun was on the free and the premium track in Season 2 Phase 2). Exotic Sealed Caches are the other route. Ubisoft also added Diamondback rewards to Dark Zone vendors, reward caches, weekly reward pools and exotic mod sources, and the Diamondback Tactical Augmentation Module was a Season 2 Phase 2 event reward.
 - **First look:** Brazilian creator Capitão Wasabi unlocked it on camera on September 23 ([video](https://www.youtube.com/watch?v=cwmO9_0k8Fc), in Portuguese).
-- **The catch:** five seconds of guaranteed crits, on a rifle that fires 100 rounds a minute. In his pinned comment he'd rather the buff carried over to an SMG or shotgun after a swap.
+- **The catch:** five seconds of guaranteed crits, on a rifle that fires 100 rounds a minute. In the pinned comment, Capitão Wasabi would rather the buff carried over to an SMG or shotgun after a swap.
 
 The Division 2 has a lever-action rifle with the same name: a different gun with its own stats.
 
@@ -291,7 +291,7 @@ See the [exotics database](/database/exotic-weapons/) for each weapon's full pag
 - [Afflicted Gamer: Has the Classified Ops Pass Improved? Run & Gun Review (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=lWwdf2h7ovg) (Deadlock's inventory card at 0:46, the Run & Gun track from 1:32)
 - [RogueMadras: Now It's TIME to Farm In The Division Resurgence New Update (YouTube, December 2026)](https://www.youtube.com/watch?v=TDH3imYJkYo&t=147s) (the Ops 1: First Blood track at 2:27, the Ops 2: Ignition track at 2:37 to 2:46)
 - [ZinedammzyRamzy: The Division Resurgence, Neues Update, Was ist neu? (YouTube; German client)](https://www.youtube.com/watch?v=7ypRPR8uOeE&t=861s) (the Warlord at level 25 of Ops 1, at 14:21)
-- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24 and weapon attributes at 0:26, on his level 20 copy)
+- [Afflicted Gamer: NEW MISSION "AMBUSHED" (YouTube, December 1, 2026)](https://www.youtube.com/watch?v=2vph3yoXPsA) (Deadlock's talents at 0:24 and weapon attributes at 0:26, on the level 20 copy)
 - [Steam: Winter Blossom has arrived! (Ubisoft, November 30, 2026)](https://store.steampowered.com/news/app/3749720)
 - [Ubisoft: The Division Resurgence Winter Showcase 2026 (YouTube)](https://www.youtube.com/watch?v=WtdLpIB02Xc) (the Operations screen with every pass and its key reward, at 7:00 and 7:06)
 - [Ubisoft Help Center: Patch Note, Winter Blossom Update](https://ubisoft-mobile.helpshift.com/hc/en/41-the-division-resurgence/faq/2578-patch-note---winter-blossom-update-1-dec-2026/) (Deadlock in the Sealed Cache pool, the Encrypted Store's Exotic Weapon Cache, the Playlist's daily caches, exotic mods in the Dark Zone)
